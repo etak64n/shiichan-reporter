@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-supports-reading-parts-multipart-uploads",
+  "title": "S3 の GetPart API 登場！マルチパートアップロード中でもパートを読めるよ",
+  "summary": "Amazon S3 で、マルチパートアップロードの各パートが届いた時点で読めるようになったよ。新しい GetPart API とイベント通知で、アップロードと処理を並行できるの。",
+  "body_md": "やっほー、しぃちゃんだよ！大きなファイルのアップロード、終わるまで待つのがもどかしいよね。その待ち時間を減らせる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 がマルチパートアップロードの各パートを、届いた時点で読めるようにしたと発表されたよ。オブジェクト全体のアップロードが完了する前に、アプリケーションが後続の処理を始められて、アップロードと処理を並行して走らせられるの。\n\n## これで何が変わるの？\n\nメディアの取り込み、トランスコード、分析、AI による文字起こしといった、処理パイプラインを加速できるよ。\n\n## 深く潜ってみよう\n\n新しい機能は 2 つだよ！\n\n- GetPart API: パート全体、またはパート内のバイト範囲を、オブジェクトのアップロード中にも完了後にも読める\n- s3:MultipartUpload:PartUploaded イベント通知: 各パートが読める状態になったことをアプリケーションに知らせる。アプリケーションは、残りのアップロードが続いている間に、処理を始められる\n\nGetPart API は、既存の S3 マルチパートアップロードのワークフローで動くので、アップロードのやり方を変えずに、データへ早くアクセスできるの。\n\n汎用バケットで、すべての AWS リージョンで使えるよ。始めるには、AWS CLI と AWS SDK を最新版にアップグレードしてね。\n\n## まとめ\n\n- マルチパートアップロードの各パートが、届いた時点で読める\n- GetPart API と `s3:MultipartUpload:PartUploaded` イベント通知が追加された\n- 既存のアップロード方法のまま使える\n- 汎用バケットで全リージョン、CLI と SDK は最新版に\n\n動画の取り込みや文字起こしなど、大きなファイルをパイプライン処理しているみんなに刺さるよ！",
+  "title_en": "Amazon S3 GetPart API Lets You Read Parts of Multipart Uploads in Progress",
+  "summary_en": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives. A new GetPart API and event notification let you run uploads and processing in parallel.",
+  "body_md_en": "Hi everyone, Shii-chan here! Waiting for a big file upload to finish can be frustrating. Today's news cuts that wait.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel.\n\n## What changes\n\nThis helps you accelerate processing pipelines such as media ingest, transcoding, analytics, and AI transcription.\n\n## Dive Deep\n\nTwo new pieces:\n\n- GetPart API: read a full part or a byte range within a part, both during the object upload and after it completes\n- s3:MultipartUpload:PartUploaded event notification: tells your applications when each part is ready to read, so they can start processing while the rest of the upload continues\n\nThe GetPart API works with your existing S3 multipart upload workflows, so you get faster access to your data without changing how you upload it.\n\nIt's available for general purpose buckets in all AWS Regions. To get started, upgrade to the latest version of the AWS CLI and AWS SDKs.\n\n## Wrap-up\n\n- Each part of a multipart upload is readable as soon as it arrives\n- New GetPart API and `s3:MultipartUpload:PartUploaded` event notification\n- Works with your existing upload approach\n- General purpose buckets in all Regions; use the latest CLI and SDKs\n\nIf you pipeline big files, such as video ingest and transcription, this one's for you!",
+  "emotion": "energetic",
+  "importance": 5,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-multicloud-placement-advisor",
+  "title": "マルチクラウドの置き場所、データで決めよう！AWS の Multicloud Placement Advisor",
+  "summary": "AWS がオープンソースの Multicloud Placement Advisor (MPA) を発表したよ。ワークロードをどのクラウドに置くべきかを、再現性のあるスコアで判断できるの。",
+  "body_md": "みんな、しぃちゃんだよ！「このワークロード、どのクラウドに置く？」って、つい声の大きい人の意見で決まっちゃうことない？そんな悩みに効くツールが出たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、オープンソースの Multicloud Placement Advisor (MPA) が発表されたよ。複数のクラウドプロバイダーにまたがって、ワークロードごとにどこへ置くべきかを、再現性があって説明可能で定量的な方法で判断するためのツールなの。\n\n## なぜ重要なの？\n\n原文では、客観的な判断基準がないと、配置の決定が惰性や取引先との関係、組織内の力学に流されて、不要なコスト、運用の穴、リソースの重複、コンプライアンス上のリスクにつながる、と説明されているよ。\n\n## 深く潜ってみよう\n\nMPA が対象にする判断リスクは 5 つだよ！\n\n- 判断バイアス\n- ロックインとポータビリティのリスク\n- 財務上のリスク\n- 集中リスク\n- コンプライアンスと規制のリスク\n\n仕組みは 3 層のフレームワークだよ。利用者が戦略的な要因ごとに優先度の重みを決めて、ワークロードの技術的なポータビリティや組織の能力についての質問に答えると、Multi-Attribute Utility Theory で計算したスコアが得られて、カイ二乗検定で検証されるんだって。\n\nAmazon Bedrock の AI モデル層が、質問に十分詳しく答える手助けをしてくれて、AI による推論、入力、計算はすべて監査可能な形で提供されるよ。簡単な Q&A 用の AI チャットもあるみたい！\n\n## まとめ\n\n- オープンソースの Multicloud Placement Advisor (MPA) が登場\n- 5 つの判断リスクを、重み付けとスコアで定量的に評価する\n- AI の推論や計算は監査可能で、チャットで質問もできる\n- GitHub の awslabs で、Apache 2.0 ライセンスで公開中\n\nマルチクラウドの配置を説明できる形で決めたい、アーキテクトのみんなに刺さるよ！ツールは `awslabs/multicloud-workload-placement-advisor` から見つかるよ。",
+  "title_en": "AWS Announces the Multicloud Placement Advisor, an Open-Source Tool for Workload Placement",
+  "summary_en": "AWS announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable way to decide which cloud each workload belongs in.",
+  "body_md_en": "Hi everyone, Shii-chan here! Doesn't \"which cloud should this workload go in?\" often get decided by whoever's loudest? Here's a tool for that.\n\n## What was announced?\n\nIn AWS What's New, AWS announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud service providers.\n\n## Why it matters\n\nThe announcement says that without an objective way to decide, placement decisions default to inertia, vendor relationships, and organizational politics, resulting in unnecessary cost, operational gaps, resource duplication, and compliance exposure.\n\n## Dive Deep\n\nMPA addresses five decision risks:\n\n- Decision bias\n- Lock-in and portability risk\n- Financial exposure\n- Concentration risk\n- Compliance and regulatory risk\n\nIt uses a three-layer framework. Customers set their own priority weights across strategic drivers, answer questions describing a workload's technical portability and organizational capabilities, and receive evidence-based scores computed using Multi-Attribute Utility Theory and validated with chi-square significance testing.\n\nAn Amazon Bedrock AI model layer helps customers answer questions in sufficient detail, and all AI-based reasoning, inputs, and calculations are provided in a fully auditable fashion, with an AI chat feature for simple Q&A.\n\n## Wrap-up\n\n- The open-source Multicloud Placement Advisor (MPA) is here\n- It scores five decision risks quantitatively using your own priority weights\n- AI reasoning and calculations are auditable, and there's a chat for questions\n- Available now on GitHub under awslabs, Apache 2.0 license\n\nIf you're an architect who wants explainable multicloud placement decisions, this one's for you! Look for `awslabs/multicloud-workload-placement-advisor`.",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS announces the Multicloud Placement Advisor",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "business"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

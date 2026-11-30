@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-intelligent-tiering-default-storage-class",
+  "title": "S3 のデフォルトを Intelligent-Tiering に！アップロードコードは触らなくていいよ",
+  "summary": "S3 汎用バケットで、S3 Intelligent-Tiering をデフォルトのストレージクラスに設定できるようになったよ。ストレージクラス指定なしの PUT が、自動で Intelligent-Tiering に入るの。",
+  "body_md": "みんな、しぃちゃんだよ！S3 のコスト、気になるよね。今日はその節約が、設定ひとつで進む発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 汎用バケットのデフォルトストレージクラスに、S3 Intelligent-Tiering を設定できるようになったよ！ストレージクラスを指定せずにアップロードされたオブジェクトが、S3 Standard ではなく S3 Intelligent-Tiering に保存されるの。\n\n## なぜ重要なの？\n\nS3 Intelligent-Tiering は、アクセスパターンの変化に応じて、オブジェクトをアクセス階層の間で自動で移動して、取り出し料金なし、運用の手間なしでコストを下げてくれるよ。原文では、S3 Intelligent-Tiering を使ったお客様は、S3 Standard と比べて合計で 100 億ドル以上を節約したとされているよ。\n\n## これで何が変わるの？\n\n- ストレージクラスのヘッダーなしの PUT リクエストは、S3 Intelligent-Tiering に保存される\n- ストレージクラスを明示したリクエストは、これまで通り動く\n- アップロードのコード、クライアントアプリ、サードパーティ連携を変えなくても、データの置き場所を一元的にコントロールできる\n\n## 深く潜ってみよう\n\nデフォルトのストレージクラスは、S3 コンソール、AWS CLI、AWS SDK で、どのバケットでも設定や更新ができるよ。追加料金はなく、通常の S3 Intelligent-Tiering の料金だけがかかるの。すべての AWS リージョンで使えるよ。\n\n## まとめ\n\n- 汎用バケットのデフォルトを S3 Intelligent-Tiering にできる\n- 指定なしの PUT が自動で Intelligent-Tiering に入り、明示指定のリクエストは従来通り\n- コンソール、CLI、SDK で設定でき、全リージョン、追加料金なし\n\nアップロード元が多くて、ストレージクラスの指定を揃えにくいみんなに刺さるよ！",
+  "title_en": "Amazon S3 Can Now Default to S3 Intelligent-Tiering",
+  "summary_en": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so uploads without a specified class land in Intelligent-Tiering instead of Standard.",
+  "body_md_en": "Hi everyone, Shii-chan here! S3 costs are on a lot of minds. Today you can save with a single setting.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class. Objects uploaded without a specified storage class are stored in S3 Intelligent-Tiering instead of S3 Standard.\n\n## Why it matters\n\nS3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering savings with no retrieval fees and no operational overhead. The announcement says AWS customers have saved more than $10 billion in storage costs using it compared to S3 Standard.\n\n## What changes\n\n- Any PUT request without a storage class header stores the object in S3 Intelligent-Tiering\n- Requests that explicitly set a storage class continue to work as before\n- You get centralized control over how data lands in your buckets without changing upload code, client applications, or third-party integrations\n\n## Dive Deep\n\nYou can set or update the default storage class for any bucket using the S3 console, AWS CLI, or AWS SDKs. There's no additional charge beyond standard S3 Intelligent-Tiering pricing, and it's available in all AWS Regions.\n\n## Wrap-up\n\n- Buckets can default to S3 Intelligent-Tiering\n- PUTs without a class go to Intelligent-Tiering; explicit requests work as before\n- Set it in the console, CLI, or SDKs; all Regions, no extra charge\n\nIf you have many upload sources and can't easily standardize storage classes, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

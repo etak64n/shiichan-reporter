@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-metadata-removes-monthly-fee-live-inventory-tables",
+  "title": "S3 Metadata の live inventory table、月額料金がなくなるよ！",
+  "summary": "Amazon S3 Metadata の live inventory table は、バケットの大きさによらず同じ料金体系になるよ。10 億オブジェクト超のバケットにかかっていた月額料金が廃止されるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は料金の見直しのお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Metadata の live inventory table が、あらゆるサイズのバケットで同じ料金体系になると発表されたよ。これまでは、10 億を超えるオブジェクトを持つバケットは、live inventory table を最新に保つための月額料金を払っていたけど、その料金が廃止されるの。\n\n## これで何が変わるの？\n\n大きなバケットでも、小さなバケットと同じ料金体系で live inventory table を使えるよ。新料金は、2026 年 12 月 1 日に、S3 Metadata が使えるすべての AWS リージョンで始まって、既存の live inventory table にも自動で適用されるんだって。\n\n## 深く潜ってみよう\n\nlive inventory table は、バケット内のすべてのオブジェクトとそのメタデータを、継続的に更新されるクエリ可能な一覧にしたもので、Apache Iceberg テーブルとして保存されるよ。アプリケーションや AI エージェントが SQL でクエリできて、たとえば次のような問いに答えられるの。\n\n- 学習用のデータセットを探す\n- 何十億ものオブジェクトにまたがって、ストレージクラスや暗号化設定を確認する\n\n## まとめ\n\n- S3 Metadata の live inventory table は、バケットサイズによらず同じ料金になる\n- 10 億オブジェクト超のバケットの月額料金が廃止される\n- 2026 年 12 月 1 日から、既存のテーブルにも自動適用\n\n巨大なバケットの棚卸しを SQL でやりたいみんなに、うれしい見直しだよ！",
+  "title_en": "Amazon S3 Metadata Removes the Monthly Fee for Live Inventory Tables",
+  "summary_en": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. The monthly fee previously charged for buckets with more than 1 billion objects is removed.",
+  "body_md_en": "Hi everyone, Shii-chan here! Today's news is a pricing change.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed.\n\n## What changes\n\nLarge buckets get the same live inventory table pricing as small ones. The new pricing takes effect on December 1, 2026, in all AWS Regions where S3 Metadata is available, and applies automatically to existing live inventory tables.\n\n## Dive Deep\n\nA live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL, for example to:\n\n- Find training datasets\n- Review storage classes and encryption settings across billions of objects\n\n## Wrap-up\n\n- Live inventory tables cost the same regardless of bucket size\n- The monthly fee for buckets over 1 billion objects is removed\n- Takes effect December 1, 2026, automatically for existing tables\n\nIf you want to take inventory of huge buckets with SQL, this is a welcome change!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

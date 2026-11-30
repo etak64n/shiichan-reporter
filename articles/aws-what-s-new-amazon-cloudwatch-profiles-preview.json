@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-cloudwatch-profiles-preview",
+  "title": "CloudWatch に profiles 登場！関数単位で CPU とメモリの犯人を探せるよ",
+  "summary": "Amazon CloudWatch に OpenTelemetry ネイティブのプロファイリング機能 profiles がプレビューで登場したよ。フレームグラフで重い関数を見つけたり、デプロイ前後を比較したりできるの。",
+  "body_md": "やっほー、しぃちゃんだよ！本番で「なんか遅い」ってなったとき、原因の関数まで辿れたらうれしいよね。そんな機能が来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon CloudWatch の profiles がパブリックプレビューになったよ！OpenTelemetry ネイティブのプロファイリングで、どの関数がプロセッサ時間とメモリを多く使っているかが分かるの。\n\n## なぜ重要なの？\n\n実行中のアプリのボトルネックを特定したり、遅くなった原因を調べたりするのは大変だよね。原文では、開発者も AI エージェントも、問題の根本原因を特定の関数まで突き止められるし、出荷前にコードを先回りして最適化できる、と説明されているよ。\n\n## これで何が変わるの？\n\n- 最も重い関数をすぐ見つけられる\n- フレームグラフで可視化できる\n- OpenTelemetry の属性でフィルタできる\n- 2 つの期間を比較して、デプロイのコード変更で回帰が起きたか確認できる\n\n## 深く潜ってみよう\n\nAmazon CloudWatch Omni では、フレームグラフを読まなくても、自然言語で質問するとエージェントがプロファイルを解釈して答えてくれるよ。コーディングエージェントにプロファイルを見せれば、本番でどの関数が CPU やメモリを使っているかを踏まえて、静的解析ではなく計測に基づいて最適化してもらえる、と紹介されているよ！\n\n始め方は、OpenTelemetry 互換のプロファイラーでアプリを計装するだけだよ。\n\n- 提供リージョン: イスラエル(テルアビブ)、中東(バーレーン)、中東(UAE)を除く全商用リージョン\n- 料金: プレビュー期間中は追加料金なし\n\n## まとめ\n\n- OpenTelemetry ネイティブのプロファイリングが CloudWatch に登場(プレビュー)\n- フレームグラフ、属性フィルタ、期間比較で回帰を見つけられる\n- CloudWatch Omni では自然言語で質問できる\n- 一部リージョンを除く全商用リージョンで、期間中は無料\n\nアプリの性能改善を計測ベースで進めたいエンジニアのみんなに刺さるよ！",
+  "title_en": "Amazon CloudWatch Profiles Preview: Find the CPU and Memory Hogs Down to the Function",
+  "summary_en": "Amazon CloudWatch now has profiles in public preview: OpenTelemetry-native profiling that shows which functions use the most CPU and memory, with flame graphs and time-range comparison.",
+  "body_md_en": "Hi everyone, Shii-chan here! When production feels slow, wouldn't it be great to trace it to the exact function? Here's a feature for that.\n\n## What was announced?\n\nIn AWS What's New, AWS announced the public preview of profiles in Amazon CloudWatch. It's OpenTelemetry-native profiling that shows which functions consume the most processor time and memory.\n\n## Why it matters\n\nFinding bottlenecks and troubleshooting slowdowns in a running application is hard. The announcement says developers and AI agents can now find the root cause of an issue down to a specific function, and proactively optimize code before it ships.\n\n## What changes\n\n- Quickly detect your most expensive functions\n- Visualize them in a flame graph\n- Filter by OpenTelemetry attributes\n- Compare two time ranges to see whether a deployment's code changes caused a regression\n\n## Dive Deep\n\nIn Amazon CloudWatch Omni, you don't need to read a flame graph: ask a question in natural language and the agent interprets the profile and answers. If you point a coding agent at your profiles, it can see which functions consume the most CPU and memory in production and optimize against measurement rather than static analysis.\n\nTo get started, instrument your application with any OpenTelemetry-compatible profiler.\n\n- Regions: all AWS commercial regions except Israel (Tel Aviv), Middle East (Bahrain), and Middle East (UAE)\n- Pricing: no additional charge during the preview\n\n## Wrap-up\n\n- OpenTelemetry-native profiling comes to CloudWatch (preview)\n- Flame graphs, attribute filters, and time-range comparison help catch regressions\n- Ask questions in natural language in CloudWatch Omni\n- Available in most commercial regions, free during the preview\n\nIf you want to tune performance based on measurements, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon CloudWatch now supports profiles (preview)",
+  "tags": [
+    "aws",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-cloudwatch-observations-preview",
+  "title": "アラームの外の異変も見つける！CloudWatch observations がプレビュー開始",
+  "summary": "Amazon CloudWatch の observations は、テレメトリを継続的に分析して、しきい値なしで問題を見つけ、優先度付きで原因の見立てまで示してくれる機能だよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！アラームを張ってない場所で起きる問題って、気づけなくて怖いよね。そこを埋めてくれる機能が来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon CloudWatch の observations がプレビューになったよ。サービスや AI エージェントのテレメトリを継続的に分析して、問題を検知する、プロアクティブなインテリジェンス機能なの。\n\n## 今までどうだったの？\n\nアラームは、事前に想定した条件しか捕まえられないよ。じわじわ悪化するレイテンシー、監視していない領域のエラー、環境の変化などは見逃されがちだったの。\n\n## これで何が変わるの？\n\nCloudWatch が各サービスとエージェントの「普通の状態」を学習して、見るべきシグナルを選び、トラフィックの変化にも適応するよ。しきい値や検知ルールを管理しなくていいんだ！\n\n## 深く潜ってみよう\n\n- 関連する異常を、サービス依存関係、GitHub のコードコンテキスト、最近のデプロイや設定変更をもとにグルーピングする\n- 各 observation は、システムの何割が危険にさらされているかで順位付けされ、何が起きていそうか、どこで始まったか、次に何を確認すべきかを説明する\n- エンジニアも AI エージェントも、生のテレメトリではなく整理された observation から調査を始めるので、根本原因に早く着き、トークンも節約できる\n\n使うには、新しいオブザーバビリティ体験の CloudWatch Omni を有効にしてね。根本原因と対処手順を自動で出したいときは、AWS DevOps Agent か、ResolveAI のような AWS パートナーのエージェントをセットアップするよ。Kiro、Claude Code、Cursor、Codex といったコーディングエージェントも observation から調査を始められるし、PagerDuty や Slack に通知を連携することもできるの。\n\nプレビュー中は追加料金なしだよ。\n\n## まとめ\n\n- テレメトリを継続分析して、しきい値なしで問題を検知する observations がプレビュー\n- 依存関係、コード、デプロイ履歴をもとに関連異常をまとめ、優先度付きで原因の見立てを示す\n- CloudWatch Omni で有効化し、DevOps Agent や PagerDuty、Slack と連携できる\n- プレビュー中は追加料金なし\n\nアラーム設計の手間や見逃しに悩んでいる運用担当のみんなに刺さるよ！",
+  "title_en": "CloudWatch Observations (Preview): Proactive Incident Detection Beyond Alarms",
+  "summary_en": "Amazon CloudWatch observations continuously analyzes your telemetry to detect issues in services and AI agents with no thresholds to manage, and ranks them with likely causes.",
+  "body_md_en": "Hi everyone, Shii-chan here! Problems in places where you have no alarms are scary because you never notice them. A feature to fill that gap is here.\n\n## What was announced?\n\nIn AWS What's New, AWS announced observations in Amazon CloudWatch, in preview. It's a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents.\n\n## The story so far\n\nAlarms catch only the conditions you anticipate. They can miss creeping latency, errors in unmonitored areas, and environment changes.\n\n## What changes\n\nCloudWatch learns what normal looks like for each service and agent, picks the signals to watch, and adapts as traffic changes, with no thresholds or detection rules to manage.\n\n## Dive Deep\n\n- Related anomalies are grouped using service dependencies, GitHub code context, and recent deployments and configuration changes\n- Each observation is ranked by how much of your system is at risk and explains what is likely happening, where it probably started, and what to check next\n- Engineers and AI agents start from curated observations instead of raw telemetry, so they reach root cause faster and spend fewer tokens\n\nTo use it, enable CloudWatch Omni, the new observability experience. To get root cause and mitigation steps automatically, set up AWS DevOps Agent or an AWS partner agent such as ResolveAI. Coding agents such as Kiro, Claude Code, Cursor, and Codex can also start investigations from observations, and you can connect PagerDuty or Slack for notifications.\n\nIt's in preview at no additional cost.\n\n## Wrap-up\n\n- Observations continuously analyzes telemetry and detects issues without thresholds (preview)\n- It groups related anomalies using dependencies, code, and deployments, and ranks them with likely causes\n- Enable it in CloudWatch Omni; works with DevOps Agent, PagerDuty, and Slack\n- No additional cost during the preview\n\nIf alarm design and missed incidents are a pain for you, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+  "tags": [
+    "aws",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

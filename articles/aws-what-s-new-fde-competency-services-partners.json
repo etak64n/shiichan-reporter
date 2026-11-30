@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-fde-competency-services-partners",
+  "title": "AWS が Forward Deployed Engineering Competency を新設！22 社が第一弾に",
+  "summary": "AWS が、エージェント型 AI を本番運用まで届けられる Services Partner を認定する Forward Deployed Engineering (FDE) Competency を発表したよ。初回は 22 社が認定されたの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は技術機能というより、パートナープログラムの新しいお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Forward Deployed Engineering (FDE) Competency が発表されたよ！これは、AWS 認定の Forward Deployed Engineer を通じて、本番レベルのエージェント型 AI システムを届けられる Services Partner を認定する制度なの。今年始まったパートナー主導の FDE の取り組みを土台にしていて、AWS の FDE チームと同じ本番基準をパートナーにも求めるんだって。\n\n## なぜ重要なの？\n\n多くの組織が、AI の実験から本番運用へ急いで移ろうとしているよね。原文でも、顧客は PoC を作れるだけでなく、エージェント型システムを大規模に運用できるパートナーを求めている、と書かれているよ。\n\n## これで何が変わるの？\n\n「作れる」だけでなく「どう届けるか」まで検証されたパートナーを探せるようになるよ。認定のポイントはこの 3 つ！\n\n- AWS 認定を受けたエンジニアがいること\n- 実績のある顧客案件があること\n- ハーネス(仕組み)の再利用が実証されていること\n\n## 深く潜ってみよう\n\n- FDE Competency のパートナーは、AWS 認定エンジニアを顧客チームに組み込んで支援する\n- 案件は 45〜90 日で本番に到達するよう設計され、顧客のチームが運用・拡張できる状態で引き渡す\n- 初回は 22 社で、Global、NAMER、EMEA、APJ、Distribution/Channel の各セグメントにまたがる\n\n## まとめ\n\n- AWS が FDE Competency を新設し、エージェント型 AI の本番化に強いパートナーを認定する\n- 認定条件は、AWS 認定エンジニア、顧客案件の実績、ハーネス再利用の実証\n- 45〜90 日で本番到達を目指す設計で、初回は 22 社\n\nAI を本番に載せてくれるパートナーを探している企業の担当のみんなに刺さる発表だよ！",
+  "title_en": "AWS Launches Forward Deployed Engineering Competency for Services Partners",
+  "summary_en": "AWS announced the Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI through AWS-credentialed engineers. It launches with 22 Partners.",
+  "body_md_en": "Hi everyone, Shii-chan here! Today's news is less about a technical feature and more about a new partner program.\n\n## What was announced?\n\nIn AWS What's New, AWS announced the AWS Forward Deployed Engineering (FDE) Competency. It recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers. It builds on the Partner-led FDE motion introduced earlier this year and holds Partners to the same production standard that AWS FDE teams use.\n\n## Why it matters\n\nMany organizations are moving quickly from AI experimentation to production. The announcement says customers want Partners who can run agentic systems at scale, not just build a proof of concept.\n\n## What changes\n\nYou can now look for Partners validated not only on what they can build, but on how they deliver it. Validation covers three things:\n\n- AWS-credentialed engineers\n- Proven customer engagements\n- Demonstrated harness reuse\n\n## Dive Deep\n\n- FDE Competency Partners embed AWS-credentialed engineers in customer teams\n- Engagements are designed to reach production in 45 to 90 days, and leave customers with a system their team can run and extend\n- The competency launches with 22 Partners across Global, NAMER, EMEA, APJ, and Distribution/Channel segments\n\n## Wrap-up\n\n- AWS created the FDE Competency to recognize Partners that take agentic AI into production\n- Criteria: AWS-credentialed engineers, proven engagements, and harness reuse\n- Engagements target 45 to 90 days to production, with 22 Partners at launch\n\nThis one is for anyone looking for a partner to get AI into production!",
+  "emotion": "happy",
+  "importance": 1,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
+  "tags": [
+    "aws",
+    "business",
+    "ai"
+  ],
+  "published_at": "2026-11-29T07:00:00+00:00"
+}

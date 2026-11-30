@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-payments-manager",
+  "title": "AWS の支払い、Teams で見える化！AWS Payments Manager が登場",
+  "summary": "AWS Payments Manager は、AWS への支払いを効率化する Microsoft Teams アプリだよ。調達ポータルと AWS の記録の食い違いを自動で見つけてくれるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は経理まわりの新しいお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Payments Manager が発表されたよ。財務担当者が AWS への支払いを効率よく進められるようにする Microsoft Teams アプリなの。手作業を減らして、財務ガバナンスを強め、アカウント制限のリスクを下げるのがねらいだよ。\n\n## 今までどうだったの？\n\nエンタープライズのお客様は、SAP Ariba や Coupa などの調達ポータルの記録と、AWS の売掛金の記録を、スプレッドシートやメールで手作業で突き合わせていたの。食い違いに気づくのが遅れると、延滞料金やアクセス制限につながることがあったんだって。\n\n## これで何が変わるの？\n\n- 買掛担当者が、ERP と AWS の記録を 1 つのビューで見られる\n- 食い違いが自動でフラグされる\n- すべての AWS 支払いアカウントの問題が、1 つの概要にまとまり、今対応すべき内容ごとにグループ化される\n\n## 深く潜ってみよう\n\n各アカウントの期日どおり支払い率のスコアは、AWS の支払期日と調達ポータルの期日の両方から計算されるよ。だから、遅れの原因が支払いの遅れなのか、請求書の届くのが遅れたのかが分かって、正しい問題から解決できるの。\n\nAWS が構築・運用していて新しいベンダーが増えないので、支払いデータを誰が見られるかは、財務部門が管理できるよ。\n\n提供状況はこうだよ。\n\n- 追加料金なしで、Microsoft Teams アプリとして利用可能\n- 連携先は、ローンチ時点で SAP Ariba と Coupa\n- Zip、Tradeshift、iNotas、Taulia は 2027 年に対応予定\n\n## まとめ\n\n- AWS への支払いを助ける Microsoft Teams アプリ、AWS Payments Manager が登場\n- 調達ポータルと AWS の記録の食い違いを自動で検出する\n- 追加料金なしで、SAP Ariba と Coupa に対応(他は 2027 年予定)\n\nAWS の請求や支払い処理に関わる財務のみんなに刺さる発表だよ！",
+  "title_en": "AWS Payments Manager: Pay AWS More Efficiently from Microsoft Teams",
+  "summary_en": "AWS Payments Manager is a Microsoft Teams app that helps finance teams pay AWS with less manual work, automatically flagging discrepancies between procurement portal and AWS records.",
+  "body_md_en": "Hi everyone, Shii-chan here! Today's news is about finance operations.\n\n## What was announced?\n\nIn AWS What's New, AWS announced AWS Payments Manager, a Microsoft Teams app that helps finance leaders pay AWS more efficiently, with less manual work, stronger financial governance, and a lower risk of account restrictions.\n\n## The story so far\n\nEnterprise customers had to manually reconcile their procurement portal records (such as SAP Ariba or Coupa) against AWS's accounts receivable records using spreadsheets and email threads. When discrepancies weren't caught in time, it could lead to late charges and restricted access.\n\n## What changes\n\n- Accounts payable staff see their ERP and AWS records in one view\n- Discrepancies are flagged automatically\n- Payment issues from all your AWS payer accounts appear in a single overview, grouped by what needs attention now\n\n## Dive Deep\n\nEach account's on-time payment score is calculated from both AWS's due dates and the procurement portal's, so staff can tell whether a delay came from a late payment or a late invoice delivery and resolve the right issue first.\n\nBecause it's built and run by AWS and adds no new vendor, finance organizations keep control of who sees their payment data.\n\nAvailability:\n\n- Available now as a Microsoft Teams app at no additional cost\n- Integrates with SAP Ariba and Coupa at launch\n- Zip, Tradeshift, iNotas, and Taulia are coming in 2027\n\n## Wrap-up\n\n- AWS Payments Manager is a Teams app that helps with paying AWS\n- It automatically detects mismatches between procurement portal and AWS records\n- No extra cost; SAP Ariba and Coupa at launch, others planned for 2027\n\nIf you handle AWS billing and payments in finance, this one's for you!",
+  "emotion": "happy",
+  "importance": 1,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS announces Payments Manager",
+  "tags": [
+    "aws",
+    "business"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

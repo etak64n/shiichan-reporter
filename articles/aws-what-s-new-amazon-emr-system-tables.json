@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-emr-system-tables",
+  "title": "EMR system tables 登場！Spark ジョブの利用状況を SQL で聞けるよ",
+  "summary": "Amazon EMR に system tables が登場したよ。Spark ジョブや対話セッションの利用データが、S3 Tables 上の Iceberg テーブルとして自動で貯まるの。",
+  "body_md": "みんな、しぃちゃんだよ！「このジョブ、誰がどれだけリソースを使ったの？」を SQL で答えられたら便利だよね。そんな機能が来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EMR の system tables が発表されたよ。Apache Spark のジョブと対話セッションの利用データを自動で記録して、オブザーバビリティ、利用状況の分析、監査に使えるようにするの。\n\n## 今までどうだったの？\n\nEMR は、クラスター、アプリケーション、仮想クラスターごとの利用データを、コンソール、API、ログで提供していたよ。今回は、すべての EMR プラットフォームの利用データが 1 か所の Iceberg テーブルになるので、独自のパイプラインを作らなくても、検索、フィルタ、集計、結合ができるの。\n\n## 深く潜ってみよう\n\n- system tables を有効にすると、Amazon EMR on EC2、EMR on EKS、EMR Serverless の利用データが数分以内に使えるようになる\n- データは、サービス管理の読み取り専用 Iceberg テーブルとして Amazon S3 Tables に保存される\n- スキーマ定義、パーティション、コンパクション、スナップショット管理は AWS が行う\n- プラットフォームチームは、`job_runs` と `job_lifecycle` テーブルをクエリして、ジョブの結果や状態変化を追跡したり、失敗や長時間のジョブを見つけたり、アプリケーションやプリンシパルごとの vCPU とメモリ使用量を割り当てたりできる。カスタム ETL は要らない\n- オープンな Apache Iceberg 形式なので、Amazon EMR、Amazon Athena、Amazon Redshift、DuckDB など、Iceberg 互換のエンジンから使える\n\n対象は、Amazon EMR 8.2 以降の Spark ワークロードで、リージョンは米国東部(バージニア北部)、米国東部(オハイオ)、アジアパシフィック(東京)だよ。EMR のコンソールまたは API で有効にしてね。\n\n## まとめ\n\n- EMR の利用データが、S3 Tables 上の Iceberg テーブルとして自動で貯まる\n- `job_runs` と `job_lifecycle` を SQL でクエリして、失敗ジョブやリソース配賦を確認できる\n- EMR 8.2 以降の Spark ワークロードで、米国東部とアジアパシフィック(東京)で利用可能\n\nEMR の利用状況や費用の配賦を整理したいデータ基盤のみんなに刺さるよ！",
+  "title_en": "Amazon EMR System Tables Bring Usage Analytics for Spark Jobs",
+  "summary_en": "Amazon EMR now offers system tables that automatically capture usage data for Spark jobs and sessions as service-managed Iceberg tables on Amazon S3 Tables.",
+  "body_md_en": "Hi everyone, Shii-chan here! Wouldn't it be handy to answer \"who used how many resources on this job?\" with SQL? Here's a feature for that.\n\n## What was announced?\n\nIn AWS What's New, AWS announced system tables for Amazon EMR. They automatically capture usage data for your Apache Spark jobs and interactive sessions for observability, usage analysis, and audit use cases.\n\n## The story so far\n\nEMR provided usage data per cluster, application, and virtual cluster through the console, APIs, and logs. Now usage data across all EMR platforms is in one place as Iceberg tables you can search, filter, aggregate, and join without building custom pipelines.\n\n## Dive Deep\n\n- When you enable system tables, usage data from Amazon EMR on EC2, EMR on EKS, and EMR Serverless is available within minutes\n- Data is stored as service-managed, read-only Iceberg tables on Amazon S3 Tables\n- AWS manages schema definition, partitioning, compaction, and snapshot maintenance\n- Platform teams can query the `job_runs` and `job_lifecycle` tables to track job outcomes and state changes, identify failed or long-running jobs, and attribute vCPU and memory usage by application or principal, without custom ETL\n- Because it's the open Apache Iceberg format, you can query it through Amazon EMR, Amazon Athena, Amazon Redshift, DuckDB, or any Iceberg-compatible engine\n\nIt's for Spark workloads on Amazon EMR 8.2 or later in US East (N. Virginia), US East (Ohio), and Asia Pacific (Tokyo). Enable it from the EMR console or API.\n\n## Wrap-up\n\n- EMR usage data accumulates automatically as Iceberg tables on S3 Tables\n- Query `job_runs` and `job_lifecycle` with SQL to check failed jobs and resource attribution\n- For Spark on EMR 8.2 or later, in US East and Asia Pacific (Tokyo)\n\nIf you want to organize EMR usage and cost attribution, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-11-29T16:00:00+00:00"
+}

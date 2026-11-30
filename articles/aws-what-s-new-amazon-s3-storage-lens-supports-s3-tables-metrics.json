@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-storage-lens-supports-s3-tables-metrics",
+  "title": "S3 Storage Lens が S3 Tables のメトリクスに対応！テーブルの肥大化も見つかるよ",
+  "summary": "Amazon S3 Storage Lens が S3 Tables のメトリクスを提供するようになったよ。テーブル単位から組織全体まで、ストレージの配置や増加を追えるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！Iceberg テーブルの管理、見えなくて困ることあるよね。そこに目が届くようになる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Storage Lens が S3 Tables のメトリクスを提供するようになったよ。フルマネージドの Apache Iceberg テーブルの性能とコストを最適化するのに、独自の分析ツールを作らなくていいの。メトリクスは、個々のテーブルから組織全体まで、どのレベルでも見られるよ。\n\n## 今までどうだったの？\n\nテーブルのワークロードを把握するには、自分でインフラを作って、テーブルのメタデータをスキャンして、バケットやアカウントをまたいでメトリクスを集約するパイプラインを管理する必要があったよ。\n\n## これで何が変わるの？\n\nS3 Storage Lens のダッシュボードに、S3 Tables 向けの無料メトリクスが加わるよ。テーブルのストレージ配置と増加を追って、注意が必要なテーブルを見つけられるの。\n\n## 深く潜ってみよう\n\nオプションの高度なティアを使うと、より深い洞察が得られるよ。たとえば次のようなテーブルを特定できるの。\n\n- メタデータが肥大化しているテーブル\n- パーティションに偏りがあるテーブル\n- テーブルメンテナンスが無効になっているテーブル\n\nAWS GovCloud (US) と中国のリージョンを除く、すべての AWS リージョンで使えるよ。\n\n## まとめ\n\n- S3 Storage Lens が S3 Tables のメトリクスに対応\n- 無料メトリクスで配置と増加を追え、高度なティアで肥大化や偏りも見つけられる\n- GovCloud (US) と中国を除く全リージョンで利用可能\n\nS3 Tables を運用して、性能やコストの見える化をしたいデータ基盤のみんなに刺さるよ！",
+  "title_en": "Amazon S3 Storage Lens Now Supports Metrics for S3 Tables",
+  "summary_en": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can track storage layout and growth and spot tables that need attention, from a single table up to your whole organization.",
+  "body_md_en": "Hi everyone, Shii-chan here! Sometimes managing Iceberg tables feels like flying blind. Today's news gives you visibility.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization.\n\n## The story so far\n\nTo get visibility into table workloads, you had to build your own infrastructure and manage pipelines to scan table metadata and aggregate metrics across buckets and accounts.\n\n## What changes\n\nThe S3 Storage Lens dashboard now has free metrics for S3 Tables. You can track your table storage layout and growth and identify tables that need attention.\n\n## Dive Deep\n\nThe optional advanced tier gives deeper insights, such as identifying:\n\n- Tables with metadata bloat\n- Tables with uneven partitions\n- Tables with table maintenance disabled\n\nIt's available in all AWS Regions except the AWS GovCloud (US) Regions and China Regions.\n\n## Wrap-up\n\n- S3 Storage Lens supports S3 Tables metrics\n- Free metrics track layout and growth; the advanced tier finds bloat and skew\n- Available in all Regions except GovCloud (US) and China\n\nIf you run S3 Tables and want visibility into performance and cost, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

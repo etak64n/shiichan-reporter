@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ec2-high-memory-u8inh-instances",
+  "title": "メモリ 48 TB！EC2 High Memory U8inh インスタンスが登場だよ",
+  "summary": "Amazon EC2 High Memory U8inh インスタンスが利用可能になったよ。最大 2,064 vCPU と 48 TB のメモリで、巨大な SAP HANA 向けの EC2 最大メモリなの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は数字がすごいインスタンスのお知らせだよ。メモリ 48 TB って、想像がつかないよね！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 High Memory U8inh インスタンスが利用可能になったよ！最大 2,064 vCPU と 48 TB のメモリを備えていて、EC2 のインスタンスで最大のメモリなんだって。\n\n## なぜ重要なの？\n\n用途は、最大級の SAP HANA インメモリデータベースだよ。マルチノード構成を 1 インスタンスにまとめたり、オンプレミスのワークロードを AWS に移したりして、運用の複雑さを減らせると説明されているよ。\n\n## 深く潜ってみよう\n\n- プラットフォームは HPE Compute Scale-Up Server 3250 で、Intel Xeon 6 プロセッサー(Granite Rapids)と第 6 世代 AWS Nitro System を採用\n- U7inh-32TB と比べて、ネットワークと EBS の帯域が 50% 増え、EBS IOPS が 43% 増える\n- SAP HANA の重要指標 aSAPS は、U7inh より 20% 高い\n- SAP の認定は Business Suite on HANA、S/4HANA、Data Mart Solutions on HANA、Business Warehouse on HANA、BW/4HANA\n- RISE with SAP プログラムでも利用可能\n\n提供リージョンは、米国東部(バージニア北部)と米国西部(オレゴン)だよ。始めるには、AWS のアカウントチームに連絡するか、Amazon EC2 U8i のインスタンスページを見てね。\n\n## まとめ\n\n- 最大 2,064 vCPU と 48 TB のメモリを持つ U8inh が利用可能に\n- Xeon 6 と第 6 世代 Nitro、SAP HANA の主要ワークロードで認定済み\n- U7inh-32TB から、帯域と IOPS が向上\n- 米国東部(バージニア北部)と米国西部(オレゴン)で提供\n\n巨大な SAP HANA を運用する、基盤担当のみんなに刺さる発表だよ！",
+  "title_en": "Amazon EC2 High Memory U8inh Instances Bring Up to 48 TB of Memory",
+  "summary_en": "Amazon EC2 High Memory U8inh instances are available with up to 2,064 vCPUs and 48 TB of memory, the most of any EC2 instance, built for the largest SAP HANA databases.",
+  "body_md_en": "Hi everyone, Shii-chan here! Today's news has some big numbers. 48 TB of memory is hard to even picture!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon EC2 High Memory U8inh instances are now available, with up to 2,064 vCPUs and 48 TB of memory, the most memory of any Amazon EC2 instance.\n\n## Why it matters\n\nThey're purpose-built for the largest SAP HANA in-memory databases. The announcement says organizations can consolidate multi-node deployments into a single instance, migrate on-premises workloads to AWS, and reduce operational complexity.\n\n## Dive Deep\n\n- Built on the HPE Compute Scale-Up Server 3250 platform, powered by Intel Xeon 6 processors (Granite Rapids) with the 6th generation AWS Nitro System\n- Compared to U7inh-32TB, 50% more networking and EBS bandwidth and 43% more EBS IOPS\n- 20% higher aSAPS (the key SAP HANA performance metric) than U7inh\n- SAP-certified for Business Suite on HANA, S/4HANA, Data Mart Solutions on HANA, Business Warehouse on HANA, and BW/4HANA\n- Available under the RISE with SAP program\n\nThey're available in US East (N. Virginia) and US West (Oregon). To get started, contact your AWS account team or visit the Amazon EC2 U8i instances page.\n\n## Wrap-up\n\n- U8inh offers up to 2,064 vCPUs and 48 TB of memory\n- Xeon 6 and 6th generation Nitro, certified for the main SAP HANA workloads\n- More bandwidth and IOPS than U7inh-32TB\n- Available in US East (N. Virginia) and US West (Oregon)\n\nIf you run giant SAP HANA systems, this one's for you!",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
+  "source_name": "AWS What's New",
+  "og_title": "Announcing Amazon EC2 High Memory U8inh instances",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

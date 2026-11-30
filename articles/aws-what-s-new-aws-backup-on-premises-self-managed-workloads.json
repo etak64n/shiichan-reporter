@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-backup-on-premises-self-managed-workloads",
+  "title": "AWS Backup がオンプレと自己管理ワークロードも守れるように！",
+  "summary": "AWS Backup が、Cohesity の技術を使ってオンプレミスや自己管理ワークロードの保護に対応したよ。AWS と同じバックアップポリシーとボールトで一元管理できるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！バックアップがバラバラだと不安になっちゃうよね。そんな悩みに効く発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Backup が Cohesity のデータ保護技術を使って、オンプレミスのリソースと AWS 上の自己管理ワークロードの保護に対応したよ！AWS と同じバックアップポリシー、ボールト、セキュリティ制御で、1 つのバックアップ戦略にまとめられるの。\n\n## これで何が変わるの？\n\n保護できる対象はこれだよ！\n\n- オンプレミスの物理サーバー\n- NAS ファイル共有\n- VMware 仮想マシン\n- Oracle と Microsoft SQL Server のデータベース(オンプレミス、または AWS 上の自己管理)\n\nオンプレと AWS で別々のバックアップ運用をしていた人は、管理を 1 か所に寄せられるよ。\n\n## 深く潜ってみよう\n\n仕組みは、Cohesity と作った仮想バックアップアプライアンスをオンプレミスの拠点か Amazon VPC 内で動かす形だよ。ローカルで重複排除したバックアップやデータベースネイティブのバックアップを取るので、リカバリが速くなるんだって。\n\n復旧ポイントは、AWS Backup の標準ボールトか、論理的にエアギャップされたボールトにコピーできるよ。分離された不変のストレージに置けるから、クラウドで使っているランサムウェア耐性を、これらのワークロードにも広げられるの。料金は従量課金で、AWS がサポートするよ。長期保管はコールドストレージでコストを下げられるんだ。\n\n始め方は次の流れだよ。\n\n- AWS Backup のコンソールまたは CLI からバックアップアプライアンスをダウンロードする\n- 自分の環境にデプロイして、保護したいリソースを登録する\n- バックアッププランに割り当てる\n\n提供リージョンは AWS Backup の機能提供状況のページで確認してね。\n\n## まとめ\n\n- オンプレの物理サーバー、NAS、VMware VM、Oracle と SQL Server を AWS Backup で保護できる\n- Cohesity ベースの仮想アプライアンスがローカルで重複排除・DB ネイティブバックアップを実施\n- 復旧ポイントは標準またはエアギャップのボールトへ\n- 従量課金で、AWS がサポート\n\nハイブリッド環境のバックアップを一本化したい運用担当のみんなに刺さるよ！",
+  "title_en": "AWS Backup Now Protects On-Premises and Self-Managed Workloads",
+  "summary_en": "AWS Backup now extends centralized protection to on-premises resources and self-managed workloads on AWS using Cohesity technology, under the same policies and vaults you already use.",
+  "body_md_en": "Hi everyone, Shii-chan here! Scattered backups can be stressful. Today's news speaks right to that.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that AWS Backup now extends centralized data protection to on-premises resources and self-managed workloads on AWS, using Cohesity data protection technology. You can unify protection of AWS and on-premises workloads under one backup strategy, with the same backup policies, vaults, and security controls.\n\n## What changes\n\nYou can now protect:\n\n- Physical servers on premises\n- NAS file shares\n- VMware virtual machines\n- Oracle and Microsoft SQL Server databases, on premises or self-managed on AWS\n\nIf you've been running separate backup operations for on-premises and AWS, you can bring them into one place.\n\n## Dive Deep\n\nA virtual backup appliance built with Cohesity runs in your on-premises location or in your Amazon VPC. It performs local, deduplicated, and database-native backups for fast recovery.\n\nYou can copy recovery points to an AWS Backup standard vault or a logically air-gapped vault for isolated, immutable storage, extending the ransomware resilience you rely on in the cloud. Protection is pay-as-you-go and supported by AWS, with cold storage lowering the cost of long-term retention.\n\nTo get started:\n\n- Download the backup appliance from the AWS Backup console or CLI\n- Deploy it in your environment and register the resources to protect\n- Assign them to a backup plan\n\nCheck the AWS Backup feature availability page for supported Regions.\n\n## Wrap-up\n\n- Physical servers, NAS, VMware VMs, Oracle, and SQL Server can be protected with AWS Backup\n- A Cohesity-based virtual appliance handles local dedup and database-native backups\n- Recovery points go to standard or air-gapped vaults\n- Pay-as-you-go and supported by AWS\n\nIf you run hybrid environments and want a single backup story, this is for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Backup now protects on-premises and self-managed workloads",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "security"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

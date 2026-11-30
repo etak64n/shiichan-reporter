@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-systems-manager-cloud-extensions-ga",
+  "title": "Systems Manager Cloud Extensions が GA！AWS 呼び出しがマイクロ秒で返ってくるよ",
+  "summary": "AWS Systems Manager Cloud Extensions が一般提供になったよ。Lambda やコンテナの横で動く軽量コンポーネントが、AWS サービスへの呼び出しをローカルキャッシュで返してくれるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！AWS の API を呼ぶたびにネットワークを往復するの、ちょっともったいないよね。そこを縮める機能が GA したよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Systems Manager Cloud Extensions が一般提供(GA)になったよ！AWS が作ったロジックを、自分のコンピュート環境の中で直接動かせる Systems Manager の機能なの。\n\n## これで何が変わるの？\n\nCloud Extensions は、AWS Lambda 関数や OCI 準拠のコンテナワークロードで、アプリケーションの横で動く軽量コンポーネントだよ。アプリが AWS サービスを呼ぶと、まずローカルの extension が受けて、多くの呼び出しをローカルキャッシュからマイクロ秒で返してくれるの。ネットワークの往復をしなくて済むんだね！\n\n## 深く潜ってみよう\n\n- 各 AWS サービスを担当するチームが extension を作って保守し、キャッシュ、リクエスト上限の扱い、ネットワーク混雑時や不通時の静的安定性といったベストプラクティスを適用する\n- ユースケースは、AWS Parameter Store のローカルキャッシュと、ダウンタイムなしのフリート全体のシークレット管理など\n- すべての extension を 1 つのランタイムで管理でき、プロファイルにまとめたり、機能を承認したり、自動更新にするか特定バージョンに固定するかを選べる\n\nセットアップは Systems Manager コンソール、AWS CLI、CloudFormation、CDK、または AI エージェントから行えるよ。追加料金はなくて、extension が呼ぶ AWS サービスの分だけ支払うの。全商用リージョンで使えるよ！\n\n## まとめ\n\n- Lambda と OCI コンテナの横で動く Cloud Extensions が GA\n- AWS 呼び出しの多くをローカルキャッシュからマイクロ秒で返せる\n- Parameter Store のキャッシュやシークレット管理が主な用途\n- 追加料金なしで、全商用リージョンで利用可能\n\nParameter Store の呼び出し回数やレイテンシーが気になっているみんな、試し甲斐があるよ！",
+  "title_en": "AWS Systems Manager Cloud Extensions Is Now Generally Available",
+  "summary_en": "AWS Systems Manager Cloud Extensions is generally available. Lightweight components run next to your Lambda functions and containers and answer many AWS calls from a local cache in microseconds.",
+  "body_md_en": "Hi everyone, Shii-chan here! Making a network round trip on every AWS API call can feel wasteful. A feature that shrinks that just went GA!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that AWS Systems Manager Cloud Extensions is now generally available. It's a capability of Systems Manager that runs AWS-authored logic directly in your compute environments.\n\n## What changes\n\nCloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip.\n\n## Dive Deep\n\n- The AWS service team that owns each service builds and maintains its extension, applying best practices for caching, handling request limits, and static stability when the network is congested or unavailable\n- Use cases include local caching for AWS Parameter Store and fleet-wide secrets management with no downtime\n- You manage all extensions through one runtime: group them into profiles, approve capabilities, and choose whether they update automatically or stay pinned to a version\n\nYou can set it up in the Systems Manager console, with the AWS CLI, CloudFormation, the CDK, or with an AI agent. There's no additional charge; you pay only for the AWS services your extensions call. It's supported in all AWS commercial regions.\n\n## Wrap-up\n\n- Cloud Extensions for Lambda and OCI containers is GA\n- Many AWS calls are answered from a local cache in microseconds\n- Main uses are Parameter Store caching and secrets management\n- No extra charge, available in all commercial regions\n\nIf Parameter Store call volume or latency bothers you, it's worth a try!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Systems Manager Cloud Extensions is now generally available",
+  "tags": [
+    "aws",
+    "serverless",
+    "devops"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}
