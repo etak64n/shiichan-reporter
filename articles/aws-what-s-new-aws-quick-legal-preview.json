@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-quick-legal-preview",
+  "title": "調査から書面作成まで 1 つの場所で！AWS Quick の法務向け機能がプレビュー",
+  "summary": "AWS Quick に、専用プラグインを通じた法務向けの機能がプレビューで登場したよ。リサーチ、契約のドラフトとレッドライン、規制の動向把握などを、1 つの管理されたワークスペースで進められるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は法務チーム向けの発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Quick の法務向け機能が、専用のプラグインを通じてプレビューで提供されると発表されたよ。法務の仕事を、1 つの管理されたワークスペースにまとめるものだよ。\n\n## なぜ重要なの？\n\n法務の専門家は長いあいだ、分断されたシステムをまたいで、そのたびに文脈を作り直す必要があったよ。Quick がそれらのシステムをつなぐことで、弁護士が調査からアドバイス、最初のドラフトから最終成果物までを 1 か所で進められるの。\n\n## これで何が変わるの？\n\n原文で挙げられている活用はこちら！\n\n- 訴訟担当: 証拠のコーパスから年表と論点を作り、それを使ってツールをまたぐ法的リサーチを進め、顧客への回答、申立て、準備書面の成果物を作る\n- 契約: 承認済みのテンプレートや実務基準から契約をドラフト・レッドラインし、契約ポートフォリオ全体の義務を追跡\n- 規制対応: ホライズンスキャニングで規制の変化を追い、規則制定の動きが自社事業に与える影響を特定。規制当局からの照会への回答の初稿も準備\n- すべての法務作業で、特定の案件について、権限のあるユーザーにアクセスを限定\n\n## 深く潜ってみよう\n\n連携の対象は、次のようなシステムだよ。\n\n- e ディスカバリー\n- 法務リサーチ\n- 文書管理\n- 契約インテリジェンス\n- 案件・実務管理\n- 業務システム\n\nこれらと統合することで、法務チームは自分たちを差別化する新しい機能を、素早く作れるとされているよ。\n\nプレビューは全顧客に提供されていて、Asia Pacific の Mumbai・Sydney・Tokyo・Singapore、Canada (Central)、Europe の Paris・Ireland・Frankfurt・London、South America (São Paulo)、US West (Oregon)、US East (N. Virginia) のリージョンで使えるよ。\n\n## まとめ\n\n- AWS Quick の法務向け機能がプレビュー、専用プラグインで提供\n- リサーチから書面作成、契約のレッドライン、規制の動向把握までをカバー\n- 案件ごとにアクセスを権限のあるユーザーへ限定\n- e ディスカバリーや契約管理など、既存システムと統合\n\n法務の調査・書面作成・契約管理を、1 つの管理されたワークスペースにまとめたいチームに刺さるよ！",
+  "title_en": "From Research to Work Product in One Place: AWS Quick for Legal Teams (Preview)!",
+  "summary_en": "AWS Quick adds legal capabilities in preview through specialized plugins, bringing legal work into one governed workspace across research, contracts, and regulatory tracking.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is for legal teams.\n\n## What was announced?\n\nAccording to AWS What's New, AWS Quick now has legal capabilities available in preview through specialized plugins that bring legal work into one governed workspace.\n\n## Why it matters\n\nLegal professionals have long coordinated across disconnected systems, re-establishing context in each one. Quick connects those systems so attorneys can move from research to advice, and from first draft to final work product, in one place.\n\n## What changes\n\nUses named in the announcement:\n\n- Litigators: build chronologies and issues from evidentiary corpora, use them to drive legal research across tools, and build work product for client responses, motions, and briefs\n- Contracts: draft and redline contracts from approved templates and practice standards, and track obligations across the contract portfolio\n- Regulatory teams: track changing regulations through horizon scanning to identify the impact of rule making, and prepare first drafts of responses to regulatory inquiries\n- In all legal work, scope access to authorized users for specific matters\n\n## Dive Deep\n\nQuick integrates with these kinds of systems:\n\n- E-discovery\n- Legal research\n- Document management\n- Contract intelligence\n- Matter and practice management\n- Business systems\n\nWith these integrations, legal teams can rapidly build new capabilities that differentiate their practices.\n\nThe preview is available to all customers in Asia Pacific (Mumbai, Sydney, Tokyo, Singapore), Canada (Central), Europe (Paris, Ireland, Frankfurt, London), South America (São Paulo), US West (Oregon), and US East (N. Virginia).\n\n## Wrap-up\n\n- Legal capabilities for AWS Quick in preview, via specialized plugins\n- Covers research, drafting, contract redlining, and regulatory tracking\n- Access can be scoped to authorized users per matter\n- Integrates with e-discovery, contract tools, and other existing systems\n\nThis is for legal teams who want research, drafting, and contract work in one governed workspace!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-legal-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick for legal teams (Preview)",
+  "tags": [
+    "aws",
+    "ai",
+    "business"
+  ],
+  "published_at": "2026-11-29T17:42:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-sagemaker-unified-studio-system-tables",
+  "title": "SageMaker Unified Studio の「いつ・誰が・何を作った？」が日次スナップショットで見えるよ！",
+  "summary": "Amazon SageMaker Unified Studio にシステムテーブルが登場。ドメインのリソースとユーザープロファイルの日次スナップショットが、あなたの S3 Tables に Iceberg で保存されるよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！管理者さん向けの、履歴がちゃんと残る機能が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon SageMaker Unified Studio にシステムテーブルが追加されたよ。各ドメインのプロジェクト、ユーザープロファイル、リソースの日次スナップショットが、AWS アカウントの Amazon S3 Tables に Apache Iceberg テーブルとして保存されるの。\n\n## なぜ重要なの？\n\n管理者は、どのドメインユニットやプロジェクトが成長しているか、環境がどのブループリントを使っているか、ノートブックやアセット、サブスクリプションが時間とともにどう変わるかを、この履歴から確認できるよ。\n\n## 深く潜ってみよう\n\nドメインごとにテーブルは 2 つあるよ。\n\n- ドメインリソース用\n- ユーザープロファイル用\n\nドメインリソースは 13 カテゴリをカバーしていて、プロジェクトプロファイル、ブループリント、環境、ノートブック、アセット、接続、サブスクリプションなどが含まれるの。\n\n運用まわりのポイントはこれだよ！\n\n- パーティショニングとコンパクションは AWS が管理\n- 履歴の保持は既定で 365 日（変更可能）\n- 管理ポータルに、ドメインユニット別のプロジェクト作成数、ブループリント利用、環境・ノートブック・ユーザープロファイル・アセット・サブスクリプションの増加を示す可視化を用意\n- Amazon Athena、Amazon Redshift、Iceberg 互換エンジンから問い合わせ可能\n- AWS Agent Toolkit のスキルを Kiro などの AI エージェントで使うこともできる\n\nSageMaker Unified Studio が使えるすべての AWS リージョンで提供されているよ。始めるには、Domain Management ポータルの Monitoring を開いてね。\n\n## まとめ\n\n- ドメインのリソースとユーザープロファイルを日次スナップショットで保存\n- 保存先は自分のアカウントの S3 Tables（Iceberg）\n- 既定 365 日の履歴、可視化つき\n- 全提供リージョンで利用可能\n\nSageMaker Unified Studio のドメインを管理して、利用状況を把握したい管理者に刺さるよ！",
+  "title_en": "SageMaker Unified Studio Now Keeps Daily Snapshots of Who Built What!",
+  "summary_en": "Amazon SageMaker Unified Studio adds system tables. Daily snapshots of domain resources and user profiles are stored as Iceberg tables in S3 Tables in your account.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's a feature for administrators that keeps real history.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon SageMaker Unified Studio now offers system tables. Daily snapshots of the projects, user profiles, and resources in each domain are stored as Apache Iceberg tables in Amazon S3 Tables in your AWS account.\n\n## Why it matters\n\nAdministrators can use this history to see which domain units and projects are growing, which blueprints environments use, and how notebooks, assets, and subscriptions change over time.\n\n## Dive Deep\n\nEach domain gets two tables:\n\n- One for domain resources\n- One for user profiles\n\nDomain resources cover 13 categories, including project profiles, blueprints, environments, notebooks, assets, connections, and subscriptions.\n\nOperational details:\n\n- AWS manages partitioning and compaction\n- 365 days of history is kept by default, and you can change it\n- The admin portal includes pre-built visualizations of project creation by domain unit, blueprint use, and growth in environments, notebooks, user profiles, assets, and subscriptions\n- You can query with Amazon Athena, Amazon Redshift, or any Iceberg-compatible engine\n- You can also use AWS Agent Toolkit skills with Kiro and other AI agents\n\nIt is available in all AWS Regions where SageMaker Unified Studio is available. To get started, open Monitoring in the Domain Management portal.\n\n## Wrap-up\n\n- Daily snapshots of domain resources and user profiles\n- Stored as Iceberg in S3 Tables in your account\n- 365 days of history by default, with visualizations\n- Available in all supported Regions\n\nThis is for administrators who manage SageMaker Unified Studio domains and want to understand usage!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-unified-studio-system-tables/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SageMaker Unified Studio introduces system tables for domain resources and user profiles",
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

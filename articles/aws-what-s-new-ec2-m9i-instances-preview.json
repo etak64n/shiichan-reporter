@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-m9i-instances-preview",
+  "title": "M8i 比で最大 47% アップ！Amazon EC2 M9i インスタンスがプレビュー開始",
+  "summary": "Intel の次世代 Xeon（コードネーム Diamond Rapids）を積んだ Amazon EC2 M9i がプレビューになったよ。M8i と比べて計算性能は最大 47% 向上と発表されているの。",
+  "body_md": "こんにちは、しぃちゃんだよ！汎用インスタンスの新世代が出たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Intel の次世代 Xeon プロセッサ（コードネーム Diamond Rapids）を搭載した汎用の Amazon EC2 M9i インスタンスがプレビューで利用できると発表されたよ。\n\n## 今までどうだったの？\n\n比較対象は前世代の M8i だよ。M9i は M8i よりも計算性能が最大 47% 高く、ネットワークと Amazon EBS の帯域幅も高くなったと書かれているの。\n\n## これで何が変わるの？\n\n原文にある M8i との比較はこの 3 つだよ！\n\n- Java ベースのワークロード: 最大 47% 高速\n- CPU ベースの推論: 最大 67% 高速\n- NGINX などの Web アプリケーション: 最大 65% 高速\n\n## 深く潜ってみよう\n\n想定ワークロードはこちら。\n\n- Web サーバーとアプリケーションサーバー\n- マイクロサービス\n- データベース\n- 分析\n- ゲーミング\n- キャッシュのフリート\n- エージェンティック AI と CPU ベースの AI 推論\n\nM9i は AWS Nitro System の上に作られているよ。インスタンスサイズや料金、リージョンはこの発表には書かれていなかったの。プレビューへのアクセスは、Amazon EC2 M9i のページから申請する形みたい。\n\n## まとめ\n\n- Intel Diamond Rapids 搭載の M9i がプレビュー\n- M8i 比で計算性能は最大 47% 向上、ネットワークと EBS 帯域も増加\n- Java 最大 47%、CPU 推論 最大 67%、NGINX など Web アプリ 最大 65% 高速\n- アクセスはプレビュー申請が必要\n\n汎用ワークロードの次の世代を、早めに検証したい人に刺さるよ！",
+  "title_en": "Up to 47% Faster Than M8i: Amazon EC2 M9i Instances Arrive in Preview!",
+  "summary_en": "Amazon EC2 M9i instances, powered by Intel's next-gen Xeon (Diamond Rapids), are in preview with up to 47% higher compute performance than M8i.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A new generation of general purpose instances is here.\n\n## What was announced?\n\nAccording to AWS What's New, general purpose Amazon EC2 M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diamond Rapids), are available in preview.\n\n## The story so far\n\nThe comparison is to the previous generation, M8i. M9i delivers up to 47% higher compute performance, and higher networking and Amazon EBS bandwidth.\n\n## What changes\n\nCompared to M8i, AWS lists:\n\n- Java-based workloads: up to 47% faster\n- CPU-based inference: up to 67% faster\n- Web applications such as NGINX: up to 65% faster\n\n## Dive Deep\n\nIntended workloads:\n\n- Web and application servers\n- Microservices\n- Databases\n- Analytics\n- Gaming\n- Caching fleets\n- Agentic AI and CPU-based AI inference\n\nM9i is built on the AWS Nitro System. The announcement does not list instance sizes, pricing, or Regions. To get access, request the preview from the Amazon EC2 M9i page.\n\n## Wrap-up\n\n- M9i with Intel Diamond Rapids is in preview\n- Up to 47% higher compute performance than M8i, plus more network and EBS bandwidth\n- Java up to 47%, CPU inference up to 67%, NGINX-style web apps up to 65% faster\n- Preview access must be requested\n\nThis is for anyone who wants to evaluate the next generation for general purpose workloads early!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Announcing Amazon EC2 M9i instances (Preview)",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T16:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-connect-simulate-synthetic-customers",
+  "title": "AI が「お客さま役」を演じてテスト！Amazon Connect Customer のシミュレーション機能",
+  "summary": "Amazon Connect Customer で、お客さま役の AI エージェントを使って音声・チャットの AI 体験をテストできるようになったよ。ツールの応答もライブ接続なしで模擬できるの。",
+  "body_md": "みんな、しぃちゃんだよ！本番に出す前のテストが、ぐっと楽になりそうな発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer が、お客さま役を演じる AI エージェントを使って、エージェンティックな音声・チャット体験をテスト、検証できるようになったと発表されたよ。\n\n## なぜ重要なの？\n\nAI エージェントの体験は、お客さまの話し方や言語、状況によって会話が変わるよね。いろいろなお客さま像で確かめられると、本番投入前に問題を見つけやすくなるよ。\n\n## これで何が変わるの？\n\nお客さま役の AI は、相手の返答に合わせて応答を変えてくれるの。いろいろなシナリオや言語で体験を検証して、自信をもって本番にデプロイできるようになるよ。\n\n## 深く潜ってみよう\n\n設定できるのはこの 2 つだよ！\n\n- ペルソナ: お客さまの話し方、言語、サービスやポリシーへの知識\n- シナリオ: なぜ連絡してきたのか、どんな情報を伝えるのか\n\nさらにこんなこともできるよ。\n\n- AI エージェントがツールをどう使うかをテスト\n- ツールの応答を、ライブシステムに接続せずにシミュレート\n\n各シミュレーションのあとには、会話の全文トランスクリプトに加えて、期待した結果に届いたかどうかと、その理由が出るよ。問題の特定が早くなるみたい。\n\n提供リージョンはこちら！料金は Amazon Connect Customer の料金ページで確認してね。\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Asia Pacific (Tokyo)\n\n## まとめ\n\n- お客さま役の AI で、音声・チャット体験をテスト\n- ペルソナとシナリオで多様なお客さまを再現\n- ツール応答も模擬できる\n- 結果はトランスクリプトと成否の説明つき\n\nAI エージェントの品質を、リリース前にしっかり確かめたいチームに刺さるよ！",
+  "title_en": "An AI Plays the Customer: Amazon Connect Customer Gets Simulated Testing!",
+  "summary_en": "Amazon Connect Customer can now test voice and chat AI experiences with an AI agent that plays the end customer, including simulated tool responses without live systems.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Testing before launch just got easier.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Connect Customer can now test and validate agentic voice and chat experiences with an AI agent that simulates an end customer.\n\n## Why it matters\n\nConversations with AI agents change with the customer's style, language, and situation. Checking against many customer types helps you find problems before production.\n\n## What changes\n\nThe simulated customer adapts to each response, so you can validate experiences across scenarios and languages and deploy to production with more confidence.\n\n## Dive Deep\n\nYou define two things:\n\n- Persona: the customer's communication style, language, and knowledge of your services and policies\n- Scenario: why they are reaching out and what information they provide\n\nYou can also:\n\n- Test how AI agents use tools\n- Simulate tool responses without connecting to live systems\n\nAfter each simulation, the results include the full conversation transcript and whether the experience reached its expected outcome, and why. That helps you find issues faster.\n\nSee the Amazon Connect Customer pricing page for pricing. Available Regions:\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Asia Pacific (Tokyo)\n\n## Wrap-up\n\n- Simulated customers test voice and chat experiences\n- Personas and scenarios cover varied customers\n- Tool responses can be simulated\n- Results include a transcript and an explanation of the outcome\n\nThis is for teams who want to verify AI agent quality before release!",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-simulate-synthetic-customers/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now enables you to validate experiences with simulated end-customers",
+  "tags": [
+    "aws",
+    "ai",
+    "devops"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

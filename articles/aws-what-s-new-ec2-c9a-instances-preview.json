@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-c9a-instances-preview",
+  "title": "C8a 比で最大 20% 高速！AMD 第 6 世代 EPYC 搭載の EC2 C9a がプレビュー",
+  "summary": "第 6 世代 AMD EPYC を積んだコンピューティング最適化の Amazon EC2 C9a がプレビューになったよ。C8a と比べて動画エンコードは最大 20%、CPU での AI 推論は最大 37% 高速なの。",
+  "body_md": "みんな、しぃちゃんだよ！コンピューティング最適化インスタンスの新世代が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、第 6 世代 AMD EPYC プロセッサを搭載した、コンピューティング最適化の Amazon EC2 C9a インスタンスがプレビューで使えると発表されたよ。\n\n## 今までどうだったの？\n\n比較対象は前世代の C8a だよ。C9a は C8a より、計算性能が最大 20% 高く、ネットワークと Amazon EBS の帯域幅も高いと書かれているの。\n\n## これで何が変わるの？\n\nC8a との比較で、こんな数字が出ているよ！\n\n- 計算性能: 最大 20% 向上\n- 動画エンコード: 最大 20% 高速\n- CPU ベースの AI 推論: 最大 37% 高速\n\n## 深く潜ってみよう\n\nC9a は AWS Nitro System の上に作られていて、分離されたマルチテナンシー、プライベートネットワーキング、高速なローカルストレージを提供するよ。\n\n向いているワークロードはこちら。\n\n- バッチ処理\n- 分散分析\n- ハイパフォーマンスコンピューティング（HPC）\n- 広告配信\n- スケーラブルなマルチプレイヤーゲーム\n- 動画エンコード\n- AI 推論\n\nインスタンスサイズ、料金、リージョンはこの発表には書かれていないよ。プレビューのアクセスは Amazon EC2 C9a のページから申請してね。\n\n## まとめ\n\n- 第 6 世代 AMD EPYC の C9a がプレビュー\n- C8a 比で計算性能 最大 20%、動画エンコード 最大 20%、CPU 推論 最大 37% 向上\n- Nitro System ベース\n- アクセスはプレビュー申請が必要\n\n動画エンコードや HPC、CPU 推論を回している人に刺さるよ！",
+  "title_en": "Up to 20% Faster Than C8a: EC2 C9a With 6th Gen AMD EPYC Enters Preview!",
+  "summary_en": "Compute optimized Amazon EC2 C9a instances with sixth generation AMD EPYC are in preview, with up to 20% faster video encoding and up to 37% faster CPU-based AI inference than C8a.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A new generation of compute optimized instances is here.\n\n## What was announced?\n\nAccording to AWS What's New, compute optimized Amazon EC2 C9a instances, powered by sixth generation AMD EPYC processors, are available in preview.\n\n## The story so far\n\nThe comparison is to the previous generation, C8a. C9a delivers up to 20% higher compute performance, and higher networking and Amazon EBS bandwidth.\n\n## What changes\n\nCompared to C8a:\n\n- Compute performance: up to 20% higher\n- Video encoding: up to 20% faster\n- CPU-based AI inference: up to 37% faster\n\n## Dive Deep\n\nC9a is built on the AWS Nitro System, which provides isolated multitenancy, private networking, and fast local storage.\n\nIntended workloads:\n\n- Batch processing\n- Distributed analytics\n- High-performance computing (HPC)\n- Ad serving\n- Highly scalable multiplayer gaming\n- Video encoding\n- AI inference\n\nThe announcement does not list instance sizes, pricing, or Regions. Request preview access from the Amazon EC2 C9a page.\n\n## Wrap-up\n\n- C9a with 6th gen AMD EPYC is in preview\n- Versus C8a: compute up to 20%, video encoding up to 20%, CPU inference up to 37% faster\n- Built on the Nitro System\n- Preview access must be requested\n\nThis is for anyone running video encoding, HPC, or CPU-based inference!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-c9a-instances-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Announcing new Amazon EC2 compute optimized C9a instances (Preview)",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-29T16:00:00+00:00"
+}

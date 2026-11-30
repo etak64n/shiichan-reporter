@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-chat-with-data-ga",
+  "title": "「先週 CSAT が下がったのはなぜ？」に答えてくれる！Amazon Connect Customer のデータとチャットが GA",
+  "summary": "Amazon Connect Customer で、マネージャーが自然な言葉でデータに質問できる機能が一般提供になったよ。150 を超える指標から、個々のコンタクトまで同じ会話で掘り下げられるの。",
+  "body_md": "やっほー、しぃちゃんだよ！データ分析が会話でできちゃう機能が GA になったよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer のマネージャー向け「データとチャット」機能が一般提供になったと発表されたよ。平易な言葉で、データに質問できるの。\n\n## なぜ重要なの？\n\nセルフサービス、エージェント、キューのパフォーマンスにわたる 150 を超える指標を超えて、あらゆるやりとりの詳細なデータそのものに直接質問できるのがポイントだよ。Amazon Connect Customer が大事な点を見つけて、理由を説明して、次の一手を提案してくれるの。\n\n## これで何が変わるの？\n\nこれまでは、カスタムクエリを書くためにアナリストが必要だった質問が、1 回の会話で答えが出るようになるよ。\n\n## 深く潜ってみよう\n\nマネージャーは、広い質問から始めて、同じ会話の中で個々のコンタクトまで掘り下げられるよ。原文の例を見てみよう！\n\n- 質問: 先週、顧客満足度（CSAT）のスコアが下がったのはなぜ？\n- Amazon Connect Customer が、低下の背景にあるコンタクト理由と会話パターンを特定\n- 条件に合う具体的なコンタクトを取り出して、何が起きたのか、何を直すべきかを確認できる\n\n提供リージョンは、Amazon Connect Customer AI Agents が対応しているすべてのリージョンだよ。詳しくはプロダクトドキュメントを見てね。\n\n## まとめ\n\n- 自然言語でデータに質問できる機能が GA\n- 150 を超える指標と、各コンタクトの詳細データが対象\n- 要因の特定から個別コンタクトの確認まで 1 つの会話で完結\n- AI Agents 対応の全リージョンで利用可能\n\nアナリスト待ちなしで、すぐ原因を知りたいコンタクトセンターのマネージャーに刺さるよ！",
+  "title_en": "Ask \"Why Did CSAT Drop Last Week?\" Chat With Your Data in Amazon Connect Customer Is GA!",
+  "summary_en": "Chatting with your data in Amazon Connect Customer is now generally available. Managers can go from 150+ metrics down to individual contacts in one conversation.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Analyzing data by conversation is now generally available.\n\n## What was announced?\n\nAccording to AWS What's New, the ability for managers to chat with their data in plain language in Amazon Connect Customer is now generally available.\n\n## Why it matters\n\nManagers can go beyond more than 150 metrics across self-service, agent, and queue performance and ask questions directly of the detailed data behind every interaction. Amazon Connect Customer finds what matters, explains why, and recommends the best next step.\n\n## What changes\n\nQuestions that once needed an analyst to write a custom query now get answered in one conversation.\n\n## Dive Deep\n\nManagers can start broad and go all the way down to individual contacts in the same conversation. The example from the announcement:\n\n- Question: why did customer satisfaction (CSAT) scores drop last week?\n- Amazon Connect Customer identifies the contact reasons and conversation patterns behind the decline\n- It pulls the specific matching contacts, so the manager can see what happened and what to fix\n\nIt is available in all AWS Regions where Amazon Connect Customer AI Agents are supported. See the product documentation to learn more.\n\n## Wrap-up\n\n- Natural language chat with your data is GA\n- Covers 150+ metrics and detailed data behind each interaction\n- From root cause to individual contacts in one conversation\n- Available wherever AI Agents are supported\n\nThis is for contact center managers who want answers without waiting for an analyst!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-chat-with-data-ga/",
+  "source_name": "AWS What's New",
+  "og_title": "Chatting with your data in Amazon Connect Customer is now generally available",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

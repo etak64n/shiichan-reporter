@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-realtime-data-integration",
+  "title": "アプリを行き来しなくていい！Amazon Connect Customer のワークスペースがリアルタイムデータ連携に対応",
+  "summary": "Amazon Connect Customer のエージェントワークスペースがリアルタイムのデータ統合に対応したよ。顧客情報を同じ画面で見て更新でき、変更は連携先にも双方向で同期されるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！画面をあちこち切り替える手間が減る発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer のエージェントワークスペースがリアルタイムデータ統合に対応したと発表されたよ。エージェントは、アプリを切り替えずに、ワークスペースの中で顧客情報へアクセスして更新できるの。\n\n## 今までどうだったの？\n\n顧客情報を見たり更新したりするために、別のアプリを行き来する必要があったよ。手入力が発生すると、情報のずれも起きやすいんだよね。\n\n## これで何が変わるの？\n\nやりとりの最中に、顧客の情報にすぐアクセスできるようになるよ。対応中に行った更新は、連携しているシステムにすぐ反映されるから、手動の入力が減って、情報の食い違いのリスクも小さくなるの。\n\n## 深く潜ってみよう\n\n発表で紹介されているポイントはこれだよ！\n\n- 1 つの画面で、やりとりの履歴、好み、アカウントの詳細を含む顧客プロファイルを表示\n- データはワークスペースと連携先の間で双方向に自動同期\n- 対応している CRM は Salesforce、ServiceNow、Zendesk など\n- 管理者が、ワークスペースで表示する項目と編集できる項目を設定可能\n- Connect Guides、Connect Assistant、Conversational Analytics を含む Connect の AI ツールキットと組み合わせて使える\n\nAI の推奨や洞察が、リアルタイムの顧客データと過去のパターンの両方を使ってくれるから、より個別に合わせた対応につながるみたい。\n\n提供リージョンはこの発表には書かれていなかったよ。詳しくは「real-time data integration」のドキュメントを見てね。\n\n## まとめ\n\n- ワークスペース内で顧客情報の閲覧と更新が完結\n- 双方向同期で手入力と食い違いを減らす\n- Salesforce、ServiceNow、Zendesk などの CRM に対応\n- 管理者が表示・編集できる項目を設定可能\n\nすでに CRM を使っているコンタクトセンターを、そのまま活かして効率を上げたいチームに刺さるよ！",
+  "title_en": "No More App Switching: Connect Customer Workspace Gets Real-Time Data Integration!",
+  "summary_en": "The Amazon Connect Customer agent workspace now supports real-time data integration. Agents can view and update customer data in one place, synced both ways with connected systems.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Less switching between screens is coming.\n\n## What was announced?\n\nAccording to AWS What's New, the Amazon Connect Customer agent workspace now offers real-time data integration. Agents can access and update customer information directly in the workspace without switching between applications.\n\n## The story so far\n\nAgents had to move between applications to look up and update customer data. Manual entry also makes it easier for information to drift out of sync.\n\n## What changes\n\nAgents get immediate access to customer data during interactions. Updates made during a conversation are reflected in connected systems right away, which reduces manual entry and the risk of discrepancies.\n\n## Dive Deep\n\nKey points from the announcement:\n\n- One interface shows customer profiles, including interaction history, preferences, and account details\n- Data is synchronized in both directions between the workspace and connected systems\n- Supported CRMs include Salesforce, ServiceNow, and Zendesk\n- Administrators can configure which fields are displayed and editable\n- It works with Connect's AI toolkit, including Connect Guides, Connect Assistant, and Conversational Analytics\n\nAI recommendations and insights draw on both real-time customer data and historical patterns, which supports more personalized service.\n\nThe announcement does not list Regions. See the real-time data integration documentation for details.\n\n## Wrap-up\n\n- View and update customer data without leaving the workspace\n- Two-way sync reduces manual entry and discrepancies\n- Works with CRMs like Salesforce, ServiceNow, and Zendesk\n- Admins configure which fields are shown and editable\n\nThis is for contact centers who want to keep their existing CRM and still work faster!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-realtime-data-integration/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer agent workspace now supports real-time data integration",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

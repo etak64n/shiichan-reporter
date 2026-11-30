@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-ai-case-assistance",
+  "title": "「前回いくら返金するって言ってた？」に AI が即答！Amazon Connect Customer の AI ケースアシスタンス",
+  "summary": "Amazon Connect Customer に、AI によるケースアシスタンスが登場したよ。次の一手の提案、過去の会話への質問、ケース項目の自動入力ができるの。",
+  "body_md": "やっほー、しぃちゃんだよ！ケース対応のしんどい部分を AI が手伝ってくれるよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer が、AI によるケースアシスタンスを開始したと発表されたよ。エージェントが、ケースの履歴を拾い集めたり、同じ内容を入力し直したりする時間を減らして、ケースを早く解決できるようにする機能だよ。\n\n## これで何が変わるの？\n\nエージェントワークスペースでできるようになることは、この 3 つだよ！\n\n- ケースで起きたことと解決に必要なことから、次の最善のアクションを推奨\n- 過去のお客さまとの会話や、ケースですでに行った対応について、自然な言葉で質問\n- お客さまとの会話から抽出した内容で、ケースのフィールドを自動入力\n\n## 深く潜ってみよう\n\n原文の例を見てみよう。\n\n- ケースを引き継いだエージェントが、お客さまが前回の通話で約束された返金額を聞く\n- 推奨されたアクションに従う\n- すでに入力された項目のまま、ケースを更新する\n\n提供リージョンはこちら！\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Asia Pacific (Tokyo)\n- Africa (Cape Town)\n\n始めるには、Cases のウェブページとドキュメントを見てね。料金などの詳細は発表には書かれていなかったよ。\n\n## まとめ\n\n- 次の最善のアクションを推奨\n- 過去の会話や対応を自然言語で質問できる\n- 会話から抽出した内容でケースの項目を自動入力\n- 10 リージョンで提供\n\nケースの引き継ぎや入力作業に時間を取られているコンタクトセンターのチームに刺さるよ！",
+  "title_en": "\"What Refund Did They Promise Last Time?\" AI Answers: Amazon Connect Customer AI Case Assistance!",
+  "summary_en": "Amazon Connect Customer launches AI-powered case assistance: next best action recommendations, natural language questions about past conversations, and prefilled case fields.",
+  "body_md_en": "Hi everyone, it's Shii-chan! AI now helps with the tedious parts of case handling.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history or re-entering details.\n\n## What changes\n\nIn the agent workspace, you get three things:\n\n- A recommended next best action based on what has happened on the case and what it needs to reach resolution\n- Natural language questions about past customer conversations and actions already taken on the case\n- Case fields prefilled with details extracted from customer conversations\n\n## Dive Deep\n\nThe example from the announcement:\n\n- An agent picking up a case asks what refund amount the customer was promised on their last call\n- The agent follows the recommended action\n- The agent updates the case with fields already filled in\n\nAvailable Regions:\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Asia Pacific (Tokyo)\n- Africa (Cape Town)\n\nTo get started, see the Cases webpage and documentation. The announcement does not give pricing details.\n\n## Wrap-up\n\n- Recommends the next best action\n- Ask about past conversations and actions in natural language\n- Prefills case fields from conversations\n- Available in 10 Regions\n\nThis is for contact center teams who spend time on case handoffs and data entry!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

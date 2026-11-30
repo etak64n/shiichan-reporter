@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-agentcore-runtime-x86-support",
+  "title": "x86 のエージェントがそのまま動く！Amazon Bedrock AgentCore Runtime が x86 に対応",
+  "summary": "Amazon Bedrock AgentCore Runtime v2 が x86_64 で作られたエージェントに対応したよ。ARM64 向けにクロスコンパイルし直さなくていいの。",
+  "body_md": "やっほー、しぃちゃんだよ！ARM64 しか選べなかった制約がなくなったよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock AgentCore Runtime v2 が x86（x86_64）向けに作られたエージェントに対応したと発表されたよ。\n\n## 今までどうだったの？\n\nこれまで Runtime のエージェントは ARM64 で動かす必要があったの。コンパイル済みライブラリ、ベンダー提供のバイナリ、ARM64 ビルドがないツールのような、x86 ネイティブのコードに依存するエージェントは、クロスコンパイルとイメージの再検証をしてからデプロイしていたんだって。\n\n## これで何が変わるの？\n\nそうしたエージェントを、そのまま動かせるようになったよ。ほかの Runtime v2 のエージェントと同じく、ハードウェア分離された microVM セッションと、安定したコールドスタート時間で動くの。\n\n## 深く潜ってみよう\n\nRuntime v2 では、エージェントが使える余裕も増えているよ。\n\n- ビルドのウォームアップフック: 全セッションに必要なものを事前に読み込んで、ウォームな状態で開始\n- 1 セッションあたり最大 8 vCPU、32 GB メモリ\n- コンテナイメージは最大 10 GB\n- Mountpoint for Amazon S3 で S3 バケットをマウント可能\n- Amazon S3 Files のファイルシステムを、VPC 設定なしでマウント可能\n\nS3 Files については、VPC の外からのアクセスは既定でオフ、権限を付与した IAM ロールとユーザーに限定されるよ。エージェントはファイルシステムと同じリージョンにいる必要があるの。\n\nx86 の選択は、CreateAgentRuntime / UpdateAgentRuntime API、AgentCore CLI、AWS マネジメントコンソールから、作成・更新のときにできるよ。料金は AgentCore の料金ページを見てね。\n\n## まとめ\n\n- Runtime v2 が x86_64 に対応、クロスコンパイル不要\n- 8 vCPU / 32 GB メモリ / 10 GB イメージまで\n- S3 バケットや S3 Files をマウントして、データをファイルとして扱える\n- API、CLI、コンソールから x86 を選択\n\nx86 前提のライブラリやバイナリを使うエージェントを AgentCore に載せたい開発者に刺さるよ！",
+  "title_en": "x86 Agents Run As-Is: Amazon Bedrock AgentCore Runtime Adds x86 Support!",
+  "summary_en": "Amazon Bedrock AgentCore Runtime v2 now supports agents built for x86_64, so teams no longer need to cross-compile for ARM64.",
+  "body_md_en": "Hi everyone, it's Shii-chan! The ARM64-only limit is gone.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Bedrock AgentCore Runtime v2 now supports agents built for x86 (x86_64).\n\n## The story so far\n\nAgents on Runtime had to run on ARM64. Teams whose agents depend on x86-native code, such as compiled libraries, vendor binaries, or tools with no ARM64 build, had to cross-compile and re-validate their images before deploying.\n\n## What changes\n\nThose agents now run unchanged, with the same hardware-isolated microVM sessions and consistent cold-start times as other Runtime v2 agents.\n\n## Dive Deep\n\nRuntime v2 also gives agents more room:\n\n- A build warmup hook loads what every session needs ahead of time, so sessions start warm\n- Up to 8 vCPUs and 32 GB of memory per session\n- Container images of up to 10 GB\n- Mount an Amazon S3 bucket with Mountpoint for Amazon S3\n- Mount Amazon S3 Files file systems without VPC configuration\n\nFor S3 Files, access from outside your VPC is off by default and limited to the IAM roles and users you grant permission to. Agents must be in the same Region as the file system.\n\nChoose x86 when you create or update an agent with the CreateAgentRuntime and UpdateAgentRuntime APIs, the AgentCore CLI, or the AWS Management Console. See AgentCore pricing for costs.\n\n## Wrap-up\n\n- Runtime v2 supports x86_64, no cross-compiling needed\n- Up to 8 vCPUs, 32 GB memory, and 10 GB images\n- Mount S3 buckets or S3 Files to work with data as files\n- Pick x86 via API, CLI, or console\n\nThis is for developers who want to put agents with x86-only libraries or binaries on AgentCore!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock AgentCore Runtime adds x86 support",
+  "tags": [
+    "aws",
+    "ai",
+    "serverless"
+  ],
+  "published_at": "2026-11-29T16:00:00+00:00"
+}

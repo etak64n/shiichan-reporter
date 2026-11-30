@@ -1,0 +1,21 @@
+{
+  "slug": "aws-what-s-new-bedrock-guardrails-stateful-guardrails-preview",
+  "title": "会話の流れまで見て守る！Amazon Bedrock Guardrails にステートフルガードレールが登場",
+  "summary": "Amazon Bedrock Guardrails のステートフルガードレールが限定プレビューになったよ。システムプロンプトと会話履歴をふまえて評価するから、複数ターンにまたがる攻撃にも強いの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！AI エージェントを守る仕組みが、会話の文脈まで見るようになるよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock Guardrails が、マルチターンのチャットアシスタントと AI エージェント向けに、ステートフルガードレールを限定プレビュー（gated preview）で提供すると発表されたよ。\n\n## なぜ重要なの？\n\nステートフルガードレールは、現在のメッセージだけでなく、アプリケーションのシステムプロンプトと、関連するセッション履歴も使ってリクエストを評価するよ。アプリケーションはシステムプロンプトと過去のターンを送って、Amazon Bedrock Guardrails が各ターンで重要な文脈を選ぶ仕組みなの。\n\n## これで何が変わるの？\n\n攻撃に似ているけれど普通の指示を誤って止めてしまう誤検知が減るよ。たとえば、コーディングエージェントが「生成ファイルは無視して」と指示されるケースだね。複数のターンに分散した攻撃や、ツールの結果に隠された攻撃も検出しやすくなるの。\n\n## 深く潜ってみよう\n\nプレビューには、InvokeGuardrailChecks API の 2 つのチェックが含まれているよ！\n\n- Stateful Prompt attack: 攻撃に見える正常な指示の誤検知を減らし、ターンをまたぐ攻撃やツール結果に隠れた攻撃を検出\n- security threat check: ユーザープロンプトとエージェントのツール呼び出しを確認\n\nsecurity threat check が検出するものはこれだよ。\n\n- AWS の脅威インテリジェンスが悪意あるものとしているドメインや IP アドレスへの接続\n- 認証情報を露出させるコマンドや、権限昇格のコマンド\n- ここまでのセッションからみて、セキュリティ原則に反するツール呼び出し\n\nツールを実行する前にこのチェックを呼べば、アプリケーション側で、呼び出しを止める、ユーザーに確認する、ログに残す、のどれかを選べるよ。\n\n提供は、許可リストに登録された顧客向けで、US East (N. Virginia) と US West (Oregon) リージョンだよ。アクセスは AWS のアカウントチームに連絡するか、申請フォームから依頼してね。\n\n## まとめ\n\n- ステートフルガードレールが限定プレビュー\n- システムプロンプトと会話履歴をふまえて評価\n- Stateful Prompt attack と security threat check の 2 つのチェック\n- ツール実行前に、止める・確認する・ログに残すを選べる\n\nツールを使うエージェントを本番で運用するセキュリティ担当の人に刺さるよ！",
+  "title_en": "Guardrails That Understand the Whole Conversation: Stateful Guardrails in Amazon Bedrock!",
+  "summary_en": "Amazon Bedrock Guardrails offers stateful guardrails in gated preview. They evaluate each request with the system prompt and session history, which helps catch attacks spread across turns.",
+  "body_md_en": "Hi everyone, it's Shii-chan! The protection for AI agents now looks at conversation context.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Bedrock Guardrails now offers stateful guardrails in gated preview for multi-turn chat assistants and AI agents.\n\n## Why it matters\n\nStateful guardrails evaluate each request with the application's system prompt and the relevant session history, not only the current message. Your application sends its system prompt and the earlier turns, and Amazon Bedrock Guardrails selects the context that matters for each turn.\n\n## What changes\n\nThere are fewer false positives on normal instructions that resemble attacks, such as a coding agent that is told to ignore generated files. Attacks spread across turns or hidden in tool results are also easier to detect.\n\n## Dive Deep\n\nThe preview includes two checks on the InvokeGuardrailChecks API:\n\n- Stateful Prompt attack: reduces false positives and detects attacks spread across turns or hidden in tool results\n- Security threat check: reviews user prompts and agent tool calls\n\nThe security threat check flags:\n\n- Connections to domains and IP addresses that AWS threat intelligence marks as malicious\n- Commands that expose credentials or escalate privileges\n- Tool calls that break a security principle given the session so far\n\nIf your application calls the security threat check before a tool runs, it can stop the call, ask the user to confirm it, or log it.\n\nThe gated preview is available to allowlisted customers in US East (N. Virginia) and US West (Oregon). To request access, contact your AWS account team or use the request form.\n\n## Wrap-up\n\n- Stateful guardrails in gated preview\n- Evaluates with system prompt and session history\n- Two checks: Stateful Prompt attack and security threat check\n- Stop, confirm, or log before a tool runs\n\nThis is for security-minded teams running tool-using agents in production!",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+  "tags": [
+    "aws",
+    "ai",
+    "ai-safety",
+    "security"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

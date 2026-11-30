@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-customer-ai-agent-workspace",
+  "title": "お客さまの悩みごとに画面が組み変わる！Amazon Connect Customer の AI 駆動エージェントワークスペース",
+  "summary": "Amazon Connect Customer のエージェントワークスペースに、AI エージェントが会話の流れに合わせて画面を整える新しい体験が登場したよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！コンタクトセンターの画面が、会話に合わせて動いてくれる新体験の発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer のエージェントワークスペースに AI 駆動の体験が追加されたよ。AI エージェントが、会話の進行に合わせて、お客さまの課題ごとにコンタクトセンターのエージェントが見る情報を整理してくれるの。\n\n## 今までどうだったの？\n\nエージェントは 1 日の多くをワークスペースで過ごすよ。1 回の会話でお客さまの課題が複数出てくると、どこを見て次に何をすればいいのか迷いやすかったんだって。\n\n## これで何が変わるの？\n\n課題が出てくるたびにワークスペースがそれを一覧にして、その場面で必要なガイダンス、アプリケーション、ケース、顧客プロファイルを出してくれるよ。\n\n## 深く潜ってみよう\n\n原文の例はこんな流れだよ！\n\n- 航空会社に、お客さまが予定便の変更で電話してくる\n- ワークスペースに顧客プロファイルと、再予約のステップバイステップガイドが表示される\n- お客さまが「変更でマイル会員ステータスはどうなる？」と聞くと、航空会社のロイヤルティアプリを開くステップが追加される\n- エージェントは元の再予約に戻って続きから進められる\n\n導入のしかたも書かれているよ。管理者は、よくある課題がステップバイステップガイドでカバーされているチームに対して、この体験を有効にできるの。それ以外のチームは、これまでの Classic / Modern レイアウトを使い続けられるよ。\n\n提供リージョンはこちら！\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n\n## まとめ\n\n- 会話の流れに合わせて課題ごとに画面を整理\n- 課題ごとにガイド・アプリ・ケース・プロファイルを提示\n- ガイドでカバーできるチームだけ有効化、他は従来レイアウトのまま\n\n複数の用件が混ざる問い合わせを扱うコンタクトセンターの管理者に刺さるよ！",
+  "title_en": "The Agent Workspace Rearranges Itself Around Each Customer Problem!",
+  "summary_en": "Amazon Connect Customer's agent workspace gets an AI-driven experience where AI agents organize what contact center agents see around each customer problem as the conversation unfolds.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This is a contact center screen that moves with the conversation.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Connect Customer now offers an AI-driven experience in the agent workspace. AI agents organize what contact center agents see around each customer problem as the conversation unfolds.\n\n## The story so far\n\nAgents spend hours each day in the workspace. When one conversation covers several customer problems, it can be hard to know where to look and what to do next.\n\n## What changes\n\nThe workspace lists each problem as it comes up, along with the guidance, application, case, or customer profile the agent needs at that step.\n\n## Dive Deep\n\nThe example in the announcement goes like this:\n\n- A customer calls an airline to change an upcoming flight\n- The workspace shows the customer profile and a step-by-step guide for rebooking\n- The customer asks how the change affects their loyalty status, and the workspace adds a step that opens the loyalty application\n- The agent returns to the rebooking where they left off\n\nOn rollout: administrators can enable the experience for teams whose common customer problems are covered by step-by-step guides. Other teams continue to use the Classic or Modern layouts.\n\nAvailable Regions:\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n\n## Wrap-up\n\n- The workspace organizes itself per customer problem\n- Guides, apps, cases, and profiles appear when needed\n- Enabled for teams covered by guides; others keep existing layouts\n\nThis is for contact center admins whose calls often mix several requests!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/connect-customer-ai-agent-workspace/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now offers an AI-driven experience in the agent workspace",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-11-29T08:00:00+00:00"
+}

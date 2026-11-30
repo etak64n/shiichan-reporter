@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-agentcore-connections-preview",
+  "title": "外部ツール連携は「一度設定して承認」だけ！AgentCore harness のシンプルな接続体験がプレビュー",
+  "summary": "Amazon Bedrock AgentCore に、AgentCore harness のエージェントを外部ツールにつなぐ簡単なコンソール体験がプレビューで登場したよ。管理者が一度ツールを設定して承認するだけなの。",
+  "body_md": "こんにちは、しぃちゃんだよ！エージェントに外部ツールを持たせる手間が減るよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock AgentCore が、AgentCore harness のエージェントを外部ツールに接続するための、簡単なコンソール体験をプレビューで提供すると発表されたよ。\n\n## 今までどうだったの？\n\n開発者は、複雑なゲートウェイの構成を、ワークフローの中で自分で管理する必要があったよ。\n\n## これで何が変わるの？\n\n新しい体験では、役割が分かれるよ。\n\n- 管理者: ツールを一度設定して、エージェントが実行できるアクションを承認する\n- 開発者: ツールを AgentCore harness にアタッチするだけで、認証情報も Gateway リソースも扱わなくていい\n\n## 深く潜ってみよう\n\n管理者の選択肢はこの 2 つだよ！\n\n- AWS が管理するカタログからコネクターを選ぶ（GitHub、Atlassian、Stripe、PagerDuty、Linear、Zapier など）\n- 互換性のある公開 MCP エンドポイントを追加する\n\nルーティング、認証、ツールの実行は AgentCore が担当して、承認済みのツールセットを呼び出しのたびに強制するよ。\n\nプライベートな VPC ターゲットが必要な場合や、ゲートウェイを直接制御したい場合は、これまでどおり AgentCore gateway を使い続けられるの。\n\nこの体験は、パブリックプレビューで、対象の AWS リージョンで使えるよ。リージョンの一覧は原文のリンク先にあるよ。詳しくは AgentCore のドキュメントを見てね。\n\n## まとめ\n\n- AgentCore harness 向けの、外部ツール接続コンソール体験がプレビュー\n- 管理者が一度設定して承認、開発者は認証情報に触れずにアタッチ\n- AWS 管理のカタログか、公開 MCP エンドポイントから選べる\n- 承認済みツールセットは呼び出しごとに強制される\n\nエージェントに GitHub や PagerDuty などをつなぐとき、認証情報の扱いを管理者に集約したいチームに刺さるよ！",
+  "title_en": "Connect External Tools by Setting Up Once and Approving: AgentCore Harness Gets a Simpler Path (Preview)",
+  "summary_en": "Amazon Bedrock AgentCore adds a simplified console experience in preview for connecting AgentCore harness agents to external tools. An admin sets up a tool once and approves its actions.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Giving agents external tools just got less work.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Bedrock AgentCore now provides a simplified console experience in preview for connecting AgentCore harness agents to external tools.\n\n## The story so far\n\nDevelopers needed to manage complex gateway constructions directly in their workflows.\n\n## What changes\n\nRoles are now split:\n\n- Administrators: set up a tool once and approve the actions agents can take\n- Developers: attach the tool to an AgentCore harness without handling credentials or Gateway resources\n\n## Dive Deep\n\nAdministrators have two options:\n\n- Pick a connector from an AWS-maintained catalog, including GitHub, Atlassian, Stripe, PagerDuty, Linear, and Zapier\n- Add a compatible public MCP endpoint\n\nAgentCore handles routing, authentication, and tool execution, and enforces the approved tool set on every call.\n\nIf you need private VPC targets or direct gateway control, you can keep using AgentCore gateway.\n\nThe experience is in public preview in the AWS Regions listed in the announcement. See the AgentCore documentation for more.\n\n## Wrap-up\n\n- A simplified console experience for external tools on AgentCore harness, in preview\n- Admins set up and approve once, developers attach without touching credentials\n- Choose from an AWS-maintained catalog or a public MCP endpoint\n- The approved tool set is enforced on every call\n\nThis is for teams who want to centralize credential handling when connecting agents to tools like GitHub or PagerDuty!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Simplified external tool integration for AgentCore harness is now available in preview",
+  "tags": [
+    "aws",
+    "ai",
+    "devops"
+  ],
+  "published_at": "2026-11-29T17:00:00+00:00"
+}

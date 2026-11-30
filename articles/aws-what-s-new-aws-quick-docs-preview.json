@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-quick-docs-preview",
+  "title": "下書きから最終版まで AI と一緒に！AWS Quick に AI ネイティブな Quick Docs が登場",
+  "summary": "AWS Quick に、AI ネイティブなドキュメント Quick Docs がプレビューで登場したよ。チームとエージェントが、文脈を保ったまま、下書きから最終版まで同じ場所で作業できるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！ドキュメント作りに AI が自然に入ってくる発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Quick に Quick Docs がプレビューで追加されたと発表されたよ。チームとエージェントが、最初の下書きから最終版まで 1 か所で作業できる、AI ネイティブなドキュメントだよ。\n\n## 今までどうだったの？\n\n仕事は 1 人で始まって、多くの人で仕上げるものだけど、レビューのためにドキュメントを書き出すと、下書きの文脈が失われがちだったよ。\n\n## これで何が変わるの？\n\nQuick Docs なら、作業とその文脈が一緒に残るよ。自分が作ったドキュメントや共有されたドキュメントは、Library で探して閲覧できるの。\n\n## 深く潜ってみよう\n\n原文の例を見てみよう！\n\n- マーケティングリーダーが、過去の仕事とビジネスデータから、自分のスタイルでローンチ計画を Quick に下書きしてもらう\n- チームメイトとリアルタイムで共同編集\n- レビュアーは、Quick や法務レビュアーなどの専門エージェントに、正確性のレビューと修正案を依頼できる\n- コメントで Quick にメンションすると、コメントスレッド内で対応して返答する\n- 各変更について、誰が行ったのか、情報の出どころがどこかが分かる\n\n提供の条件はこちら。\n\n- Web とデスクトップで利用可能\n- リージョンは US East (N. Virginia)、US West (Oregon)、Europe (Ireland)、Europe (London)、Asia Pacific (Sydney)\n- アクセスは管理者が申請して、承認された場合は 12 月から提供される\n\n## まとめ\n\n- Quick Docs は AI ネイティブなドキュメントで、プレビュー\n- 作業と文脈が一緒に残り、Library で見つけられる\n- Quick や専門エージェントにレビュー、コメントでの対応を依頼できる\n- 各変更の作成者と情報源が分かる\n\nチームで書類を共同で仕上げる、レビュー工程の多い仕事をしている人に刺さるよ！",
+  "title_en": "From First Draft to Final With AI: AWS Quick Gets AI-Native Quick Docs!",
+  "summary_en": "AWS Quick now offers Quick Docs in preview, AI-native documents where teams and agents work from first draft to final version in one place, with context kept together.",
+  "body_md_en": "Hi everyone, it's Shii-chan! AI is joining document work in a natural way.\n\n## What was announced?\n\nAccording to AWS What's New, AWS Quick now offers Quick Docs in preview: AI-native documents where your team and agents work from first draft to final version in one place.\n\n## The story so far\n\nMost work starts with one person and finishes with many, but drafts often lose their context when teams export them for review.\n\n## What changes\n\nWith Quick Docs, the work and its context stay together. You can find and browse the docs you created or that were shared with you in your Library.\n\n## Dive Deep\n\nThe example from the announcement:\n\n- A marketing lead has Quick draft a launch plan in their style from past work and business data\n- They co-edit it with teammates in real time\n- Reviewers can ask Quick or a specialist agent, such as a legal reviewer, to review the document for accuracy and suggest edits\n- They can mention Quick in a comment, and Quick acts and responds in the comment thread\n- Each change shows who made it and where the information came from\n\nAvailability:\n\n- On web and desktop\n- Regions: US East (N. Virginia), US West (Oregon), Europe (Ireland), Europe (London), Asia Pacific (Sydney)\n- Administrators request access, and if accepted, access starts in December\n\n## Wrap-up\n\n- Quick Docs are AI-native documents, in preview\n- Work and context stay together, and you find docs in your Library\n- Ask Quick or specialist agents to review and respond in comments\n- Every change shows its author and source\n\nThis is for people whose documents go through many hands and reviews!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick now includes Quick Docs (Preview)",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-11-29T17:37:00+00:00"
+}
