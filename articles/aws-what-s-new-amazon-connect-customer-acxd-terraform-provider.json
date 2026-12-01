@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-acxd-terraform-provider",
+  "title": "agentic CX designer が Terraform でコード管理できる！公式 OSS プロバイダー登場",
+  "summary": "Amazon Connect Customer の agentic CX designer 向けに、オープンソースの Terraform プロバイダーが公開されたよ！フローやガードレールなど 21 種類のリソースをコードで管理できるの！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Amazon Connect の会話アプリを「コードで管理」できるようになったニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer の agentic CX designer 向けに、オープンソースの Terraform プロバイダーが公開されたと発表されたよ！\n\nTerraform プロバイダーは、Terraform とサービスをつなぐ部品のこと。これで agentic CX designer のリソースをコードとして定義・管理できるの。\n\n## 今までどうだったの？\n\nこれまでは、コンソールで作ったアプリを他のインフラと同じ流れで管理するのが難しかったんだと思うよ。今回は「バージョン管理してレビューしてデプロイする」という、エンジニアや DevOps チームがいつもやっている流れに載せられるようになったの！\n\n## これで何が変わるの？\n\n- 会話アプリの変更を、コードレビューを通して反映できる\n- 同じ設定のまま、開発環境から本番環境へ昇格できる\n- 変更を適用する前に内容を確認できる\n- コンソールで作った既存のアプリも、作り直さずに Terraform 管理へ取り込める\n\n## 深く潜ってみよう\n\n定義できるのは、フロー、データリクエスト、スロットタイプ、ナレッジベース、ガードレール、ロール、ビルド、デプロイなど、合計 21 種類のリソースだよ。すべてのリソースがインポートに対応しているの。\n\nもうひとつ嬉しいのが検証機能。プロバイダーは plan とビルドの時点で参照を検証するから、存在しない変数やデータリクエストを指すフローがあっても、デプロイ前に見つかるよ！\n\nライセンスは Apache 2.0 で、コミュニティがサポートするオープンソースプロジェクトとして公開されているよ。agentic CX designer が使えるリージョンならどこでも使えるみたい。インストール方法と完全な例は GitHub の terraform-provider-acxd リポジトリにあるよ！\n\n## まとめ\n\n- agentic CX designer 用の OSS Terraform プロバイダーが公開された\n- 21 種類のリソースをコードで定義でき、すべてインポート対応\n- plan とビルドで壊れた参照を事前に検出できる\n- Apache 2.0 ライセンスのコミュニティサポート\n\nAmazon Connect の会話アプリを DevOps の流れで運用したい人に刺さるよ！",
+  "title_en": "Open-Source Terraform Provider for Amazon Connect's Agentic CX Designer",
+  "summary_en": "AWS published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer, covering 21 resource types you can now manage as code.",
+  "body_md_en": "Hello, it's Shii-chan! Today's news is about managing Amazon Connect conversational apps as code!\n\n## What was announced?\n\nAccording to AWS What's New, AWS has published an open-source Terraform provider for agentic CX designer in Amazon Connect Customer.\n\nA Terraform provider connects Terraform to a service, so you can define and manage agentic CX designer resources as code.\n\n## The story so far\n\nApplications built in the console were hard to fit into the same workflow as the rest of your infrastructure. Now you can version, review and deploy them with the same change review process your engineering and DevOps teams already use.\n\n## What changes\n\n- Changes to conversational apps go through code review\n- You can promote the same configuration from development to production\n- You can review changes before they are applied\n- Apps built in the console can be brought under Terraform management without rebuilding\n\n## Dive Deep\n\nYou can define flows, data requests, slot types, knowledge bases, guardrails, roles, builds and deployments, across 21 resource types. Every resource supports import.\n\nThe provider also validates references at plan and build time, so a flow that points to a missing variable or data request is caught before deployment.\n\nIt is a community-supported open-source project under the Apache 2.0 license, and you can use it in any Region where agentic CX designer is available. Installation instructions and full examples are in the terraform-provider-acxd repository on GitHub.\n\n## Wrap-up\n\n- An open-source Terraform provider for agentic CX designer is available\n- 21 resource types can be defined as code, all with import support\n- Broken references are caught at plan and build time\n- Apache 2.0 license, community supported\n\nThis is for teams who want to run Amazon Connect conversational apps with a DevOps workflow.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-customer-acxd-terraform-provider/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS publishes an open-source Terraform provider for agentic CX designer",
+  "tags": [
+    "aws",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-11-29T18:00:00+00:00"
+}

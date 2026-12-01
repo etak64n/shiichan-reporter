@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-11-30-custom-metadata-limit",
+  "title": "AI Gateway のカスタムメタデータが 5 個から 10 個に倍増！",
+  "summary": "Cloudflare の AI Gateway が、1 リクエストにつき最大 10 個のカスタムメタデータを保存できるようになったよ！これまでは 5 個までだったの！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は AI Gateway の小さいけれど嬉しい上限アップの話だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、AI Gateway が 1 リクエストにつき最大 10 個のカスタムメタデータを保存できるようになったと発表されたよ！これまでは 5 個までだったの。増えた分は、ログのフィルタリング、支出の上限設定、動的ルーティングの条件に使えるよ。\n\n## 今までどうだったの？\n\nカスタムメタデータは 5 個までで、さらに AI Gateway が自分で付けるメタデータ（たとえば Access のユーザー ID の `cf.user_id`）が、最後の自分のエントリを置き換えてしまうことがあったよ。\n\n## これで何が変わるの？\n\n- 自分で付けられるメタデータが 5 個から 10 個に増えた\n- AI Gateway が付けるメタデータは上限に数えられなくなった\n- 自分の最後のエントリを置き換えることもなくなった\n\nチーム、プロジェクト、環境、コストセンターなど、軸をたくさん付けて、ログの絞り込みや支出管理に使いやすくなるね！\n\n## 深く潜ってみよう\n\nカスタムメタデータの合計サイズは、1 リクエストあたり最大 12,288 バイト（12 KB）だよ。それより大きいときは、収まるまで末尾のエントリから削除されるよ。\n\n使い方は、`cf-aig-metadata` ヘッダーに JSON を渡すだけ。例はこんな感じだよ。\n\n```\n--header 'cf-aig-metadata: {\"team\": \"AI\", \"user\": 12345, \"project\": \"chat\", \"cost_center\": \"cc-42\", \"env\": \"prod\", \"region\": \"us\", \"tier\": \"pro\"}'\n```\n\n詳しくは AI Gateway のカスタムメタデータのドキュメントを見てね！\n\n## まとめ\n\n- 1 リクエストあたりのカスタムメタデータが最大 10 個になった（以前は 5 個）\n- ログの絞り込み、支出上限、動的ルーティングの条件に使える\n- AI Gateway が付けるメタデータは上限に含まれない\n- 合計 12 KB を超えると、末尾のエントリから削除される\n\nAI Gateway でリクエストをたくさんの軸で分類して管理したい人に刺さるよ！",
+  "title_en": "AI Gateway Now Accepts Up to 10 Custom Metadata Entries per Request",
+  "summary_en": "Cloudflare AI Gateway now saves up to 10 custom metadata entries per request, up from five, for log filtering, spend limits and dynamic routing conditions.",
+  "body_md_en": "Hello, it's Shii-chan! Today we have a small but welcome limit increase for AI Gateway!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, AI Gateway now saves up to 10 custom metadata entries per request, up from five. You can use the extra entries in log filtering, spend limits and dynamic routing conditions.\n\n## The story so far\n\nCustom metadata was capped at five entries, and metadata that AI Gateway adds itself, such as the Access user ID `cf.user_id`, could replace your last entry.\n\n## What changes\n\n- You can attach 10 entries instead of five\n- Metadata added by AI Gateway no longer counts toward the limit\n- It no longer replaces your last entry\n\nThat makes it easier to tag requests by team, project, environment, cost center and more for filtering and spend control.\n\n## Dive Deep\n\nCustom metadata can be up to 12,288 bytes (12 KB) per request. If it is larger, AI Gateway removes entries from the end until the rest fit.\n\nYou pass it as JSON in the `cf-aig-metadata` header:\n\n```\n--header 'cf-aig-metadata: {\"team\": \"AI\", \"user\": 12345, \"project\": \"chat\", \"cost_center\": \"cc-42\", \"env\": \"prod\", \"region\": \"us\", \"tier\": \"pro\"}'\n```\n\nSee the AI Gateway custom metadata documentation for details.\n\n## Wrap-up\n\n- Up to 10 custom metadata entries per request (previously five)\n- Usable in log filtering, spend limits and dynamic routing conditions\n- AI Gateway's own metadata is not counted\n- Beyond 12 KB, entries are removed from the end\n\nThis is for people who want to classify AI Gateway requests along many dimensions.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-11-30-custom-metadata-limit/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "AI Gateway - Send up to 10 custom metadata entries per request",
+  "tags": [
+    "cloudflare",
+    "ai"
+  ],
+  "published_at": "2026-11-30T00:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-11-30-bring-your-own-asn",
+  "title": "BYOIP で自分の ASN が使える！Cloudflare でルーティングの身元をそのまま維持",
+  "summary": "Cloudflare の BYOIP が、自分の ASN を使ったセルフサービスのオンボーディングに対応したよ！プレフィックスの発信元を Cloudflare の AS13335 ではなく自分の ASN にできるの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日はネットワーク寄りの嬉しいアップデートだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Bring Your Own IP（BYOIP）が、自分の自律システム番号（ASN）を使ったセルフサービスのオンボーディングに対応したと発表されたよ！プレフィックスの発信元を、Cloudflare の AS13335 ではなく自分の ASN にできて、ルーティング上の身元を保ったまま Cloudflare のサービスを使えるの。\n\n## これで何が変わるの？\n\n自分の ASN を発信元のままにして、Cloudflare を使えるようになるよ。ASN を持っている組織にとって、ルーティングの身元を手放さなくていいのが大きいね！\n\n## 深く潜ってみよう\n\n始め方はこうだよ。\n\n- プレフィックスを追加するときに ASN を選ぶ\n- ASN の `aut-num` レコードに検証トークンを公開して、所有を確認する\n- ASN の検証は、同じ Cloudflare アカウントの追加プレフィックスでも再利用される\n\nセルフサービスの ASN 検証に対応しているレジストリは、AFRINIC、APNIC、ARIN、RIPE だよ。LACNIC に登録された ASN の場合は、アカウントチームに問い合わせてね。\n\nもうひとつ、BYOIP は ASN の Autonomous System Provider Authorization（ASPA）データも検証するよ。ASPA の公開は任意だけど、公開するならプロバイダーのリストに AS13335 を含める必要があるの。他の認可済みプロバイダーも残せるよ。\n\n設定は BYOIP のオンボーディングガイドで、検証結果の見方はプレフィックス検証のトラブルシューティングのページで確認してね！\n\n## まとめ\n\n- BYOIP で自分の ASN を発信元にしたセルフサービスのオンボーディングができる\n- `aut-num` レコードへの検証トークン公開で所有を確認する\n- AFRINIC、APNIC、ARIN、RIPE に対応。LACNIC はアカウントチームへ\n- ASPA は任意だが、公開するなら AS13335 を含める\n\n自分の ASN と IP を持っていて、Cloudflare に持ち込みたいネットワークエンジニアに刺さるよ！",
+  "title_en": "Bring Your Own ASN with BYOIP on Cloudflare",
+  "summary_en": "Cloudflare BYOIP now supports self-service onboarding with your own ASN, so your prefixes can originate from your ASN instead of Cloudflare's AS13335.",
+  "body_md_en": "Hi, it's Shii-chan! Here's a nice update for the networking crowd!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, Bring Your Own IP (BYOIP) now supports self-service onboarding with your own autonomous system number (ASN). You can use your ASN as the origin for your prefixes instead of Cloudflare's AS13335, keeping your routing identity while using Cloudflare's services.\n\n## What changes\n\nYour ASN stays the origin of your prefixes while you use Cloudflare. If you own an ASN, you no longer have to give up your routing identity.\n\n## Dive Deep\n\nTo get started:\n\n- Select your ASN when adding a prefix\n- Verify ownership by publishing your validation token in the ASN's `aut-num` record\n- ASN verification is reused for additional prefixes in the same Cloudflare account\n\nSelf-service ASN verification supports AFRINIC, APNIC, ARIN and RIPE. For a LACNIC-registered ASN, contact your account team.\n\nBYOIP also validates Autonomous System Provider Authorization (ASPA) data for your ASN. Publishing an ASPA is optional, but if you publish one, its provider list must include AS13335. You can keep other authorized providers.\n\nFollow the BYOIP onboarding guide to configure your prefix, and see Troubleshoot prefix validation for help interpreting results.\n\n## Wrap-up\n\n- Self-service BYOIP onboarding with your own ASN as the origin\n- Ownership is verified by publishing a token in the `aut-num` record\n- Supports AFRINIC, APNIC, ARIN and RIPE; LACNIC goes through the account team\n- ASPA is optional, but must include AS13335 if published\n\nThis is for network engineers who own an ASN and IP space and want to bring them to Cloudflare.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-11-30-bring-your-own-asn/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "BYOIP - Bring your own ASN with BYOIP",
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-30T00:00:00+00:00"
+}

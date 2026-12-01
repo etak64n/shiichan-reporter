@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-glue-graviton-processors-lower-costs",
+  "title": "AWS Glue に Graviton ワーカー！性能最大 30% アップで料金は 10% ダウン",
+  "summary": "AWS Glue で Graviton ベースのワーカータイプが使えるようになったよ！x86 より Spark ジョブが最大 30% 速くて、価格は 10% 安いの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Glue のワーカーが Graviton になった話だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Glue に AWS Graviton プロセッサ搭載のワーカータイプが登場したと発表されたよ！x86 ベースのワーカーと比べて、Apache Spark のデータ統合ジョブが最大 30% 速くて、価格は 10% 低いんだって。これは AWS Glue 6.0 で入った低価格化に上乗せされるものだよ。\n\n## 今までどうだったの？\n\nGlue のワーカーは x86 ベースが基本だったよね。今回は、同じジョブをワーカータイプを変えるだけで速く安く動かせるようになったよ。\n\n## これで何が変わるの？\n\n- 既存のジョブは、ワーカータイプを変えるだけで移行できる。ジョブのロジックはそのまま\n- AWS Glue 6.1 からは Graviton がデフォルトのワーカータイプなので、新しいジョブは最初の実行から節約できる\n- Glue ノートブックも速く、1 セッションあたりのコストも下がる\n\n## 深く潜ってみよう\n\nGraviton ワーカーは、汎用とメモリ最適化の両方で、すべてのサイズが用意されているよ。本番の ETL パイプライン、毎時のスケジュールジョブ、テラバイト規模のバッチ処理、メモリを使う結合や集計まで、幅広く使えるの。\n\n利用できるのは AWS Glue 6.0 以降で、AWS の商用リージョン、GovCloud（米国）、中国リージョンのすべてだよ。始めるには、ジョブの作成または更新時に Graviton のワーカータイプを選ぶだけ。詳細は AWS Glue のワーカータイプのページと料金ページを見てね！\n\n## まとめ\n\n- Graviton ワーカーは x86 より最大 30% 速く、価格は 10% 低い\n- 汎用とメモリ最適化の全サイズで利用できる\n- 既存ジョブはワーカータイプの変更だけで移行できる\n- Glue 6.1 からは Graviton がデフォルト\n\nGlue のコストを手軽に下げたい人に刺さるよ！",
+  "title_en": "AWS Glue Adds Graviton Workers: Up to 30% Faster at 10% Lower Price",
+  "summary_en": "AWS Glue now offers Graviton-powered worker types, delivering up to 30% faster Spark jobs than x86 workers at a 10% lower price.",
+  "body_md_en": "Hi, it's Shii-chan! Today Glue workers go Graviton!\n\n## What was announced?\n\nAccording to AWS What's New, AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, they deliver up to 30% faster performance for Apache Spark data integration jobs at a 10% lower price. These savings come on top of the lower pricing introduced with AWS Glue 6.0.\n\n## The story so far\n\nGlue workers were x86-based. Now the same job can run faster and cheaper by changing only the worker type.\n\n## What changes\n\n- To move an existing job, change its worker type. Job logic stays the same\n- Starting with AWS Glue 6.1, Graviton is the default worker type, so new jobs save from their first run\n- Glue notebooks run faster and cost less per session\n\n## Dive Deep\n\nGraviton is available for both general-purpose and memory-optimized workers in every size. It fits production ETL pipelines, hourly scheduled jobs, terabyte-scale batch processing and memory-intensive joins and aggregations.\n\nIt works on AWS Glue 6.0 and later in all AWS Commercial Regions, AWS GovCloud (US) Regions and AWS China Regions. To get started, select a Graviton worker type when you create or update a job. See the AWS Glue worker types and pricing pages for details.\n\n## Wrap-up\n\n- Graviton workers are up to 30% faster with a 10% lower price than x86\n- Available for general-purpose and memory-optimized workers in every size\n- Existing jobs move by changing the worker type\n- Graviton is the default from Glue 6.1\n\nThis is for anyone who wants an easy way to cut Glue costs.",
+  "emotion": "happy",
+  "importance": 5,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-11-29T21:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-glue-data-catalog-third-party-catalog-integrations",
+  "title": "Glue Data Catalog が Snowflake と Databricks のカタログとつながった！",
+  "summary": "AWS Glue Data Catalog が Snowflake Horizon Catalog と Databricks Unity Catalog に対応したよ！それぞれのデータセットを AWS の分析エンジンから検索・クエリできるの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Glue Data Catalog が他社のカタログとつながる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Glue Data Catalog（GDC）が Snowflake Horizon Catalog と Databricks Unity Catalog との統合に対応したと発表されたよ！これらのカタログにあるデータセットを、AWS の分析エンジンからクエリできるようになって、説明するメタデータも一緒に取り込めるの。\n\n## 今までどうだったの？\n\nデータがいくつものカタログに分かれていると、「どこに何があるか」の理解もバラバラになりがちだよね。今回の統合は、チームも AI エージェントも、どのカタログを使っていても同じ理解でデータを見られるようにするのが狙いだよ。\n\n## これで何が変わるの？\n\n- マネジメントコンソールの数クリックで、Snowflake や Databricks のカタログを GDC 内の新しいカタログとして作れる\n- 取り込んだデータセットに、GDC 側でビジネス文脈を注釈して、意味で検索できる\n- ソース側のリネージイベントも取り込まれ、AWS サービス由来のリネージと 1 つの依存関係グラフにまとまる\n\n## 深く潜ってみよう\n\n設定の流れは、読み取り用の認証情報を渡して接続を確立するだけ。すると GDC のカタログに、ソースのカタログから次のようなものが入るよ。\n\n- テーブル\n- 機械学習モデル\n- セマンティックビュー\n- その他のオブジェクト\n\n説明、タグ、所有者などのメタデータも一緒に入って、あなたが選んだスケジュールで自動更新されるの。GDC 上のこれらの情報と注釈は、読み取り専用のカタログシステムテーブルにも出て、Iceberg 互換のエンジンから SQL で調べられるよ。\n\n利用できるのは、GDC が使えるすべての AWS リージョン。詳しくは AWS Glue ユーザーガイドと料金ページを見てね！\n\n## まとめ\n\n- Snowflake Horizon Catalog と Databricks Unity Catalog を GDC に取り込める\n- 取り込んだデータセットを AWS の分析エンジンでクエリできる\n- 注釈と意味検索、リネージ統合も使える\n- 更新はスケジュールで自動化できる\n\n複数のデータプラットフォームをまたいで使っている人に刺さるよ！",
+  "title_en": "Glue Data Catalog Now Connects to Snowflake and Databricks Catalogs",
+  "summary_en": "AWS Glue Data Catalog now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, so their datasets are queryable with AWS analytics engines.",
+  "body_md_en": "Hi, it's Shii-chan! Today Glue Data Catalog reaches out to other catalogs!\n\n## What was announced?\n\nAccording to AWS What's New, AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog. Datasets in those catalogs become queryable with AWS analytics engines, and the metadata that describes them comes along too.\n\n## The story so far\n\nWhen data is spread across several catalogs, understanding of it tends to be spread out too. This integration aims to give your teams and AI agents one understanding of your data, whichever catalog you use.\n\n## What changes\n\n- A few clicks in the console create a new GDC catalog from Snowflake or Databricks\n- You can annotate those datasets with business context in GDC and search them by meaning\n- Lineage events recorded at the sources are ingested and combined with AWS lineage into one dependency graph\n\n## Dive Deep\n\nYou provide read credentials and establish the connection. GDC then fills the catalog with objects from the source:\n\n- Tables\n- Machine learning models\n- Semantic views\n- Other objects\n\nMetadata such as descriptions, tags and owners comes along, and the catalog updates on a schedule you choose. The datasets, metadata and your annotations are also available in read-only catalog system tables that Iceberg-compatible engines can query with SQL.\n\nIt is available in all AWS Regions where Glue Data Catalog is available. See the AWS Glue User Guide and pricing page for details.\n\n## Wrap-up\n\n- Snowflake Horizon Catalog and Databricks Unity Catalog can be brought into GDC\n- Their datasets are queryable with AWS analytics engines\n- Annotation, semantic search and lineage merging work too\n- Updates run on a schedule\n\nThis is for teams working across more than one data platform.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "ai"
+  ],
+  "published_at": "2026-11-29T18:51:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-ecr-public-premium-content",
+  "title": "ECR Public で有料コンテナイメージを探して買って pull できるように！",
+  "summary": "Amazon ECR Public がプレミアムコンテンツに対応したよ！AWS Marketplace で販売される有料コンテナイメージを、いつものレジストリで買って pull できるの！",
+  "body_md": "みんな、しぃちゃんだよ！今日はコンテナレジストリに「有料イメージ」の仲間入りだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Elastic Container Registry（Amazon ECR）Public がプレミアムコンテンツに対応したと発表されたよ！有料のコンテナイメージを、普段使っているレジストリで見つけて、買って、pull できるの。ソフトウェアの提供元は AWS Marketplace で販売して、無料の公開コンテンツと同じレジストリから配布するよ。\n\n## これで何が変わるの？\n\n- ECR Public Gallery でも AWS Marketplace でも購入でき、購入後すぐ pull できる\n- Amazon Inspector でスキャンされ、脆弱性の結果がギャラリーに表示されるので、買う前後に安全性を確認できる\n- IAM ポリシーで、アカウント内のどのプリンシパルが pull できるかを制御できる\n- ECR のプルスルーキャッシュで、プライベートレジストリにプレミアムイメージを同期できる\n\n## 深く潜ってみよう\n\n提供者側の流れはこうだよ。\n\n- プレミアムリポジトリを作って、イメージを push する\n- 1 つ以上の AWS Marketplace 製品に関連付ける\n- 価格とオファーは提供者が設定し、請求は AWS Marketplace が行う\n\nECR Public は pull のたびに購入者の権利を確認して、リンクした製品の有効なサブスクリプションがあるあいだだけ pull できるよ。提供者はプレミアムリポジトリを無料のリポジトリにリンクすることもできて、ギャラリーで無料版と有料版を並べて比較できるの。\n\nローンチパートナーは、Chainguard、Docker、ScaleOps、RapidFort、Echo だよ。詳しくは Amazon ECR Public ユーザーガイドのリポジトリタイプと、ECR の料金ページを見てね！\n\n## まとめ\n\n- ECR Public で有料のコンテナイメージを買って pull できる\n- Inspector のスキャン結果、IAM 制御、プルスルーキャッシュと連携する\n- 提供者は Marketplace に関連付けて販売し、課金は Marketplace が担当する\n- Chainguard、Docker、ScaleOps、RapidFort、Echo が提供中\n\nセキュアなベースイメージを探しているチームや、コンテナを販売したいソフトウェア提供者に刺さるよ！",
+  "title_en": "Find, Buy and Pull Premium Container Content on Amazon ECR Public",
+  "summary_en": "Amazon ECR Public now supports premium content, so you can find, buy and pull paid container images from the same registry, sold through AWS Marketplace.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Paid container images are joining the registry today!\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Elastic Container Registry (Amazon ECR) Public now supports premium content, so customers can find, buy and pull paid container images in the same registry they already use. Software publishers sell the images through AWS Marketplace and distribute them from the same registry as free public content.\n\n## What changes\n\n- You can buy on the Amazon ECR Public Gallery as well as AWS Marketplace, and pull right away\n- Premium images are scanned with Amazon Inspector and findings show on the gallery, so you can check security posture before and after buying\n- IAM policies control which principals in your account can pull premium images\n- ECR pull through cache keeps premium images in sync in your private registry\n\n## Dive Deep\n\nFor publishers:\n\n- Create a premium repository and push images to it\n- Associate it with one or more AWS Marketplace products\n- Publishers set pricing and offers, and AWS Marketplace handles billing\n\nECR Public verifies entitlement on every pull, so an account can pull only while it has an active subscription to a linked product. Publishers can also link a premium repository to a free one, so customers can compare both versions side by side on the gallery.\n\nLaunch partners are Chainguard, Docker, ScaleOps, RapidFort and Echo. See Repository types in the Amazon ECR Public User Guide and the ECR pricing page for details.\n\n## Wrap-up\n\n- Paid container images can be bought and pulled in ECR Public\n- Works with Inspector scans, IAM controls and pull through cache\n- Publishers sell via Marketplace, which handles billing\n- Chainguard, Docker, ScaleOps, RapidFort and Echo are live\n\nThis is for teams looking for secure base images and for publishers who want to sell containers.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+  "source_name": "AWS What's New",
+  "og_title": "Find, buy, and pull premium container content on Amazon ECR Public",
+  "tags": [
+    "aws",
+    "devops",
+    "security"
+  ],
+  "published_at": "2026-11-29T23:19:00+00:00"
+}

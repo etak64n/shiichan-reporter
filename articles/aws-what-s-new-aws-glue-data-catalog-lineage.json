@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-glue-data-catalog-lineage",
+  "title": "Glue Data Catalog にリネージが標準搭載！データと AI アセットの依存関係が自動で見える",
+  "summary": "AWS Glue Data Catalog が、データと AI アセットのリネージを自動で記録するようになったよ！SageMaker AI、EMR、Glue では標準でオンだよ！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は「このデータ、どこから来たの？」がすぐ分かるようになる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Glue Data Catalog（GDC）が、データと AI アセットのリネージを自動で記録するようになったと発表されたよ！データがパイプラインをどう流れるか、データセットやモデルが互いにどう依存しているかが見えるの。\n\n## なぜ重要なの？\n\nリネージが分かると、次のことがやりやすくなるよ。\n\n- 本番アプリを止めずに変更するための、データ依存関係の確認\n- パイプラインの問題の切り分け\n- モデルから学習データへのさかのぼり\n\n## これで何が変わるの？\n\nリネージはカタログに組み込まれて、Amazon SageMaker AI と、対応バージョンの Amazon EMR、AWS Glue ではデフォルトでオンだよ。変更する前に影響範囲を確認できるし、どの結果もソースまでたどれるの！\n\n## 深く潜ってみよう\n\nジョブが動くと、GDC は何を読み、何を作ったかを、列のレベルまで OpenLineage イベントとして記録するよ。カタログがそれらをまとめて、アカウントの依存関係グラフにして、AWS Glue コンソールで見たり、GDC API で取得したりできるの。\n\nさらに、リネージ用の読み取り専用カタログシステムテーブルを有効にすれば、パイプラインの履歴を分析したり、データの出どころを SQL でたどったりできるよ。DuckDB や Amazon Athena など Iceberg 互換のエンジンが使えるの。\n\nGDC が使えるすべての AWS リージョンで利用できるよ。使い始めは、マネジメントコンソール、AWS CLI、AWS SDK から。詳細は AWS Glue ユーザーガイドを見てね！\n\n## まとめ\n\n- GDC が、データと AI アセットのリネージを列レベルで自動記録する\n- SageMaker AI と対応バージョンの EMR、Glue ではデフォルトでオン\n- コンソールや API でグラフを確認でき、システムテーブルで SQL 分析もできる\n- GDC が使えるすべてのリージョンで利用可能\n\nデータパイプラインの変更影響や、モデルの学習データの出どころを追いたい人に刺さるよ！",
+  "title_en": "Glue Data Catalog Now Has Built-in Lineage for Data and AI Assets",
+  "summary_en": "AWS Glue Data Catalog now captures lineage for your data and AI assets automatically, and it is on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue.",
+  "body_md_en": "Hi, it's Shii-chan! Today's news answers the question \"where did this data come from?\"\n\n## What was announced?\n\nAccording to AWS What's New, AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically. You can see how data moves through pipelines and how datasets and models depend on each other.\n\n## Why it matters\n\nLineage helps you:\n\n- Evaluate data dependencies so you can make changes without disrupting production applications\n- Troubleshoot pipeline issues\n- Trace models back to their training data\n\n## What changes\n\nLineage is now built into the catalog and on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue. You can check what a change affects before making it and trace any result back to its source.\n\n## Dive Deep\n\nWhen a job runs, GDC records what the job read and produced, down to the column, as OpenLineage events. The catalog combines these into a dependency graph for your account, which you can explore in the AWS Glue console or retrieve through the GDC APIs.\n\nYou can also enable read-only catalog system tables for lineage to analyze pipeline history and trace provenance using SQL with Iceberg-compatible engines such as DuckDB and Amazon Athena.\n\nIt is available in all AWS Regions where Glue Data Catalog is available. Get started with the console, AWS CLI or AWS SDKs, and see the AWS Glue User Guide for details.\n\n## Wrap-up\n\n- GDC captures column-level lineage for data and AI assets automatically\n- On by default for SageMaker AI and supported versions of EMR and Glue\n- Explore the graph in the console or APIs, and analyze with SQL via system tables\n- Available wherever Glue Data Catalog is available\n\nThis is for anyone tracking the impact of pipeline changes or where a model's training data came from.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "ai"
+  ],
+  "published_at": "2026-11-29T22:49:00+00:00"
+}

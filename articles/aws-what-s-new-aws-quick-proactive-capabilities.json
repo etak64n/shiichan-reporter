@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-quick-proactive-capabilities",
+  "title": "AWS Quick が変化をキャッチして先回りでフォローしてくれる！（プレビュー）",
+  "summary": "AWS Quick が、プロンプトなしで仕事に関わる変化を見つけ、あなたらしいやり方でフォローアップを用意してくれるプレビュー機能が登場したよ！送信は承認が必要なの！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は AWS Quick が「先回り」してくれるようになる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Quick が、仕事に影響する変化をプロアクティブに支援する機能がプレビューで発表されたよ！大事なことを見つけて、プロンプトなしで、あなたがやるようなフォローアップをしてくれるの。\n\n## 今までどうだったの？\n\nQuick はこれまでも質問に答えたり、更新情報を Feed に集めたりしてくれていたよ。今回は、見逃した会議や参加していなかったスレッドの、重要な変化も追ってくれるようになったの。\n\n## これで何が変わるの？\n\n知識労働者やリーダーが、変化を追いかける時間を減らして、行動する時間を増やせるよ。\n\nQuick は、プロジェクトや優先事項についてすでに知っていることを手がかりに、次の場所から重要な変化を見つけるの。\n\n- メール\n- 会議\n- チャット\n- ドキュメント\n- ダッシュボード\n- ニュース\n\nそして、あなたのスタイルでフォローアップを準備するよ。更新の緊急度も判断して、たとえば新しい価格が公開されたら、約束していた提案書を修正して、待てない場合はスマートフォンに通知することもできるの。急がない作業は Quick か Feed で待っているよ。\n\n## 深く潜ってみよう\n\n仕組みと制約はこうだよ。\n\n- ユーザー側の設定は不要で、初日から使える\n- 会社がすでに設定している権限の範囲内で動く\n- 情報源を示す\n- あなたの承認なしには何も送信しない\n\nプレビューは、AWS Quick が使えるすべてのリージョンで提供されるよ。アクセスは、管理者が登録フォームから、または AWS アカウントチームに連絡して申請してね。詳しくは AWS Quick の製品ページを見てね！\n\n## まとめ\n\n- Quick が、メール、会議、チャットなどから仕事に関わる変化を自動で見つける（プレビュー）\n- フォローアップをあなたのスタイルで準備し、緊急度に応じて通知する\n- ユーザーの設定は不要、既存の権限内で動き、承認なしには送信しない\n- AWS Quick が使えるすべてのリージョンで、管理者がアクセスを申請する\n\n会議やスレッドの追っかけに追われているリーダーや知識労働者に刺さるよ！",
+  "title_en": "AWS Quick Now Catches What Changes in Your Work and Follows Up (Preview)",
+  "summary_en": "AWS Quick now proactively catches the changes that affect your work and prepares follow-ups the way you would, without a prompt. It sends nothing without your approval (Preview).",
+  "body_md_en": "Hello, it's Shii-chan! Today AWS Quick starts getting ahead of your work!\n\n## What was announced?\n\nAccording to AWS What's New, AWS Quick now proactively assists with the changes that affect your work, in preview. It catches what matters and does the follow-up the way you would, without needing a prompt.\n\n## The story so far\n\nQuick already answered your questions and collected updates in Feed. Now it also keeps up with the changes that matter in meetings you missed or threads you weren't on.\n\n## What changes\n\nKnowledge workers and leaders can spend less time tracking changes and more time taking action.\n\nQuick starts from what it already knows about your projects and priorities and finds changes that matter across:\n\n- Email\n- Meetings\n- Chat\n- Documents\n- Dashboards\n- News\n\nIt then prepares the follow-up in your style and decides how urgent each update is. When new pricing is posted, for example, it can revise the proposal you promised your team and send a phone notification if it can't wait. Less urgent work waits in Quick or your Feed.\n\n## Dive Deep\n\nHow it behaves:\n\n- Works from day one with no setup for users\n- Works within the permissions your company already has\n- Shows its sources\n- Sends nothing without your approval\n\nThe preview is available in all AWS Regions where AWS Quick is available. Administrators can register to request access or contact their AWS account team. See the AWS Quick product page for more.\n\n## Wrap-up\n\n- Quick finds changes that matter across email, meetings, chat and more (preview)\n- It prepares follow-ups in your style and notifies you by urgency\n- No user setup, existing permissions, nothing sent without approval\n- Available in all Quick Regions, with access requested by administrators\n\nThis is for leaders and knowledge workers who are drowning in meetings and threads.",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-11-30T02:51:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-files-mount-agents-outside-vpc",
+  "title": "S3 Files が VPC の外のエージェントからもマウントできるように！",
+  "summary": "Amazon S3 Files のファイルシステムを、VPC の外で動くエージェントから直接マウントできるようになったよ！AgentCore Runtime や Lambda MicroVM で VPC 設定が要らなくなるの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日はエージェントのファイル共有がぐっとラクになる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Files のファイルシステムを、VPC の外で動くエージェントからマウントできるようになったと発表されたよ！S3 のデータをファイルとして、エージェントが直接扱えるの。\n\n## 今までどうだったの？\n\nエージェントの多くは、Amazon Bedrock AgentCore Runtime や AWS Lambda MicroVM のコンテナで動いているよね。これらは、デフォルトでは VPC につながっていないの。だから今までは、ファイルシステムをマウントするために、AgentCore Runtime や Lambda MicroVM 側に VPC アクセスを設定する必要があったよ。\n\n## これで何が変わるの？\n\nVPC の設定なしでマウントできるから、エージェント用の共有ファイルストレージが、セットアップしやすく、使い始めやすく、広げやすくなるよ！\n\n## 深く潜ってみよう\n\n気になる条件をまとめるね。\n\n- VPC 外からのアクセスはデフォルトでオフ\n- 許可した IAM ロールとユーザーだけに限定される\n- エージェントはファイルシステムと同じ AWS リージョンにいる必要がある\n- Amazon EFS のファイルシステムも、VPC 外のエージェントからマウントできる\n- S3 Files と EFS の両方で、追加料金なし。どちらも提供されているすべてのリージョンで使える\n\n詳しくは S3 Files と Amazon EFS のユーザーガイドを見てね！\n\n## まとめ\n\n- VPC の外のエージェントから S3 Files をマウントできる\n- AgentCore Runtime や Lambda MicroVM で VPC 設定が不要になった\n- アクセスはデフォルトでオフ、IAM で許可した対象だけ\n- EFS も対応。追加料金なし\n\nAgentCore や Lambda MicroVM でエージェントを動かしている人に刺さるよ！",
+  "title_en": "S3 Files Can Now Be Mounted from Agents Outside Your VPC",
+  "summary_en": "You can now mount Amazon S3 Files file systems from agents that run outside your VPC, with no VPC configuration needed for AgentCore Runtime or Lambda MicroVMs.",
+  "body_md_en": "Hi, it's Shii-chan! Today, shared file storage for agents gets a lot simpler!\n\n## What was announced?\n\nAccording to AWS What's New, you can now mount Amazon S3 Files file systems from agents that run outside your virtual private cloud (VPC), so agents can work directly with your data in Amazon S3 as files.\n\n## The story so far\n\nMany agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. To mount file systems from them, you previously had to configure VPC access for AgentCore Runtime and Lambda MicroVMs.\n\n## What changes\n\nAgents can now mount file systems with no VPC configuration, which makes shared file storage for agents simpler to set up, faster to start using and easier to scale.\n\n## Dive Deep\n\nConditions to keep in mind:\n\n- Access from outside your VPC is off by default\n- It is limited to the IAM roles and users you grant permission to\n- Agents must be in the same AWS Region as the file system\n- Amazon EFS file systems can also be mounted from agents outside your VPC\n- Both services support this at no additional charge in all Regions where they are available\n\nSee the S3 Files and Amazon EFS user guides for details.\n\n## Wrap-up\n\n- S3 Files can be mounted from agents outside your VPC\n- No VPC configuration is needed for AgentCore Runtime or Lambda MicroVMs\n- Access is off by default and limited to IAM principals you allow\n- EFS is supported too, at no additional charge\n\nThis is for people running agents on AgentCore or Lambda MicroVMs.",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+  "tags": [
+    "aws",
+    "ai",
+    "serverless"
+  ],
+  "published_at": "2026-11-29T20:05:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-quick-kiro-integration-shared-license",
+  "title": "AWS Quick と Kiro がつながった！共有ライセンスでクレジットも一緒に使える",
+  "summary": "AWS Quick と Kiro の統合が深まったよ！Quick で計画して Kiro に引き継ぎ、共有ライセンスでは Kiro のクレジットプーリングが Quick にも広がるの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は AWS Quick と Kiro がタッグを組む発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Quick と Kiro のより深い統合が発表されたよ！Kiro は、品質を大切にする開発者向けのエージェント型エンジニアリングシステムだよ。必要なソフトウェアが分かっている人は、Quick のデスクトップアプリで計画を立てて、そのまま Kiro に渡して作ってもらえるの。\n\n## これで何が変わるの？\n\nたとえば運用リーダーが、Quick でレポートの不足を調べたとするよ。Quick がその調査をタスクブリーフにして、自分のコンピューターで Kiro のセッションを始めてくれるの。コンテキストを説明し直す必要はないよ。\n\n- 複数の Kiro セッションを同時に動かして、Quick から操作できる\n- Kiro が質問してきたら、Quick が回答を下書きする\n- 権限設定で許可されていない操作は、Kiro が承認を求める\n\n## 深く潜ってみよう\n\n共有ライセンスは、Kiro のクレジットプーリングを Quick に広げるものだよ。\n\n- 月 20 ドルの Kiro シート 1 つにつき、月 500 クレジットが、同じ AWS アカウントとリージョンで共有されるプールに加わる\n- 管理者は Kiro コンソールでクレジットの上限を設定する\n- Quick のダッシュボードで、両方の使用状況が見られる\n\n提供は米国東部（バージニア北部）と欧州（フランクフルト）の予定で、まだプレビューの段階だよ。共有ライセンスの対象は、IAM Identity Center を使う AWS アカウントの新しい Quick のお客様と、すでに Kiro のクレジットプーリングを使っているお客様。プレビューへのアクセスは、管理者が登録フォームから申請してね。詳細は AWS Quick ユーザーガイドの Coding agents を見てね！\n\n## まとめ\n\n- Quick で計画して、Kiro に文脈ごと引き継げる\n- Kiro のセッションを複数同時に Quick から操作でき、許可されていない操作は承認制\n- 共有ライセンスで、Kiro 1 シートあたり月 500 クレジットをプール共有\n- 米国東部（バージニア北部）と欧州（フランクフルト）で提供予定\n\nQuick と Kiro を組み合わせて、計画から実装までをつなげたいチームに刺さるよ！",
+  "title_en": "AWS Quick Gets Kiro Integration and a Shared License",
+  "summary_en": "AWS Quick and Kiro are more deeply integrated: plan in Quick, hand off to Kiro, and a shared license extends Kiro credit pooling to Quick.",
+  "body_md_en": "Hi, it's Shii-chan! Today AWS Quick and Kiro team up!\n\n## What was announced?\n\nAccording to AWS What's New, AWS launches a deeper integration between AWS Quick and Kiro. Kiro is the agentic engineering system for developers who care about quality. People who know what software their team needs can plan in the Quick desktop app, then bring in Kiro to build it.\n\n## What changes\n\nSay an operations lead researches a reporting gap in Quick. Quick turns that research into a task brief and starts a Kiro session on their computer, with no need to explain the context again.\n\n- You can run several Kiro sessions at once and steer each one from Quick\n- When Kiro has a question, Quick drafts an answer\n- Kiro asks for approval before any action its permission settings don't allow\n\n## Dive Deep\n\nThe shared license extends Kiro credit pooling to Quick:\n\n- Each $20-per-month Kiro seat adds 500 monthly credits to a pool shared within your AWS account and Region\n- Administrators set credit limits in the Kiro console\n- A Quick dashboard shows usage for both\n\nIt will be available in US East (N. Virginia) and Europe (Frankfurt), with access by preview request. The shared license is available to new Quick customers whose AWS accounts use IAM Identity Center, and to customers already using Kiro credit pooling. Administrators can register for the preview, and the AWS Quick User Guide has a Coding agents page.\n\n## Wrap-up\n\n- Plan in Quick and hand off to Kiro with context\n- Run and steer multiple Kiro sessions from Quick, with approvals for actions not allowed by permissions\n- Shared license pools 500 monthly credits per Kiro seat\n- Planned for US East (N. Virginia) and Europe (Frankfurt)\n\nThis is for teams who want to connect planning to implementation with Quick and Kiro.",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/",
+  "source_name": "AWS What's New",
+  "og_title": "New features for AWS Quick include Kiro integration and a shared license",
+  "tags": [
+    "aws",
+    "ai",
+    "devops"
+  ],
+  "published_at": "2026-11-30T00:58:00+00:00"
+}
