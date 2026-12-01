@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-continuum-web-app-gated-preview",
+  "title": "AWS Continuum web app がゲーテッドプレビュー！セキュリティの発見事項を 1 か所で扱えるよ",
+  "summary": "AWS Continuum の web app がゲーテッドプレビューになったよ。コード脆弱性、ペネトレーションテスト、サプライチェーンなどの発見事項と Security Hub の結果を、自然言語で調べて対応できるみたい！",
+  "body_md": "おつかれさま、しぃちゃんだよ！\n今日は、セキュリティチーム向けの新しい画面の紹介だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Continuum web app のゲーテッドプレビューが発表されたよ。セキュリティの発見事項と Continuum のアクションを 1 つにまとめた、エージェント型の統合体験なの。\n\n## これで何が変わるの？\n\nセキュリティチームが、Continuum とのやり取り、発見事項の調査、セキュリティ問題への対応を、1 つのインターフェースで行えるよ。ツールを行き来せずに、リスクを把握して対応できるの。\n\nweb app でできることはこれだよ。\n\n- セキュリティの質問を、自然言語でする\n- 発見事項を、自分の環境の文脈で確認する\n- 推奨される修正を探る\n\n## 深く潜ってみよう\n\n**集約される発見事項**\n\n次の Continuum 機能の発見事項と、AWS Security Hub の発見事項を組み合わせて表示するよ。\n\n- Continuum for code vulnerabilities (コード脆弱性)\n- Continuum for penetration testing (ペネトレーションテスト)\n- Continuum for software supply chain (ソフトウェアサプライチェーン)\n- Continuum for agents\n- Continuum for threats\n\nどの発見事項にも根拠となる証拠がついているから、なぜそのリスクが重要なのかが分かるし、自分で定めたガードレールの範囲内で対応できるよ。\n\n**アクセス方法とリージョン**\n\n- 専用の URL からアクセスし、シングルサインオンの認証情報でサインイン\n- ゲーテッドプレビューのリージョン: US East (N. Virginia)、US West (Oregon)、Europe (Frankfurt)、Europe (Ireland)\n- アクセスのリクエストは、AWS Continuum のプレビューページから\n\n## まとめ\n\n- AWS Continuum web app がゲーテッドプレビュー\n- コード脆弱性、ペネトレーションテスト、サプライチェーン、エージェント、脅威の発見事項と Security Hub の結果を一元化\n- 自然言語で質問でき、各発見事項には証拠がついている\n- 4 つのリージョンで、アクセスのリクエストが必要\n\n複数のセキュリティツールを行き来して疲れていた、セキュリティチームの人に刺さる発表だよ！",
+  "title_en": "AWS Continuum Web App in Gated Preview: Handle Security Findings in One Place",
+  "summary_en": "The AWS Continuum web app is in gated preview. It brings findings from code vulnerabilities, penetration testing, supply chain and more, plus AWS Security Hub, into one interface you can query in natural language.",
+  "body_md_en": "Hi everyone, it's Shii-chan!\nToday I'm introducing a new interface for security teams.\n\n## What was announced?\n\nAccording to AWS What's New, the AWS Continuum web app is now in gated preview. It is a unified agentic experience that brings your security findings and Continuum actions together.\n\n## What changes\n\nSecurity teams get one interface to engage with Continuum, investigate security findings and respond to security issues. They can understand and act on risk in one place, without switching between tools.\n\nWith the web app you can:\n\n- Ask security questions in natural language\n- Review findings in the context of your environment\n- Explore recommended fixes\n\n## Dive Deep\n\n**Findings brought together**\n\nIt combines findings from these Continuum capabilities with findings from AWS Security Hub:\n\n- Continuum for code vulnerabilities\n- Continuum for penetration testing\n- Continuum for software supply chain\n- Continuum for agents\n- Continuum for threats\n\nEach finding comes with the evidence behind it, so your team understands why a risk matters and can act on it within the guardrails you define.\n\n**Access and Regions**\n\n- You access it through a dedicated URL and sign in with your single sign-on credentials\n- Gated preview Regions: US East (N. Virginia), US West (Oregon), Europe (Frankfurt) and Europe (Ireland)\n- To request access, use the AWS Continuum preview page\n\n## Wrap-up\n\n- The AWS Continuum web app is in gated preview\n- It unifies findings from code vulnerabilities, penetration testing, supply chain, agents and threats with Security Hub results\n- You can ask in natural language, and each finding comes with evidence\n- Available in four Regions, with an access request required\n\nIf you are tired of switching between security tools, this one is for you.",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing AWS Continuum web app (Gated Preview)",
+  "tags": [
+    "aws",
+    "security",
+    "ai"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

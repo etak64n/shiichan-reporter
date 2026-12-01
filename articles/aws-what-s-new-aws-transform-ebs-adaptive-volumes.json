@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-transform-ebs-adaptive-volumes",
+  "title": "AWS Transform が EBS Adaptive Volumes に対応！移行前に節約額まで見えるよ",
+  "summary": "AWS Transform が EBS Adaptive Volumes (gp3a / io2a) に対応したよ。オンプレのシンプロビジョニング感覚で、使った分だけ払う形で移行できるみたい！",
+  "body_md": "みんな、しぃちゃんだよ！\n今日は、オンプレからの移行がちょっとお得になる話を紹介するね。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Transform が EBS Adaptive Volumes (gp3a と io2a) に対応したと発表されたよ。Adaptive Volumes は、プロビジョニングしたサイズではなく使った分のストレージに課金されるボリュームなの。\n\n## 背景: 今までどうだったの？\n\nオンプレミスでは、将来を見越してディスクを大きめに作って、シンプロビジョニングで実際に書き込んだ分だけ消費する運用が一般的だよね。\n\nたとえば VMware で 500 GB のシンディスクに 180 GB のデータが入っていると、データストア上では 180 GB しか使わないの。だから同じデータストア容量を、たくさんのサーバーに割り当てられるんだよ。\n\n## これで何が変わるの？\n\nEBS Adaptive Volumes なら、そのモデルを AWS でも続けられるよ。500 GB ではなく、使っている 180 GB の分だけ支払うの。\n\n移行の流れはこんな感じだよ。\n\n- 移行前に、見込まれる節約額が見える\n- レビューするボリュームごとに推奨が出て、承認できる\n- 移行時に、最も節約できるサーバーを AWS Transform が特定する\n- データは直接 EBS Adaptive Volumes に移行され、カットオーバー後の追加作業は不要\n\n## 深く潜ってみよう\n\nこの機能は、商用リージョンと GovCloud リージョンで使えるよ。始めるときは、移行向けの AWS Transform から進めるみたい。EBS Adaptive Volumes 自体の詳細は、別記事で紹介している内容を見てね。\n\n## まとめ\n\n- AWS Transform が EBS Adaptive Volumes (gp3a / io2a) に対応\n- オンプレのシンプロビジョニング感覚で、使った分だけ課金\n- 移行前に節約額を確認でき、ボリュームごとの推奨を承認できる\n- 商用リージョンと GovCloud で利用可能\n\nVMware などのオンプレ環境から AWS への移行を考えている人に刺さる発表だよ！",
+  "title_en": "AWS Transform Now Supports EBS Adaptive Volumes, With Savings Visible Before You Migrate",
+  "summary_en": "AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), so you can migrate from thin-provisioned on-premises storage and pay only for the storage you use.",
+  "body_md_en": "Hi everyone, it's Shii-chan!\nToday I'm sharing a news item that could make on-premises migrations a bit cheaper.\n\n## What was announced?\n\nAccording to AWS What's New, AWS Transform now supports EBS Adaptive Volumes (gp3a and io2a), which charge for the storage you use rather than what you provision.\n\n## The story so far\n\nOn premises, people size disks well ahead of actual use and rely on thin provisioning, so only the data actually written consumes space.\n\nFor example, in VMware a VM with a 500 GB thin disk holding 180 GB of data consumes 180 GB on the datastore. That lets you provision the same datastore capacity across many servers.\n\n## What changes\n\nWith EBS Adaptive Volumes, you keep that model on AWS. You pay for the 180 GB you use, not for the 500 GB including empty space.\n\nHere is how the migration works:\n\n- You see expected savings before you migrate\n- You get a recommendation per volume, which you review and approve\n- AWS Transform identifies the servers with the largest savings\n- Data is migrated directly to Adaptive Volumes, with no extra step after cutover\n\n## Dive Deep\n\nThis capability is available in commercial and GovCloud AWS Regions. To get started, go to AWS Transform for migrations. For details about Adaptive Volumes themselves, see our separate article on that announcement.\n\n## Wrap-up\n\n- AWS Transform now supports EBS Adaptive Volumes (gp3a / io2a)\n- Pay for what you use, like thin provisioning on premises\n- Savings are visible before migration, with per-volume recommendations to approve\n- Available in commercial and GovCloud Regions\n\nIf you are planning to move from VMware or other on-premises environments to AWS, this one is for you.",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Transform now supports EBS Adaptive Volumes",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-30T08:00:00+00:00"
+}

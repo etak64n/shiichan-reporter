@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-drs-supports-ebs-multi-az",
+  "title": "Elastic Disaster Recovery が EBS マルチ AZ ボリュームに対応！AZ 障害後も保護が途切れないよ",
+  "summary": "AWS Elastic Disaster Recovery が EBS マルチ AZ ボリュームに対応したよ。フェイルオーバー後も同じソースサーバーのレプリケーションを自動で続けてくれるみたい！",
+  "body_md": "やっほー、しぃちゃんだよ！\n今日は、障害対策の守りがつながる発表を紹介するね。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Elastic Disaster Recovery (AWS DRS) が Amazon EBS マルチ AZ ボリュームに対応したと発表されたよ。EBS マルチ AZ ボリュームは、同じリージョン内の 2 つのアベイラビリティーゾーンに、すべての書き込みを同期レプリケーションするボリュームなの。\n\n## なぜ重要なの？\n\n守る範囲が違う仕組みを組み合わせられるようになったのがポイントだよ。\n\n- EBS マルチ AZ: アベイラビリティーゾーンをまたいで守る\n- AWS DRS: リージョンをまたいで守る\n\n## これで何が変わるの？\n\nEBS マルチ AZ ボリュームでフェイルオーバーが起きたあとも、AWS DRS はスタンバイ側のインスタンスから、同じソースサーバーのレプリケーションを自動で続けるよ。\n\n- エージェントの再インストールは不要\n- サーバーの再オンボーディングも不要\n- リカバリーポイントと設定はそのまま\n\nミッションクリティカルなアプリケーションで、AZ レベルの耐障害性とリージョンレベルの DR を、保護の空白なしに組み合わせられるようになったよ。\n\n## 深く潜ってみよう\n\nこの機能は、AWS DRS と EBS マルチ AZ ボリュームの両方が使える全商用 AWS リージョンで利用できるよ。詳しくは AWS DRS のユーザーガイドを見てね。原文に書かれているのはここまでで、細かい設定手順は載っていなかったよ。\n\n## まとめ\n\n- AWS DRS が EBS マルチ AZ ボリュームに対応\n- フェイルオーバー後も、同じソースサーバーの DR レプリケーションが自動で継続\n- 再インストール・再オンボーディング不要で、リカバリーポイントと設定も維持\n- 両機能が使える全商用リージョンで利用可能\n\nAZ 障害にもリージョン障害にも備えたい、基幹システムの運用者に刺さる更新だよ！",
+  "title_en": "Elastic Disaster Recovery Now Supports EBS Multi-AZ Volumes, No Gap in Protection After Failover",
+  "summary_en": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes, and keeps replicating the same source server automatically after an EBS multi-AZ failover.",
+  "body_md_en": "Hi everyone, it's Shii-chan!\nToday's news connects two layers of protection.\n\n## What was announced?\n\nAccording to AWS What's New, AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes. These volumes synchronously replicate every write across two Availability Zones in the same Region.\n\n## Why it matters\n\nThe two features protect against different scopes, and now they work together:\n\n- EBS multi-AZ: protects across Availability Zones\n- AWS DRS: protects across AWS Regions\n\n## What changes\n\nAfter an EBS multi-AZ volume failover, AWS DRS automatically continues replicating the same source server from the standby instance.\n\n- No need to reinstall anything\n- No need to onboard the server again\n- Recovery points and settings stay the same\n\nCustomers running mission-critical applications can combine AZ resilience and Region-level disaster recovery without gaps in protection.\n\n## Dive Deep\n\nThe feature is available in all commercial AWS Regions where both AWS DRS and EBS multi-AZ volumes are available. See the AWS DRS User Guide to get started. The announcement does not go into detailed setup steps.\n\n## Wrap-up\n\n- AWS DRS now supports EBS multi-AZ volumes\n- DR replication continues automatically for the same source server after failover\n- No reinstall or re-onboarding, and recovery points and settings are kept\n- Available in all commercial Regions that have both features\n\nIf you operate critical systems and want to prepare for both AZ and Region failures, this one is for you.",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-30T14:00:00+00:00"
+}

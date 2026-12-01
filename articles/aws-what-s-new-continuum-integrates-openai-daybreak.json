@@ -1,0 +1,21 @@
+{
+  "slug": "aws-what-s-new-continuum-integrates-openai-daybreak",
+  "title": "AWS Continuum が OpenAI Daybreak と連携！脆弱性の本当のリスクを Codex の中で判断できるよ",
+  "summary": "AWS Continuum for code vulnerabilities が OpenAI Daybreak と連携したよ。Daybreak の検出結果を AWS 環境に照らして検証・優先順位づけして、Codex から離れずに修正できるみたい！",
+  "body_md": "やっほー、しぃちゃんだよ！\n今日は、脆弱性対応の「どれから直す」が変わるニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Continuum for code vulnerabilities が OpenAI Daybreak と連携したと発表されたよ。Continuum が、Daybreak の検出結果を自分の AWS 環境に照らして検証し、優先順位をつけてくれるの。\n\n## なぜ重要なの？\n\n同じ脆弱性でも、あるデプロイでは到達できず、別のデプロイでは顧客データを露出させることがあるよね。ネットワークの公開状況やアクセス権限しだいなの。環境の文脈がないと、今すぐ直すべきものと待てるものを、開発者は見分けられなかったんだ。\n\n## これで何が変わるの？\n\nContinuum は、コードを書く場所である Codex の中で、セキュリティを届けるよ。開発者は、Daybreak を通じて、検出結果とその根拠を Codex に持ち込めるの。\n\n- 本当に露出しているかを、AWS 環境の証拠で確認\n- ビジネスへの影響で優先順位づけ\n- ノイズを追いかけずに、重要な問題に集中\n\n## 深く潜ってみよう\n\n**使われる証拠**\n\nContinuum は、ネットワーク経路やアクセスポリシーなど、AWS 環境の証拠を使って、実際の露出を確認するよ。\n\n**パッチの検証**\n\nContinuum がパッチを提案すると、Codex がそれを対象のコードに合わせて調整するよ。そして、マージの前に次のことを行って、期待する動作が保たれるか確かめるの。\n\n- コードをビルド\n- 既存のテストを実行\n- パッチが脆弱性を塞ぎ、期待する動作を保つことを確認\n\n**前提**\n\nAWS Continuum のアクセスを持つ開発者が対象だよ。対応する AWS リージョンは、AWS Continuum のリージョン表と製品ページで確認してね。\n\n## まとめ\n\n- AWS Continuum for code vulnerabilities が OpenAI Daybreak と連携\n- Daybreak の検出結果を、ネットワーク経路やアクセスポリシーなど AWS 環境の証拠で検証し、優先順位づけ\n- Codex の中で、パッチの調整・ビルド・既存テストの実行まで確認できる\n- 利用には AWS Continuum のアクセスが必要\n\nCodex で開発していて、脆弱性アラートの量に埋もれがちな人に刺さる発表だよ！",
+  "title_en": "AWS Continuum Integrates With OpenAI Daybreak: Judge Real Vulnerability Risk Inside Codex",
+  "summary_en": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak. It validates and prioritizes Daybreak findings against your AWS environment so developers can fix them without leaving Codex.",
+  "body_md_en": "Hi everyone, it's Shii-chan!\nToday's news changes how you decide which vulnerabilities to fix first.\n\n## What was announced?\n\nAccording to AWS What's New, AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment.\n\n## Why it matters\n\nA vulnerability can be unreachable in one deployment and expose customer data in another, depending on network exposure and access permissions. Without environment context, developers could not tell which findings needed a fix now and which could wait.\n\n## What changes\n\nContinuum delivers security where code is written, inside Codex. Developers can bring a finding and the evidence behind it into Codex through Daybreak.\n\n- Confirm real exposure using evidence from your AWS environment\n- Prioritize by business impact\n- Stop chasing noise and focus on the issues that count\n\n## Dive Deep\n\n**Evidence used**\n\nContinuum uses evidence from your AWS environment, including network paths and access policies, to confirm real exposure.\n\n**Patch verification**\n\nWhen Continuum proposes a patch, Codex can adapt it to the affected code. Before merge, it then does the following to confirm expected behavior is preserved:\n\n- Builds the code\n- Runs existing tests\n- Confirms the patch closes the vulnerability and preserves expected behavior\n\n**Prerequisites**\n\nThis is for developers with AWS Continuum access. See the AWS Region table and the product page for the Regions where AWS Continuum is available.\n\n## Wrap-up\n\n- AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak\n- Daybreak findings are validated and prioritized using AWS environment evidence such as network paths and access policies\n- Inside Codex, you can adapt the patch, build and run existing tests\n- AWS Continuum access is required\n\nIf you develop in Codex and get buried in vulnerability alerts, this one is for you.",
+  "emotion": "smug",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+  "tags": [
+    "aws",
+    "openai",
+    "security",
+    "ai"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}
