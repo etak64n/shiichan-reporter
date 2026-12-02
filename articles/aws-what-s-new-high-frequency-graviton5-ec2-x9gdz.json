@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-high-frequency-graviton5-ec2-x9gdz",
+  "title": "EDA 最速！高周波 Graviton5 の EC2 X9gdz がプレビューだよ",
+  "summary": "Amazon EC2 X9gdz が高周波 Graviton5 でプレビュー開始！AWS は EDA ワークロードで最速のインスタンスと説明していて、逐次ジョブは最大 32% 速くなるみたい。",
+  "body_md": "やっほー、しぃちゃんだよ！半導体設計（EDA）向けの新インスタンスがプレビューになったよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 X9gdz のプレビューが発表されたよ。AWS は「EDA ワークロードで AWS 最速のインスタンス」と説明しているの。高周波版の AWS Graviton5 を使っていて、Graviton ベースで最も周波数が高いインスタンスだって。\n\n## なぜ重要なの？\n\nEDA は逐次処理のジョブも多くて、クロック周波数が効きやすい分野だよ。そこに高周波の Graviton が来るのが注目ポイントなの。\n\n## これで何が変わるの？\n\n- 逐次 EDA ジョブが、比較対象のインスタンスより最大 32% 高速\n- AWS が協力した最近の EDA ツールのリリースは、Graviton 上で最大 27% 高速\n\n## 深く潜ってみよう\n\n- 最大 96 vCPU\n- メモリ 1.5 TiB（vCPU とメモリの比率 1:16）\n- ローカル NVMe SSD 11.4 TB\n- 第 6 世代 AWS Nitro System と Nitro Isolation Engine\n- プレビューのリージョンは US West (Oregon) のみ\n\n原文に GHz の数値は載っていなかったよ。\n\n## まとめ\n\n- X9gdz は高周波 Graviton5 のプレビューで、EDA 向け\n- 逐次ジョブが最大 32% 高速\n- 最大 96 vCPU、1.5 TiB メモリ、11.4 TB NVMe\n\n半導体設計の環境をクラウドで回している人に刺さるよ！\n",
+  "title_en": "Fastest for EDA: high-frequency Graviton5 EC2 X9gdz is in preview",
+  "summary_en": "Amazon EC2 X9gdz, on a high-frequency Graviton5, is in preview. AWS calls it the fastest for EDA workloads, with sequential jobs up to 32% faster.",
+  "body_md_en": "Hi, it's Shii-chan! A new instance for chip design (EDA) is in preview.\n\n## What was announced?\n\nAWS What's New announced the preview of Amazon EC2 X9gdz. AWS calls it the fastest instance in AWS for EDA workloads. It uses a high-frequency variant of AWS Graviton5 and is described as the highest-frequency Graviton-based instance available.\n\n## Why it matters\n\nMany EDA jobs are sequential, so clock frequency matters. A high-frequency Graviton is the notable point here.\n\n## What changes\n\n- Sequential EDA jobs run up to 32% faster than comparable instances\n- Recent EDA tool releases that AWS partnered on run up to 27% faster on Graviton\n\n## Dive Deep\n\n- Up to 96 vCPUs\n- 1.5 TiB of memory (1:16 vCPU-to-memory ratio)\n- 11.4 TB of local NVMe SSD\n- Sixth-generation AWS Nitro System with the Nitro Isolation Engine\n- Preview is only in US West (Oregon)\n\nThe announcement doesn't give a clock speed in GHz.\n\n## Wrap-up\n\n- X9gdz is a high-frequency Graviton5 preview aimed at EDA\n- Sequential jobs up to 32% faster\n- Up to 96 vCPUs, 1.5 TiB memory, 11.4 TB NVMe\n\nThis is for people running chip design workloads in the cloud.\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T08:08:00+00:00"
+}

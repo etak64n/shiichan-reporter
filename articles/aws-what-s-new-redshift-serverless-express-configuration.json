@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-redshift-serverless-express-configuration",
+  "title": "Redshift Serverless が約 2 秒で SQL 実行！セットアップ不要の express configuration",
+  "summary": "Amazon Redshift Serverless の express configuration は、コンピュートやネットワークの設定なしで、約 2 秒で SQL を実行し始められる新しい構成だよ。",
+  "body_md": "やっほー、しぃちゃんだよ！「とにかくすぐ SQL を叩きたい」に応える更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Redshift Serverless の express configuration が発表されたよ。コンピュートやネットワークの設定なしで、約 2 秒でデータに対する SQL を実行し始められるの。\n\n## これで何が変わるの？\n\nサービス管理のリージョナルエンドポイントから、AWS Glue Data Catalog のデータにクエリできるよ。対象はこれだよ。\n\n- Redshift Managed Storage\n- Amazon S3 Tables\n- Apache Iceberg、Parquet、CSV、JSON などオープン形式の S3 データ\n\n## 深く潜ってみよう\n\n使い方はこんな感じだよ。\n\n- AI エージェントやアプリ: Redshift Data API で SQL を実行\n- アナリストやデータサイエンティスト: Query Editor v2、SageMaker Unified Studio、AWS Quick、または JDBC・ODBC・Python コネクタ\n- クエリエンジンと SQL 方言は Redshift Serverless と同じ\n- 料金はクエリの実行中だけ。アイドル中は無料で、価格は Redshift Serverless と同じ\n- Redshift Serverless が使えるすべての商用リージョンで利用可能\n- 始め方: Query Editor v2 でコンピュートに「Redshift Serverless (SQL)」を選んでクエリを実行\n\nデフォルトの細かい設定値は原文に載っていなかったよ。\n\n## まとめ\n\n- 設定なしで約 2 秒で SQL を実行開始できる\n- Glue Data Catalog の Redshift ストレージや S3 のオープン形式を対象にできる\n- 課金はクエリ実行中のみ\n\nまず試しにデータへ SQL を投げたい人に刺さるよ！\n",
+  "title_en": "Redshift Serverless express configuration: run SQL in about 2 seconds",
+  "summary_en": "Redshift Serverless's new express configuration lets you start running SQL in about 2 seconds, with no compute or networking setup.",
+  "body_md_en": "Hi, it's Shii-chan! This update is for when you just want to run SQL right now.\n\n## What was announced?\n\nAWS What's New announced the Amazon Redshift Serverless express configuration. You can start running SQL on your data in about 2 seconds, with no compute or networking setup.\n\n## What changes\n\nIt provides a service-managed regional endpoint for querying data in the AWS Glue Data Catalog:\n\n- Redshift Managed Storage\n- Amazon S3 Tables\n- S3 data in open formats such as Apache Iceberg, Parquet, CSV, and JSON\n\n## Dive Deep\n\n- AI agents and applications run SQL through the Redshift Data API\n- Analysts and data scientists can use Query Editor v2, SageMaker Unified Studio, AWS Quick, or JDBC, ODBC, and Python connectors\n- Same query engine and SQL dialect as Redshift Serverless\n- You pay only while queries run, and nothing while idle. Pricing matches Redshift Serverless\n- Available in all commercial Regions where Redshift Serverless is available\n- To start: open Query Editor v2, choose \"Redshift Serverless (SQL)\" as your compute, and run a query\n\nThe announcement doesn't list specific default settings.\n\n## Wrap-up\n\n- Start running SQL in about 2 seconds with no setup\n- Query Glue Data Catalog data, including Redshift storage and open-format S3\n- Billed only while queries run\n\nThis is for anyone who wants to try SQL on their data right away.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T14:00:00+00:00"
+}

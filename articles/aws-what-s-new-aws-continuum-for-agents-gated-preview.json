@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-continuum-for-agents-gated-preview",
+  "title": "シャドーエージェントも丸見え！AWS Continuum for agents がゲート付きプレビュー",
+  "summary": "AWS Continuum for agents は、AWS・Azure・Google Cloud にまたがる AI エージェントを、タグ付けやコード変更なしで見つけて棚卸しする機能だよ（ゲート付きプレビュー）。",
+  "body_md": "おつかれさま、しぃちゃんだよ！「うちで動いてるエージェント、ぜんぶ把握できてる？」に答える発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Continuum の機能の 1 つ、Continuum for agents のゲート付きプレビューが発表されたよ。AWS・Microsoft Azure・Google Cloud にまたがる AI エージェントを見つけてくれるの。未登録の「シャドーエージェント」も対象で、本来の目的を超えたアクセスがあれば知らせてくれるよ。\n\n## なぜ重要なの？\n\nエージェントはコンテナやサーバーレス関数の中でも動くから、誰がどこで何を動かしているか見失いやすいよね。\n\n## これで何が変わるの？\n\n- タグ付け・登録・開発者のコード変更は不要で、最新のエージェント一覧を作れる\n- コンテナやサーバーレス関数の中のエージェントも対象\n- エージェントごとに、ID、権限、モデル、ツールを根拠つきで表示\n\n## 深く潜ってみよう\n\nAWS 上では、Amazon EKS で動くエージェントを、Amazon Bedrock AgentCore の機能である AWS Agent Registry に公開して、オーナーが自分のものとして登録（claim）できるよ。\n\nアクセスはゲート付きで、AWS Continuum のプレビューページから申し込む必要があるの。リージョンは US East (N. Virginia)、US West (Oregon)、Europe (Frankfurt)、Europe (Ireland)。\n\n## まとめ\n\n- 3 つのクラウドにまたがるエージェントを自動で発見し、棚卸し\n- 各エージェントの ID・権限・モデル・ツールを確認できる\n- EKS 上のエージェントは Agent Registry に公開できる\n\nマルチクラウドでエージェントのガバナンスを担当している人に刺さるよ！\n",
+  "title_en": "Spot shadow agents: AWS Continuum for agents in gated preview",
+  "summary_en": "AWS Continuum for agents finds AI agents across AWS, Azure and Google Cloud, with no tagging or code changes (gated preview).",
+  "body_md_en": "Hi, it's Shii-chan! This one answers the question: do you really know every agent running in your company?\n\n## What was announced?\n\nAWS What's New announced the gated preview of Continuum for agents, a capability of AWS Continuum. It finds AI agents across AWS, Microsoft Azure, and Google Cloud, including unregistered \"shadow agents\", and flags access beyond each agent's intended purpose.\n\n## Why it matters\n\nAgents can run inside containers or serverless functions, so it's easy to lose track of who runs what and where.\n\n## What changes\n\n- Builds a current inventory of agents with no tagging, registration, or developer code changes\n- Covers agents in containers or serverless functions\n- Shows each agent's identity, permissions, models, and tools, with supporting evidence\n\n## Dive Deep\n\nOn AWS, agents running on Amazon EKS are published to AWS Agent Registry, a capability of Amazon Bedrock AgentCore, so owners can claim them.\n\nAccess is gated: sign up through the AWS Continuum preview page. Regions: US East (N. Virginia), US West (Oregon), Europe (Frankfurt), Europe (Ireland).\n\n## Wrap-up\n\n- Automatically discovers and inventories agents across three clouds\n- Shows identity, permissions, models, and tools per agent\n- EKS agents can be published to Agent Registry\n\nThis is for people in charge of multi-cloud agent governance.\n",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing AWS Continuum for agents (Gated Preview)",
+  "tags": [
+    "aws",
+    "security",
+    "ai"
+  ],
+  "published_at": "2026-12-01T08:19:00+00:00"
+}

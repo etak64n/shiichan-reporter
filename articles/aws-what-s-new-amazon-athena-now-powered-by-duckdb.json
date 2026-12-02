@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-athena-now-powered-by-duckdb",
+  "title": "Athena が DuckDB エンジンに！最大 2 倍速く、コストは最大 50% 減のプレビュー",
+  "summary": "Amazon Athena powered by DuckDB がプレビュー開始！Athena version 3 より大規模データで最大 2 倍速く、コストは最大 50% 低いと説明されているよ。",
+  "body_md": "みんな、しぃちゃんだよ！Athena のエンジンが DuckDB になるよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Athena powered by DuckDB のプレビューが発表されたよ。オープンソースの分析エンジン DuckDB を、Athena のサーバーレスなフルマネージドクエリサービスに持ってくるものなの。\n\n## 今までどうだったの？\n\n比較対象は Athena version 3 だよ。大規模なデータセットで、クエリが最大 2 倍速く、コストは最大 50% 低くなると説明されているの。\n\n## これで何が変わるの？\n\n- Athena が 1 つのクエリを多数のノードに分散でき、数十 TB のデータでも数秒で結果を返せる\n- 速く安い探索的クエリのおかげで、AI エージェントが答えにたどり着くのも早くなる\n\n## 深く潜ってみよう\n\n主な機能はこれだよ。\n\n- Arrow ストリーミングと ADBC: エージェントやアプリが新しいストリーミング API と Arrow Database Connectivity ドライバを使える。結果が届くそばからデータサイエンスツールに流れ、余計な変換が要らない\n- DuckDB extension for Athena: オープンソースの拡張で、DuckDB でローカルに SQL を書いてテストし、Athena で大規模に実行できる\n- Apache Iceberg v3 対応: 他の分析ツールと同じ Iceberg テーブルをクエリできる\n\n始め方は、Athena コンソールでワークグループを作る（または既存のものを DuckDB に切り替える）こと。クエリは次のどれからでも実行できるよ。\n\n- Amazon SageMaker Unified Studio\n- DuckDB extension\n- AWS CLI と SDK\n- JDBC、ODBC、ADBC ドライバ\n\nプレビューのリージョンは US East (N. Virginia)、US East (Ohio)、US West (Oregon)、Europe (Ireland)、Asia Pacific (Tokyo) だよ。\n\n## まとめ\n\n- Athena が DuckDB エンジンでプレビュー、version 3 比で最大 2 倍速く、コストは最大 50% 低い\n- Arrow ストリーミング、ADBC、DuckDB 拡張、Iceberg v3 に対応\n- ワークグループを作るか切り替えるだけで試せる\n\nAthena でデータ分析をしている人や、ローカルで試した SQL をそのまま本番に持っていきたい人に刺さるよ！\n",
+  "title_en": "Athena now runs on DuckDB: up to 2x faster and 50% cheaper in preview",
+  "summary_en": "Amazon Athena powered by DuckDB is in preview, with queries up to 2x faster and up to 50% cheaper than Athena version 3 on large datasets.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Athena's engine is becoming DuckDB.\n\n## What was announced?\n\nAWS What's New announced the preview of Amazon Athena powered by DuckDB. It brings the open-source DuckDB analytical engine to Athena's serverless, fully managed query service.\n\n## The story so far\n\nThe comparison point is Athena version 3. On large datasets, queries run up to 2x faster and cost up to 50% less.\n\n## What changes\n\n- Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data\n- Faster, cheaper exploratory queries help AI agents reach answers sooner\n\n## Dive Deep\n\nKey features:\n\n- Arrow streaming and ADBC: agents and applications can use a new streaming API and the Arrow Database Connectivity driver. Results stream into data science tools as they arrive, with no extra conversion\n- DuckDB extension for Athena: write and test SQL in DuckDB locally, then run it on Athena at scale\n- Apache Iceberg v3 support: query the same Iceberg tables you use with other analytics tools\n\nTo get started, create a workgroup in the Athena console, or switch an existing one to DuckDB. You can run queries from:\n\n- Amazon SageMaker Unified Studio\n- The DuckDB extension\n- The AWS CLI and SDKs\n- JDBC, ODBC, and ADBC drivers\n\nPreview Regions: US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland), Asia Pacific (Tokyo).\n\n## Wrap-up\n\n- Athena on DuckDB is in preview, up to 2x faster and up to 50% cheaper than version 3\n- Supports Arrow streaming, ADBC, the DuckDB extension, and Iceberg v3\n- Create or switch a workgroup to try it\n\nThis is for people doing analytics on Athena, and anyone who wants to take locally tested SQL straight to production.\n",
+  "emotion": "energetic",
+  "importance": 5,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Athena powered by DuckDB, now available in preview",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "ai"
+  ],
+  "published_at": "2026-12-01T14:59:00+00:00"
+}

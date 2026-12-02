@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-context-in-aws-quick",
+  "title": "AWS Quick が AWS Context のエージェントコンテキストを使えるように",
+  "summary": "AWS Quick が AWS Context からエージェントコンテキストを取り込めるようになったよ。社内用語や略語をエージェントが理解しやすくなるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！社内ことばをエージェントに教えられる更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Quick が AWS Context からエージェントコンテキストを使えるようになったと発表されたよ。AWS Context は、社内データから最新で統制されたコンテキスト層を作る機能で、一般的な AI モデルが知らない社内の専門用語や略語を、エージェントが解釈できるようにするの。\n\n## これで何が変わるの？\n\nQuick のエージェントが、組織固有の用語をより正しく理解できるようになるよ。\n\n## 深く潜ってみよう\n\n- 設定: Quick の管理者が、アカウント管理の AWS Resources で、AWS Context の「Add Agent Context」から、エージェントコンテキストのリソース ARN を追加する\n- ユーザー側: 各ユーザーは、自分のやり取りについて AWS Context をいつでもオフにできる\n- 提供リージョン: US East (N. Virginia)、US West (Oregon)、Europe (Ireland)\n\n始め方は Quick のユーザーガイドにあるよ。\n\n## まとめ\n\n- AWS Quick が AWS Context のエージェントコンテキストを利用可能に\n- 管理者が ARN を追加して有効化、ユーザーはオフにもできる\n- 3 リージョンで提供\n\n社内用語が多い組織で Quick を使っている人に刺さるよ！\n",
+  "title_en": "AWS Quick now consumes agent context from AWS Context",
+  "summary_en": "AWS Quick can now use agent context from AWS Context, helping its agents understand your organization's own terminology and abbreviations.",
+  "body_md_en": "Hi, it's Shii-chan! This update lets you teach agents your company's own vocabulary.\n\n## What was announced?\n\nAWS What's New says AWS Quick can now use agent context from AWS Context. AWS Context builds a live, governed context layer from your enterprise data, so agents can interpret internal jargon and abbreviations that general AI models don't know.\n\n## What changes\n\nQuick's agents can understand your organization's terminology better.\n\n## Dive Deep\n\n- Setup: Quick admins add the resource ARN for the agent context under AWS Resources in account management, using Add Agent Context under AWS Context\n- Users: individuals can turn off AWS Context for their own interactions at any time\n- Regions: US East (N. Virginia), US West (Oregon), Europe (Ireland)\n\nSee the Quick user guide to get started.\n\n## Wrap-up\n\n- AWS Quick can use agent context from AWS Context\n- Admins add the ARN; users can opt out\n- Available in three Regions\n\nThis is for organizations with lots of internal jargon that use Quick.\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick Now Consumes Agent Context from AWS Context",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-01T08:07:00+00:00"
+}

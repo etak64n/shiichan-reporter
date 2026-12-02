@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-cloudwatch-omni-agent-observability-v2",
+  "title": "CloudWatch Omni にエージェント実験・コスト・SLO が追加だよ",
+  "summary": "Amazon CloudWatch Omni に、リリース前に合否を判定する agent experiments、モデル呼び出しコストを見る agent cost（プレビュー）、SLO が加わったよ。",
+  "body_md": "みんな、しぃちゃんだよ！AI エージェントの運用をぐっと楽にしてくれそうな CloudWatch の更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon CloudWatch Omni に 3 つの機能が加わったと発表されたよ。\n\n- Agent experiments: エージェントの新バージョンを、データセットに対してテストするよ\n- Agent cost（プレビュー）: エージェントのコストを見える化するよ\n- SLO: 可用性とレイテンシの目標を管理するよ\n\n## これで何が変わるの？\n\nエージェントを「リリース前に評価」「リリース後にコスト監視」「サービスとして SLO 管理」と、一通り CloudWatch でそろえられるようになるよ。\n\n## 深く潜ってみよう\n\nAgent experiments:\n\n- データセットでテストして、各ケースを自分の evaluator で採点し、リリース前に合否を判定\n- 前回通ったケースが今回失敗したら run を失敗にするルールを設定できる\n- コマンド 1 つで CI のゲートにできる。対象は Amazon Bedrock AgentCore Runtime か、任意の HTTPS エンドポイント\n\nAgent cost（プレビュー）:\n\n- モデル呼び出しと評価のコストを見積もり、エージェント・モデル・セッション・リリースバージョンなどのカスタム属性ごとに内訳を表示\n- Amazon Bedrock モデルが対象で、エージェントがどこで動いていてもよい\n- 見積もりコストがしきい値に達したらアラートを出せる\n\nSLO:\n\n- 可用性・レイテンシの目標を決めて、達成率、エラーバジェット、バーンレートを追跡\n- バーンレートやエラーバジェットのアラートで、AWS DevOps Agent や ResolveAI などのパートナーエージェントによる調査を起動できる\n\nCloudWatch Omni が使えるすべてのリージョンで利用できるよ。\n\n## まとめ\n\n- Agent experiments でリリース前に合否判定し、CI でゲートできる\n- Agent cost（プレビュー）でエージェント別・モデル別のコストを把握\n- SLO のアラートから調査エージェントを起動できる\n\nエージェントを本番運用しているチームに刺さるよ！\n",
+  "title_en": "CloudWatch Omni adds agent experiments, agent cost, and SLOs",
+  "summary_en": "Amazon CloudWatch Omni adds agent experiments for pre-release pass/fail checks, agent cost (preview) for model-call spend, and SLOs.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This CloudWatch update should make running AI agents easier.\n\n## What was announced?\n\nAWS What's New says Amazon CloudWatch Omni added three features:\n\n- Agent experiments: test a new agent version against your datasets\n- Agent cost (preview): see what your agents cost\n- SLOs: manage availability and latency goals\n\n## What changes\n\nYou can now cover evaluation before release, cost monitoring after release, and SLO management, all in CloudWatch.\n\n## Dive Deep\n\nAgent experiments:\n\n- Test against datasets, score each case with your evaluators, and get a pass or fail verdict before release\n- A rule can fail a run when a case that passed last time now fails\n- Gate agents in CI with one command, on Amazon Bedrock AgentCore Runtime or any HTTPS endpoint\n\nAgent cost (preview):\n\n- Estimates the cost of model calls and evaluations, broken down by agent, model, session, or a custom attribute such as a release version\n- Covers Amazon Bedrock models wherever your agent runs\n- Alerts when estimated cost reaches a threshold\n\nSLOs:\n\n- Define availability and latency goals, then track attainment, error budgets, and burn rates\n- Burn-rate and error-budget alerts can trigger investigations with AWS DevOps Agent or partner agents such as ResolveAI\n\nThe features are available in all Regions where CloudWatch Omni is available.\n\n## Wrap-up\n\n- Agent experiments give pass/fail before release and can gate CI\n- Agent cost (preview) shows spend per agent and model\n- SLO alerts can start investigation agents\n\nThis is for teams running agents in production.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon CloudWatch Omni now includes agent experiments, agent cost, and SLOs",
+  "tags": [
+    "aws",
+    "ai",
+    "devops"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

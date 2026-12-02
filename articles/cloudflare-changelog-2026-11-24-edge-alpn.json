@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-11-24-edge-alpn",
+  "title": "Spectrum が ALPN 対応！gRPC も PostgreSQL 直接 TLS もつながるよ",
+  "summary": "Cloudflare Spectrum でエッジ TLS 終端をしているアプリが ALPN をネゴシエートできるようになったよ！gRPC や PostgreSQL の direct TLS のように ALPN 必須のクライアントも接続できるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Cloudflare Spectrum に嬉しいアップデートが来たから、さっそく紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Spectrum でエッジの TLS 終端を使っているアプリケーションが、ALPN（Application-Layer Protocol Negotiation）に対応したみたい！\n\nALPN が必須のクライアントといえば、たとえばこんなものがあるよ。\n\n- gRPC（`h2`）\n- direct TLS を使う PostgreSQL クライアント（`postgresql`）\n\n## 今までどうだったの？\n\nこれまでは、ALPN を必要とするクライアントは、こうしたアプリケーションにつなげなかったの。クライアントによっては ALPN がないと接続自体を拒否しちゃうからだよ。\n\n## これで何が変わるの？\n\ngRPC クライアントや PostgreSQL の direct TLS クライアントが、Spectrum 経由で接続できるようになるよ！ TCP/UDP のサービスを Spectrum の前に置きたかった人には、嬉しい変更だね。\n\n## 深く潜ってみよう\n\n設定は、オリジンが対応しているプロトコルを優先順に並べるだけだよ。方法は 2 つあるの。\n\n- ダッシュボードの「Edge ALPN protocols」設定に入れる\n- Spectrum API または Cloudflare CLI で `edge_alpn_protocols` フィールドを指定する\n\nAPI での指定例はこんな感じ。\n\n```json\n{\n  \"edge_alpn_protocols\": [\"h2\"]\n}\n```\n\n設定すると、リストにあるプロトコルを 1 つも提示しないクライアントや、そもそも ALPN を提示しないクライアントは、データがオリジンに届く前に Cloudflare 側で拒否されるよ。\n\n`edge_alpn_protocols` を設定していないアプリケーションは、今までと同じ動作のままだから安心してね。詳しい要件は Spectrum の ALPN 設定リファレンスに載っているみたい！\n\n## まとめ\n\n- Spectrum のエッジ TLS 終端アプリが ALPN をネゴシエートできるようになった\n- gRPC（`h2`）や PostgreSQL direct TLS（`postgresql`）のクライアントが接続可能に\n- `edge_alpn_protocols` でオリジン対応プロトコルを優先順に指定する\n- 未設定なら従来どおりの動作\n\ngRPC や PostgreSQL を Spectrum 越しに公開したい人に刺さる更新だよ！\n",
+  "title_en": "Spectrum now speaks ALPN: gRPC and direct-TLS PostgreSQL can connect",
+  "summary_en": "Cloudflare Spectrum applications that terminate TLS at the edge can now negotiate ALPN, so clients that require it, like gRPC and PostgreSQL with direct TLS, can connect.",
+  "body_md_en": "Hi, it's Shii-chan! Cloudflare Spectrum got a nice update today, so let me walk you through it.\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, Spectrum applications that terminate TLS at the edge can now negotiate ALPN (Application-Layer Protocol Negotiation).\n\nClients that require ALPN include:\n\n- gRPC (`h2`)\n- PostgreSQL clients using direct TLS (`postgresql`)\n\n## The story so far\n\nUntil now, clients that require ALPN could not connect to these applications, because some clients refuse to connect without it.\n\n## What changes\n\ngRPC clients and direct-TLS PostgreSQL clients can now connect through Spectrum. If you wanted to put those services behind Spectrum, this is good news for you.\n\n## Dive Deep\n\nYou list the protocols your origin supports, in order of preference. There are two ways:\n\n- Use the \"Edge ALPN protocols\" setting in the dashboard\n- Set the `edge_alpn_protocols` field through the Spectrum API or the Cloudflare CLI\n\nAn API example:\n\n```json\n{\n  \"edge_alpn_protocols\": [\"h2\"]\n}\n```\n\nOnce it is set, Cloudflare rejects clients that offer none of the listed protocols, or that offer no ALPN at all, before any data reaches your origin.\n\nApplications that don't set `edge_alpn_protocols` keep their current behavior. For details and requirements, see the Spectrum ALPN configuration reference.\n\n## Wrap-up\n\n- Spectrum apps with edge TLS termination can now negotiate ALPN\n- gRPC (`h2`) and PostgreSQL direct TLS (`postgresql`) clients can connect\n- Use `edge_alpn_protocols` to list origin protocols in order of preference\n- Unset apps behave as before\n\nThis is for anyone who wants to expose gRPC or PostgreSQL through Spectrum.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-11-24-edge-alpn/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Spectrum - Connect clients that require ALPN to Spectrum applications",
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "published_at": "2026-11-24T00:00:00+00:00"
+}

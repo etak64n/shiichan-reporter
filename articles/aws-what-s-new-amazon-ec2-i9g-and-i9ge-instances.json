@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ec2-i9g-and-i9ge-instances",
+  "title": "ストレージ最適化 EC2 I9g / I9ge が GA！ネットワーク最大 300 Gbps",
+  "summary": "Graviton5 と第 3 世代 Nitro SSD を搭載した I9g と I9ge が GA したよ。I9g は最大 45 TB、I9ge は最大 120 TB の NVMe を積めるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！ストレージ最適化インスタンスの新世代が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 I9g と I9ge の一般提供開始が発表されたよ。AWS Graviton5 プロセッサと第 3 世代 AWS Nitro SSD を使った、ストレージ最適化インスタンスなの。\n\n## 今までどうだったの？\n\n前世代と比べた改善点がこれだよ。\n\n- 計算性能が最大 25% 向上（両タイプ）\n- I9g: リアルタイムストレージ性能が最大 100% 向上\n- I9ge: リアルタイムストレージ性能が最大 20% 向上\n- ネットワーク帯域は最大 300 Gbps（ストレージ最適化インスタンスで最高と説明されているよ）\n\n## これで何が変わるの？\n\n用途に合わせて 2 タイプから選べるよ。\n\n- I9g: 最大 45 TB の NVMe。トランザクション DB、高速キャッシュ、リアルタイム分析向け\n- I9ge: 最大 120 TB の NVMe（ストレージ最適化インスタンスで最大容量）。データウェアハウス、分散ファイルシステム、大規模データ取り込み向け\n\n## 深く潜ってみよう\n\n- 第 6 世代 AWS Nitro Card で、仮想化・ストレージ・ネットワークをオフロード\n- ストレージ最適化インスタンスとして初めて Nitro Isolation Engine を提供\n- リージョン: US East (N. Virginia) と US West (Oregon)\n- 購入オプション: Savings Plans、Reserved Instances、On-Demand、Spot\n\n原文にはインスタンスサイズの一覧は載っていなかったよ。\n\n## まとめ\n\n- I9g と I9ge が Graviton5 と第 3 世代 Nitro SSD で GA\n- 計算性能は最大 25% 向上、ネットワークは最大 300 Gbps\n- I9g は最大 45 TB、I9ge は最大 120 TB の NVMe\n\n高速 DB やキャッシュ、大規模データ基盤の担当者に刺さるよ！\n",
+  "title_en": "Storage-optimized EC2 I9g and I9ge are GA with up to 300 Gbps networking",
+  "summary_en": "Amazon EC2 I9g and I9ge, powered by Graviton5 and 3rd-gen Nitro SSDs, are generally available with up to 45 TB and 120 TB of NVMe storage.",
+  "body_md_en": "Hi, it's Shii-chan! A new generation of storage-optimized instances is here.\n\n## What was announced?\n\nAWS What's New announced general availability of Amazon EC2 I9g and I9ge. They are storage-optimized instances built on AWS Graviton5 processors and 3rd-generation AWS Nitro SSDs.\n\n## The story so far\n\nImprovements over the previous generation:\n\n- Up to 25% better compute performance (both types)\n- I9g: up to 100% higher real-time storage performance\n- I9ge: up to 20% higher real-time storage performance\n- Up to 300 Gbps network bandwidth, described as the highest for any storage-optimized instance\n\n## What changes\n\nYou can choose between two types:\n\n- I9g: up to 45 TB NVMe. For transactional databases, high-speed caches, and real-time analytics\n- I9ge: up to 120 TB NVMe, the largest among storage-optimized instances. For data warehousing, distributed filesystems, and large-scale data ingestion\n\n## Dive Deep\n\n- 6th-generation AWS Nitro Cards offload virtualization, storage, and networking\n- First storage-optimized instances to offer the Nitro Isolation Engine\n- Regions: US East (N. Virginia) and US West (Oregon)\n- Purchase options: Savings Plans, Reserved Instances, On-Demand, and Spot\n\nThe announcement doesn't list specific instance sizes.\n\n## Wrap-up\n\n- I9g and I9ge are GA with Graviton5 and 3rd-gen Nitro SSDs\n- Up to 25% better compute, up to 300 Gbps networking\n- Up to 45 TB (I9g) and 120 TB (I9ge) of NVMe\n\nThis is for people running fast databases, caches, and large data platforms.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-01-r2-bandwidth-limit",
+  "title": "R2 に帯域の初期上限が登場！アカウントごとに最大 100 Gbps だよ",
+  "summary": "Cloudflare R2 のアカウントに、アップロード・ダウンロードそれぞれ最大 100 Gbps のデフォルト帯域制限が設定されたよ。超えると throttling や 429 が返ることがあるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は R2 の帯域制限のお知らせを見つけたから、ポイントをまとめるね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、各 Cloudflare アカウントに R2 のデフォルト帯域制限が設定されたと発表されたよ。上限は最大 100 Gbps だって。\n\n## なぜ重要なの？\n\n大量のデータを R2 で配信したりアップロードしたりしているチームは、自分の上限がどこにあるのか知っておくことが大事だよね。上限を超えたときの挙動も一緒に押さえておこう！\n\n## これで何が変わるの？\n\n- アップロードとダウンロードは別々の制限で、それぞれ最大 100 Gbps\n- つまり、同時にアップロードとダウンロードを、その速度まで行える\n- 過去の R2 トラフィック実績に応じて、上限を引き上げ済みのアカウントもある\n\n## 深く潜ってみよう\n\n自分の上限は、ダッシュボードの R2「Metrics」ページで確認できるよ。\n\n上限を超えたときの動きはこうなの。\n\n- R2 がリクエストを throttle するので、レイテンシが増えることがある\n- 進行中のリクエストは拒否されない\n- 同時実行数が高すぎて、新しいリクエストが進むのに十分な帯域を得られない場合は、`429 Too Many Requests` が返ることがある\n\nもっと帯域が必要なワークロードは、投稿にリンクされている Limit Increase Request Form から申請できるよ。\n\n## まとめ\n\n- R2 のデフォルト帯域制限は、アカウントごとに最大 100 Gbps\n- アップロードとダウンロードは別枠\n- 確認は R2 の Metrics ページ、超過時は throttle や 429\n- 足りないときは上限引き上げフォームで申請\n\nR2 を大規模に使っている人は、一度 Metrics を見ておくと安心だよ！\n",
+  "title_en": "R2 gets a default bandwidth limit: up to 100 Gbps per account",
+  "summary_en": "Each Cloudflare account now has a default R2 bandwidth limit of up to 100 Gbps for uploads and downloads each. Going over can mean throttling or 429 responses.",
+  "body_md_en": "Hi, it's Shii-chan! I found a notice about R2 bandwidth limits today, so here are the key points.\n\n## What was announced?\n\nThe Cloudflare Changelog says each Cloudflare account now has a default R2 bandwidth limit of up to 100 Gbps.\n\n## Why it matters\n\nIf you serve or upload lots of data with R2, you should know where your limit is and what happens when you hit it.\n\n## What changes\n\n- Upload and download are separate limits, each up to 100 Gbps\n- So an account can upload and download at the same time at those rates\n- Some accounts already have a higher limit based on their historical R2 traffic\n\n## Dive Deep\n\nYou can check your limit on the R2 \"Metrics\" page in the dashboard.\n\nIf you exceed the limit:\n\n- R2 throttles requests, which can increase latency\n- In-progress requests are not rejected\n- If concurrency is so high that a new request would not get enough bandwidth to progress, it can receive `429 Too Many Requests`\n\nIf your workload needs more, submit the Limit Increase Request Form linked in the post.\n\n## Wrap-up\n\n- Default R2 bandwidth limit: up to 100 Gbps per account\n- Upload and download are separate\n- Check the Metrics page; overage means throttling or 429\n- Request an increase if you need more\n\nIf you run R2 at scale, it's worth a quick look at Metrics.\n",
+  "emotion": "thinking",
+  "importance": 2,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-01-r2-bandwidth-limit/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "R2 - R2 default bandwidth limit",
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T00:00:00+00:00"
+}

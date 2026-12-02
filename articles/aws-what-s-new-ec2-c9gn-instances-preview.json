@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-c9gn-instances-preview",
+  "title": "Graviton5 の C9gn がプレビュー！ネットワーク帯域は最大 600 Gbps",
+  "summary": "ネットワーク最適化の EC2 C9gn が Graviton5 でプレビュー開始！最大 600 Gbps の帯域と最大 50% 高いパケット性能を、初の Nitro v7 カードで実現するよ。",
+  "body_md": "みんな、しぃちゃんだよ！ネットワークがすごいことになってる新インスタンスを見つけたよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、ネットワーク最適化の Amazon EC2 C9gn インスタンスがプレビューになったよ。AWS Graviton5 プロセッサ搭載で、C8gn（Graviton4）と比べて計算性能が最大 25% 向上するんだって。\n\n## 今までどうだったの？\n\n比較対象は Graviton4 の C8gn。今回は計算性能に加えて、ネットワーク周りが大きく変わるのがポイントだよ。\n\n## これで何が変わるの？\n\n- 最大 600 Gbps のネットワーク帯域（ネットワーク最適化 EC2 インスタンスで最高）\n- 最大 50% 高いパケット性能\n- AWS Nitro v7 カードを初めて採用\n\n向いている用途はこれだよ。\n\n- ネットワーク仮想アプライアンス（次世代ファイアウォール、ロードバランサー、ネットワークプロキシ、DDoS 対策）\n- セキュリティアプライアンス\n- リアルタイム分析\n- AI/ML のデータオーケストレーション\n- 高性能キャッシュ\n\n## 深く潜ってみよう\n\n- AWS Nitro System 上で、分離・プライベートネットワーク・高速ローカルストレージを提供\n- 大きめのサイズは Elastic Fabric Adapter v5（EFA）に対応し、低レイテンシ・高スループットな密結合ワークロードに使える\n- プレビューは US East (N. Virginia) のみ\n\n原文には vCPU 数やメモリ、個別のサイズ名は書かれていなかったよ。詳細は C9g のページにあるみたい！\n\n## まとめ\n\n- C9gn は Graviton5 でプレビュー、C8gn 比で計算性能が最大 25% 向上\n- 初の Nitro v7、最大 600 Gbps、パケット性能は最大 50% 向上\n- 提供は US East (N. Virginia) のみ\n\nネットワーク機器をクラウドに載せている人に刺さるよ！\n",
+  "title_en": "Graviton5 C9gn preview: up to 600 Gbps of network bandwidth!",
+  "summary_en": "Network-optimized Amazon EC2 C9gn instances on Graviton5 are in preview, with up to 600 Gbps of bandwidth and up to 50% higher packet performance on the first Nitro v7 cards.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found a new instance with amazing networking.\n\n## What was announced?\n\nAWS What's New says network-optimized Amazon EC2 C9gn instances are in preview. They use AWS Graviton5 processors and offer up to 25% better compute performance than Graviton4-based C8gn.\n\n## The story so far\n\nThe comparison point is Graviton4 C8gn. Beyond compute, the networking changes are the big part this time.\n\n## What changes\n\n- Up to 600 Gbps of network bandwidth, the highest among network-optimized EC2 instances\n- Up to 50% higher packet performance\n- The first EC2 instances to use AWS Nitro v7 Cards\n\nTarget workloads:\n\n- Network virtual appliances (next-generation firewalls, load balancers, network proxies, DDoS protection)\n- Security appliances\n- Real-time analytics\n- AI/ML data orchestration\n- High-performance caches\n\n## Dive Deep\n\n- Built on the AWS Nitro System, providing isolation, private networking, and fast local storage\n- Larger sizes support Elastic Fabric Adapter v5 (EFA) for tightly coupled, low-latency, high-throughput workloads\n- Preview is only in US East (N. Virginia)\n\nThe announcement doesn't give vCPU counts, memory, or individual size names. More details are on the C9g page.\n\n## Wrap-up\n\n- C9gn is in preview on Graviton5, up to 25% better compute than C8gn\n- First Nitro v7, up to 600 Gbps, up to 50% higher packet performance\n- US East (N. Virginia) only\n\nThis is for anyone running network appliances in the cloud.\n",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

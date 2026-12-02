@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-redshift-duckdb-extension",
+  "title": "DuckDB から Redshift が使える！Redshift extension for DuckDB が登場",
+  "summary": "ローカルの DuckDB セッションから Amazon Redshift の SQL を実行できる、オープンソースの拡張が登場したよ。結果はローカルの Parquet や CSV と JOIN できるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！ローカル SQL とウェアハウスをつなぐ拡張が出たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Redshift extension for DuckDB が発表されたよ。ローカルの DuckDB セッションから Redshift の SQL を実行できるオープンソースの拡張なの。\n\n## これで何が変わるの？\n\n- データを移動したり、セッションを離れたりせずに Redshift のクエリを実行\n- 結果は DuckDB のリレーションとして返るので、ローカルの Parquet や CSV と 1 つの文で JOIN できる\n- 1 台のマシンでは収まらなくなったワークロードも対象\n\n## 深く潜ってみよう\n\n- データがある場所をそのまま対象にする: Redshift Managed Storage、Amazon S3 Tables、Apache Iceberg などオープン形式の S3 データ\n- 以前 Redshift から S3 にエクスポートしたテーブルも、最新のデータとして扱える\n- 要件: DuckDB v2.0.1 と、Redshift のプロビジョンドクラスターまたは Redshift Serverless\n- 対応プラットフォーム: macOS（Apple シリコンと Intel）、Linux（x86_64 と ARM）、Windows（x86_64）\n- セットアップは、aws.amazon.com の拡張リポジトリを DuckDB に登録してから、次を実行\n\n```sql\nLOAD redshift FROM aws.amazon.com;\n```\n\n- Apache License 2.0。Redshift が使えるすべての商用リージョンで使える\n\n## まとめ\n\n- DuckDB のセッションから Redshift SQL を実行できる\n- 結果をローカルの Parquet や CSV と JOIN できる\n- Apache 2.0 のオープンソース、主要 OS に対応\n\nローカルで手早く分析しつつ、ウェアハウスの規模も使いたい人に刺さるよ！\n",
+  "title_en": "Run Redshift from DuckDB: the Redshift extension for DuckDB is here",
+  "summary_en": "An open source extension lets you run Amazon Redshift SQL from a local DuckDB session and join results with local Parquet and CSV files.",
+  "body_md_en": "Hi, it's Shii-chan! An extension that connects local SQL and the warehouse is out.\n\n## What was announced?\n\nAWS What's New announced the Amazon Redshift extension for DuckDB, an open source extension that lets you run Redshift SQL from a local DuckDB session.\n\n## What changes\n\n- Run Redshift queries without moving data or leaving the session\n- Results come back as DuckDB relations, so you can join them with local Parquet and CSV files in one statement\n- Targets workloads that outgrow a single machine\n\n## Dive Deep\n\n- Queries data where it lives: Redshift Managed Storage, Amazon S3 Tables, and open-format S3 data such as Apache Iceberg\n- You can also query tables previously exported from Redshift to S3, to work with the latest data\n- Requirements: DuckDB v2.0.1 and a Redshift provisioned cluster or Redshift Serverless\n- Platforms: macOS (Apple silicon and Intel), Linux (x86_64 and ARM), Windows (x86_64)\n- Setup: register the aws.amazon.com extension repository in DuckDB, then run:\n\n```sql\nLOAD redshift FROM aws.amazon.com;\n```\n\n- Apache License 2.0. Available in all commercial Regions where Redshift is available\n\n## Wrap-up\n\n- Run Redshift SQL from a DuckDB session\n- Join results with local Parquet and CSV\n- Apache 2.0 open source, major OSes supported\n\nThis is for people who analyze locally but want warehouse scale too.\n",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Redshift extension for DuckDB brings warehouse scale to local SQL",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T13:00:00+00:00"
+}

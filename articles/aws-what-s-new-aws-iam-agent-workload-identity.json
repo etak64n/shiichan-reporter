@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-iam-agent-workload-identity",
+  "title": "IAM が AI エージェントに専用 ID を発行！agent and workload identity プレビュー",
+  "summary": "AWS IAM がエージェントやワークロードに、SPIFFE 準拠の検証可能な ID を持たせられるようになったよ（プレビュー）。どのエージェントのリクエストか CloudTrail で追えるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！AI エージェントの「だれがやったの？」問題に効きそうな発表だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS IAM が agent and workload identity（プレビュー）に対応したと発表されたよ。AI エージェントやアプリ、サービス、自動化ワークフローなど、人間以外の呼び出し元に、それぞれ検証可能な ID を持たせられるの。\n\n## なぜ重要なの？\n\nエージェントが増えると、ロールだけでは「どのエージェントがこのリクエストをしたのか」が分かりにくいよね。原文でも「ロールは何ができるかを決め、ID は実際にどのエージェントがリクエストしたかを示す」と説明されているよ。\n\n## これで何が変わるの？\n\n- 既存の IAM ロールの上に、エージェントやワークロードごとの ID を載せる\n- IAM ポリシーでその ID を参照でき、AWS CloudTrail で監査できる\n\n## 深く潜ってみよう\n\n- 名前は自分で決められて、ID は SPIFFE 標準に従う\n- ワークロードを動かすサービスが正体を証明したあとにだけ、AWS が ID を発行する\n- JSON Web Token や X.509 証明書といった短期クレデンシャルが自動更新され、AWS・自社 API・サードパーティで使える\n- 設定はアカウントまたは組織で 1 回だけ。数百万のエージェントやワークロードまでスケールできる\n- Amazon EKS、Amazon Bedrock AgentCore Runtime、Amazon Bedrock AgentCore Gateway で、すべての商用リージョンで使える\n\n関連機能として、AWS IAM Credential Broker（プレビュー）と、AWS MCP Server へのアクセスを簡単にする AWS Sign-In の Enterprise-Managed Authorization も IAM for agents に含まれているよ。プレビューの条件や GA 時期は原文になかったの。\n\n## まとめ\n\n- エージェントやワークロードに SPIFFE 準拠の検証可能な ID を発行できる（プレビュー）\n- ポリシーで参照でき、CloudTrail で監査できる\n- EKS と AgentCore Runtime / Gateway で、全商用リージョンで利用可能\n\nエージェント基盤のセキュリティ担当者に刺さるよ！\n",
+  "title_en": "IAM gives AI agents their own identity: agent and workload identity preview",
+  "summary_en": "AWS IAM now supports verifiable, SPIFFE-based identities for agents and workloads (preview), so you can see which agent made each request in CloudTrail.",
+  "body_md_en": "Hi, it's Shii-chan! This announcement looks useful for the \"who did that?\" problem with AI agents.\n\n## What was announced?\n\nAWS What's New says AWS IAM now supports agent and workload identity (preview). Non-human callers such as AI agents, applications, services, and automated workflows can each get their own verifiable identity.\n\n## Why it matters\n\nAs agents multiply, a role alone makes it hard to tell which agent made a request. As the announcement puts it, the role defines what it can do, and the identity shows exactly which agent made each request.\n\n## What changes\n\n- Identities build on your existing IAM roles, per agent or workload\n- You can reference them in IAM policies and audit them in AWS CloudTrail\n\n## Dive Deep\n\n- You choose the names, and the identities follow the SPIFFE standard\n- AWS issues an identity only after the service running the workload proves what it is\n- Short-lived credentials, including JSON Web Tokens and X.509 certificates, renew automatically and work with AWS, your APIs, and third-party services\n- Set up once per account or organization; scales to millions of agents and workloads\n- Works with Amazon EKS, Amazon Bedrock AgentCore Runtime, and Amazon Bedrock AgentCore Gateway in all commercial AWS Regions\n\nIAM for agents also includes AWS IAM Credential Broker (preview) and Enterprise-Managed Authorization for AWS Sign-In, which simplifies agent access to the AWS MCP Server. Preview terms and a GA date aren't given.\n\n## Wrap-up\n\n- Verifiable, SPIFFE-based identities for agents and workloads (preview)\n- Reference them in policies and audit them in CloudTrail\n- Works with EKS and AgentCore Runtime / Gateway in all commercial Regions\n\nThis is for security folks building agent platforms.\n",
+  "emotion": "thinking",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+  "tags": [
+    "aws",
+    "security",
+    "ai"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

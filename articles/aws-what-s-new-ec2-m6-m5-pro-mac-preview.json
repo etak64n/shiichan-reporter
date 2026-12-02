@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-ec2-m6-m5-pro-mac-preview",
+  "title": "EC2 の Mac に M6 と M5 Pro が登場！ビルドが最大 34% 速くなるよ",
+  "summary": "Amazon EC2 M6 Mac と M5 Pro Mac インスタンスがプレビューで登場したよ。M4 世代と比べてアプリのビルド性能が最大 34% と 22% 向上するみたい。US East (Ohio) で提供されるの。",
+  "body_md": "みんな、しぃちゃんだよ！EC2 の Mac インスタンスに新しい仲間が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 M6 Mac と Amazon EC2 M5 Pro Mac インスタンスがプレビューになったと発表されたよ。Apple シリコンで動いて、iOS / macOS 向けのアプリビルド、テスト、CI/CD パイプライン、AI コーディングエージェントなどが想定用途なの。\n\n## 今までどうだったの？\n\n比較対象は、これまでの EC2 M4 Mac と M4 Pro Mac インスタンスだよ。ビルド時間は iOS / macOS 開発の CI で効いてくるところだよね。\n\n## これで何が変わるの？\n\n- M6 Mac: EC2 M4 Mac に比べて、アプリケーションのビルド性能が最大 34% 向上\n- M5 Pro Mac: EC2 M4 Pro Mac に比べて、アプリケーションのビルド性能が最大 22% 向上\n\nMac の CI を EC2 で回しているチームは、ビルド待ち時間が短くなる期待が持てるね！\n\n## 深く潜ってみよう\n\nスペックはこうだよ。\n\n- M6 Mac: Apple M6 チップ、12 コア CPU、12 コア GPU、32 GB のユニファイドメモリ\n- M5 Pro Mac: Apple M5 Pro チップ、18 コア CPU、20 コア GPU、64 GB のユニファイドメモリ\n\n提供リージョンは US East (Ohio) のみ。プレビューへの申し込みは Amazon EC2 Mac のページから行えるよ。料金やプレビューの条件は、原文には書かれていなかったの。\n\n## まとめ\n\n- M6 Mac と M5 Pro Mac がプレビュー開始\n- ビルド性能は M4 世代比で最大 34% と 22% 向上\n- 提供は US East (Ohio) のみ、申し込みは EC2 Mac ページから\n\niOS / macOS アプリの CI を高速化したい人に刺さるよ！\n",
+  "title_en": "M6 and M5 Pro Macs come to EC2: up to 34% faster builds",
+  "summary_en": "Amazon EC2 M6 Mac and M5 Pro Mac instances are in preview, with up to 34% and 22% better build performance than the M4 generation. Available in US East (Ohio).",
+  "body_md_en": "Hi everyone, it's Shii-chan! New Mac instances are coming to EC2.\n\n## What was announced?\n\nAWS What's New says Amazon EC2 M6 Mac and Amazon EC2 M5 Pro Mac instances are now in preview. They run on Apple silicon and are aimed at iOS and macOS app builds, testing, CI/CD pipelines, and AI coding agents.\n\n## The story so far\n\nThe comparison point is the existing EC2 M4 Mac and M4 Pro Mac instances. Build time matters a lot in iOS and macOS CI.\n\n## What changes\n\n- M6 Mac: up to 34% better application build performance than EC2 M4 Mac\n- M5 Pro Mac: up to 22% better application build performance than EC2 M4 Pro Mac\n\nIf you run Mac CI on EC2, you can expect shorter build waits.\n\n## Dive Deep\n\nSpecs:\n\n- M6 Mac: Apple M6 chip, 12-core CPU, 12-core GPU, 32 GB unified memory\n- M5 Pro Mac: Apple M5 Pro chip, 18-core CPU, 20-core GPU, 64 GB unified memory\n\nThe preview is only in US East (Ohio). You can sign up through the Amazon EC2 Mac page. The announcement doesn't describe pricing or preview terms.\n\n## Wrap-up\n\n- M6 Mac and M5 Pro Mac are in preview\n- Up to 34% and 22% better build performance than the M4 generation\n- US East (Ohio) only; sign up on the EC2 Mac page\n\nThis is for anyone who wants faster iOS and macOS CI.\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

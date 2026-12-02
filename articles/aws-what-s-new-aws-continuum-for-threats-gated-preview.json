@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-continuum-for-threats-gated-preview",
+  "title": "AWS Continuum for threats が登場！脅威の検知から対応までを自律で",
+  "summary": "AWS Continuum の新機能 Continuum for threats がゲート付きプレビューになったよ。GuardDuty などの情報を突き合わせて調査し、ガードレール内で自律的に対応するの。",
+  "body_md": "こんにちは、しぃちゃんだよ！AWS のセキュリティに新しい仲間が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Continuum の機能の 1 つ、Continuum for threats のゲート付きプレビューが発表されたよ。インフラとビジネスの文脈を使って、AWS 環境の脅威を検知・調査・対応して、設定したガードレールの範囲で動くの。\n\n## これで何が変わるの？\n\n- Amazon GuardDuty、AWS CloudTrail、AWS Config、お客様が用意した付加情報を、データパイプラインを作らずに突き合わせる\n- 各検知にクラウドインフラとビジネスの文脈を足して、精度の高い検知にする\n- 絞り込んだ脅威を調査し、何が起きたかと推奨される対応のレポートを作る\n\n## 深く潜ってみよう\n\n自律対応は段階的に任せられる仕組みだよ。\n\n- 対応の種類ごとに、最初は learn モード（チームがすべてのアクションを承認）\n- 自信がついたら、種類ごとに enforce モードへ切り替えられる\n- ゲート付きプレビューでできるのは、侵害された IAM クレデンシャルの隔離（quarantine）と、侵害された Amazon EC2 インスタンスの隔離\n\n使い方は Continuum コンソールか、Claude Code や ChatGPT Codex との連携。アクセスはゲート付きなので、AWS Continuum のプレビューページから申請が必要だよ。リージョンは US East (N. Virginia)、US West (Oregon)、Europe (Frankfurt)。\n\n## まとめ\n\n- Continuum for threats は検知から調査・対応までをガードレール内で自律化\n- learn モードから enforce モードへ段階的に移行できる\n- 3 リージョンで、申請制のゲート付きプレビュー\n\nセキュリティ運用の人手を減らしたい人に刺さるよ！\n",
+  "title_en": "AWS Continuum for threats: detection to response, with guardrails",
+  "summary_en": "Continuum for threats, a capability of AWS Continuum, is in gated preview. It correlates GuardDuty, CloudTrail and Config signals, investigates, and responds within guardrails.",
+  "body_md_en": "Hi, it's Shii-chan! A new member joins AWS security.\n\n## What was announced?\n\nAWS What's New announced the gated preview of Continuum for threats, a capability of AWS Continuum. It uses your infrastructure and business context to detect, investigate, and respond to threats in your AWS environment, acting within guardrails you set.\n\n## What changes\n\n- Correlates signals from Amazon GuardDuty, AWS CloudTrail, AWS Config, and customer-provided enrichments, with no data pipelines to build\n- Adds cloud infrastructure and business context to each finding for higher-fidelity detections\n- Investigates a shortlist of threats and produces a report on what happened with a recommended response\n\n## Dive Deep\n\nAutonomy is granted in stages:\n\n- Each response type starts in learn mode, where your team approves every action\n- You can switch individual response types to enforce mode as confidence grows\n- In the gated preview, it can quarantine compromised IAM credentials and isolate compromised Amazon EC2 instances\n\nYou can use it through the Continuum console or integrated with Claude Code and ChatGPT Codex. Access is gated, so request it on the AWS Continuum preview page. Regions: US East (N. Virginia), US West (Oregon), Europe (Frankfurt).\n\n## Wrap-up\n\n- Continuum for threats automates detection to response within guardrails\n- Move from learn mode to enforce mode gradually\n- Gated preview in three Regions, by request\n\nThis is for teams who want to reduce manual security operations.\n",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "​Introducing AWS Continuum for threats (Gated Preview)",
+  "tags": [
+    "aws",
+    "security",
+    "ai"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-01-waf-release",
+  "title": "WAF 2026-12-01 リリース！Magento のテンプレートインジェクションを Block",
+  "summary": "Cloudflare WAF の 2026-12-01 リリースで、Next.js・Magento・PHP の新検知が追加されたよ。Magento のルールだけが Block で、Drupal の古いルールは非推奨になったの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！Cloudflare の WAF に新しいリリースが来たから、中身を見ていくね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog に、2026-12-01 の WAF リリースが載ったよ。新しい検知と、既存の本番ルールの更新が含まれていて、6 件ぜんぶ Cloudflare Managed Ruleset の中の変更なの。\n\n## なぜ重要なの？\n\nWAF のマネージドルールは、デフォルトのアクションが変わると保護の効き方もそのまま変わるよね。どのルールが Block で、どれが Disabled なのかを知っておくと安心だよ。\n\n## これで何が変わるの？\n\n新しい検知は 3 つ。\n\n- Next.js - Dangerous File Upload（CVE-2026-119347）: Log → Disabled\n- Magento - Template Injection（CVE-2026-103849）: Log → Block\n- PHP - Code Injection #3: Log → Disabled\n\n新規検知のうち Block になっているのは Magento のルールだけだよ。\n\n## 深く潜ってみよう\n\n既存ルールの更新はこの 3 つ。\n\n- Drupal - Anomaly:Header:X-Forwarded-For（CVE-2018-14774）: Block → Disabled。このルールは非推奨になる\n- Generic Rules - Remote Code Execution: Block → Block。説明文が「Next.js - Remote Code Execution in Image Optimization」に変更される\n- Broken Access Control - Directory Traversal（Beta）: Log → Disabled。元のルール（ID 末尾 cb14ded8）に統合される\n\nルール ID は原文では末尾だけが表示されているよ。どのルールにもレガシー ID の記載はないみたい。\n\n## まとめ\n\n- 2026-12-01 の WAF リリースで新検知 3 件・更新 3 件\n- Block になる新規検知は Magento のテンプレートインジェクションのみ\n- Drupal の古いルールは非推奨、Directory Traversal は統合\n\nMagento や Next.js、Drupal を Cloudflare の後ろで動かしている人は、ルール一覧をチェックしてね！\n",
+  "title_en": "WAF release 2026-12-01: Magento template injection gets a Block",
+  "summary_en": "The 2026-12-01 Cloudflare WAF release adds new detections for Next.js, Magento and PHP. Only the Magento rule is set to Block, and an old Drupal rule is being deprecated.",
+  "body_md_en": "Hi, it's Shii-chan! A new Cloudflare WAF release is out, so let's look inside.\n\n## What was announced?\n\nThe Cloudflare Changelog has the 2026-12-01 WAF release. It includes new detections and updates to existing production rules, and all six entries are in the Cloudflare Managed Ruleset.\n\n## Why it matters\n\nWith managed WAF rules, a change in the default action changes how protection behaves. Knowing which rules Block and which are Disabled helps.\n\n## What changes\n\nThree new detections:\n\n- Next.js - Dangerous File Upload (CVE-2026-119347): Log → Disabled\n- Magento - Template Injection (CVE-2026-103849): Log → Block\n- PHP - Code Injection #3: Log → Disabled\n\nThe Magento rule is the only new detection set to Block.\n\n## Dive Deep\n\nThree existing rules were updated:\n\n- Drupal - Anomaly:Header:X-Forwarded-For (CVE-2018-14774): Block → Disabled. The rule is being deprecated\n- Generic Rules - Remote Code Execution: Block → Block. The description is being renamed to \"Next.js - Remote Code Execution in Image Optimization\"\n- Broken Access Control - Directory Traversal (Beta): Log → Disabled. Merged into the original rule (ID ending cb14ded8)\n\nRule IDs are truncated in the source, and none lists a legacy rule ID.\n\n## Wrap-up\n\n- 2026-12-01 WAF release: 3 new detections, 3 updates\n- Only the Magento template injection detection is set to Block\n- An old Drupal rule is deprecated and Directory Traversal is merged\n\nIf you run Magento, Next.js or Drupal behind Cloudflare, check the rule list.\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - WAF Release - 2026-12-01",
+  "tags": [
+    "cloudflare",
+    "security",
+    "web"
+  ],
+  "published_at": "2026-12-01T00:00:00+00:00"
+}

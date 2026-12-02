@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-memory-optimized-ec2-x9g-x9gd-instances",
+  "title": "メモリ最適化 EC2 X9g / X9gd が GA！最大 3 TiB・DDR5 8800 MT/s",
+  "summary": "Graviton5 搭載のメモリ最適化インスタンス X9g と X9gd が GA したよ。X8g 比で計算性能が最大 25% 向上し、メモリは最大 3 TiB だよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！メモリたっぷりの新インスタンスが GA したよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、メモリ最適化の Amazon EC2 X9g と X9gd が一般提供になったよ。AWS Graviton5 を搭載して、Graviton4 の X8g と比べて計算性能が最大 25% 向上するの。\n\n## 今までどうだったの？\n\nX8g と比べた変更点はこれだよ。\n\n- L3 キャッシュが 5 倍\n- ネットワーク帯域が最大 2 倍\n- EBS 帯域が最大 1.8 倍\n\n## これで何が変わるの？\n\nメモリを大量に使うワークロード向けだよ。\n\n- リアルタイムデータ分析\n- インメモリデータベース\n- ベクトルデータベース\n- 高性能リレーショナルデータベース\n- 電子設計自動化（EDA）\n\n## 深く潜ってみよう\n\n- vCPU とメモリの比率は 1:16、メモリは最大 3 TiB\n- DDR5 8800 MT/s を採用（クラウドで最速のメモリと説明されているよ）\n- X9gd はローカル NVMe SSD を最大 11.4 TB 搭載。X9g にはローカルストレージはない\n- 第 6 世代 AWS Nitro System と、形式検証を使ってワークロードを互いに、また AWS の運用者から分離する Nitro Isolation Engine\n- サイズは 1 vCPU から 192 vCPU までの仮想 8 種類と、ベアメタル 1 種類（metal-48xl）\n- リージョン: US East (N. Virginia)、US West (Oregon)\n- 購入オプション: Savings Plans、On-Demand、Spot\n\n## まとめ\n\n- X9g と X9gd が GA、X8g 比で計算性能が最大 25% 向上\n- 最大 3 TiB、DDR5 8800 MT/s、X9gd は最大 11.4 TB のローカル NVMe\n- 2 リージョンで提供\n\nインメモリ DB やベクトル DB の担当者に刺さるよ！\n",
+  "title_en": "Memory-optimized EC2 X9g and X9gd are GA with up to 3 TiB and DDR5-8800!",
+  "summary_en": "Graviton5-based memory-optimized Amazon EC2 X9g and X9gd are generally available, with up to 25% better compute than X8g and up to 3 TiB of memory.",
+  "body_md_en": "Hi, it's Shii-chan! Memory-rich new instances are now GA.\n\n## What was announced?\n\nAWS What's New announced general availability of memory-optimized Amazon EC2 X9g and X9gd. They use AWS Graviton5 and offer up to 25% better compute performance than Graviton4-based X8g.\n\n## The story so far\n\nChanges compared with X8g:\n\n- 5x larger L3 cache\n- Up to 2x network bandwidth\n- Up to 1.8x EBS bandwidth\n\n## What changes\n\nThey target memory-intensive workloads:\n\n- Real-time data analytics\n- In-memory databases\n- Vector databases\n- High-performance relational databases\n- Electronic design automation (EDA)\n\n## Dive Deep\n\n- 1:16 vCPU-to-memory ratio, up to 3 TiB of memory\n- DDR5 at 8800 MT/s, described as the fastest memory in the cloud\n- X9gd adds up to 11.4 TB of local NVMe SSD; X9g has no local storage\n- Sixth-generation AWS Nitro System, including the Nitro Isolation Engine, which uses formal verification to isolate workloads from each other and from AWS operators\n- Eight virtual sizes from 1 to 192 vCPUs, plus one bare metal size (metal-48xl)\n- Regions: US East (N. Virginia), US West (Oregon)\n- Purchasing: Savings Plans, On-Demand, Spot\n\n## Wrap-up\n\n- X9g and X9gd are GA with up to 25% better compute than X8g\n- Up to 3 TiB, DDR5 8800 MT/s, up to 11.4 TB local NVMe on X9gd\n- Available in two regions\n\nThis is for people running in-memory and vector databases.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-01T08:00:00+00:00"
+}

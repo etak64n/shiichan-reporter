@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-ai-cost-governance",
+  "title": "AI のお金を見える化！Billing に AI cost governance が無料で登場",
+  "summary": "AWS Billing and Cost Management に AI cost governance が加わったよ。Bedrock・AWS Quick・Kiro の支出をダッシュボードで見て、予算とアラートで管理できて、無料なの。",
+  "body_md": "やっほー、しぃちゃんだよ！AI の請求が気になる人に朗報だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Billing and Cost Management に AI cost governance が加わったと発表されたよ。AI サービスの支出を追跡して制御するための機能なの。\n\n## これで何が変わるの？\n\n対象サービスはこの 3 つ。\n\n- Amazon Bedrock\n- AWS Quick\n- Kiro\n\n## 深く潜ってみよう\n\n- AI Cost Dashboard: アカウント、リージョン、サービス、モデル、IAM プリンシパルごとの支出を、通常は利用から数分以内に表示。IAM Identity Center を通じてユーザー・グループごとの支出も追える\n- AI budgets: 日次・週次・月次で、次の単位に予算を設定できる\n  - 組織全体\n  - 選択したリンク先アカウント\n  - 個別のユーザーやグループ（プレビュー）\n- アラート: 自分で決めたしきい値で通知\n- 支出のブロック: 提供開始時点では、Bedrock のみ、アカウント単位でのみ新しい支出をブロックできる\n\n料金は AI cost dashboard と AI budgets ともに追加料金なし。GovCloud (US) リージョンと中国リージョンを除く、すべての商用リージョンで使えるよ。\n\n## まとめ\n\n- Bedrock・AWS Quick・Kiro の AI 支出を一か所で見える化\n- 日次・週次・月次の予算とアラートを設定できる\n- ダッシュボードと予算は無料、ブロックは今のところ Bedrock のアカウント単位のみ\n\nAI の利用が広がって、コストを管理したい人に刺さるよ！\n",
+  "title_en": "See your AI spend: AI cost governance arrives in AWS Billing, free",
+  "summary_en": "AWS Billing and Cost Management adds AI cost governance for Amazon Bedrock, AWS Quick and Kiro, with a dashboard, budgets and alerts at no extra cost.",
+  "body_md_en": "Hi, it's Shii-chan! Good news if you worry about AI bills.\n\n## What was announced?\n\nAWS What's New says AWS Billing and Cost Management now includes AI cost governance, a capability to track and control spending on AI services.\n\n## What changes\n\nSupported services:\n\n- Amazon Bedrock\n- AWS Quick\n- Kiro\n\n## Dive Deep\n\n- AI Cost Dashboard: spend by account, Region, service, model, and IAM principal, usually within minutes of usage. It also tracks spend per user and group through IAM Identity Center\n- AI budgets: daily, weekly, or monthly budgets for:\n  - the entire organization\n  - selected linked accounts\n  - individual users or groups (preview)\n- Alerts: notifications at thresholds you choose\n- Spend blocking: at launch, you can block new spend only for Bedrock, and only at the account level\n\nThe AI cost dashboard and AI budgets are free. Available in all commercial AWS Regions, but not in GovCloud (US) or China Regions.\n\n## Wrap-up\n\n- One place to see AI spend for Bedrock, AWS Quick, and Kiro\n- Daily, weekly, or monthly budgets and alerts\n- Dashboard and budgets are free; blocking is Bedrock account-level only for now\n\nThis is for anyone who wants to keep AI costs under control.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS announces AI cost governance in AWS Billing and Cost Management",
+  "tags": [
+    "aws",
+    "ai",
+    "business"
+  ],
+  "published_at": "2026-12-01T08:54:00+00:00"
+}
