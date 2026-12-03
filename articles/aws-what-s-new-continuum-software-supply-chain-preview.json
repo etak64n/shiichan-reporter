@@ -1,0 +1,21 @@
+{
+  "slug": "aws-what-s-new-continuum-software-supply-chain-preview",
+  "title": "AWS Continuum が悪意あるパッケージをインストール前にブロック！",
+  "summary": "AWS Continuum for software supply chain がプレビュー開始。オープンソースのパッケージや MCP サーバーを、インストール前にチェックして悪意あるものをブロックするよ！",
+  "body_md": "みんな、しぃちゃんだよ！今日はサプライチェーン攻撃から守ってくれる新機能の紹介だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Continuum for software supply chain のプレビューが発表されたよ。開発者や AI エージェントをサプライチェーン攻撃から守るための、AWS Continuum の機能のひとつなの。\n\nブロック機能がパブリックプレビューで使えて、オープンソースのパッケージと MCP サーバーをインストール前にチェックし、悪意があると判断されたものをブロックしてくれるよ。\n\n## なぜ重要なの？\n\n開発者や AI コーディングエージェントがオープンソースをどんどん取り込むいま、パッケージを 1 つずつ人が見極めるのは大変だよね。Continuum は振る舞い検出エンジンでブロックリストを最新に保つから、手作業での審査が要らなくなるんだって。\n\n## これで何が変わるの？\n\n開発者ワークステーション、ビルドパイプライン、AI コーディングエージェントなど、すでに使っているところにつなげられるよ。インストールの入り口で止められるのが嬉しいところ！\n\n## 深く潜ってみよう\n\n- Amazon Inspector は、OpenSSF の Malicious Packages データベースに 19 万 5 千件以上の悪意あるパッケージ報告を提供していて、データベース内の全報告の 80% 以上を占める（2026 年 11 月 13 日時点）\n- ブロック機能は US East（N. Virginia）、US West（Oregon）、Europe（Frankfurt）でパブリックプレビュー。料金はパッケージ評価ごと\n- AWS Management Console から有効化できる\n- セキュアバイデザインのコンテナランタイムイメージも、ゲート付きプレビューで提供開始。Python、Node.js、Java、Go 向けで、Amazon Linux 2027 ベース\n  - 実行に必要なものだけを含み、重大・高の脆弱性にはパッチ済み\n  - 利用にはプレビューページからのアクセス申請が必要\n\n## まとめ\n\n- パッケージと MCP サーバーのインストール前チェックとブロックがパブリックプレビュー\n- 振る舞い検出エンジンでブロックリストを自動更新\n- ランタイムコンテナイメージは 4 言語向けにゲート付きプレビュー\n- 料金はパッケージ評価ごと\n\nAI エージェントにどんどんパッケージを入れさせているチームに刺さるよ！",
+  "title_en": "AWS Continuum for software supply chain blocks malicious packages before install!",
+  "summary_en": "AWS Continuum for software supply chain is in preview. Its blocking capability checks open-source packages and MCP servers before installation and blocks malicious ones.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today we're looking at a new feature that protects you from supply chain attacks!\n\n## What was announced?\n\nIn AWS What's New, AWS announced the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks.\n\nIts blocking capability is in public preview. It checks open-source packages and MCP servers before they are installed and blocks those identified as malicious.\n\n## Why it matters\n\nDevelopers and AI coding agents adopt open source quickly, so vetting every package by hand is hard to scale. Continuum uses a behavioral detection engine that keeps the block list up to date, so your team no longer needs to vet each package manually.\n\n## What changes\n\nYou can connect it to the developer workstations, build pipelines, and AI coding agents your teams already use. It stops bad packages at the door.\n\n## Dive Deep\n\n- Amazon Inspector has contributed more than 195,000 malicious package reports to the OpenSSF Malicious Packages database, more than 80% of all reports in it, as of November 13, 2026\n- Blocking is in public preview in US East (N. Virginia), US West (Oregon), and Europe (Frankfurt), priced per package evaluation\n- You can enable it from the AWS Management Console\n- Secure-by-design container runtime images are available in gated preview, for Python, Node.js, Java, and Go, built on Amazon Linux 2027\n  - They include only what is required to run and are patched for critical and high security issues\n  - You request access on the AWS Continuum preview page\n\n## Wrap-up\n\n- Pre-install checks and blocking for packages and MCP servers are in public preview\n- A behavioral detection engine keeps the block list current\n- Runtime container images for four languages are in gated preview\n- Pricing is per package evaluation\n\nThis is for teams letting AI agents install lots of packages!",
+  "emotion": "energetic",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "security",
+    "devops",
+    "ai"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing AWS Continuum for software supply chain (Preview)",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

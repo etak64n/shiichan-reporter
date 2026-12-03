@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-assurance-ga",
+  "title": "AI で監査準備を自動化する AWS Assurance が GA だよ！",
+  "summary": "AI 搭載のコンプライアンスサービス AWS Assurance が GA。リソースを継続的に見つけて証拠を集め、15 以上の規制フレームワークに対応づけてくれるよ。60 日間の無料トライアルつき！",
+  "body_md": "やっほー、しぃちゃんだよ！監査の準備で証拠集めに追われている人に朗報だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AI 搭載のコンプライアンスサービス AWS Assurance の一般提供（GA）が発表されたよ。証拠集めの手作業をなくして、GRC（ガバナンス、リスク、コンプライアンス）チームがいつでも監査に備えられるようにするサービスなの。\n\n## これで何が変わるの？\n\nAWS 環境のリソースを継続的に見つけて、証拠を集め、規制フレームワークに対応づけてくれるよ。\n\n## 深く潜ってみよう\n\n- SOC 2、PCI DSS、NIST 800-53、FedRAMP など 15 以上のフレームワーク、4,000 以上のコントロールに対応。独自のカスタムフレームワークも持ち込める\n- 600 以上の AWS リソースをネイティブにスキャンし、Amazon Bedrock AgentCore で作った AI エージェントも対象\n- 検出結果は優先度順に並び、対象のリソース、アカウント、リージョンを示した具体的な修復提案つき\n- 技術的コントロールと非技術的コントロールの両方を評価する\n  - 技術的コントロールは証拠を自動収集\n  - 非技術的コントロールは、支援文書を一度アップロードすれば、関連するすべてのコントロールに紐づく\n  - 必要な成果物を案内し、提出された証拠が要件を満たすかも評価する\n- Model Context Protocol（MCP）サーバーがあり、AI アシスタントやエージェントから監査の準備状況の照会や、評価結果と証拠の確認ができる\n- AWS Organizations とネイティブに統合され、全アカウントでも特定の組織単位でも有効化できる\n- 提供リージョンは US East（N. Virginia）、US West（Oregon）、Asia Pacific（Sydney）、Asia Pacific（Tokyo）、Europe（Ireland）\n- 60 日間の無料トライアルがある\n\n## まとめ\n\n- AWS Assurance が GA、証拠の収集と対応づけを自動化\n- 15 以上のフレームワークと 4,000 以上のコントロールに対応\n- MCP サーバーで AI アシスタントと連携できる\n- 5 リージョンで提供、60 日間の無料トライアル\n\n監査のたびに証拠集めで疲れてしまう GRC や SRE の人に刺さるよ！",
+  "title_en": "AWS Assurance is GA: AI-powered audit readiness!",
+  "summary_en": "AWS Assurance, an AI-powered compliance service, is now generally available. It discovers resources, collects evidence, and maps it to 15+ regulatory frameworks, with a 60-day free trial.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Good news for anyone buried in audit evidence collection!\n\n## What was announced?\n\nIn AWS What's New, AWS announced general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready.\n\n## What changes\n\nIt continuously discovers resources across your AWS environment, collects evidence, and maps it to regulatory frameworks.\n\n## Dive Deep\n\n- It maps evidence to 15+ frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can bring your own custom frameworks too\n- It natively scans 600+ AWS resources, including AI agents built on Amazon Bedrock AgentCore\n- Every finding is priority-ranked with prescriptive remediation, including the specific resource, account, and region affected\n- It evaluates both technical and non-technical controls\n  - Evidence for technical controls is collected automatically\n  - For non-technical controls, you upload supporting documents once and they are linked to every relevant control\n  - It guides you on required artifacts and checks whether submitted evidence meets requirements\n- A Model Context Protocol (MCP) server lets your AI assistants and agents query audit readiness and review assessment results and evidence\n- It integrates natively with AWS Organizations, so you can enable it across accounts or specific organizational units\n- Available in US East (N. Virginia), US West (Oregon), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Europe (Ireland)\n- A 60-day free trial is available\n\n## Wrap-up\n\n- AWS Assurance is GA and automates evidence collection and mapping\n- It covers 15+ frameworks and 4,000+ controls\n- The MCP server connects it to your AI assistants\n- It's available in five Regions with a 60-day free trial\n\nThis is for GRC and SRE folks tired of chasing evidence before every audit!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "security",
+    "ai"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+  "source_name": "AWS What's New",
+  "og_title": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+  "published_at": "2026-12-01T16:11:00+00:00"
+}

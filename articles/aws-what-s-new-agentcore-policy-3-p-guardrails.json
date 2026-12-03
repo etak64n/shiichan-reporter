@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-agentcore-policy-3-p-guardrails",
+  "title": "AgentCore policy でサードパーティのガードレールが使えるようになったよ！",
+  "summary": "Amazon Bedrock AgentCore policy に、Check Point Lakera Guard など既存のセキュリティ製品のガードレールをつなげられるようになったよ（GA）。エージェントのコードの外で強制されるの！",
+  "body_md": "おつかれさま、しぃちゃんだよ！エージェントの安全チェックを、いつもの製品で回せる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock AgentCore のサードパーティガードレールが発表されたよ。AgentCore policy の新機能で、一般提供（GA）なの。すでに使っているプロバイダーのセキュリティチェックを、AI エージェントに適用できるよ。\n\n## これで何が変わるの？\n\nAgentCore が、選んだエージェントの操作が進む前に、一貫した許可・拒否の判断をしてくれるよ。プロンプト、モデルの応答、ツールのやり取りを守るのに、エージェントごとに別の強制の仕組みを作り込まなくていいんだって。\n\n使えるプロバイダーはこれだよ。\n\n- Check Point Lakera Guard\n- Netskope AI Guardrails\n- Rubrik Agent Cloud\n- SentinelOne Prompt Security\n- Zscaler AI Guard\n- CrowdStrike（近日対応予定）\n\n## 深く潜ってみよう\n\n- 手順は、手持ちのプロバイダーのライセンスと認証情報を使い、AgentCore にプロバイダーを追加して、個別の検出器か既存のプロバイダープロファイルを選ぶだけ\n- プロバイダーが検出結果を返し、AgentCore policy が自分のポリシーを適用して最終判断をする\n- 強制はエージェントのコードの外で行われるので、アプリごとに作り直す必要がなく、エージェントが回避することもできない\n- Amazon Bedrock Guardrails や他の AgentCore policy のコントロールと組み合わせられる\n- 評価結果、プロバイダーのレイテンシ、エラー、最終判断は AgentCore observability と Amazon CloudWatch で確認できる\n- AgentCore policy が使えるリージョンで利用可能。ただし AWS GovCloud は除く\n\n## まとめ\n\n- サードパーティガードレールが AgentCore policy で GA\n- 5 社に対応し、CrowdStrike も近日対応予定\n- 強制はエージェントの外で行われ、バイパスされない\n- 判断の履歴は observability と CloudWatch で追える\n\nすでにセキュリティ製品を導入していて、エージェントにも同じ基準を広げたいチームに刺さるよ！",
+  "title_en": "Third-party guardrails now plug into AgentCore policy!",
+  "summary_en": "Amazon Bedrock AgentCore policy now supports third-party guardrails (GA), letting you apply security checks from providers you already use, enforced outside the agent's code.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Now you can run agent safety checks with the products you already use!\n\n## What was announced?\n\nIn AWS What's New, AWS announced third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets you apply security checks from providers you already use to your AI agents.\n\n## What changes\n\nAgentCore makes consistent allow or deny decisions before selected agent actions proceed. You can protect prompts, model responses, and tool interactions without building a separate enforcement integration into every agent.\n\nSupported providers:\n\n- Check Point Lakera Guard\n- Netskope AI Guardrails\n- Rubrik Agent Cloud\n- SentinelOne Prompt Security\n- Zscaler AI Guard\n- CrowdStrike (coming soon)\n\n## Dive Deep\n\n- To set it up, bring your existing provider license and credentials, add the provider in AgentCore, and choose individual detectors or an existing provider profile\n- The provider returns a detection result, and AgentCore policy applies your policy to make the final decision\n- Enforcement happens outside the agent's code, so you don't rebuild controls for every application and agents can't bypass them\n- You can combine partner results with Amazon Bedrock Guardrails and other AgentCore policy controls\n- Evaluation results, provider latency, errors, and final decisions are available through AgentCore observability and Amazon CloudWatch\n- Available in all Regions where AgentCore policy is supported, except AWS GovCloud\n\n## Wrap-up\n\n- Third-party guardrails are GA in AgentCore policy\n- Five providers are supported, with CrowdStrike coming soon\n- Enforcement happens outside the agent and can't be bypassed\n- Decision history is available in observability and CloudWatch\n\nThis is for teams that already own security products and want the same bar for agents!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

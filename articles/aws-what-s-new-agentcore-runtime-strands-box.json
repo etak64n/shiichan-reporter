@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-agentcore-runtime-strands-box",
+  "title": "Strands Box が AgentCore runtime で動くよ！ エージェントを檻の中で安全に！",
+  "summary": "オープンソースのサンドボックス Strands Box が Amazon Bedrock AgentCore runtime に対応したよ。AgentCore CLI でローカルから本番まで同じポリシーで試して、数コマンドでデプロイできるの！",
+  "body_md": "やっほー、しぃちゃんだよ！エージェントを安全に閉じ込めるサンドボックスの発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock AgentCore runtime が Strands Box に対応したと発表されたよ。Strands Box は、AI エージェントを閉じ込めて、その行動を Dogwood というエージェント向けオープンソースのポリシー言語で書いたポリシーで管理する、オープンソースのサンドボックスなの。\n\n## 今までどうだったの？\n\nこれまで、Strands Box をクラウドで動かすには、自分でパッケージングして AWS リソースを手作業で用意する必要があったよ。\n\n## これで何が変わるの？\n\nAgentCore CLI を使うと、最初から Box の中で動くエージェントプロジェクトを作れるよ。本番と同じポリシーでローカルテストして、数コマンドで AgentCore runtime にデプロイできるの！\n\n## 深く潜ってみよう\n\n- セッションごとに専用の microVM で動く\n- その中で Strands Box が、ファイルパス、コマンド、HTTP リクエスト、MCP ツール呼び出しをすべてポリシーと照らし合わせる。エージェントがすでに行ったことも考慮される\n- 許可されたリクエストは AgentCore gateway を通って外に出る。gateway は AgentCore identity のツール認証情報を付けるので、エージェント自身は認証情報を持たない\n- 本番用には、インターネットへの経路がない VPC に runtime を置ける\n- Box は許可と拒否のすべての判断を Amazon CloudWatch Logs に記録する\n- 利用できるリージョンは Supported AWS Regions に掲載、料金は AgentCore の料金ページで確認できる\n\n## まとめ\n\n- Strands Box と Dogwood ポリシーが AgentCore runtime で使える\n- AgentCore CLI でローカルから本番まで同じポリシーで進められる\n- microVM とポリシーの二重の隔離で、認証情報もエージェントに渡さない\n- 判断はすべて CloudWatch Logs に残る\n\nエージェントに権限を持たせるのが怖い、セキュリティ重視のチームに刺さるよ！",
+  "title_en": "Strands Box runs on AgentCore runtime: keep your agents in a safe box!",
+  "summary_en": "Amazon Bedrock AgentCore runtime now supports Strands Box, the open source sandbox that governs agent actions with Dogwood policies. The AgentCore CLI takes you from local testing to deployment in a few commands.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is about a sandbox that keeps agents safely contained!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon Bedrock AgentCore runtime supports Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents.\n\n## The story so far\n\nUntil now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand.\n\n## What changes\n\nWith the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and deploy it to AgentCore runtime in a few commands.\n\n## Dive Deep\n\n- Each session runs in its own microVM\n- Inside it, Strands Box checks every file path, command, HTTP request, and MCP tool call against your policy, taking into account what the agent has already done\n- Allowed requests leave through AgentCore gateway, which adds tool credentials from AgentCore identity, so the agent never holds them\n- For production agents, you can place the runtime in a VPC with no internet route\n- Box records every allow and deny decision in Amazon CloudWatch Logs\n- See Supported AWS Regions for availability and AgentCore pricing for costs\n\n## Wrap-up\n\n- Strands Box and Dogwood policies work on AgentCore runtime\n- The AgentCore CLI keeps the same policy from local testing to production\n- Layered isolation with microVMs and policy keeps credentials away from the agent\n- Every decision is logged to CloudWatch Logs\n\nThis is for security-minded teams nervous about giving agents power!",
+  "emotion": "smug",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock AgentCore runtime now supports Strands Box",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

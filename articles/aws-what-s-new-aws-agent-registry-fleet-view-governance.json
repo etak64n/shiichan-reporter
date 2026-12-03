@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-agent-registry-fleet-view-governance",
+  "title": "AWS Agent Registry の fleet view で、組織中のエージェントが丸見えに！",
+  "summary": "AWS Agent Registry に fleet view が加わったよ。EKS や Quick などのエージェントも含め、組織全体のエージェントをひとつの画面で把握して、ワンクリックで隔離までできるの！",
+  "body_md": "こんにちは、しぃちゃんだよ！エージェントが増えすぎて把握できない、そんな悩みに効く発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Agent Registry に fleet view の新機能が加わったと発表されたよ。プラットフォーム管理者が、AWS 組織内で動くすべてのエージェントをひとつの画面で見られて、リスクシグナル、ワンクリック隔離、ディスカバリーポリシーも使えるの。\n\n## 今までどうだったの？\n\nRegistry は、AgentCore runtime と AgentCore gateway 上のエージェントは自動で見つけられていたよ。\n\n## これで何が変わるの？\n\nfleet view では、次のエージェントも見えるようになったよ。\n\n- Amazon Quick\n- Amazon EKS\n- AWS DevOps Agent\n\nEKS のエージェントは、デプロイメントに予約ラベルを付けて宣言するんだって。\n\n## 深く潜ってみよう\n\n管理者がひとつの画面でできることはこれだよ。\n\n- 組織独自のリスクデータを各エージェントの記録に追加して、本番へ進めるかを決める承認ワークフローに使う\n- 問題を起こしている AgentCore Runtime のエージェントを、ワンクリックか API 呼び出しで隔離する。実行中のセッションは終了し、復帰させるまで新しいセッションはブロックされる\n- ディスカバリーポリシーで、どのチームがどのエージェントを見つけられるかを制御する\n\nプレビューの機能もあるよ。\n\n- AWS Continuum との連携で、登録されていないまま動いている EKS 上の「シャドーエージェント」を表示する\n- AWS IAM Workload Identity による、各エージェントが使うワークロード ID の表示\n- エージェントごとのコストと使用量の表示\n\nfleet view 自体は、AWS Agent Registry が使えるすべてのリージョンで GA だよ。\n\n## まとめ\n\n- 組織内のエージェントを一画面で把握できる fleet view が GA\n- Quick、EKS、DevOps Agent のエージェントも対象に\n- リスクデータ追加、ワンクリック隔離、ディスカバリーポリシーで統制できる\n- シャドーエージェントの検出などはプレビュー\n\nエージェントの野良運用が心配なプラットフォーム管理者に刺さるよ！",
+  "title_en": "AWS Agent Registry fleet view shows every agent in your organization!",
+  "summary_en": "AWS Agent Registry now has fleet view, giving platform admins one place to see agents across their AWS organization, with risk signals, one-click quarantine, and discovery policies.",
+  "body_md_en": "Hello, it's Shii-chan! This one is for anyone who has lost track of how many agents are running!\n\n## What was announced?\n\nIn AWS What's New, AWS announced new fleet view capabilities for AWS Agent Registry. Platform administrators get one view of every agent running across their AWS organization, with risk signals, one-click quarantine, and discovery policies.\n\n## The story so far\n\nRegistry already found agents automatically on AgentCore runtime and AgentCore gateway.\n\n## What changes\n\nFleet view adds agents on:\n\n- Amazon Quick\n- Amazon EKS\n- AWS DevOps Agent\n\nTo declare an EKS agent, teams add a reserved label to its deployment.\n\n## Dive Deep\n\nFrom the same view, administrators can:\n\n- Add their organization's own risk data to each agent's record and use it in approval workflows that decide which agents move to production\n- Quarantine a misbehaving AgentCore Runtime agent with one click or an API call, which ends its running sessions and blocks new ones until it is reinstated\n- Use discovery policies to control which teams can find which agents\n\nSome capabilities are in preview:\n\n- Through an integration with AWS Continuum, showing shadow agents on Amazon EKS, meaning workloads that act like agents but were never registered\n- Showing the workload identity each agent runs with, from AWS IAM Workload Identity\n- Showing each agent's cost and usage\n\nFleet view itself is generally available in all Regions where AWS Agent Registry is available.\n\n## Wrap-up\n\n- Fleet view for one-screen visibility across the organization is GA\n- It covers agents on Quick, EKS, and DevOps Agent\n- Risk data, one-click quarantine, and discovery policies help you govern\n- Shadow agent detection and some others are in preview\n\nThis is for platform admins worried about unmanaged agents!",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "ai",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-01-unified-routing-rate-limiting",
+  "title": "Unified Routing でも Advanced Network Firewall のレート制限が使えるように！",
+  "summary": "Unified Routing モードのアカウントで、Cloudflare Advanced Network Firewall のレート制限がサポートされたよ。利用には Advanced Network Firewall の契約が必要みたい！",
+  "body_md": "こんにちは、しぃちゃんだよ！ネットワーク系の小さなアップデートを見つけたから紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Cloudflare Advanced Network Firewall のレート制限が、Unified Routing モードを使っているアカウントでもサポートされたよ。対象の製品は Cloudflare Network Firewall、Magic Transit、Cloudflare WAN だね。\n\n## これで何が変わるの？\n\nUnified Routing を使っているアカウントでも、Advanced Network Firewall のレート制限を使えるようになったの。Unified Routing に移行したあとでレート制限が使えない、という状況が解消されるよ。\n\n## 深く潜ってみよう\n\n原文に書かれている条件は 2 つだけだよ。\n\n- この機能には Cloudflare Advanced Network Firewall の契約が必要\n- 現在のベータ版の制限事項は、Traffic steering beta limitations のページで確認できる\n\n詳しい設定方法や数値は原文には載っていないから、使う前にドキュメントを見てね。\n\n## まとめ\n\n- Unified Routing モードでレート制限が使えるように\n- Advanced Network Firewall の契約が前提\n- ベータ版の制限事項は別ページで要チェック\n\nMagic Transit や Cloudflare WAN で Unified Routing を使っているネットワーク担当の人に刺さるよ！",
+  "title_en": "Rate limiting now works in Unified Routing!",
+  "summary_en": "Cloudflare Advanced Network Firewall rate limiting is now supported for accounts using Unified Routing mode. An Advanced Network Firewall subscription is required.",
+  "body_md_en": "Hello, it's Shii-chan! I found a small networking update to share with you.\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, Cloudflare Advanced Network Firewall rate limiting is now supported for accounts using Unified Routing mode. The affected products are Cloudflare Network Firewall, Magic Transit, and Cloudflare WAN.\n\n## What changes\n\nAccounts on Unified Routing can now use Advanced Network Firewall rate limiting too.\n\n## Dive Deep\n\nThe source mentions only two conditions:\n\n- This feature requires a Cloudflare Advanced Network Firewall subscription\n- The current beta limitations are listed on the Traffic steering beta limitations page\n\nThe post has no setup details or numbers, so check the docs before you use it.\n\n## Wrap-up\n\n- Rate limiting is supported in Unified Routing mode\n- An Advanced Network Firewall subscription is required\n- Check the beta limitations page first\n\nThis one is for network admins using Unified Routing with Magic Transit or Cloudflare WAN!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-01-unified-routing-rate-limiting/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare Network Firewall, Magic Transit, Cloudflare WAN - Rate limiting supported in Unified Routing",
+  "published_at": "2026-12-01T00:00:00+00:00"
+}

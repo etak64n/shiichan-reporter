@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-agentcore-agent-fleet-cost-visibility",
+  "title": "AgentCore でエージェントごとのコストが見える！ 評価の料金も最大 10 分の 1 に",
+  "summary": "Amazon Bedrock AgentCore にコスト可視化がプレビューで登場。セッション・トレース・スパン単位で見積りが分かって、評価の料金も下がったよ！",
+  "body_md": "みんな、しぃちゃんだよ！エージェントの「いくら使ったの？」に答えてくれる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、re:Invent に合わせて Amazon Bedrock AgentCore の新しいコスト可視化機能が発表されたよ。\n\n## なぜ重要なの？\n\nエージェントは、モデルを選んだりツールを呼んだり複数ステップを実行したりを動的に行うから、普通のアプリよりコストが読みにくいんだって。AgentCore はエージェント、セッション、AWS アカウントをまたいだ、ほぼリアルタイムのコスト見積りを出してくれるよ。\n\n## これで何が変わるの？\n\nパイロットから本番へ広げるときに、支出を把握しながら進められるよ！\n\n## 深く潜ってみよう\n\n- AWS Agent Registry: AgentCore Runtime 上のエージェントについて、AWS アカウントをまたいだコストと使用量を一画面で確認できる（プレビュー）\n- AgentCore Observability: セッション、トレース、スパンごとの見積りコストを表示（プレビュー）\n  - モデル推論、コンピュート、メモリ、gateway、ツールの内訳つき\n  - Amazon CloudWatch アラームでコストのしきい値を設定できる\n- 提供リージョンは US West（Oregon）、US East（N. Virginia）、US East（Ohio）\n- AgentCore Evaluations の値下げ: 組み込み評価器は 10 分の 1、カスタム評価器は 3 分の 1 に。すべてのセッションを評価しやすくなる\n\n## まとめ\n\n- エージェントとセッションごとのコスト見積りがプレビューで登場\n- Observability ではモデル推論やツールなどの内訳が分かる\n- CloudWatch アラームでしきい値を監視できる\n- Evaluations の料金は組み込み 10 倍、カスタム 3 倍安く\n\nエージェントの運用コストを説明しなきゃいけない担当者に刺さるよ！",
+  "title_en": "See the cost of every agent in AgentCore, and evaluations got cheaper too!",
+  "summary_en": "Amazon Bedrock AgentCore adds cost visibility in preview, with estimates by agent, session, trace, and span. AgentCore Evaluations prices also dropped.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This one answers the question, how much did my agent cost?\n\n## What was announced?\n\nIn AWS What's New, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore at re:Invent.\n\n## Why it matters\n\nAgents dynamically select models, invoke tools, and run multi-step workflows, so their costs are harder to predict than traditional applications. AgentCore now gives near-real-time cost estimates across agents, sessions, and AWS accounts.\n\n## What changes\n\nYou can keep an eye on spending as you scale from pilot to production!\n\n## Dive Deep\n\n- AWS Agent Registry: one view of agent cost and usage across AWS accounts for agents on AgentCore Runtime (preview)\n- AgentCore Observability: estimated costs by session, trace, and span (preview)\n  - Broken down by model inference, compute, memory, gateway, and tools\n  - You can set Amazon CloudWatch alarms for cost thresholds\n- Available in US West (Oregon), US East (N. Virginia), and US East (Ohio)\n- AgentCore Evaluations price cuts: built-in evaluators are 10x cheaper and custom evaluators 3x cheaper, so you can evaluate every session\n\n## Wrap-up\n\n- Cost estimates by agent and session arrive in preview\n- Observability breaks costs down by inference, tools, and more\n- CloudWatch alarms can watch cost thresholds\n- Evaluations pricing drops 10x for built-in and 3x for custom evaluators\n\nThis is for anyone who has to explain what their agents cost!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai",
+    "devops"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

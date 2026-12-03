@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-agentcore-harness-amazon-ergo",
+  "title": "AgentCore harness が Amazon Ergo に対応！ 会話の途中でもモデル切り替え",
+  "summary": "AgentCore のマネージドエージェントハーネスが Amazon Ergo をサポートしたよ。ハーネスの既定にも、1 回の呼び出しだけにも、セッション途中にも指定できるの！",
+  "body_md": "みんな、しぃちゃんだよ！AgentCore のハーネスで新しいモデルが選べるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AgentCore のマネージドエージェントハーネスが、Bedrock 上の Amazon の Ergo に対応したと発表されたよ。Ergo は、ソフトウェアエンジニアリングとエージェント型の仕事向けに作られた、速くて低コストなオープンウェイトの推論モデルなの。\n\n## これで何が変わるの？\n\n`amazon.ergo-1.0` をハーネスの既定にもできるし、1 回の呼び出しだけ切り替えることもできるよ。セッションの途中で切り替えても、会話はコンテキストを保ったまま、エージェントのロジックを変えなくていいんだって。\n\n## 深く潜ってみよう\n\n- ハーネスは Ergo を Amazon Bedrock Converse API で、クロスリージョン推論プロファイル経由で呼び出す\n- モデル ID にはプロファイル ID を指定する\n  - US Geo: `us.amazon.ergo-1.0`\n  - Global: `global.amazon.ergo-1.0`\n- 設定は、Bedrock のモデル設定で CreateHarness か InvokeHarness の API、または AgentCore CLI かコンソールから行う\n- US Geo ではハーネスを US East（N. Virginia）の us-east-1、US East（Ohio）の us-east-2、US West（Oregon）の us-west-2 のいずれかで動かす\n- Global では、グローバルプロファイルに対応する任意のリージョンで動かせる\n\n## まとめ\n\n- AgentCore harness が Amazon Ergo に対応\n- 既定、1 回の呼び出し、セッション途中のどれでも切り替えられる\n- US Geo と Global のプロファイル ID を指定する\n\nエージェントのモデルを、コードをいじらずに試して比べたい人に刺さるよ！",
+  "title_en": "AgentCore harness supports Amazon Ergo, and you can switch models mid-session!",
+  "summary_en": "The managed agent harness in AgentCore now supports Amazon Ergo on Bedrock. You can set it as the harness default, use it for a single invocation, or switch mid-session.",
+  "body_md_en": "Hi everyone, it's Shii-chan! You can now pick a new model in the AgentCore harness!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work.\n\n## What changes\n\nYou can set `amazon.ergo-1.0` as a harness default or switch to it for a single invocation, even mid-session. The conversation keeps its context, with no change to agent logic.\n\n## Dive Deep\n\n- The harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile\n- Set the model ID to the profile ID:\n  - US Geo: `us.amazon.ergo-1.0`\n  - Global: `global.amazon.ergo-1.0`\n- Configure it in the Bedrock model configuration with the CreateHarness or InvokeHarness APIs, or with the AgentCore CLI or Console\n- With US Geo, run your harness in US East (N. Virginia) us-east-1, US East (Ohio) us-east-2, or US West (Oregon) us-west-2\n- With Global, run your harness in any Region that supports the global profile\n\n## Wrap-up\n\n- AgentCore harness now supports Amazon Ergo\n- You can switch as a default, per invocation, or mid-session\n- Use the US Geo or Global profile ID\n\nThis is for anyone who wants to try and compare agent models without touching code!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock AgentCore harness now supports Amazon Ergo",
+  "published_at": "2026-12-01T17:00:00+00:00"
+}

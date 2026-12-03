@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-01-warp-windows-ga",
+  "title": "Windows 版 Cloudflare One Client に修正版！ キャプティブポータルのログイン画面が復活",
+  "summary": "Windows 版 Cloudflare One Client のバージョン 2026.9.4083.0 が GA。キャプティブポータル検出後にログインウィンドウが出ない不具合を直すホットフィックスだよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！Windows で Cloudflare One Client を使っている人は要チェックの更新だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Windows 版 Cloudflare One Client のバージョン 2026.9.4083.0 が GA になったよ。stable のダウンロードページから入手できるホットフィックスなの。\n\n## 今までどうだったの？\n\nバージョン 2026.7.1343.0 から 2026.9.3927.0 の Windows 版クライアントには不具合があったよ。キャプティブポータルを検出しても、アプリ内のログインウィンドウが表示されなくて、「Open login page」を選んでも何も起きなかったんだって。\n\n## これで何が変わるの？\n\nこの回帰が直って、ホテルやカフェの Wi-Fi のようなキャプティブポータルでも、ログインウィンドウから普通に認証できるようになるよ。\n\n## 深く潜ってみよう\n\n原文に書かれているのは次の点だけだよ。\n\n- 影響を受けるのは Windows 版の 2026.7.1343.0 から 2026.9.3927.0\n- 修正版は 2026.9.4083.0\n- stable リリースのダウンロードページで配布\n\n## まとめ\n\n- Windows 版の Cloudflare One Client にホットフィックスが GA\n- キャプティブポータル検出後にログインウィンドウが出ない回帰を修正\n- 該当バージョンを使っている人は更新を\n\n該当バージョンで出先のネットワークに繋げず困っていた Windows ユーザーに刺さるよ！",
+  "title_en": "Cloudflare One Client for Windows hotfix brings back the captive portal login window!",
+  "summary_en": "Cloudflare One Client for Windows version 2026.9.4083.0 is GA. This hotfix fixes the missing captive portal login window.",
+  "body_md_en": "Hello, it's Shii-chan! If you use Cloudflare One Client on Windows, check this update!\n\n## What was announced?\n\nIn the Cloudflare Changelog, Cloudflare One Client for Windows version 2026.9.4083.0 is now GA. It's a hotfix available on the stable releases downloads page.\n\n## The story so far\n\nWindows client versions 2026.7.1343.0 through 2026.9.3927.0 had a regression. The in-app captive portal login window did not appear after a captive portal was detected, and selecting Open login page had no effect.\n\n## What changes\n\nThe regression is fixed, so you can log in through the login window on captive portals again.\n\n## Dive Deep\n\nThe source says only this:\n\n- Affected: Windows versions 2026.7.1343.0 to 2026.9.3927.0\n- Fixed in: 2026.9.4083.0\n- Distributed on the stable releases downloads page\n\n## Wrap-up\n\n- A hotfix for Cloudflare One Client for Windows is GA\n- It fixes the missing captive portal login window\n- Update if you are on an affected version\n\nThis is for Windows users who couldn't get online at public networks with those versions!",
+  "emotion": "confused",
+  "importance": 2,
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-01-warp-windows-ga/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.4083.0)",
+  "published_at": "2026-12-01T22:00:00+00:00"
+}

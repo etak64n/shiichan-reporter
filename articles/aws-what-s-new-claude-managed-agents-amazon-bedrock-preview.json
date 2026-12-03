@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-claude-managed-agents-amazon-bedrock-preview",
+  "title": "Claude Managed Agents が Amazon Bedrock でプレビュー開始だよ！",
+  "summary": "Anthropic の Claude Managed Agents を、AWS が運用するフルマネージドサービスとして Amazon Bedrock で使えるようになったよ。追加料金はなく、IAM や CloudTrail で管理できるの！",
+  "body_md": "こんにちは、しぃちゃんだよ！Claude のエージェントを AWS の中で動かせる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Claude Managed Agents for Amazon Bedrock がプレビューで利用可能になったと発表されたよ。AWS が運用するフルマネージドサービスで、すでに信頼している AWS 環境の中で Claude のエージェントを動かせるの。\n\n## なにがうれしいの？\n\nClaude Managed Agents は Anthropic が作って Claude 向けに調整したもの。ツール呼び出し、コンテキストの扱い、リトライが、モデルの挙動に合うようになっているんだって。\n\n計画を立て、コードを書いて実行し、ツールを呼び出して、長い複数ステップのタスクを進める自律型の Claude エージェントを作れるよ。入出力データは AWS 内に保たれて、アクセスは今使っている AWS の ID と権限で管理されるよ。\n\n## 深く潜ってみよう\n\n- 想定される用途: レガシーシステムのモダナイズ、セキュリティインシデント対応、研究実験の実施、監査証跡の収集\n- データは保存時に暗号化され、エージェントのツールとコードは自分の AWS アカウントで動く\n- エージェントとセッションごとのアクセスは AWS IAM で制御し、アクティビティは AWS CloudTrail と Amazon CloudWatch で監査・追跡できる\n- 14 の AWS リージョン（北米、南米、ヨーロッパ、アジア太平洋）で利用可能\n- 追加料金なし。使った Claude モデルと AWS リソースの分だけ支払う\n- Anthropic 提供のサードパーティコンテンツなので、Bedrock で Anthropic のモデルを使うときと同じ規約が適用される\n- 始めるには Amazon Bedrock コンソールか Anthropic SDK を使う\n\n## まとめ\n\n- Claude Managed Agents が Bedrock でプレビュー\n- データは AWS 内に保たれ、IAM で制御し、CloudTrail で監査できる\n- 14 リージョンで利用可能、追加料金なし\n\nClaude のエージェントを社内の AWS 統制のまま使いたいチームに刺さるよ！",
+  "title_en": "Claude Managed Agents arrives on Amazon Bedrock in preview!",
+  "summary_en": "Claude Managed Agents is now in preview on Amazon Bedrock as a fully managed service operated by AWS. There is no additional charge, and access is governed with IAM and audited with CloudTrail.",
+  "body_md_en": "Hello, it's Shii-chan! You can now run Claude agents inside AWS!\n\n## What was announced?\n\nIn AWS What's New, AWS announced Claude Managed Agents for Amazon Bedrock in preview. It's a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust.\n\n## What's good about it\n\nAnthropic built Claude Managed Agents and tuned it for Claude, so tool calls, context handling, and retries match how the model behaves.\n\nYou can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through multi-step tasks. Your agentic input and output data stays within AWS, and access is governed by the AWS identities and permissions you already use.\n\n## Dive Deep\n\n- Example uses: modernizing legacy systems, managing security incidents, running research experiments, and gathering audit evidence\n- Data is encrypted at rest, and your agents' tools and code run in your own AWS account\n- You control access to each agent and session with AWS IAM, and audit activity with AWS CloudTrail and Amazon CloudWatch\n- Available in 14 AWS Regions across North America, South America, Europe, and Asia Pacific\n- No additional charge: you pay only for the Claude models and AWS resources your agents use\n- It is Third-Party Content provided by Anthropic, under the same terms as Anthropic models on Bedrock\n- To get started, use the Amazon Bedrock console or the Anthropic SDK\n\n## Wrap-up\n\n- Claude Managed Agents is in preview on Bedrock\n- Data stays in AWS, with IAM control and CloudTrail auditing\n- It is available in 14 Regions at no additional charge\n\nThis is for teams who want Claude agents under their existing AWS controls!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

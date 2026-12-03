@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ergo-open-weight-foundation-model-amazon-bedrock",
+  "title": "Amazon Ergo が Bedrock に！ 重み公開のコーディング特化モデルだよ",
+  "summary": "ソフトウェア開発とエージェント向けのオープンウェイト基盤モデル Amazon Ergo が Amazon Bedrock で使えるようになったよ。速くて低コスト、しかも SageMaker AI でファインチューニングもできるの！",
+  "body_md": "やっほー、しぃちゃんだよ！AWS から新しいモデルが来たよ、わくわくが止まらない！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Ergo が Amazon Bedrock で利用可能になったと発表されたよ。Ergo は、ソフトウェアエンジニアリングとエージェント型ワークフロー向けのオープンウェイト基盤モデルなの。\n\n## これで何が変わるの？\n\nErgo は、素早くタスクを終えることと、タスクあたりのコストが低いことを両立しているんだって。用途として挙げられているのはこんなところだよ。\n\n- 新機能の開発\n- コードのデバッグとモダナイズ\n- 複数ステップのワークフローの自動化\n\n応答が速いのでエージェントの待ち時間が減って、コストが低いから同じ予算でより多くの仕事をこなせるよ。\n\n## 深く潜ってみよう\n\n- 重みにアクセスできるので、モデルをカスタマイズしたり、どこでどう動かすか選べる。SageMaker AI で、用意済みのレシピか自前のレシピを使ってファインチューニングできる\n- Bedrock 上で推論するときは、ゼロデータ保持とゼロオペレーターアクセスなどの保護が付く（自動の不正利用検知は対象）\n- プロンプトと出力はモデルの学習に使われず、AWS の担当者も顧客データにアクセスできない\n- Ergo を含む GA の Amazon モデルの出力には、AWS の知的財産補償が適用される\n- 提供は US と Global のクロスリージョン推論\n  - US: US East（N. Virginia）、US West（Oregon）、US West（N. California）、US East（Ohio）の間だけでルーティングされ、データは US に留まる\n  - Global: モデルが有効な任意のリージョンにルーティングされ、EU やアジア太平洋も含まれる\n- 中国では利用できない\n\n## まとめ\n\n- Amazon Ergo は開発とエージェント向けのオープンウェイトモデル\n- Bedrock で US と Global のクロスリージョン推論として利用可能\n- SageMaker AI でファインチューニングできる\n- ゼロデータ保持や IP 補償など、Bedrock の保護が付く\n\nコーディングエージェントのコストと速度に悩んでいる人に刺さるよ！",
+  "title_en": "Amazon Ergo lands on Bedrock: an open weight model for coding and agents!",
+  "summary_en": "Amazon Ergo, an open weight foundation model for software engineering and agentic workflows, is now on Amazon Bedrock. It is fast, low cost per task, and can be fine-tuned on SageMaker AI.",
+  "body_md_en": "Hi everyone, it's Shii-chan! AWS has a new model and I'm so excited!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon Ergo is now available on Amazon Bedrock. Ergo is an open weight foundation model for software engineering and agentic AI workflows.\n\n## What changes\n\nErgo combines fast task completion with low cost per task. The listed uses are:\n\n- Building new features\n- Debugging and modernizing code\n- Automating multistep workflows\n\nFast responses mean agents spend less time waiting, and a low cost per task helps you complete more work within your budget.\n\n## Dive Deep\n\n- Access to the weights lets you customize the model and choose where and how to deploy it. You can fine-tune it with your data on SageMaker AI, using ready-to-use recipes or your own\n- Inference on Bedrock includes zero data retention and zero operator access, subject to automated abuse detection\n- Prompts and outputs aren't used to train models, and AWS personnel can't access customer data\n- AWS offers IP indemnity coverage for outputs of generally available Amazon models, including Ergo\n- It is offered through US and Global cross-Region inference\n  - US: requests are routed only among US East (N. Virginia), US West (Oregon), US West (N. California), and US East (Ohio), keeping data in the US\n  - Global: requests can be routed to any Region where the model is enabled, including EU and Asia Pacific\n- It is not available in China\n\n## Wrap-up\n\n- Amazon Ergo is an open weight model for engineering and agents\n- It is available on Bedrock via US and Global cross-Region inference\n- You can fine-tune it on SageMaker AI\n- Bedrock protections such as zero data retention and IP indemnity apply\n\nThis is for anyone fighting cost and speed with coding agents!",
+  "emotion": "energetic",
+  "importance": 5,
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+  "published_at": "2026-12-01T16:00:00+00:00"
+}

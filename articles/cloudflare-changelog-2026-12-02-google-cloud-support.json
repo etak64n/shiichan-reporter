@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-02-google-cloud-support",
+  "title": "Cloud Workload Security が Google Cloud に対応したよ！",
+  "summary": "Cloud Workload Security が Cloudflare と AWS に加えて Google Cloud をサポート。CWS プロキシ経由の Google Cloud API リクエストに、ポリシーのガードレールをかけられるよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！マルチクラウドで安全にエージェントや自動化を動かしたい人への発表だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloud Workload Security（CWS）が Google Cloud に対応したと発表されたよ。これまでの Cloudflare と Amazon Web Services（AWS）に加わったの。\n\n## これで何が変わるの？\n\nGoogle Cloud の API リクエストを CWS プロキシ経由にすると、リクエストが Google Cloud に届く前にポリシーのガードレールを適用できるよ。ワークロードフィルターとポリシーで、承認済みの操作を許可して、強制を有効にしたときはルール違反のリクエストをブロックできるの。たとえば、本番プロジェクトには開発プロジェクトより厳しい制御をかける、といった使い方だね。\n\n## 深く潜ってみよう\n\n- フィルターの指定: ワークロードとポリシーのフィルターで `application.name == \"GCP\"` を使うと Google Cloud のリクエストを選べる\n- 対象の絞り込み: `application.gcp.project_id`、`application.gcp.project_number`、`application.gcp.location` のフィールドで、プロジェクトとロケーションを指定できる\n- バッチリクエスト: プロキシは、Google Cloud のバッチリクエストの各パートを、それぞれ独立したリクエストとして評価する\n- バージョン: Google Cloud への対応には CWS プロキシのバージョン 0.2.0 以降が必要。新しいフィールドをフィルターで使う前に、プロキシをアップグレードする\n- ログ: このバージョンから、プロキシの Linux パッケージがインストールする systemd サービスは、ログを `/var/log/cws-proxy/` に書き、毎日ローテーションする\n\nフィールドの説明やリクエストの扱いは、Supported cloud providers のページに載っているよ。\n\n## まとめ\n\n- CWS が Google Cloud に対応（Cloudflare、AWS に追加）\n- `application.name == \"GCP\"` と project_id などのフィールドで対象を絞れる\n- バッチリクエストは各パートが別々に評価される\n- プロキシは 0.2.0 以降が必要で、ログの出力先も変わる\n\nAWS と Google Cloud の両方で、プロジェクトごとに操作を制御したいセキュリティ担当の人に刺さるよ！",
+  "title_en": "Cloud Workload Security now supports Google Cloud!",
+  "summary_en": "Cloud Workload Security now supports Google Cloud, in addition to Cloudflare and AWS. You can route Google Cloud API requests through the CWS proxy to apply policy guardrails.",
+  "body_md_en": "Hello, it's Shii-chan! This one is for people who want to run agents and automation safely across clouds!\n\n## What was announced?\n\nIn the Cloudflare Changelog, Cloudflare announced that Cloud Workload Security (CWS) now supports Google Cloud, in addition to Cloudflare and Amazon Web Services (AWS).\n\n## What changes\n\nYou can route Google Cloud API requests through the CWS proxy to apply policy guardrails before requests reach Google Cloud. With workload filters and policies, you can allow approved operations and, when enforcement is enabled, block requests that violate your rules. For example, you can apply stricter controls to production projects than to development projects.\n\n## Dive Deep\n\n- Filters: use `application.name == \"GCP\"` in workload and policy filters to select Google Cloud requests\n- Targeting: use the `application.gcp.project_id`, `application.gcp.project_number`, and `application.gcp.location` fields to target projects and locations\n- Batch requests: the proxy evaluates each part of a Google Cloud batch request as its own request\n- Version: Google Cloud support requires version 0.2.0 or later of the CWS proxy. Upgrade your proxies before using the new fields in filters\n- Logs: starting in this version, the systemd service installed by the proxy's Linux packages writes logs to `/var/log/cws-proxy/` with daily rotation\n\nField descriptions and request handling are on the Supported cloud providers page.\n\n## Wrap-up\n\n- CWS supports Google Cloud, in addition to Cloudflare and AWS\n- `application.name == \"GCP\"` and fields like project_id narrow the target\n- Each part of a batch request is evaluated separately\n- The proxy must be 0.2.0 or later, and the log location changes\n\nThis is for security folks who want per-project control across AWS and Google Cloud!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-02-google-cloud-support/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloud Workload Security - Cloud Workload Security supports Google Cloud",
+  "published_at": "2026-12-02T00:00:00+00:00"
+}

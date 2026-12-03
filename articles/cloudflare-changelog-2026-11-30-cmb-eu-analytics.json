@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-11-30-cmb-eu-analytics",
+  "title": "EU 限定アカウントでもロードバランシング分析が見られるようになったよ！",
+  "summary": "Customer Metadata Boundary を EU に設定したアカウントでも、Load Balancing の分析とヘルスイベントが EU 内に保存・提供されるようになったよ。今まで空だった分析画面がちゃんと埋まるの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Cloudflare の Load Balancing に嬉しいお知らせが来たよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Customer Metadata Boundary（CMB）を EU に設定しているアカウントでも、Load Balancing の分析が使えるようになったんだって。\n\n## 今までどうだったの？\n\nこれまでロードバランシングの分析データは US リージョンにしか無かったの。だから CMB を EU にしているアカウントでは、Load Balancing Analytics の画面が空っぽだったんだよ。\n\n## これで何が変わるの？\n\nリクエスト分析とエンドポイントのヘルスイベントが、EU の中で保存されて EU から提供されるようになったよ！データの所在地を EU に縛りたい組織でも、ロードバランサーの状況を普通に見られるようになるね。\n\n## 深く潜ってみよう\n\nEU 設定のアカウントで使えるようになったものはこれだよ。\n\n- リクエスト分析: ダッシュボードと API の両方で利用できる\n  - Traffic > Load Balancing Analytics の Overview と Latency が表示される\n  - GraphQL Analytics API の `loadBalancingRequestsAdaptive` と `loadBalancingRequestsAdaptiveGroups` が使える\n- ヘルスイベント: ダッシュボードと API の両方で利用できる\n  - Traffic > Load Balancing Analytics の Logs が表示される\n  - GraphQL Analytics API のアカウント単位の `lbHealthEvents` と `lbHealthEntitiesGroups` が使える\n\n注意点もあるよ。この変更より前の期間の分析は、不完全だったり取得できなかったりするかもしれないんだって。CMB を US にしているアカウントや、CMB を使っていないアカウントは影響を受けないよ。\n\n## まとめ\n\n- CMB を EU にしたアカウントでも Load Balancing の分析が使えるように\n- リクエスト分析とヘルスイベントは EU 内で保存・提供される\n- 変更前の期間のデータは不完全な可能性がある\n- US 設定や CMB 未使用のアカウントは影響なし\n\nEU のデータ所在地要件があって Cloudflare のロードバランシングを使っている人に刺さる更新だよ！",
+  "title_en": "Load Balancing analytics now work with Customer Metadata Boundary set to EU!",
+  "summary_en": "Accounts with Customer Metadata Boundary set to EU can now use Load Balancing analytics and health events, stored in and served from the EU.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Cloudflare has some good news for Load Balancing today!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, accounts with Customer Metadata Boundary (CMB) set to EU can now use Load Balancing analytics.\n\n## The story so far\n\nUntil now, load balancing analytics were only available in the US region. That meant the Load Balancing Analytics views were empty for accounts with CMB set to EU.\n\n## What changes\n\nRequest analytics and endpoint health events are now stored in, and served from, the EU. If you need to keep your data in the EU, you can now see how your load balancers are doing like everyone else.\n\n## Dive Deep\n\nHere is what is available for accounts with CMB set to EU:\n\n- Request analytics, in both the dashboard and the API\n  - Overview and Latency in Traffic > Load Balancing Analytics are populated\n  - The `loadBalancingRequestsAdaptive` and `loadBalancingRequestsAdaptiveGroups` datasets are available in the GraphQL Analytics API\n- Health events, in both the dashboard and the API\n  - The Logs view in Traffic > Load Balancing Analytics is populated\n  - The account-scoped `lbHealthEvents` and `lbHealthEntitiesGroups` datasets are available in the GraphQL Analytics API\n\nA heads-up: analytics for time ranges before this change might be incomplete or unavailable. Accounts with CMB set to US, and accounts without CMB, are unaffected.\n\n## Wrap-up\n\n- Load Balancing analytics now work for accounts with CMB set to EU\n- Request analytics and health events are stored in and served from the EU\n- Data from before the change may be incomplete\n- US-boundary and non-CMB accounts are unaffected\n\nThis one is for anyone with EU data residency needs who runs Cloudflare Load Balancing!",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-11-30-cmb-eu-analytics/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Load Balancing, Data Localization Suite - Load balancing analytics available with Customer Metadata Boundary set to EU",
+  "published_at": "2026-11-30T00:00:00+00:00"
+}
