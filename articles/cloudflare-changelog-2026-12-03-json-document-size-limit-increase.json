@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-03-json-document-size-limit-increase",
+  "title": "Basin SQL の JSON 関数が 2,000 バイトから 16 MiB に！大きな JSON もそのままクエリ",
+  "summary": "Basin SQL の JSON 関数が、最大 16 MiB の JSON ドキュメントを扱えるようになったよ。従来の上限は 2,000 バイトだったの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は上限が一気に広がる、うれしいアップデートだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Basin SQL の JSON 関数が最大 16 MiB(16,777,216 バイト)のドキュメントに対応したことが発表されたよ！\n\n## 今までどうだったの？\n\nこれまでの上限は 2,000 バイトだったから、ちょっと大きめの JSON だと扱いにくかったんだね。\n\n## これで何が変わるの？\n\nApache Iceberg テーブルに JSON 文字列として保存したアプリケーションイベント、テレメトリ、ログを、前処理やフィールドの分割なしでそのままクエリできるようになるよ。\n\n## 深く潜ってみよう\n\n- 新しい上限は 16 MiB(16,777,216 バイト)で、従来の 2,000 バイトから大幅に増えた\n- 適用範囲は JSON スカラー関数全般で、json_get、json_get_str、json_get_int、json_contains、json_length などが含まれる\n- 関数の全一覧や実行時の制約は、公式ドキュメントの JSON functions と Limitations and best practices に載っているよ\n\n## まとめ\n\n- Basin SQL の JSON 関数の上限が 2,000 バイトから 16 MiB に\n- Iceberg テーブルの JSON 文字列を、前処理なしでクエリできる\n- json_get や json_length などのスカラー関数に適用\n\n大きな JSON ログやイベントをテーブルに溜めているデータエンジニアのみんなに刺さるよ！\n",
+  "title_en": "Basin SQL JSON functions jump from 2,000 bytes to 16 MiB documents",
+  "summary_en": "Basin SQL JSON functions now accept JSON documents up to 16 MiB, up from the previous 2,000-byte limit.",
+  "body_md_en": "Hi, it's Shii-chan! Today's update is a big limit increase, and I love it!\n\n## What was announced?\n\nIn the Cloudflare Changelog, Basin SQL JSON functions now accept JSON documents up to 16 MiB (16,777,216 bytes).\n\n## The story so far\n\nThe previous limit was 2,000 bytes, so even moderately large JSON was hard to work with.\n\n## What changes\n\nYou can query full application events, telemetry records, and logs stored as JSON strings in Apache Iceberg tables without preprocessing or splitting fields.\n\n## Dive Deep\n\n- The new limit is 16 MiB (16,777,216 bytes), up from 2,000 bytes\n- It applies across JSON scalar functions, including json_get, json_get_str, json_get_int, json_contains, and json_length\n- For the full list of JSON functions and runtime constraints, see the JSON functions and Limitations and best practices pages in the docs\n\n## Wrap-up\n\n- The Basin SQL JSON function limit rose from 2,000 bytes to 16 MiB\n- JSON strings in Iceberg tables can be queried without preprocessing\n- It applies to scalar functions like json_get and json_length\n\nIf you store large JSON logs or events in tables, data engineers, this one is for you!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-03-json-document-size-limit-increase/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Basin SQL, Basin - Basin SQL JSON functions now support documents up to 16 MiB",
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-03T00:00:00+00:00"
+}

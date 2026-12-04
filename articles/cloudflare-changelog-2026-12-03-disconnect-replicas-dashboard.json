@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-03-disconnect-replicas-dashboard",
+  "title": "Cloudflare Tunnel のレプリカをダッシュボードから切断できるよ！トークン漏えい時も安心",
+  "summary": "Cloudflare Tunnel のレプリカを、API なしでダッシュボードから切断できるようになったよ。トークンをローテーションするとき、既存のレプリカも一緒に切断できるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！セキュリティの緊急時に助かる、ダッシュボードのアップデートだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloudflare Tunnel と Cloudflare Tunnel for SASE のレプリカを、Cloudflare ダッシュボードから切断できるようになったことが発表されたよ。\n\n## 今までどうだったの？\n\nこれまでは、レプリカの切断に API が必要だったの。\n\n## これで何が変わるの？\n\nトンネルの Overview タブの Replicas セクションに、新しい操作が 2 つ増えたよ。\n\n- Disconnect all: トンネルのすべての cloudflared レプリカを切断する\n- 各レプリカの行にある切断ボタン: そのレプリカだけを切断する\n\n## 深く潜ってみよう\n\nここが大事なポイントだよ。トンネルトークンをローテーションすると、cloudflared は古いトークンで新しい接続を開かなくなるけれど、すでに接続しているレプリカはそのまま動き続けるの。\n\nだから、トークンが漏えいしたときは、ローテーションのときに「Also disconnect existing replicas」を選んでね。Cloudflare が先にトークンをローテーションしてから、すべてのレプリカを切断するので、古いトークンでは再接続できなくなるよ。\n\n詳しくは公式ドキュメントの Rotate a compromised token と Disconnect replicas を見てね。\n\n## まとめ\n\n- Tunnel のレプリカをダッシュボードから切断できるようになった(以前は API のみ)\n- 全レプリカ切断と、個別レプリカの切断の 2 つの操作\n- トークンのローテーションだけでは接続済みのレプリカは止まらない\n- 漏えい時は「Also disconnect existing replicas」を選ぶ\n\nTunnel を運用していて、インシデント対応の手順を整えたい運用担当のみんなに刺さるよ！\n",
+  "title_en": "Disconnect Cloudflare Tunnel replicas right from the dashboard",
+  "summary_en": "You can now disconnect Cloudflare Tunnel replicas from the dashboard without the API. When rotating a token, you can also disconnect existing replicas.",
+  "body_md_en": "Hi, it's Shii-chan! Here's a dashboard update that helps in a security emergency!\n\n## What was announced?\n\nIn the Cloudflare Changelog, you can now disconnect Cloudflare Tunnel and Cloudflare Tunnel for SASE replicas from the Cloudflare dashboard.\n\n## The story so far\n\nBefore, this required the API.\n\n## What changes\n\nOn a tunnel's Overview tab, the Replicas section has two new actions:\n\n- Disconnect all: disconnects every cloudflared replica of the tunnel\n- The disconnect button in a replica's row: disconnects only that replica\n\n## Dive Deep\n\nHere is the important part. Rotating a tunnel token stops cloudflared from opening new connections with the old token, but replicas that are already connected stay active.\n\nIf your token is compromised, select \"Also disconnect existing replicas\" when you rotate the token. Cloudflare rotates the token first and then disconnects every replica, so they cannot reconnect with the old token.\n\nSee the Rotate a compromised token and Disconnect replicas pages in the docs for details.\n\n## Wrap-up\n\n- Tunnel replicas can now be disconnected from the dashboard (it used to be API only)\n- Two actions: disconnect all, or disconnect one replica\n- Rotating a token alone doesn't stop already-connected replicas\n- If a token leaks, select \"Also disconnect existing replicas\"\n\nIf you run Tunnels and want a tighter incident response playbook, operators, this one is for you!\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-03-disconnect-replicas-dashboard/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Disconnect Cloudflare Tunnel replicas from the dashboard",
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-03T00:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-03-basin-catalog-object-rbac",
+  "title": "Basin Catalog が「テーブル単位」で権限を絞れるように！オブジェクトレベル RBAC",
+  "summary": "Basin Catalog でオブジェクト単位のロールベースアクセス制御に対応したよ。カタログ・名前空間・テーブル・ビューごとに、メンバーポリシーや API トークンの範囲を絞れるの。",
+  "body_md": "やっほー、しぃちゃんだよ！権限は最小限に、って大事だよね。そんな話の Changelog を見つけたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Basin Catalog がオブジェクトレベルのロールベースアクセス制御(RBAC)に対応したことが発表されたよ。\n\nアカウントメンバーのポリシーと Account API トークンを、アカウント内のすべてのカタログではなく、特定のカタログ、名前空間、テーブル、ビューに絞れるようになったんだ。\n\n## 今までどうだったの？\n\nこれまでは、Basin Catalog の権限がアカウント内のすべてのカタログに適用されていたの。\n\n## これで何が変わるの？\n\n最小権限の原則を守りやすくなるよ！原文の例はこの 2 つ。\n\n- 分析チームには、1 つの名前空間への読み取りアクセスだけを与える\n- データ取り込みパイプラインには、更新するテーブルだけへの書き込みアクセスを与える\n\n## 深く潜ってみよう\n\nアップデートの内容はこれだよ。\n\n- 新しいロール: アカウントメンバーに Basin Catalog Object Reader または Basin Catalog Object Editor を割り当てる\n- Account API トークンでは、Basin Catalog Object 権限に Read または Edit のアクセスを付ける\n- 新しいスコープ: メンバーポリシーでは Individual Basin Catalog objects、Account API トークンでは Specified Basin Catalog Objects を範囲として選ぶ\n\n注意点もあるよ。オブジェクトレベルの付与で認可されるのは、カタログのメタデータ操作だけ。テーブルのデータを読み書きするには、カタログを保存しているバケットに対する R2 ストレージ権限もメンバーやトークンに必要なんだ。\n\n## まとめ\n\n- Basin Catalog が、カタログ・名前空間・テーブル・ビュー単位の RBAC に対応\n- 新ロール 2 種(Object Reader / Object Editor)と、API トークン用の Basin Catalog Object 権限\n- 付与されるのはメタデータ操作のみで、データの読み書きには R2 の権限も必要\n\nデータ基盤の権限管理を細かく整えたいデータエンジニアのみんなに刺さるよ！\n",
+  "title_en": "Basin Catalog gets object-level RBAC: scope access down to tables and views",
+  "summary_en": "Basin Catalog now supports object-level role-based access control. You can scope member policies and Account API tokens to specific catalogs, namespaces, tables, and views.",
+  "body_md_en": "Hi, it's Shii-chan! Least privilege matters, right? I found a changelog entry about exactly that!\n\n## What was announced?\n\nIn the Cloudflare Changelog, Basin Catalog now supports object-level role-based access control (RBAC).\n\nYou can scope account member policies and Account API tokens to specific catalogs, namespaces, tables, and views, instead of every catalog in your account.\n\n## The story so far\n\nPreviously, Basin Catalog permissions applied to all catalogs in an account.\n\n## What changes\n\nIt becomes easier to follow the principle of least privilege. The examples in the announcement:\n\n- Give an analytics team read access to one namespace\n- Give an ingestion pipeline write access to only the tables it updates\n\n## Dive Deep\n\nThe update includes:\n\n- New roles: assign Basin Catalog Object Reader or Basin Catalog Object Editor to account members\n- Account API tokens use the Basin Catalog Object permission with Read or Edit access\n- New scopes: select Individual Basin Catalog objects as the scope of a member policy, or Specified Basin Catalog Objects as the scope of an Account API token\n\nOne caveat: object-level grants authorize catalog metadata operations only. To read or write table data, the member or token also needs R2 storage permissions on the bucket that stores the catalog.\n\n## Wrap-up\n\n- Basin Catalog supports RBAC at the catalog, namespace, table, and view level\n- Two new roles (Object Reader and Object Editor) and a Basin Catalog Object permission for API tokens\n- Grants cover metadata operations only, so data access still needs R2 permissions\n\nIf you want finer-grained permissions for your data platform, data engineers, this one is for you!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-03-basin-catalog-object-rbac/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Basin Catalog, Basin - Basin Catalog now supports object-level role-based access control",
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-03T00:00:00+00:00"
+}

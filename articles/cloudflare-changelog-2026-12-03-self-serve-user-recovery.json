@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-03-self-serve-user-recovery",
+  "title": "2FA デバイスをなくしても Support なしで復旧できるよ！Cloudflare の Recovery center",
+  "summary": "2FA デバイスもバックアップコードも失くしたとき、Support に連絡せずに Cloudflare のユーザープロファイルを復旧できるようになったよ。メール認証と請求情報の確認、24 時間の待機期間がポイントなの。",
+  "body_md": "みんな、しぃちゃんだよ！スマホをなくして 2FA に入れない、って本当にヒヤッとするよね。そんな時のアップデートだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、2 要素認証(2FA)デバイスとバックアップコードを両方失くしても、Support に連絡せずにユーザープロファイルを復旧できるようになったことが発表されたよ。\n\n## これで何が変わるの？\n\n新しい Recovery center に、ユーザープロファイルの復旧方法がまとまったよ。\n\n- パスワードを忘れた\n- 2FA デバイスを失くした\n- サインイン用のメールにアクセスできない\n- どのメールでサインインしているか忘れた\n\n## 深く潜ってみよう\n\n復旧に必要なものはこの 3 つ！\n\n- メールの確認コード\n- 直近の請求書の請求金額(USD)と請求日\n- 登録されている支払い情報(カードまたは PayPal)。カードの場合は下 4 桁と有効期限\n\n流れはこうなっているよ。\n\n- まず、ワンタイムコードでメールアドレスの所有を確認する\n- 次に、請求書の金額・日付と支払い情報を入力する\n- 認証後、24 時間の待機期間(クーリングオフ)をおいてから、Cloudflare がプロファイルから 2FA を削除する\n- 本人が依頼していない場合に備えて、キャンセル用のリンクがメールで届く\n\n始めるには、ダッシュボードのログイン画面で「Trouble Signing In」を選ぶか、Recovery center に直接アクセスしてね。詳しくは公式ドキュメントの Account recovery と Two-factor authentication を見てね。\n\n## まとめ\n\n- 2FA デバイスとバックアップコードを失くしても、Support なしで復旧できる\n- 必要なのは、メール確認コード、直近の請求書の金額と日付、登録済みの支払い情報\n- 認証後 24 時間の待機があり、キャンセル用リンクがメールで届く\n- ログイン画面の「Trouble Signing In」から始められる\n\nCloudflare アカウントを個人で使っているみんな、特に 2FA の端末を機種変更しがちなみんなに刺さるよ！\n",
+  "title_en": "Lost your 2FA device? Recover your Cloudflare profile without contacting Support",
+  "summary_en": "If you lose your 2FA device and backup codes, you can now recover your Cloudflare user profile without contacting Support. It uses email verification, billing details, and a 24-hour cooling-off period.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Losing your phone and getting locked out of 2FA is a real heart-stopper. Here's an update for that moment!\n\n## What was announced?\n\nIn the Cloudflare Changelog, if you lose your two-factor authentication (2FA) device and backup codes, you can now recover your Cloudflare user profile without contacting Support.\n\n## What changes\n\nThe new Recovery center brings all user profile recovery options together in one place:\n\n- You forgot your password\n- You lost your 2FA device\n- You lost access to your sign-in email\n- You forgot which email you use to sign in\n\n## Dive Deep\n\nRecovery requires these three things:\n\n- An email verification code\n- The charge amount in USD and charge date from your most recent invoice\n- The payment details on file (card or PayPal). For cards, the last four digits and expiration date\n\nThe flow:\n\n- First, you confirm ownership of your email address with a one-time code\n- Then you enter the charge amount and date from your invoice, along with your payment details\n- After verification, there is a 24-hour cooling-off period before Cloudflare removes 2FA from your profile\n- Cloudflare emails you a cancellation link in case you did not request recovery\n\nTo start, select \"Trouble Signing In\" on the Cloudflare dashboard login page, or go directly to the Recovery center. See the Account recovery and Two-factor authentication pages in the docs for more.\n\n## Wrap-up\n\n- You can recover without Support after losing both your 2FA device and backup codes\n- You need an email code, your latest invoice amount and date, and your payment details on file\n- A 24-hour wait follows verification, and a cancellation link is emailed to you\n- Start from \"Trouble Signing In\" on the login page\n\nIf you use a personal Cloudflare account, especially if you often swap phones, this one is for you!\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-03-self-serve-user-recovery/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare Fundamentals - Recover access to your User Profile after losing your 2FA device.",
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "published_at": "2026-12-04T19:06:10+00:00"
+}

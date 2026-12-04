@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-04-consume-latency",
+  "title": "K2 Consume のレイテンシが約半分に！中央値 1.19 秒から 0.63 秒へ",
+  "summary": "Cloudflare K2 の Consume が、レコードを返すリクエストで 41〜49% 低レイテンシになったよ。バックログを追いかけるサブスクリプションは、1 時間あたり約 170% 多くのバッチを消費できるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！設定を何も変えなくても速くなる、うれしいアップデートだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、K2 の Consume が低レイテンシ・高スループットになったことが発表されたよ。\n\n## 今までどうだったの？\n\nConsume は、まずストリームの中でバッチが始まる位置を探して(seek)、それからレコードを読む、という流れだよ。今回の改善は、この seek のフェーズを最適化したもの。K2 がレコードを読み始めるのが早くなったんだね。\n\n## これで何が変わるの？\n\n- レコードを返す Consume リクエストは、パーセンタイルを通して 41〜49% 低レイテンシに\n- バックログに追いついているサブスクリプションは、中央値のレイテンシが 71% 低下して、1 時間あたり約 170% 多くのバッチを消費できる\n- 何も変更しなくていい。すべてのサブスクリプションと既存の Consume API に適用される\n\n## 深く潜ってみよう\n\nレコードを返す Consume リクエストのレイテンシはこうだよ。\n\n- 中央値: 1.19 秒 → 0.63 秒(47% 低下)\n- p90: 2.41 秒 → 1.28 秒(47% 低下)\n- p95: 2.73 秒 → 1.39 秒(49% 低下)\n- p99: 3.43 秒 → 2.01 秒(41% 低下)\n\n新しいレコードがない poll も含めた、すべての Consume リクエストではこうなるよ。\n\n- p95: 1.03 秒 → 0.85 秒(18% 低下)\n- p99: 2.26 秒 → 1.31 秒(42% 低下)\n\n最新レコードから遅れているサブスクリプションほど効果が大きくて、中央値の Consume レイテンシが 2.0 秒から 0.6 秒に下がり、バックログに早く追いつけるようになったよ。\n\n## まとめ\n\n- K2 Consume の seek フェーズを最適化して、レコードを返すリクエストの中央値が 1.19 秒から 0.63 秒に\n- p99 も 3.43 秒から 2.01 秒に改善\n- バックログ中のサブスクリプションは中央値 2.0 秒から 0.6 秒で、1 時間あたり約 170% 多くのバッチを消費\n- 設定変更は不要で、全サブスクリプションに自動適用\n\nK2 でストリームを消費している開発者のみんなに、何もしなくても効く朗報だよ！\n",
+  "title_en": "K2 Consume latency nearly halved: median down from 1.19 s to 0.63 s",
+  "summary_en": "Cloudflare K2 Consume requests that return records now have 41% to 49% lower latency. Subscriptions catching up on a backlog consume about 170% more batches per hour.",
+  "body_md_en": "Hi, it's Shii-chan! Here's a nice update that makes things faster without any changes on your side!\n\n## What was announced?\n\nIn the Cloudflare Changelog, K2 Consume now has lower latency and higher throughput.\n\n## The story so far\n\nEach Consume first finds where in the stream its batch starts (a seek), then reads the records. This improvement optimizes the seek phase, so K2 starts reading records sooner.\n\n## What changes\n\n- Consume requests that return records have 41% to 49% lower latency across percentiles\n- Subscriptions catching up on a backlog see 71% lower median latency and consume about 170% more batches per hour\n- You do not need to change anything. The improvements apply to every subscription and to the existing Consume API\n\n## Dive Deep\n\nLatency of Consume requests that return records:\n\n- Median: 1.19 s to 0.63 s (47% lower)\n- p90: 2.41 s to 1.28 s (47% lower)\n- p95: 2.73 s to 1.39 s (49% lower)\n- p99: 3.43 s to 2.01 s (41% lower)\n\nLatency of all Consume requests, including polls that return no new records:\n\n- p95: 1.03 s to 0.85 s (18% lower)\n- p99: 2.26 s to 1.31 s (42% lower)\n\nSubscriptions that are far behind the newest records see the largest reduction. Their median Consume latency dropped from 2.0 seconds to 0.6 seconds, so they catch up on a backlog sooner.\n\n## Wrap-up\n\n- Optimizing the seek phase cut the median for record-returning requests from 1.19 s to 0.63 s\n- p99 improved from 3.43 s to 2.01 s\n- Subscriptions with a backlog went from a 2.0 s to 0.6 s median and consume about 170% more batches per hour\n- No configuration change is needed, and it applies to all subscriptions\n\nIf you consume streams with K2, developers, this is good news that works without any effort!\n",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-04-consume-latency/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "K2 - Lower latency and higher throughput for K2 Consume",
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-04T19:06:12+00:00"
+}

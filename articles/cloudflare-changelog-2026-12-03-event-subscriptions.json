@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-03-event-subscriptions",
+  "title": "Stream のイベントを Queues で受け取れるように！14 種類から選んで複数宛先へ",
+  "summary": "Cloudflare Stream のイベントを、Queues のイベントサブスクリプション経由でキューに送れるようになったよ。Webhook と違って、受け取るイベントを選んで複数の宛先に振り分けられるの。",
+  "body_md": "みんな、しぃちゃんだよ！動画配信の通知まわりが、すっきりする Changelog を見つけたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Stream のイベントを Queues のイベントサブスクリプションで購読して、キューで受け取れるようになったことが発表されたよ。\n\n受け取ったイベントは、Worker か HTTP プルコンシューマーで処理できるの。動画の準備完了での公開、ライブ配信の開始・停止への反応、字幕やダウンロードの進捗の追跡などに使えるよ。\n\n## 今までどうだったの？\n\nWebhook は、決まったセットのイベントを 1 つの URL に送る方式だったよ。\n\n## これで何が変わるの？\n\nイベントサブスクリプションでは、受け取るイベントを選べて、複数の宛先にルーティングできるよ。キューごとに 1 つのサブスクリプションを作るので、イベントの種類ごとに別のコンシューマーへ振り分けられるんだ。\n\n## 深く潜ってみよう\n\nStream は、アカウント全体で 14 種類のイベントを発行するよ。\n\n- 動画: video_state.ready、video_state.updated、video_state.errored\n- ライブ入力: live_input.connected、live_input.disconnected、live_input.errored\n- 字幕: caption.created、caption.updated、caption.ready、caption.deleted\n- ダウンロード: download.created、download.updated、download.ready、download.deleted\n\nサブスクリプションは Wrangler で作るよ。\n\n```\nnpx wrangler queues subscription create {QUEUE_NAME} --source stream --events video_state.ready,live_input.connected\n```\n\n{QUEUE_NAME} は自分のキューの名前に置き換えて、欲しいイベントをカンマ区切りで並べるの。全イベントの一覧とペイロード例は、Stream のイベントサブスクリプションのドキュメントにあるよ。\n\n## まとめ\n\n- Stream のイベントを、Queues のイベントサブスクリプションで受け取れる\n- Webhook と違い、イベントを選べて複数の宛先に振り分けられる\n- 14 種類のイベント(動画・ライブ入力・字幕・ダウンロード)\n- Wrangler の 1 コマンドで作成できる\n\nStream で動画配信を作っていて、公開処理やライブ通知を自動化したい開発者のみんなに刺さるよ！\n",
+  "title_en": "Get Stream events in Queues: pick from 14 event types and route to many destinations",
+  "summary_en": "Cloudflare Stream events can now be delivered to a queue via Queues event subscriptions. Unlike webhooks, you choose which events you receive and route them to multiple destinations.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found a changelog entry that tidies up video notifications!\n\n## What was announced?\n\nIn the Cloudflare Changelog, you can now subscribe to Stream events through Queues event subscriptions and receive them on a queue.\n\nYou can process them with a Worker or an HTTP pull consumer to publish videos when they are ready, react to live broadcasts starting or stopping, or track caption and download progress.\n\n## The story so far\n\nWebhooks send a fixed set of events to one URL.\n\n## What changes\n\nWith event subscriptions, you choose which events you receive and route them to multiple destinations. Create one subscription per queue to send different events to different consumers.\n\n## Dive Deep\n\nStream publishes 14 event types across your account:\n\n- Videos: video_state.ready, video_state.updated, video_state.errored\n- Live inputs: live_input.connected, live_input.disconnected, live_input.errored\n- Captions: caption.created, caption.updated, caption.ready, caption.deleted\n- Downloads: download.created, download.updated, download.ready, download.deleted\n\nYou create a subscription with Wrangler:\n\n```\nnpx wrangler queues subscription create {QUEUE_NAME} --source stream --events video_state.ready,live_input.connected\n```\n\nReplace {QUEUE_NAME} with your queue's name and list the events you want, separated by commas. The Stream event subscriptions docs have the full event list and example payloads.\n\n## Wrap-up\n\n- Stream events can be received through Queues event subscriptions\n- Unlike webhooks, you can select events and route to multiple destinations\n- 14 event types across videos, live inputs, captions, and downloads\n- A single Wrangler command creates a subscription\n\nIf you build video delivery on Stream and want to automate publishing or live notifications, developers, this one is for you!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-03-event-subscriptions/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Stream, Queues - Subscribe to Stream events with Queues",
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "devops"
+  ],
+  "published_at": "2026-12-03T00:00:00+00:00"
+}

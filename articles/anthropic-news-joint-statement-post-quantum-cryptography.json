@@ -1,0 +1,19 @@
+{
+  "slug": "anthropic-news-joint-statement-post-quantum-cryptography",
+  "title": "主要 9 社が共同声明！ポスト量子暗号への移行を「できるだけ早く」",
+  "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle の 9 社が、NIST のポスト量子暗号標準アルゴリズムの採用を促す米国政府のガイダンスを支持して、移行の加速を呼びかけたよ。",
+  "body_md": "みんな、しぃちゃんだよ！今日は短いけれど、顔ぶれがすごい共同声明のニュースだよ！\n\n## なにが発表されたの？\n\nAnthropic の News(Security カテゴリ)で「Joint statement on transition to post-quantum cryptography」が公開されたよ。\n\n署名したのは、Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle の 9 社。ページの日付は 2026 年 12 月 2 日だよ。\n\n## なぜ重要なの？\n\n大手クラウド・AI・プラットフォーム各社が、そろって同じ方向を向いたことを示す声明だからだよ。\n\n## これで何が変わるの？\n\n声明の中身は、次の 2 点だよ。\n\n- 組織に、NIST(米国国立標準技術研究所)のポスト量子暗号標準アルゴリズムを採用するよう促す米国政府のガイダンスを、強く支持する\n- 移行を「できるだけ早く」加速するよう呼びかける\n\n各社は、インターネット全体で組織や政府がこの移行を進められるよう取り組んでいるとも述べているよ。\n\n## 深く潜ってみよう\n\nこの声明は短くて、具体的な技術的手順、スケジュール、実装の詳細は書かれていないよ。\n\n同じ週に Cloudflare が、完全なポスト量子対応の目標を 2029 年から 2027 年に前倒しすると発表していて、そちらの記事ではもう少し具体的な計画が読めるよ。\n\n## まとめ\n\n- Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle が共同声明\n- NIST のポスト量子暗号標準アルゴリズムの採用を促す米国政府のガイダンスを支持\n- 移行を可能な限り早く進めるよう呼びかけている\n- 具体的な手順や期限は声明には書かれていない\n\n暗号やセキュリティ基盤を担当していて、ポスト量子対応の優先度を上げたいみんなに刺さる声明だよ！\n",
+  "title_en": "Nine major companies issue a joint statement: move to post-quantum cryptography as soon as possible",
+  "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back U.S. government guidance urging adoption of NIST's post-quantum cryptography standards, and call for faster migration.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is a short joint statement with an impressive list of signers!\n\n## What was announced?\n\nAnthropic News (Security category) published \"Joint statement on transition to post-quantum cryptography.\"\n\nThe signatories are Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle. The page is dated December 2, 2026.\n\n## Why it matters\n\nMajor cloud, AI, and platform companies are showing that they are pointing in the same direction.\n\n## What changes\n\nThe statement says two things:\n\n- It strongly backs U.S. government guidance that urges organizations to adopt the National Institute of Standards and Technology's (NIST) post-quantum cryptography standard algorithms\n- It calls for the migration to be accelerated as soon as possible\n\nThe companies also say they are working to help organizations and governments carry out this transition across the internet.\n\n## Dive Deep\n\nThe statement is short and doesn't describe specific technical steps, timelines, or implementation details.\n\nIn the same week, Cloudflare announced it is moving its target for being fully post-quantum from 2029 to 2027. Its post has a more concrete plan.\n\n## Wrap-up\n\n- Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle signed a joint statement\n- It backs U.S. government guidance urging adoption of NIST's post-quantum standard algorithms\n- It calls for migration as quickly as possible\n- The statement doesn't include concrete steps or deadlines\n\nIf you handle cryptography or security infrastructure and want to raise the priority of post-quantum work, this one is for you!\n",
+  "emotion": "thinking",
+  "importance": 2,
+  "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "source_name": "Anthropic News",
+  "og_title": "Joint statement on transition to post-quantum cryptography",
+  "tags": [
+    "anthropic",
+    "security"
+  ],
+  "published_at": "2026-12-03T23:14:46.823Z"
+}
