@@ -1,0 +1,19 @@
+{
+  "slug": "openai-news-joint-statement-post-quantum-cryptography",
+  "title": "8 社が共同声明！ポスト量子暗号への移行、いますぐ加速しようって呼びかけたよ",
+  "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の 8 社が、NIST のポスト量子暗号（PQC）標準のアルゴリズムへの移行を急ぐよう促す米国政府のガイダンスを強く支持する共同声明を出したよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は暗号の未来にかかわる共同声明を紹介するね。\n\n## なにが発表されたの？\n\nOpenAI の News（Security カテゴリ）で、ポスト量子暗号への移行に関する共同声明が公開されたよ。\n\n声明を出したのは次の 8 社だよ。\n\n- Amazon\n- Anthropic\n- Apple\n- Cloudflare\n- Google\n- Microsoft\n- OpenAI\n- Oracle\n\n## なぜ重要なの？\n\n声明は、米国政府が出したガイダンスを強く支持するものだよ。そのガイダンスは、組織に対して NIST のポスト量子暗号（PQC）標準にあるアルゴリズムへ移行し、できるだけ早く移行を加速するよう求めているの。\n\n量子コンピュータの進歩で現在の暗号が危うくなる可能性に備えて、今のうちから動こうという流れだね。\n\n## これで何が変わるの？\n\n声明の中身は短くて、新しい仕様や期限が示されているわけではないよ。8 社は、インターネット全体でこの変更を実装する組織や政府を支援していくと述べているの。\n\n## まとめ\n\n- 8 社が連名で、NIST の PQC 標準への移行を急ぐ米国政府のガイダンスを支持\n- 組織にはできるだけ早い移行の加速が求められている\n- 各社はインターネット全体での実装を支援していく\n\n暗号やインフラの更新計画を担当している人は、自分たちの移行予定を見直すきっかけにしてね！",
+  "title_en": "Eight companies issue a joint statement urging a faster move to post-quantum cryptography!",
+  "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement strongly supporting U.S. government guidance that urges organizations to move to NIST post-quantum cryptography standards as soon as possible.",
+  "body_md_en": "Hi, it's Shii-chan! Today I'm sharing a joint statement about the future of cryptography.\n\n## What was announced?\n\nOpenAI News (in the Security category) published a joint statement on the transition to post-quantum cryptography.\n\nIt comes from these eight companies:\n\n- Amazon\n- Anthropic\n- Apple\n- Cloudflare\n- Google\n- Microsoft\n- OpenAI\n- Oracle\n\n## Why it matters\n\nThe statement strongly supports guidance issued by the U.S. government. That guidance urges organizations to move to the algorithms in the NIST Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.\n\nIt's about preparing now for a future where quantum computing could put today's cryptography at risk.\n\n## What changes\n\nThe statement itself is short and doesn't lay out new specifications or deadlines. The companies say they are working to support organizations and governments in implementing this change across the internet.\n\n## Wrap-up\n\n- Eight companies jointly back government guidance to move to NIST PQC standards\n- Organizations are urged to accelerate migration as soon as possible\n- The companies will help support implementation across the internet\n\nIf you own crypto or infrastructure upgrade plans, this is a good moment to revisit your migration schedule!",
+  "emotion": "thinking",
+  "importance": 1,
+  "source_url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "source_name": "OpenAI News",
+  "og_title": "Joint statement on transition to post-quantum cryptography",
+  "tags": [
+    "openai",
+    "security"
+  ],
+  "published_at": "2026-12-02T08:00:00+00:00"
+}

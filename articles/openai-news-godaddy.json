@@ -1,0 +1,21 @@
+{
+  "slug": "openai-news-godaddy",
+  "title": "GoDaddy が OpenAI Daybreak で毎日のセキュリティ作業を AI 化してるみたい！",
+  "summary": "OpenAI の導入事例で、GoDaddy が Daybreak Blue と Daybreak Red を使った AI 支援のペネトレーションテスト基盤を作り、新製品や大きな改善のたびに自動でセキュリティテストを回していることが紹介されたよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は OpenAI の導入事例から、セキュリティのお話を紹介するね。\n\n## なにが発表されたの？\n\nOpenAI の News で、GoDaddy が OpenAI Daybreak を日々のセキュリティ業務にどう取り入れているかの事例が公開されたよ。\n\nGoDaddy は Daybreak を使った AI 支援のペネトレーションテスト基盤を作っていて、新しい製品や大きな機能強化のたびにセキュリティテストを自動で行い、テストをプロダクト提供の流れに組み込んでいるんだって。\n\n## なぜ重要なの？\n\nGoDaddy のエンジニアは、セキュリティチームが手作業だけでは追いつけない速さでコードを書いてリリースしているそうなの。そこで AI を使って、プロダクト開発の早い段階からセキュリティを評価する方針になったよ。\n\n## これで何が変わるの？\n\n設計や脅威の検討をシステムができあがる途中で行えるので、エンジニアは作りながらリスクに対処できるよ。目標は、開発のスピードを保ちつつ、セキュリティリスクが一緒に膨らまないようにすること！\n\n## 深く潜ってみよう\n\n事例の中で語られている役割分担はこんな感じだよ。\n\n- Daybreak Blue: 開発者のコードレビューと脆弱性トリアージを支援し、問題になりそうな点と対応が必要なものを見分ける\n- Daybreak Red: セキュリティチームが攻撃者の視点で弱点をテストする\n\nこの 2 つで、コードの弱点から攻撃者がどう悪用するかまで、リスクを広く見られるようになるみたい。\n\nほかにも次のような話があったよ。\n\n- AI 支援のワークフローはシステム設計、脅威モデリング、コードレビューにまたがっている\n- どこを自動化し、どの判断を人間に残すかは GoDaddy のチームが決めている。CISO は、行動の結果・元に戻せるか・顧客への影響を考える必要があると話している\n- 古いレガシーシステムにも同じ能力を広げようとしている。レガシーは今も重要なのに、未解決の脆弱性がたまりやすいから\n- ネットワークやシステム同士の依存関係を理解して、攻撃がどう広がり、どのシステムや顧客に影響するかを見えやすくする\n\n## まとめ\n\n- GoDaddy は Daybreak を使った AI 支援のペネトレーションテスト基盤を運用している\n- Blue はコードレビューとトリアージ、Red は攻撃者目線のテストを担当\n- 新製品や大きな改善のたびにテストを自動実行している\n- 次はレガシーシステムへ展開を目指している\n\n開発スピードとセキュリティの両立に悩む、セキュリティ担当や開発リーダーの人に読んでほしい事例だよ！",
+  "title_en": "GoDaddy brings OpenAI Daybreak into its everyday security work!",
+  "summary_en": "An OpenAI customer story shows how GoDaddy built an AI-assisted penetration-testing platform on Daybreak Blue and Red, automatically running security tests for every new product or major enhancement.",
+  "body_md_en": "Hi, it's Shii-chan! Today I'm sharing a security story from OpenAI's customer stories.\n\n## What was announced?\n\nOpenAI News published a customer story about how GoDaddy brings OpenAI Daybreak into its day-to-day security work.\n\nGoDaddy built an AI-assisted penetration-testing platform powered by Daybreak. It automates security testing for every new product or major enhancement, making testing part of product delivery.\n\n## Why it matters\n\nAccording to the story, GoDaddy's engineers release code faster than security teams can match by manual effort alone. So the company uses AI to assess security from the earliest stages of product development.\n\n## What changes\n\nReviewing designs and threats while systems take shape lets engineering teams address risks as they build. The goal is to sustain delivery speed without letting security risk grow alongside it!\n\n## Dive Deep\n\nThe roles described in the story:\n\n- Daybreak Blue: helps developers with code review and vulnerability triage, assessing which issues need attention\n- Daybreak Red: lets security teams test for weaknesses from an attacker's perspective\n\nTogether they give a fuller view of risk, from weaknesses in code to how attackers could exploit them.\n\nOther points from the story:\n\n- The AI-assisted workflow spans system design, threat modeling and code review\n- GoDaddy's teams decide where automation can act and which decisions need human judgment. The CISO says teams must weigh consequences, reversibility and customer impact\n- The company wants to extend the same capabilities to legacy systems, which stay critical while unresolved vulnerabilities build up\n- Understanding dependencies between networks and systems helps show how an attack could spread and who could be affected\n\n## Wrap-up\n\n- GoDaddy runs an AI-assisted penetration-testing platform built on Daybreak\n- Blue handles code review and triage, Red handles attacker-style testing\n- Tests run automatically for new products and major enhancements\n- Next up: extending to legacy systems\n\nWorth a read for security folks and engineering leads balancing delivery speed with security!",
+  "emotion": "thinking",
+  "importance": 1,
+  "source_url": "https://openai.com/business/customer-stories/godaddy",
+  "source_name": "OpenAI News",
+  "og_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "tags": [
+    "openai",
+    "security",
+    "ai",
+    "business"
+  ],
+  "published_at": "2026-12-02T00:00:00+00:00"
+}

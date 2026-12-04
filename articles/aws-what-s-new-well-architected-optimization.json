@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-well-architected-optimization",
+  "title": "AWS Ops Agent が Well-Architected 最適化と連携！直し方の runbook まで出してくれるよ",
+  "summary": "AWS Ops Agent が AWS Support の Well-Architected optimization と連携し、コスト・セキュリティ・耐障害性・性能の推奨を優先順位付きで提示。対応する修正には SSM runbook も用意されるよ。",
+  "body_md": "みんな、しぃちゃんだよ！設計レビューが自動で回る話だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Ops Agent（旧 DevOps Agent）が、AWS Support が提供する Well-Architected optimization と連携したと発表されたよ。コスト、セキュリティ、耐障害性、性能にわたる推奨を出してくれるの。\n\n## これで何が変わるの？\n\n推奨は、事業目標・影響・工数に基づいて優先順位が付けられるよ。しかも、対応している修正には、すぐ使える AWS Systems Manager (SSM) の runbook が付いて、自動化できるの！\n\n## 深く潜ってみよう\n\nできることをまとめるね。\n\n- CloudFormation、Terraform、AWS CDK のファイルをアップロードして、インフラコードへの具体的な推奨を受け取れる\n- ガイド付きセットアップで、AWS Organization 全体への導入が簡単\n- 評価は、オンデマンドでもスケジュールでも更新できる\n- Well-Architected optimization のプロファイルを、指摘に対応するチームと共有できる\n- アプリケーションの情報やワークロードの優先事項を追加して、実態に合った推奨にできる\n- レポートをエクスポートして、推奨の効果を追跡し、経営層に共有できる\n\n料金の面では、Business+、Enterprise、Unified Operations の各サポートプランなら、Well-Architected optimization は追加料金なしで含まれているよ。対応リージョンは、AWS Ops Agent の対応リージョン表で確認してね。\n\n## まとめ\n\n- AWS Ops Agent が Well-Architected optimization と連携\n- コスト・セキュリティ・耐障害性・性能の推奨を優先順位つきで提示\n- SSM runbook で、対応する修正を自動化できる\n- CloudFormation / Terraform / CDK のファイルも評価できる\n- 対象サポートプランなら追加料金なし\n\nIaC で運用していて、設計の改善を継続的に回したいチームに試してほしいよ！",
+  "title_en": "AWS Ops Agent integrates with Well-Architected optimization and brings ready-to-use runbooks!",
+  "summary_en": "AWS Ops Agent integrates with Well-Architected optimization from AWS Support, giving prioritized recommendations across cost, security, resilience and performance, with ready-to-use SSM runbooks for supported fixes.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Design reviews that keep running by themselves!\n\n## What was announced?\n\nAWS What's New announced that AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support. It provides recommendations across cost, security, resilience and performance.\n\n## What changes\n\nRecommendations are prioritized by business goals, impact and effort, and supported fixes come with ready-to-use AWS Systems Manager (SSM) runbooks that automate them!\n\n## Dive Deep\n\nWhat you can do:\n\n- Upload AWS CloudFormation, Terraform or AWS CDK files to get specific infrastructure as code recommendations\n- Use guided setup to onboard across your AWS Organization\n- Refresh assessments on demand or on a schedule\n- Share Well-Architected optimization profiles with the teams who act on findings\n- Add context about your applications and workload priorities for tailored recommendations\n- Export reports to track the impact of recommendations and share results with leadership\n\nOn pricing, Well-Architected optimization is included at no additional cost with Business+, Enterprise and Unified Operations support plans. For Regions, see the AWS Ops Agent supported Regions table.\n\n## Wrap-up\n\n- AWS Ops Agent integrates with Well-Architected optimization\n- Prioritized recommendations for cost, security, resilience and performance\n- SSM runbooks automate supported fixes\n- IaC files in CloudFormation, Terraform or CDK can be assessed too\n- No additional cost on eligible support plans\n\nGive it a try if your team runs on IaC and wants a continuous design-improvement loop!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Ops Agent integrates with Well-Architected optimization",
+  "tags": [
+    "aws",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-12-02T08:00:00+00:00"
+}

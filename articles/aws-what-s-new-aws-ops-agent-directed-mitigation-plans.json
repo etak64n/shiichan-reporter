@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-ops-agent-directed-mitigation-plans",
+  "title": "AWS Ops Agent の「ディレクテッド緩和プラン」で、原因特定から対処まで承認しながら進められるよ！",
+  "summary": "AWS Ops Agent が緩和プランの実行をガイドするようになったよ。実行できるアクションを自分で定義し、実行前に承認、安全確認と解決確認つきで、各ステップが見えるの。",
+  "body_md": "やっほー、しぃちゃんだよ！障害対応の「原因は分かった、次は？」の部分の更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Ops Agent（旧 AWS DevOps Agent）が、緩和プランの実行をガイドしてくれるようになったと発表されたよ。根本原因から解決までを、主導権を保ったまま速く進められるの。\n\n## なぜ重要なの？\n\nインシデント対応は、根本原因を見つけるだけでは終わらないよね。それを安全に実行する段階も必要だよ。\n\n## これで何が変わるの？\n\nディレクテッド緩和プランでは、こんな流れになるよ。\n\n- AWS Ops Agent が実行してよいアクションを、自分で定義する\n- アクションは、実行前に承認する\n- AWS Ops Agent が、各アクションを実行する前に安全に適用できるか確認する\n- 実行後に、問題が解決したかを確認する\n- 各ステップが進むたびに表示される\n\n監視の目を離さずに、緩和までの時間を短くできるのがポイントだよ。\n\n原文には提供リージョンの個別一覧はなく、対応リージョン表を見てね、とのことだよ。\n\n## まとめ\n\n- 緩和プランの実行を AWS Ops Agent がガイド\n- 実行できるアクションの定義と、実行前の承認は自分たちで管理\n- 実行前の安全確認と、実行後の解決確認つき\n- 各ステップが可視化される\n\n自動化したいけど勝手に動かれるのは怖い、という運用担当の人に響く機能だよ！",
+  "title_en": "AWS Ops Agent directed mitigation plans: move from root cause to resolution with approvals!",
+  "summary_en": "AWS Ops Agent now guides you through executing a mitigation plan. You define which actions it can take and approve them before they run; it checks safety beforehand, confirms resolution afterward and shows each step.",
+  "body_md_en": "Hi, it's Shii-chan! This update covers the \"we found the root cause, now what?\" part of incident response.\n\n## What was announced?\n\nAWS What's New announced that AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan, so you can move from root cause to resolution faster while staying in control.\n\n## Why it matters\n\nFinding the root cause is only part of incident response. You still need to act on it safely.\n\n## What changes\n\nWith directed mitigation plans, the flow looks like this:\n\n- You define which actions AWS Ops Agent can take\n- You approve actions before they run\n- AWS Ops Agent checks each action is safe to apply before it runs\n- It confirms afterward that the issue is resolved\n- It shows each step as it happens\n\nYou reduce time to mitigation without giving up oversight.\n\nThe announcement doesn't list Regions individually; see the supported Regions table.\n\n## Wrap-up\n\n- AWS Ops Agent guides you through executing mitigation plans\n- You control the allowed actions and approve them beforehand\n- Safety checks come before, and resolution checks after\n- Every step is visible\n\nA good fit for ops folks who want automation but don't want things happening behind their backs!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Ops Agent adds directed mitigation plans to speed up incident response",
+  "tags": [
+    "aws",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-12-02T08:00:00+00:00"
+}

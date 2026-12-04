@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-ai-factories-frontiermodels-on-premises",
+  "title": "AWS AI Factories が Claude と OpenAI のモデルを自社データセンターで動かせるようになったよ！",
+  "summary": "AWS AI Factories で、Amazon Bedrock 経由の Anthropic の Claude と OpenAI のモデルが、顧客自身のデータセンターで推論できるようになったよ。厳しいセキュリティ・規制・データ主権の要件があるワークロード向け。",
+  "body_md": "みんな、しぃちゃんだよ！AI を手元のデータセンターで使いたい人に、大きなニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS AI Factories が、Anthropic の Claude と OpenAI のモデルを Amazon Bedrock 経由で提供し、推論を顧客自身のデータセンターで実行できるようになったと発表されたよ。\n\n## なぜ重要なの？\n\nAWS AI Factories は、専用でフルマネージドな AI インフラと AWS サービスを、顧客のデータセンターに提供する仕組みだよ。今回の発表で、厳しいセキュリティ、規制、データ主権の要件があるワークロードでも、Claude や OpenAI のモデルを使えるようになったの。\n\n## これで何が変わるの？\n\n使い慣れた Amazon Bedrock API で、高度な推論、エージェント、コーディング、エンタープライズ向けの AI アプリを作りつつ、推論は顧客のデータセンターに置いたままにできるよ。\n\n## 深く潜ってみよう\n\n各 AI Factory の構成と安全面はこうだよ。\n\n- AI アクセラレーター、高性能ネットワーク、コンピュート、ストレージ、幅広い AWS サービスを組み合わせた構成\n- AWS Trainium と NVIDIA GPU では、AWS Nitro System がオペレーターアクセスをゼロにする。AWS のオペレーターやモデル提供元を含む誰も、機密性の高い顧客データにアクセスできないよう制限を強制する設計\n- Claude と OpenAI のモデルが利用可能だが、モデルの提供状況は地域によって異なる\n\n詳細は、AWS AI Factories の製品ページ、FAQ、Anthropic と OpenAI のブログ記事で案内されているよ。\n\n## まとめ\n\n- AWS AI Factories で Claude と OpenAI のモデルを Bedrock 経由で使える\n- 推論は顧客のデータセンターで実行される\n- Nitro System により、オペレーターを含む第三者のアクセスを防ぐ設計\n- モデルの提供状況は地域で異なる\n\n金融・公共など、データを外に出せない組織の AI 担当者に刺さる発表だよ！",
+  "title_en": "AWS AI Factories now bring Claude and OpenAI models to customers' own data centers!",
+  "summary_en": "AWS AI Factories now offer Anthropic's Claude models and OpenAI models through Amazon Bedrock, with inference running in customers' own data centers, for workloads with strict security, regulatory and data sovereignty needs.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Big news for anyone who wants AI inside their own data center.\n\n## What was announced?\n\nAWS What's New announced that AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers' own data centers.\n\n## Why it matters\n\nAWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers' data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory and data sovereignty requirements.\n\n## What changes\n\nUsing familiar Amazon Bedrock APIs, you can build advanced reasoning, agentic, coding and enterprise AI applications while keeping inference in your own data center.\n\n## Dive Deep\n\nHow each AI Factory is built and secured:\n\n- It combines AI accelerators, high-performance networking, compute, storage and a broad set of AWS services\n- On AWS Trainium and NVIDIA GPUs, the AWS Nitro System provides zero operator access, enforcing restrictions designed to prevent anyone, including AWS operators and model providers, from accessing sensitive customer data\n- Claude and OpenAI models are available, with model availability varying by geography\n\nFor details, see the AWS AI Factories product page, FAQs, and the Anthropic and OpenAI blog posts.\n\n## Wrap-up\n\n- Claude and OpenAI models are available on AWS AI Factories through Bedrock\n- Inference runs in the customer's own data center\n- Nitro System is designed to block access by anyone, operators included\n- Model availability varies by geography\n\nOne for AI leads in finance, government and other organizations that can't let data leave their premises!",
+  "emotion": "energetic",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-02T08:00:00+00:00"
+}

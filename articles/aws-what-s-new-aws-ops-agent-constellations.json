@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-ops-agent-constellations",
+  "title": "AWS Ops Agent の「コンステレーション」で、チームをまたぐ障害対応がつながるよ！",
+  "summary": "AWS Ops Agent に、チームやアプリをまたぐインシデント対応を調整する constellations が登場したよ。リードの Agent Space がインシデントコマンダーとして、各チームの Agent Space を呼び込んで調査するの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は障害対応のチームプレーがテーマだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Ops Agent（旧 AWS DevOps Agent）がチーム横断のインシデント管理向けに「constellations（コンステレーション）」に対応したと発表されたよ。チームやアプリケーションをまたいで、調査を調整してくれるの。\n\n## 今までどうだったの？\n\nインシデントが複数のチームやアプリにまたがると、エスカレーションの繰り返しや、引き継ぎでのコンテキスト消失で、対応が崩れがちだったよ。\n\n## これで何が変わるの？\n\nconstellations は、チームごとの Agent Space どうしの関係を学習して、チーム横断の調査に適切なチームの Agent Space を呼び込むよ。調査の進行はこう変わるの。\n\n- リードの Agent Space が「インシデントコマンダー」の役割を果たす\n- メンバーの Agent Space を自律的に呼び出し、それぞれが担当するリソースを調査する\n- 調査結果はリアルタイムで共有され、最初から共通の文脈で作業して、根本原因に早く近づける\n\n## 深く潜ってみよう\n\n仕組みのポイントはここだよ。\n\n- 各チームは、自分たちのエージェントのスキル、メモリ、機能、権限を自分で設定・管理する\n- つまり、チームの責任範囲を保ったまま、横断の調査だけをつなぐ形になっている\n\n提供リージョンは、AWS Ops Agent の対応リージョン表で確認できるよ。原文に詳しい設定手順は載っていなかったので、細かい使い方は最新の機能一覧（release history ページ）を見てね。\n\n## まとめ\n\n- チーム横断のインシデント対応を調整する constellations が登場\n- リードの Agent Space がコマンダーとなり、メンバーの Agent Space を呼ぶ\n- 調査結果はリアルタイムで共有される\n- 各チームのスキルや権限は、チームごとに管理したまま\n\n複数のチームが関わるマイクロサービス運用や、オンコールの引き継ぎで困っている人に刺さるよ！",
+  "title_en": "AWS Ops Agent constellations connect incident response across teams!",
+  "summary_en": "AWS Ops Agent now supports constellations for cross-team incident management. A lead Agent Space acts as incident commander and engages member Agent Spaces to investigate the resources they own.",
+  "body_md_en": "Hi, it's Shii-chan! Today's topic is teamwork during incidents.\n\n## What was announced?\n\nAWS What's New announced that AWS Ops Agent (formerly AWS DevOps Agent) now supports constellations for cross-team incident management. It coordinates investigations across your teams and applications.\n\n## The story so far\n\nWhen incidents span multiple teams and applications, response can break down into repeated escalations and lost context at handoffs.\n\n## What changes\n\nConstellations learn the relationships between team-specific Agent Spaces and bring the right teams' Agent Spaces into cross-team investigations. Here's how an investigation proceeds:\n\n- A lead Agent Space acts as incident commander\n- It autonomously engages member Agent Spaces to investigate the resources they own\n- Findings are shared in real time, so teams work from shared context from the start and reach root cause faster\n\n## Dive Deep\n\nKey points:\n\n- Each team configures and manages its own agent's skills, memories, capabilities and permissions\n- So team ownership stays intact while only the cross-team investigation is connected\n\nFor Regions, see the supported Regions table for AWS Ops Agent. The announcement doesn't include detailed setup steps, so check the release history page for the latest feature details.\n\n## Wrap-up\n\n- Constellations coordinate cross-team incident response\n- A lead Agent Space acts as commander and engages member Agent Spaces\n- Findings are shared in real time\n- Each team keeps managing its own skills and permissions\n\nGreat for anyone running multi-team microservices or struggling with on-call handoffs!",
+  "emotion": "smug",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Ops Agent  adds constellations for cross-team incident response",
+  "tags": [
+    "aws",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-12-02T08:00:00+00:00"
+}
