@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-real-time-analytics-self-service",
+  "title": "Amazon Connect Customer、AI セルフサービス通話もリアルタイム分析できるように！",
+  "summary": "AWS What's New によると、Amazon Connect Customer がお客さま自身で完結するセルフサービスの会話にもリアルタイム分析を提供したよ。通話中の感情が見えて、人に引き継ぐときは AI とのやり取りの要約が届くの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は AI が対応するセルフサービスの通話が、もっと改善しやすくなるお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer がセルフサービス体験向けのリアルタイム会話分析を提供すると発表されたよ。\n\n## なぜ重要なの？\n\nAI が対応する体験を良くするには、実際の会話でお客さんがどう感じたかを知ることが大事だよね。それを通話中から見られるようになるのが今回のポイントなの。\n\n## これで何が変わるの？\n\n- 運用担当: 通話全体を通した顧客の感情が分かるので、実際の会話をもとに AI 体験の改善点を見つけられる\n- 担当オペレーター: 自動対応から人に引き継がれるとき、最初に AI とのやり取りの要約を受け取れるので、すぐに状況を把握して対応できる\n\n## 深く潜ってみよう\n\n発表で書かれているのはここまでで、詳しい仕様や料金は書かれていないよ。機能のリージョンごとの対応状況は、Connect Customer の Availability of Connect Customer features by Region のページで確認してね。設定は Connect Customer の管理者ガイドの会話分析のページが入り口になるよ。\n\n## まとめ\n\n- セルフサービスの会話にリアルタイムの会話分析が使える\n- 通話中の顧客の感情が分かる\n- 人への引き継ぎ時に、AI とのやり取りの要約がオペレーターに届く\n\nAI 窓口を育てていきたいコンタクトセンター担当のみんなにおすすめだよ！",
+  "title_en": "Amazon Connect Customer Brings Real-Time Analytics to AI Self-Service Conversations",
+  "summary_en": "According to AWS What's New, Amazon Connect Customer now offers real-time conversational analytics for self-service experiences. You see customer sentiment during the call, and agents get a summary of the AI interaction on handoff.",
+  "body_md_en": "Hi, it's Shii-chan! Today's news makes AI-driven self-service calls easier to improve.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences.\n\n## Why it matters\n\nTo improve AI-driven experiences, you need to know how customers actually felt in real conversations. Seeing that during the call is the key point here.\n\n## What changes\n\n- For operations teams: customer sentiment is available throughout the call, so you can find improvements based on real conversations\n- For agents: when an automated interaction needs human help, you first receive a summary of the AI interaction and can respond with context right away\n\n## Dive Deep\n\nThe announcement does not go into more detail, such as specs or pricing. For regional availability, see Availability of Connect Customer features by Region. The conversational analytics section of the Connect Customer Administrator Guide is the place to start.\n\n## Wrap-up\n\n- Real-time conversational analytics for self-service conversations\n- Customer sentiment visible throughout the call\n- Agents get an AI interaction summary on handoff\n\nRecommended for contact center teams who want to grow their AI front desk!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-07T08:00:00+00:00"
+}

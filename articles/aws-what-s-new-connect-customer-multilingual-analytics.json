@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-customer-multilingual-analytics",
+  "title": "Amazon Connect Customer が最大 5 言語の会話分析に対応！言語の切り替えも追える",
+  "summary": "AWS What's New によると、Amazon Connect Customer の会話分析が最大 5 言語に対応したよ。ターンごとに言語を自動検出して、切り替わっても文字起こしが追従するの。",
+  "body_md": "みんな、しぃちゃんだよ！今日はコンタクトセンターで多言語のお客さんを相手にしているみんなに、うれしいお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer が最大 5 言語の会話に対する分析をサポートしたと発表されたよ。\n\n## 今までどうだったの？\n\n今回の発表では従来の仕組みの詳細は書かれていないけど、言語の数だけフローブロックや条件分岐が必要になる構成を、1 つのブロックで置き換えられるようになったとされているよ。\n\n## これで何が変わるの？\n\n多言語のお客さんがいる窓口でも、設定がシンプルになって、会話の途中で言語が変わっても分析が途切れにくくなるよ。\n\n## 深く潜ってみよう\n\n仕組みはこんな感じだよ。\n\n- 話されている言語を会話のターンごとに自動検出して、言語の切り替えに沿った文字起こしを作る\n- 感情分析やマスキング(redaction)などの言語別の分析を、対応している言語ごとに適用する\n- 要約は、最も多く話された言語で生成される\n- 使う言語のセットは、1 つのフローブロックで設定できる(条件分岐や複数ブロックは不要)\n\n例えば、会話分析を有効にしてから挨拶と言語の選択肢をお客さんに案内するフローを作ると、選んだ言語に移ってもやり取りの中の言語切り替えまで追跡し続けるよ。リージョンごとの対応機能は、公式の Availability of Connect Customer features by Region で確認してね。\n\n## まとめ\n\n- 会話分析が最大 5 言語に対応\n- ターンごとの言語自動検出で、言語切り替えにも追従\n- 言語の設定は 1 つのフローブロックだけ\n\n多言語対応のコンタクトセンターを運用しているみんなに刺さるよ！",
+  "title_en": "Amazon Connect Customer Conversational Analytics Now Supports Up to Five Languages",
+  "summary_en": "According to AWS What's New, Amazon Connect Customer conversational analytics now covers up to five languages. It detects the language for each turn and transcripts follow language switches.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Good news today for anyone running contact centers with customers in many languages.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now supports analytics for conversations in up to five different languages.\n\n## The story so far\n\nThe announcement does not describe the earlier setup in detail. It does say the set of languages is now configured in a single flow block, with no need for conditional logic or multiple flow blocks.\n\n## What changes\n\nFor multilingual contact centers, configuration gets simpler, and analytics keep up even when the language changes mid-conversation.\n\n## Dive Deep\n\nHere is how it works:\n\n- The spoken language is detected automatically for each conversation turn, so transcripts follow language switches\n- Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available\n- The summary is generated in the most spoken language\n- The set of languages is configured in one flow block, with no conditional logic\n\nFor example, a flow can enable conversational analytics, greet the customer and offer a choice of language. Analytics continue tracking language switches throughout the interaction. Check Availability of Connect Customer features by Region for what is supported where.\n\n## Wrap-up\n\n- Conversational analytics covers up to five languages\n- Per-turn language detection follows language switches\n- Languages are set in a single flow block\n\nThis is for anyone running a multilingual contact center!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now supports multilingual conversational analytics",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-07T08:00:00+00:00"
+}

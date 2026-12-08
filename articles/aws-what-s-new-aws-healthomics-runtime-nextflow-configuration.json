@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-healthomics-runtime-nextflow-configuration",
+  "title": "AWS HealthOmics で Nextflow の設定を実行時に上書きできるように！",
+  "summary": "AWS What's New によると、AWS HealthOmics がプライベートワークフローで実行時の Nextflow 設定をサポートしたよ。リトライ戦略やリソース割り当てを、ワークフロー定義を変えずに調整できるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Nextflow を使っているみんなの試行錯誤が楽になるお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS HealthOmics がプライベートワークフローに対して、実行時の Nextflow 設定をサポートしたと発表されたよ。\n\n## 今までどうだったの？\n\n設定を変えたいときは、ワークフロー定義を編集して新しいワークフローバージョンを作る必要があったみたい。今回の発表では、それをしなくても実行時の設定で調整できるようになったと書かれているよ。\n\n## これで何が変わるの？\n\n1 つの Nextflow ワークフローを、データセットやコスト目標、運用上の要件ごとに調整しながら、素早く試せるようになるよ。\n\n## 深く潜ってみよう\n\n実行時に渡した Nextflow 設定は、ワークフロー定義の中の一致する設定を上書きするよ。新しいワークフローバージョンを作らずに、実行ごとに変えられるのはこれ。\n\n- 一時的な障害に対するリトライの挙動\n- CPU、ディスク、メモリなどのタスクごとのリソース割り当て\n- 個々のタスクの動き方を決めるプロセスディレクティブ\n\nHealthOmics の新機能(エフェメラルディスクのサイズやリソースのフォールバックなど)も、ワークフロー定義を編集せずに、実行時の設定から取り入れられるよ。\n\n対応リージョンは HealthOmics が使えるすべてのリージョン(米国東部のバージニア北部とオハイオ、米国西部のオレゴン、欧州のフランクフルトとアイルランドとロンドン、イスラエルのテルアビブ、アジアパシフィックのシンガポールとソウルと東京)。詳しくは Nextflow specifics のドキュメントを見てね。\n\n## まとめ\n\n- プライベートワークフローで実行時に Nextflow 設定を渡せる\n- リトライ、タスクごとのリソース、プロセスディレクティブを、ワークフロー定義を編集せずに上書き\n- HealthOmics の全提供リージョンで利用可能\n\n同じワークフローをいろいろな条件で回したいバイオインフォのみんなにおすすめだよ！",
+  "title_en": "AWS HealthOmics Now Supports Runtime Nextflow Configuration",
+  "summary_en": "According to AWS What's New, AWS HealthOmics now supports Nextflow configuration for private workflows at run time. You can tune retries and resources without changing the workflow definition.",
+  "body_md_en": "Hi, it's Shii-chan! Today's news makes trial and error easier for everyone using Nextflow.\n\n## What was announced?\n\nAWS What's New announced that AWS HealthOmics now supports Nextflow configuration for private workflows at run time.\n\n## The story so far\n\nIt seems that changing these settings meant editing the workflow definition and creating a new workflow version. The announcement says you can now adjust them with run-time configuration instead.\n\n## What changes\n\nYou can adapt a single Nextflow workflow to different datasets, cost targets and operational requirements, and iterate faster.\n\n## Dive Deep\n\nA Nextflow configuration you provide at run time overrides matching settings in your workflow definition. Without creating new workflow versions, you can tune these per run:\n\n- Retry behavior for transient failures\n- Per-task resource allocations such as CPU, disk and memory\n- Process directives that shape how individual tasks run\n\nYou can also adopt new HealthOmics capabilities, such as ephemeral disk size and resource fallback, from runtime configuration instead of editing your workflow definition.\n\nIt is available in all Regions where HealthOmics is available: US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv) and Asia Pacific (Singapore, Seoul, Tokyo). See the Nextflow specifics documentation for details.\n\n## Wrap-up\n\n- Provide Nextflow configuration at run time for private workflows\n- Override retries, per-task resources and process directives without editing the workflow definition\n- Available in all HealthOmics Regions\n\nRecommended for bioinformatics folks who run the same workflow under many conditions!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS HealthOmics now supports runtime Nextflow configuration",
+  "tags": [
+    "aws",
+    "devops",
+    "science"
+  ],
+  "published_at": "2026-12-07T17:30:00+00:00"
+}

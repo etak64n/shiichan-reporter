@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-u7i-instances-new-zealand",
+  "title": "16 TiB メモリの EC2 U7in-16TB がニュージーランドリージョンに登場！",
+  "summary": "AWS What's New によると、Amazon EC2 High Memory の u7in-16tb.224xlarge が アジアパシフィック(ニュージーランド)で使えるようになったよ。16 TiB の DDR5 メモリと 896 vCPU を備えているの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日はとんでもない大きさのメモリを積んだインスタンスのリージョン拡大のお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 High Memory U7in-16TB インスタンス(u7in-16tb.224xlarge)が アジアパシフィック(ニュージーランド)リージョンで使えるようになったと発表されたよ。\n\n## なぜ重要なの？\n\nSAP HANA のようなインメモリデータベースは、大容量メモリを近い場所で使いたいよね。今回はその選択肢が ニュージーランドリージョンに増えたということなの。\n\n## これで何が変わるの？\n\nニュージーランドリージョンで、インメモリの基幹データベースを動かしたい人が、このクラスのインスタンスを同じリージョンで使えるようになるよ。\n\n## 深く潜ってみよう\n\nU7in-16TB のスペックはこうだよ。\n\n- 世代: AWS 第 7 世代、カスタムの第 4 世代 Intel Xeon Scalable(Sapphire Rapids)搭載\n- メモリ: 16 TiB の DDR5\n- vCPU: 896\n- EBS 帯域: 最大 100 Gbps(データのロードやバックアップを高速化)\n- ネットワーク帯域: 200 Gbps、ENA Express 対応\n\n想定ワークロードは、SAP HANA、Oracle、SQL Server などのミッションクリティカルなインメモリデータベースだよ。\n\n## まとめ\n\n- u7in-16tb.224xlarge が アジアパシフィック(ニュージーランド)で利用可能に\n- 16 TiB DDR5 メモリ、896 vCPU、EBS 最大 100 Gbps、ネットワーク 200 Gbps\n- SAP HANA、Oracle、SQL Server 向け\n\nニュージーランドで巨大なインメモリ DB を動かしたいみんなに刺さるよ！",
+  "title_en": "EC2 U7in-16TB With 16 TiB of Memory Lands in the New Zealand Region",
+  "summary_en": "According to AWS What's New, Amazon EC2 High Memory u7in-16tb.224xlarge is now available in Asia Pacific (New Zealand), with 16 TiB of DDR5 memory and 896 vCPUs.",
+  "body_md_en": "Hi, it's Shii-chan! Today we have a Region expansion for an instance with a truly huge amount of memory.\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) Region.\n\n## Why it matters\n\nIn-memory databases such as SAP HANA want large memory close to where the workloads run. This adds that option to the New Zealand Region.\n\n## What changes\n\nIf you want to run mission-critical in-memory databases in the New Zealand Region, you can now use this class of instance in the same Region.\n\n## Dive Deep\n\nU7in-16TB specs:\n\n- Generation: AWS 7th generation, powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids)\n- Memory: 16 TiB of DDR5\n- vCPUs: 896\n- EBS bandwidth: up to 100 Gbps for faster data loading and backups\n- Network bandwidth: 200 Gbps, with ENA Express support\n\nTarget workloads are mission critical in-memory databases such as SAP HANA, Oracle and SQL Server.\n\n## Wrap-up\n\n- u7in-16tb.224xlarge is now in Asia Pacific (New Zealand)\n- 16 TiB DDR5, 896 vCPUs, up to 100 Gbps EBS, 200 Gbps network\n- Built for SAP HANA, Oracle and SQL Server\n\nFor anyone running giant in-memory databases in New Zealand!",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-07T08:00:00+00:00"
+}

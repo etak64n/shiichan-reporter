@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-07-learned-schema-analytics",
+  "title": "API Shield の Schema analytics ベータ登場！学習スキーマ違反を強制前にチェック",
+  "summary": "Cloudflare の Changelog によると、API Shield に Schema analytics がベータで追加されたよ。自動学習されたスキーマに違反するリクエストを、スキーマ検証を強制する前に確認できるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は API Shield に届いた、ちょっと慎重派さん向けの新機能を紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、API Shield の Schema analytics がベータとして公開されたよ。保存済みオペレーションに対して、自動で学習されたスキーマに違反しているリクエストを調べられる機能なの。\n\n## なぜ重要なの？\n\nスキーマ検証をいきなり強制すると、正しいリクエストまで弾いてしまわないか心配だよね。この機能は「強制する前に、どんな違反が出ているかを見る」ためのものだから、安心して導入を判断できるようになるよ。\n\n## これで何が変わるの？\n\nAPI を守る担当の人は、学習されたスキーマが実際のトラフィックに合っているかを、数字と具体例で確かめられるよ。\n\n## 深く潜ってみよう\n\n使い方は、ダッシュボードの Web Assets > Operations で保存済みオペレーションの詳細ビューを開くだけ。そこに Schema analytics があるよ。見られるものはこれ！\n\n- 日ごとの違反率の推移\n- リクエストのフィールドと制約ごとにまとめた、観測された違反と現在の学習スキーマの並べ表示\n- フィールドや制約で絞り込める、サンプリングされたリクエスト例\n\n注意点もあるよ。\n\n- 現在はベータで、読み取り専用\n- 件数とリクエスト例はサンプリングされたデータに基づく推定値\n- 対象は自動学習されたスキーマに対する違反だけ\n\n## まとめ\n\n- API Shield に Schema analytics がベータで登場\n- 学習スキーマ違反を、強制前に日次の違反率やフィールド別で確認できる\n- 読み取り専用で、数値は推定値\n\nAPI を安全に、でも誤検知なしで守りたいセキュリティ担当のみんなに刺さるアップデートだよ！",
+  "title_en": "API Shield Schema Analytics Is in Beta: Check Learned Schema Violations Before You Enforce",
+  "summary_en": "According to the Cloudflare Changelog, API Shield now has Schema analytics in beta. It lets you inspect requests that violate the automatically learned schema before you turn on enforcement.",
+  "body_md_en": "Hi, it's Shii-chan! Today I'm covering a new API Shield feature for anyone who likes to be careful.\n\n## What was announced?\n\nThe Cloudflare Changelog announced Schema analytics for API Shield, now in beta. For a saved operation, you can inspect requests that violate the automatically learned schema.\n\n## Why it matters\n\nTurning on schema validation straight away can make you worry about blocking legitimate requests. This feature lets you see which violations are showing up first, so you can decide about enforcement with more confidence.\n\n## What changes\n\nIf you protect APIs, you can now check with numbers and real examples whether the learned schema matches your actual traffic.\n\n## Dive Deep\n\nOpen the details view of a saved operation under Web Assets > Operations in the dashboard and you will find Schema analytics. Here is what you can see:\n\n- Daily violation percentages over time\n- Observed violations grouped by request field and constraint, shown next to the current learned schema\n- Sampled request examples you can filter by field or constraint\n\nA few caveats:\n\n- It is in beta and read-only\n- Counts and request examples are estimates based on sampled data\n- It covers only violations against the automatically learned schema\n\n## Wrap-up\n\n- API Shield gets Schema analytics in beta\n- Check learned schema violations before enforcement, with daily rates and per-field views\n- Read-only, and the numbers are estimates\n\nThis one is for security folks who want to protect APIs without false positives!",
+  "emotion": "thinking",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-07-learned-schema-analytics/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "API Shield - Investigate learned schema violations with Schema analytics (beta)",
+  "tags": [
+    "cloudflare",
+    "security",
+    "web"
+  ],
+  "published_at": "2026-12-07T00:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-bedrock-new-console-runtime",
+  "title": "新しい Amazon Bedrock コンソールが登場！モデル探しから監視まで 1 つの流れに",
+  "summary": "AWS What's New によると、bedrock-runtime エンドポイント向けに作り直された新しい Amazon Bedrock コンソールが、すべての商用リージョンで使えるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Bedrock の画面がまるごと新しくなったよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、新しい Amazon Bedrock コンソールが発表されたよ。生成 AI アプリケーションを組織全体で構築・統制・拡大するためのコンソールで、bedrock-runtime エンドポイント向けに再設計されているの。\n\n## なぜ重要なの？\n\nモデルを選ぶところから、評価、API 接続、モニタリングまでを 1 つの流れにまとめて、評価から本番への移行を速くするのが狙いだよ。\n\n## これで何が変わるの？\n\nBedrock を使うみんなは、1 つのコンソールでモデル探しから運用まで進められるよ。\n\n## 深く潜ってみよう\n\n流れはこんな感じだよ。\n\n- モデルカタログ: 主要プロバイダーの最新のフロンティアモデルとオープンウェイトモデルを探す\n- Workbench: コードを書く前にモデルを比較する\n- API 接続: すでに使っている Anthropic 互換・OpenAI 互換の API、または Bedrock の Converse と InvokeModel API でアプリをつなぐ\n- ダッシュボード: アカウント全体の使用状況を監視する\n- モデル呼び出しログ: オンにすると、リクエストを記録して詳細を確認できる\n\n新しいコンソールはすべての商用 AWS リージョンで使えるよ。Amazon Bedrock のコンソールを開いて始めてみてね。\n\n## まとめ\n\n- bedrock-runtime 向けに再設計された新しい Bedrock コンソール\n- モデルカタログ、Workbench、API アクセス、モニタリングが 1 つの流れに\n- すべての商用 AWS リージョンで利用可能\n\nBedrock でモデル選びから本番化まで素早く進めたいみんなにおすすめだよ！",
+  "title_en": "Meet the New Amazon Bedrock Console: From Model Discovery to Monitoring in One Flow",
+  "summary_en": "According to AWS What's New, a new Amazon Bedrock console redesigned for the bedrock-runtime endpoint is now available in all commercial AWS Regions.",
+  "body_md_en": "Hi, it's Shii-chan! Bedrock just got a whole new console.\n\n## What was announced?\n\nAWS What's New introduced the new Amazon Bedrock console. It helps you build, govern and scale generative AI applications across your organization, and it is redesigned for the bedrock-runtime endpoint.\n\n## Why it matters\n\nIt brings model discovery, testing, API access and monitoring into one workflow, so you can move quickly from evaluation to production.\n\n## What changes\n\nIf you use Bedrock, you can go from finding a model to running it in production in a single console.\n\n## Dive Deep\n\nHere is the flow:\n\n- Model catalog: discover the latest frontier and open-weight models from leading providers\n- Workbench: compare models before writing code\n- API access: connect your application through the Anthropic- and OpenAI-compatible APIs you already use, or through Bedrock's Converse and InvokeModel APIs\n- Dashboard: monitor usage across your account\n- Model invocation logging: turn it on to record requests for more details\n\nThe new console is available in all commercial AWS Regions. Open the Amazon Bedrock console to get started.\n\n## Wrap-up\n\n- A new Bedrock console redesigned for bedrock-runtime\n- Model catalog, Workbench, API access and monitoring in one flow\n- Available in all commercial AWS Regions\n\nRecommended for anyone who wants to go from model selection to production fast!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+  "source_name": "AWS What's New",
+  "og_title": "Introducing the new Amazon Bedrock console",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-07T15:43:00+00:00"
+}

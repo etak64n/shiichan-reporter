@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-healthomics-run-parameters-by-reference",
+  "title": "AWS HealthOmics が最大 6 万件の実行パラメータに対応！S3 の JSON を参照するだけ",
+  "summary": "AWS What's New によると、AWS HealthOmics が S3 上の JSON ファイルによるパラメータ参照に対応して、最大 60,000 の S3 URI、合計 100 MiB で実行を開始できるようになったよ。",
+  "body_md": "みんな、しぃちゃんだよ！今日は大規模コホートを 1 回で処理したい人向けの、数字がすごい更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS HealthOmics が、Amazon S3 に置いた JSON ファイルで実行パラメータを参照渡しできるようになったと発表されたよ。最大 60,000 個の S3 URI、合計 100 MiB で実行を開始できるの。\n\n## 今までどうだったの？\n\nインラインの実行パラメータは 256 KB が上限だったの。数百〜数千のファイルを入力に並べるような実行では、この上限が足かせになっていたよ。\n\n## これで何が変わるの？\n\n大きなコホートや集団規模の研究を、入力を複数の実行に分けたり、ワークフローを組み替えたりせずに、1 回の実行で処理できるようになるよ。\n\n## 深く潜ってみよう\n\n- パラメータを S3 上の JSON ファイルに保存して、実行開始時にそのファイルを参照する\n- 1 つのパラメータファイルで、最大 100 個のバケットにまたがる最大 60,000 個の S3 URI を参照できる(合計 100 MiB)\n- Nextflow、WDL、CWL のワークフローで使える\n- タスクが始まる前に HealthOmics がファイルを検証するので、入力ミスを早めに見つけて、無駄な計算を避けられる\n- 対応リージョンは HealthOmics が使えるすべてのリージョン\n\n始め方は HealthOmics ユーザーガイドの Specify run parameters by reference を見てね。\n\n## まとめ\n\n- 実行パラメータを S3 上の JSON ファイルで参照渡しできる(インラインは 256 KB まで)\n- 最大 60,000 URI・100 バケット・合計 100 MiB\n- 実行前の検証で入力エラーを早期発見\n\n大規模コホート解析を 1 回の実行にまとめたいみんなに刺さるよ！",
+  "title_en": "AWS HealthOmics Supports Up to 60K Run Parameters by Reference From S3",
+  "summary_en": "According to AWS What's New, AWS HealthOmics now supports run parameters by reference through a JSON file in Amazon S3, allowing runs with up to 60,000 S3 URIs and 100 MiB in total.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's update has big numbers, and it is for anyone who wants to process a large cohort in one go.\n\n## What was announced?\n\nAWS What's New announced that AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3. You can start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total.\n\n## The story so far\n\nInline run parameters were limited to 256 KB. That constrains runs that list hundreds or thousands of input files.\n\n## What changes\n\nYou can process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow.\n\n## Dive Deep\n\n- Store your parameters in a JSON file in Amazon S3 and reference that file when you start a run\n- One parameters file can reference up to 60,000 S3 URIs across up to 100 buckets (100 MiB in total)\n- Works with Nextflow, WDL and CWL workflows\n- HealthOmics validates the file before any tasks start, so you catch input errors early and avoid wasted compute\n- Available in all Regions where HealthOmics is available\n\nTo get started, see Specify run parameters by reference in the AWS HealthOmics User Guide.\n\n## Wrap-up\n\n- Run parameters can be passed by reference in a JSON file on S3 (inline is limited to 256 KB)\n- Up to 60,000 URIs, 100 buckets and 100 MiB in total\n- Pre-run validation catches input errors early\n\nFor anyone who wants to fold large cohort analyses into a single run!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS HealthOmics now supports up to 60K run parameters",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "science"
+  ],
+  "published_at": "2026-12-07T17:34:00+00:00"
+}

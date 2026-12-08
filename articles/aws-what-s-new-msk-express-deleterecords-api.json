@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-msk-express-deleterecords-api",
+  "title": "MSK Express ブローカーで Kafka の DeleteRecords API が使えるように！ストレージ代を削れるよ",
+  "summary": "AWS What's New によると、Amazon MSK の Express ブローカーが Apache Kafka の DeleteRecords API に対応したよ。消費済みのデータを削除してストレージコストを抑えられるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Kafka のストレージ代を減らせる、地味にうれしい対応だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon MSK の Express ブローカーが DeleteRecords API をサポートしたと発表されたよ。トピックパーティションの、指定したオフセットより前のレコードを削除できる API なの。\n\n## 今までどうだったの？\n\nExpress ブローカーでは、この API が使えなかったよ。そのため、処理済みのデータを明示的に削除して、不要なデータの蓄積やストレージ料金を抑えることができなかったの。\n\n## これで何が変わるの？\n\n下流のアプリケーションが消費し終わったデータを削除して、ストレージコストを減らせるよ。特に Kafka Streams アプリケーションは、リパーティショントピックの処理済みデータを Express 上で削除できるようになって、不要なデータの蓄積とストレージ料金を防げるの。\n\n## 深く潜ってみよう\n\n- 対象: 新規・既存のクラスターの両方\n- リージョン: Express ブローカーが使えるすべてのリージョン\n- 料金: 追加費用なし\n- 使い方: kafka-delete-records.sh などの既存の Kafka ツールからこの API を使える\n\n参考までに、Express ブローカーは、スタンダードブローカーで Apache Kafka を動かす場合と比べて、ブローカーあたり最大 3 倍のスループット、最大 20 倍速いスケール、90% 短い復旧時間を目指して設計されているよ。詳しくは Amazon MSK デベロッパーガイドを見てね。\n\n## まとめ\n\n- MSK Express ブローカーで DeleteRecords API が使える\n- 消費済みデータの削除でストレージコストを削減、Kafka Streams のリパーティショントピックの掃除にも\n- 新規・既存クラスターで追加費用なし\n\nMSK Express でストレージ代を抑えたい Kafka 運用のみんなに刺さるよ！",
+  "title_en": "Amazon MSK Express Brokers Now Support the Apache Kafka DeleteRecords API",
+  "summary_en": "According to AWS What's New, Amazon MSK Express brokers now support the Apache Kafka DeleteRecords API, so you can remove consumed data and cut storage costs.",
+  "body_md_en": "Hi, it's Shii-chan! Today's support is quietly nice because it can lower your Kafka storage bill.\n\n## What was announced?\n\nAWS What's New announced that Amazon MSK now supports the DeleteRecords API on Express brokers. The API deletes records before a specified offset in a topic partition.\n\n## The story so far\n\nExpress brokers did not support this API, so you could not explicitly remove processed data to avoid unnecessary accumulation and storage charges.\n\n## What changes\n\nYou can delete data already consumed by downstream applications and reduce storage costs. In particular, Kafka Streams applications on Express can purge processed data from repartition topics, which prevents unnecessary data buildup and storage charges.\n\n## Dive Deep\n\n- Applies to: new and existing clusters\n- Regions: all Regions where Express brokers are available\n- Pricing: no additional cost\n- Usage: use the API through existing Kafka tools, including kafka-delete-records.sh\n\nFor context, Express brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster and reduce recovery time by 90% compared to Standard brokers running Apache Kafka. See the Amazon MSK Developer Guide for details.\n\n## Wrap-up\n\n- DeleteRecords API works on MSK Express brokers\n- Delete consumed data to cut storage costs, including cleaning up Kafka Streams repartition topics\n- Available on new and existing clusters at no additional cost\n\nFor Kafka operators who want to trim storage costs on MSK Express!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-07T22:21:00+00:00"
+}

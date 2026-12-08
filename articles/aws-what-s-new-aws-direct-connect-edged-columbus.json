@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-direct-connect-edged-columbus",
+  "title": "AWS Direct Connect にオハイオ州コロンバス近郊の新ロケーションが誕生！",
+  "summary": "AWS What's New によると、コロンバス近郊の Edged データセンターに新しい AWS Direct Connect ロケーションができたよ。オハイオ州では 2 か所目で、10 Gbps と 100 Gbps に対応するの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日はネットワーク好きなみんなに、新しい接続ポイントのお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、オハイオ州コロンバス近郊の Edged データセンターに、新しい AWS Direct Connect ロケーションができたと発表されたよ。オハイオ州では 2 か所目のロケーションなの。\n\n## なぜ重要なの？\n\nDirect Connect は、AWS と自社のデータセンター、オフィス、コロケーション環境を結ぶ、プライベートな物理ネットワーク接続だよ。公衆インターネットよりも一貫したネットワーク体験を提供できるとされているよ。接続できる場所が増えるほど、近くのロケーションを選びやすくなるの。\n\n## これで何が変わるの？\n\nオハイオ州のお客さまは、2 か所目の接続ポイントを選べるようになるよ。\n\n## 深く潜ってみよう\n\n- 接続先: 中国を除くすべてのパブリック AWS リージョン、AWS GovCloud (US) リージョン、AWS Local Zones へのプライベートな直接接続\n- 提供する接続: 専用の 10 Gbps と 100 Gbps、MACsec 暗号化も利用可能\n\nDirect Connect は世界に 150 を超えるロケーションがあるよ。購入やデプロイの方法は、Direct Connect の製品ページと getting started ページを見てね。\n\n## まとめ\n\n- Edged データセンター(コロンバス近郊)に新しい Direct Connect ロケーション\n- オハイオ州で 2 か所目\n- 専用 10 Gbps と 100 Gbps、MACsec 対応\n\nオハイオ周辺でオンプレミスと AWS をつなぎたいみんなに刺さるよ！",
+  "title_en": "New AWS Direct Connect Location Near Columbus, Ohio",
+  "summary_en": "According to AWS What's New, there is a new AWS Direct Connect location at the Edged data center near Columbus. It is the second in Ohio and offers 10 Gbps and 100 Gbps connections.",
+  "body_md_en": "Hi, it's Shii-chan! Today we have a new connection point for the network fans.\n\n## What was announced?\n\nAWS What's New announced a new AWS Direct Connect location at the Edged data center near Columbus, Ohio. It is the second Direct Connect location in Ohio.\n\n## Why it matters\n\nDirect Connect lets you establish a private, physical network connection between AWS and your data center, office or colocation environment. These connections can provide a more consistent network experience than the public internet. The more locations there are, the easier it is to pick one close to you.\n\n## What changes\n\nCustomers in Ohio get a second connection point to choose from.\n\n## Dive Deep\n\n- Reach: private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions and AWS Local Zones\n- Connections: dedicated 10 Gbps and 100 Gbps, with MACsec encryption available\n\nDirect Connect has over 150 locations worldwide. For purchasing and deployment, see the Direct Connect product detail pages and the getting started page.\n\n## Wrap-up\n\n- New Direct Connect location at the Edged data center near Columbus\n- The second in Ohio\n- Dedicated 10 Gbps and 100 Gbps, with MACsec\n\nFor anyone connecting on-premises environments to AWS around Ohio!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Direct Connect announces new location near Columbus, Ohio",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-07T20:00:00+00:00"
+}

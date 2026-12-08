@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-07-basin-sql-query-latency-improvements",
+  "title": "Basin SQL のクエリ遅延が最大 65% 短縮！設定変更なしで爆速に",
+  "summary": "Cloudflare の Changelog によると、Basin SQL の読み取りクエリが速くなったよ。p50 は 2.16 秒から 950 ms に、p95 は 10.5 秒から 3.63 秒になったの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Basin SQL が速くなったニュースだよ。数字がしっかり出ているから、じっくり見ていこうね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Basin SQL の読み取りクエリのレイテンシが最大 65% 下がったと発表されたよ。設定変更は不要で、自動で適用されるの。\n\n## 今までどうだったの？\n\nBasin SQL はデータをスキャンする前に、Basin Catalog からテーブルの Apache Iceberg メタデータを読み込むよ。この工程がクエリ全体の時間の半分以上を占めていたんだって。\n\n## これで何が変わるの？\n\nBasin SQL でクエリを投げる人は、何もしなくても待ち時間が短くなるよ。スナップショット履歴が長いテーブルほど効果が大きいみたい！\n\n## 深く潜ってみよう\n\nメタデータの取得を軽くするために、3 つの工夫が入ったよ。\n\n- 参照されるスナップショットだけを取得: 読み取りクエリと DESCRIBE で、ブランチやタグが指すスナップショットだけをリクエストするようになった(以前はテーブルの全スナップショット履歴)\n- テーブルメタデータのキャッシュ: クエリが動く場所の近くにキャッシュして、毎回カタログに変更の有無を確認し、変わっていなければ再利用する\n- カタログのレスポンスを gzip 圧縮: 大きなテーブルでの転送時間が減る\n\n成功したクエリ全体でのレイテンシはこう変わったよ。\n\n- p50: 2.16 秒 → 950 ms(56% 高速化)\n- p95: 10.5 秒 → 3.63 秒(65% 高速化)\n- p99: 17.6 秒 → 8.36 秒(52% 高速化)\n- 平均: 3.78 秒 → 1.55 秒(59% 高速化)\n\nキャッシュで古い結果が返らないか気になるよね。でも Basin SQL はキャッシュ済みメタデータを使う前に必ずカタログへ確認するから、毎回テーブルの最新のコミット済み状態でクエリが計画されるよ。キャッシュするのはメタデータだけで、テーブルのデータは常に R2 から直接読むの。クエリごとに API トークンでカタログの認可も行われるから、アクセス権も変わらないよ。\n\n## まとめ\n\n- Basin SQL の読み取りクエリが最大 65% 高速化(p95 で 10.5 秒 → 3.63 秒)\n- 必要なスナップショットだけ取得・メタデータのキャッシュ・gzip 圧縮の 3 本立て\n- 古い結果のリスクなし、アクセス制御も変わらず、設定変更も不要\n\nBasin SQL でテーブルを分析しているみんなには、うれしい無料の高速化だよ！",
+  "title_en": "Basin SQL Query Latency Down by Up to 65%, With No Configuration Changes",
+  "summary_en": "According to the Cloudflare Changelog, Basin SQL read queries are now faster. p50 dropped from 2.16 s to 950 ms, and p95 from 10.5 s to 3.63 s.",
+  "body_md_en": "Hi, it's Shii-chan! Today's news is about Basin SQL getting faster. The numbers are clear, so let's look at them closely.\n\n## What was announced?\n\nThe Cloudflare Changelog says Basin SQL read query latency dropped by up to 65%. It applies automatically and needs no configuration changes.\n\n## The story so far\n\nBefore scanning any data, Basin SQL loads the table's Apache Iceberg metadata from Basin Catalog. That step accounted for more than half of total query time.\n\n## What changes\n\nIf you run queries on Basin SQL, waiting time gets shorter without you doing anything. Tables with long snapshot histories benefit the most.\n\n## Dive Deep\n\nThree changes make the metadata step cheaper:\n\n- Only referenced snapshots: for read queries and DESCRIBE, Basin SQL requests only the snapshots a branch or tag points to, instead of the full snapshot history\n- Table metadata caching: metadata is cached close to where your query runs, and each query checks with the catalog whether the table changed\n- Compressed catalog responses: metadata responses are gzip-compressed, which reduces transfer time for large tables\n\nLatency across all successful queries:\n\n- p50: 2.16 s to 950 ms (56% faster)\n- p95: 10.5 s to 3.63 s (65% faster)\n- p99: 17.6 s to 8.36 s (52% faster)\n- Average: 3.78 s to 1.55 s (59% faster)\n\nYou might worry about stale results. Basin SQL never uses cached metadata without first checking with the catalog, so every query plans against the latest committed state of the table. Only metadata is cached, and table data is always read directly from R2. Each query is also authorized against the catalog with your API token, so who can access a table does not change.\n\n## Wrap-up\n\n- Basin SQL read queries are up to 65% faster (p95: 10.5 s to 3.63 s)\n- Three changes: fetch only needed snapshots, cache metadata, gzip responses\n- No stale-result risk, no change to access control, no configuration needed\n\nA free speed-up for everyone analyzing tables with Basin SQL!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-07-basin-sql-query-latency-improvements/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Basin SQL, Basin - Basin SQL query latency reduced by up to 65%",
+  "tags": [
+    "cloudflare",
+    "infrastructure",
+    "serverless"
+  ],
+  "published_at": "2026-12-07T00:00:00+00:00"
+}

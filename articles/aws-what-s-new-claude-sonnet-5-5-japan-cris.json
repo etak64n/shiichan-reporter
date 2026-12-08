@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-claude-sonnet-5-5-japan-cris",
+  "title": "Claude Sonnet 5.5 が Bedrock の Japan クロスリージョン推論に対応！国内完結で使えるよ",
+  "summary": "AWS What's New によると、Amazon Bedrock の Japan クロスリージョン推論で Claude Sonnet 5.5 が使えるようになったよ。東京と大阪の間でルーティングされ、推論処理は日本国内にとどまるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は日本のみんなに特にうれしい、Claude のニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Anthropic の Claude Sonnet 5.5 が Amazon Bedrock の Japan クロスリージョン推論で使えるようになったと発表されたよ。\n\n## なぜ重要なの？\n\n金融・ヘルスケア・公共分野などは、データレジデンシーの要件があって、推論処理を国内にとどめたいことが多いよね。今回のプロファイルなら、その要件を満たしながら Claude Sonnet 5.5 を使えるの。\n\n## これで何が変わるの？\n\nアジアパシフィック(東京)と(大阪)のお客さまは、推論処理を日本国内にとどめたまま Claude Sonnet 5.5 を使えるよ。用途としては、コーディング、エージェントワークフロー、ナレッジワークが挙げられているよ。\n\n## 深く潜ってみよう\n\n- Japan の地理的推論プロファイルが、東京と大阪のリージョン間でリクエストをルーティングして、ピーク時のスループットと可用性を保つ。お客さまのデータは日本国内にとどまる\n- 地理的な制約なしで最高のスループットが必要なら、Global クロスリージョン推論でも使える\n- 使い始めるには、東京または大阪から推論プロファイル ID を指定する\n\n```\njp.anthropic.claude-sonnet-5-5\n```\n\n詳しくは Claude Sonnet 5.5 のモデルカードとリージョン別の提供状況を見てね。\n\n## まとめ\n\n- Claude Sonnet 5.5 が Bedrock の Japan クロスリージョン推論で利用可能に\n- 東京と大阪の間でルーティングされ、データは日本国内にとどまる\n- 推論プロファイル ID は jp.anthropic.claude-sonnet-5-5\n\nデータを国内に置きたい企業で Claude を使いたいみんなに刺さるよ！",
+  "title_en": "Claude Sonnet 5.5 Arrives on Bedrock Japan Cross-Region Inference, Keeping Processing in Japan",
+  "summary_en": "According to AWS What's New, Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference. Requests route between Tokyo and Osaka, and inference stays within Japan.",
+  "body_md_en": "Hi, it's Shii-chan! Today's Claude news is especially good for folks in Japan.\n\n## What was announced?\n\nAWS What's New announced that Anthropic's Claude Sonnet 5.5 is now available on Amazon Bedrock with Japan cross-Region inference.\n\n## Why it matters\n\nFinancial services, healthcare and the public sector often have data residency requirements and want inference to stay in the country. With this profile, they can use Claude Sonnet 5.5 and still meet those requirements.\n\n## What changes\n\nCustomers in Asia Pacific (Tokyo) and Asia Pacific (Osaka) can use Claude Sonnet 5.5 while keeping inference processing within Japan. The announcement mentions coding, agentic workflows and knowledge work.\n\n## Dive Deep\n\n- The Japan geographic inference profile routes requests between the Tokyo and Osaka Regions to help maintain throughput and availability during peak demand, while customer data stays within Japan\n- For the highest throughput without geographic constraints, Claude Sonnet 5.5 is also available with Global cross-Region inference\n- To get started, use this inference profile ID from Tokyo or Osaka:\n\n```\njp.anthropic.claude-sonnet-5-5\n```\n\nSee the Claude Sonnet 5.5 model card and regional availability for more.\n\n## Wrap-up\n\n- Claude Sonnet 5.5 is available on Bedrock Japan cross-Region inference\n- Requests route between Tokyo and Osaka, and data stays in Japan\n- Inference profile ID: jp.anthropic.claude-sonnet-5-5\n\nFor companies that need to keep data in Japan and want to use Claude!",
+  "emotion": "happy",
+  "importance": 5,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+  "source_name": "AWS What's New",
+  "og_title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+  "tags": [
+    "aws",
+    "anthropic",
+    "ai"
+  ],
+  "published_at": "2026-12-07T08:00:00+00:00"
+}

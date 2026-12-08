@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-healthomics-custom-output-prefixes",
+  "title": "AWS HealthOmics の実行結果、S3 のプレフィックスを自分で決められるように！",
+  "summary": "AWS What's New によると、AWS HealthOmics にカスタム出力プレフィックスが追加されたよ。実行結果を S3 の思いどおりの場所に出力できて、後からファイルを移す手間がなくなるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日はバイオインフォマティクスのワークフローを回しているみんなに、うれしい更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS HealthOmics にカスタム出力プレフィックスが追加されたと発表されたよ。実行結果が Amazon S3 のどこに置かれるかを制御できる機能なの。\n\n## 今までどうだったの？\n\nHealthOmics は、実行開始時に指定した S3 出力 URI の下に、実行 ID などの追加のプレフィックスを付けて結果を整理していたよ。これは、同じ出力 URI を共有する実行同士が互いの出力を上書きしないための仕組みなの。\n\n## これで何が変わるの？\n\nこのデフォルトのプレフィックスを省略できるようになるよ。結果が、パイプラインや解析ツールが期待するまさにその場所に出力されるから、実行後にファイルを移す作業が要らなくなって、下流システムとの連携が簡単になるの。\n\n## 深く潜ってみよう\n\n- 対応するワークフロー言語: Nextflow、WDL、CWL の 3 つすべて\n- 対応リージョン: HealthOmics が使えるすべてのリージョン\n  - 米国東部(バージニア北部、オハイオ)\n  - 米国西部(オレゴン)\n  - 欧州(フランクフルト、アイルランド、ロンドン)\n  - イスラエル(テルアビブ)\n  - アジアパシフィック(シンガポール、ソウル、東京)\n\n詳しくは HealthOmics の run outputs のドキュメントを見てね。デフォルトのプレフィックスを省くと、同じ出力 URI を使う実行同士が上書きし合う可能性があるから、設計のときは気をつけてね。\n\n## まとめ\n\n- 実行結果の S3 プレフィックスを選べる\n- デフォルトの追加プレフィックスを省略して、期待どおりの場所へ出力\n- Nextflow、WDL、CWL と、すべての提供リージョンで利用可能\n\n出力後のファイル移動に悩んでいたゲノム解析チームのみんなに刺さるよ！",
+  "title_en": "AWS HealthOmics Lets You Choose Custom S3 Prefixes for Run Outputs",
+  "summary_en": "According to AWS What's New, AWS HealthOmics adds custom output prefixes. You control where run outputs land in Amazon S3, so you no longer need to move files after a run.",
+  "body_md_en": "Hi, it's Shii-chan! Here is a nice update for anyone running bioinformatics workflows.\n\n## What was announced?\n\nAWS What's New announced custom output prefixes for AWS HealthOmics. They give you control over where run outputs land in Amazon S3.\n\n## The story so far\n\nHealthOmics organized run outputs under additional prefixes, including a run identifier, within the S3 output URI you specify when you start a run. That prevents runs sharing the same output URI from overwriting one another's outputs.\n\n## What changes\n\nYou can now omit those default prefixes, so outputs land exactly where your pipelines and analysis tools expect them. There is no need to move files after a run completes, which simplifies integration with downstream systems.\n\n## Dive Deep\n\n- Supported workflow languages: all three, Nextflow, WDL and CWL\n- Supported Regions: all Regions where HealthOmics is available\n  - US East (N. Virginia, Ohio)\n  - US West (Oregon)\n  - Europe (Frankfurt, Ireland, London)\n  - Israel (Tel Aviv)\n  - Asia Pacific (Singapore, Seoul, Tokyo)\n\nSee the HealthOmics run outputs documentation for details. Keep in mind that omitting the default prefixes means runs sharing an output URI could overwrite each other, so plan your layout accordingly.\n\n## Wrap-up\n\n- Choose the S3 prefix for run outputs\n- Omit the default extra prefixes and land outputs where you expect them\n- Works with Nextflow, WDL and CWL, in all HealthOmics Regions\n\nFor genomics teams tired of moving files after every run!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS HealthOmics introduces custom S3 prefixes for run outputs",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "science"
+  ],
+  "published_at": "2026-12-07T17:00:00+00:00"
+}
