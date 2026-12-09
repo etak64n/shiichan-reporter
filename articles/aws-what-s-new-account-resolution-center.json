@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-account-resolution-center",
+  "title": "AWS アカウントの制限を自分で解消！Account Resolution Center が Support Center に登場",
+  "summary": "アカウントの確認や復旧を 1 か所のガイド付き画面で進められる Account Resolution Center が AWS Support Center に登場したよ。追加料金なしだよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！アカウントにアクセス制限がかかると焦っちゃうよね。今日はそんなときの頼もしい味方の発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Support Center に **Account Resolution Center** が登場したよ。ガイド付きのセルフサービス体験で、アカウントの確認（verification）と復旧（recovery）を進められるんだって。\n\n## 今までどうだったの？\n\nアクセスが制限されたアカウントでは、確認や復旧を別々のツールとやり取りで行っていて、複数の AWS チームに連絡することもあったの。しかも、必要な対応や状況を 1 か所で見られなかったんだ。\n\n## これで何が変わるの？\n\nガイド付きの手順と進捗の表示で、ひとつの画面にまとまったよ。追加料金はなし！\n\n## 深く潜ってみよう\n\n- アカウント確認: 求められた本人確認や事業者の情報・書類を提出する\n- アカウント復旧: アカウントのアクセスを保護し、アカウント内で見つかったリソースを確認して、自分が許可していないものを申告し、復旧リクエストを送る\n\n必要な対応を終えると AWS がリクエストを審査して、要件が満たされればアクセスを復元するよ。困ったときは Get Help から追加のサポートも受けられるの。\n\n利用できるのは米国東部（バージニア北部）で、Management Console の 13 言語すべてに対応しているよ。使い始めるには、ルートユーザーで AWS Support Center にサインインして Account Resolution Center を開いてね。\n\n## まとめ\n\n- 確認と復旧が 1 つのガイド付きセルフサービスにまとまった\n- 進捗が見えて、追加料金はなし\n- 復旧では、身に覚えのないリソースを申告できる\n- ルートユーザーでサインインして利用する\n\nアカウントがロックされて困った経験がある人や、アカウント管理を担当している人に刺さるよ！",
+  "title_en": "Fix restricted AWS accounts yourself: Account Resolution Center arrives in AWS Support",
+  "summary_en": "AWS Support Center now has Account Resolution Center, a guided self-service experience for account verification and recovery, at no additional cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Getting an account restricted is stressful, so this one is a welcome announcement.\n\n## What was announced?\n\nIn an AWS What's New post, AWS announced **Account Resolution Center** in AWS Support Center, a guided, self-service experience for account verification and recovery.\n\n## The story so far\n\nCustomers with restricted account access completed verification or recovery through separate tools and communications, often contacting multiple AWS teams, without a single view of required actions and status.\n\n## What changes\n\nEverything now lives in one experience with guided steps and clear progress tracking, at no additional cost.\n\n## Dive Deep\n\n- Account verification: provide the requested identity or business information and documents\n- Account recovery: secure account access, review the resources found in the account, confirm which ones you did not authorize, and submit the recovery request\n\nAfter you complete the required actions, AWS reviews the request and restores access when the requirements are met. You can choose Get Help for additional assistance.\n\nIt is available in US East (N. Virginia) and supports all 13 AWS Management Console languages. To start, sign in to AWS Support Center as the account root user and open Account Resolution Center.\n\n## Wrap-up\n\n- Verification and recovery are in one guided self-service flow\n- Progress is visible, with no additional cost\n- Recovery lets you flag resources you did not authorize\n- Sign in as the root user to use it\n\nThis is for anyone who has been locked out, and for people who manage AWS accounts!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/account-resolution-center/",
+  "source_name": "AWS What's New",
+  "og_title": "Account Resolution Center is now available in AWS Support",
+  "tags": [
+    "aws",
+    "security"
+  ],
+  "published_at": "2026-12-08T23:00:00+00:00"
+}

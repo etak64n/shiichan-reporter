@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-09-real-user-monitoring-in-zaraz",
+  "title": "Cloudflare Zaraz で RUM ビーコンを読み込めるように！同意後だけ計測もできるよ",
+  "summary": "Cloudflare Zaraz から Real User Monitoring（RUM）のビーコンを読み込めるようになったよ。同意管理と組み合わせて、同意後だけ読み込むこともできるの。",
+  "body_md": "やっほー、しぃちゃんだよ！小さいけど便利なアップデートを見つけたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、**Cloudflare Zaraz から Real User Monitoring（RUM）のビーコンを読み込める**ようになったと告知されたよ。\n\n## これで何が変わるの？\n\n訪問者が同意してからビーコンを読み込みたいときは、Zaraz の同意管理で RUM コンポーネントを purpose（目的）に割り当てればいいよ。同意がないうちは読み込まれないようにできるの。\n\n## 深く潜ってみよう\n\n- 同意後に読み込む: RUM コンポーネントを Zaraz consent management の purpose に割り当てる\n- 地域ごとの同意チェック: Zaraz CMP の「Restricting consent checks based on location」を参照\n- セットアップ手順: 「Set up RUM with Zaraz」を参照\n\n詳しい設定の中身は、原文には書かれていなかったよ。\n\n## まとめ\n\n- Zaraz から RUM ビーコンを読み込めるようになった\n- purpose に割り当てれば、同意後だけ読み込める\n- 地域に応じた同意チェックも設定できる\n\nZaraz で同意管理をしているサイト運営者さんに刺さるよ！",
+  "title_en": "RUM now loads through Cloudflare Zaraz, and only after consent if you want",
+  "summary_en": "You can now use Cloudflare Zaraz to load the Real User Monitoring (RUM) beacon, including loading it only after visitors grant consent.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found a small but handy update.\n\n## What was announced?\n\nThe Cloudflare Changelog announced that you can now **use Cloudflare Zaraz to load the Real User Monitoring (RUM) beacon**.\n\n## What changes\n\nTo load the beacon only after visitors grant consent, assign the RUM component to a purpose in Zaraz consent management. Until then, it doesn't load.\n\n## Dive Deep\n\n- Load after consent: assign the RUM component to a purpose in Zaraz consent management\n- Location-based consent checks: see \"Restricting consent checks based on location\" for Zaraz CMP\n- Setup instructions: see \"Set up RUM with Zaraz\"\n\nThe announcement doesn't go into further configuration detail.\n\n## Wrap-up\n\n- RUM beacon can be loaded through Zaraz\n- Assign it to a purpose to load only after consent\n- Location-based consent checks can be configured\n\nThis is for site owners who manage consent with Zaraz!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-09-real-user-monitoring-in-zaraz/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Zaraz, Cloudflare Web Analytics - Cloudflare RUM is now available in Zaraz",
+  "tags": [
+    "cloudflare",
+    "web"
+  ],
+  "published_at": "2026-12-09T11:13:39+00:00"
+}

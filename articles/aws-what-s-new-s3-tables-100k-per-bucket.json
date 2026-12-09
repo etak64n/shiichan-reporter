@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-s3-tables-100k-per-bucket",
+  "title": "S3 Tables が 1 バケットあたり 10 万テーブルに！上限が 10 倍になったよ",
+  "summary": "Amazon S3 Tables の 1 テーブルバケットあたりのテーブル数の上限が 10,000 から 100,000 に増えたよ。リージョンあたり最大 1,000 万テーブルまで作れるの。",
+  "body_md": "やっほー、しぃちゃんだよ！データレイクを作っている人に嬉しいクォータ緩和が来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Tables が 1 テーブルバケットあたり最大 **100,000 テーブル**をサポートすると発表されたよ。\n\n## 今までどうだったの？\n\nこれまでの上限は 10,000 テーブルだったから、テーブルが多いとバケットを分けてクォータに収める必要があったんだ。\n\n## これで何が変わるの？\n\n上限は 10 倍の 100,000 に。1 リージョンあたり 100 テーブルバケットのクォータと合わせると、AWS アカウントでリージョンあたり最大 1,000 万テーブルまで作れるよ。\n\nこんなケースで助かるよ。\n\n- テナント、アプリケーション、データソースごとにテーブルを作るプラットフォーム\n- テーブルを動的に作るワークロード\n\n関連するテーブルを 1 つのテーブルバケットにまとめたまま、暗号化・アクセスポリシー・レプリケーションなどのバケットレベルの設定をまとめて適用できるのが嬉しいところ！\n\n## 深く潜ってみよう\n\n- 新しい上限はデフォルトですべてのアカウントに適用される\n- 追加料金なし\n- S3 Tables が使えるすべての AWS リージョンで利用可能\n\n## まとめ\n\n- 1 テーブルバケットあたり 10,000 から 100,000 テーブルへ\n- リージョンあたり最大 1,000 万テーブル\n- デフォルトで適用、追加料金なし\n\nテナントごとにテーブルを持つマルチテナントなデータ基盤を作っている人に刺さるよ！",
+  "title_en": "S3 Tables now allows 100,000 tables per table bucket, ten times the old limit",
+  "summary_en": "Amazon S3 Tables raised the limit to 100,000 tables per table bucket, up from 10,000, for up to 10 million tables per Region.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's a quota increase that data lake builders will like.\n\n## What was announced?\n\nIn an AWS What's New post, Amazon S3 Tables announced support for up to **100,000 tables per table bucket**.\n\n## The story so far\n\nThe previous limit was 10,000 tables, so teams with many tables had to split them across buckets to stay under the quota.\n\n## What changes\n\nThe limit is now 10 times higher. Combined with the quota of 100 table buckets per AWS Region, you can create up to 10 million tables per Region in an AWS account.\n\nIt helps in cases like:\n\n- Platforms that create a table for each tenant, application, or data source\n- Workloads that create tables dynamically\n\nYou can keep related tables in a single table bucket and apply bucket-level settings such as encryption, access policies, and replication to all of them.\n\n## Dive Deep\n\n- The higher quota applies by default to all accounts\n- No additional cost\n- Available in all AWS Regions where S3 Tables is available\n\n## Wrap-up\n\n- 10,000 to 100,000 tables per table bucket\n- Up to 10 million tables per Region\n- Applied by default at no additional cost\n\nThis is for anyone building multi-tenant data platforms with a table per tenant!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-08T23:00:00+00:00"
+}

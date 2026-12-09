@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-rds-oracle-oct-2026-ru-spb",
+  "title": "RDS for Oracle が 2026 年 10 月の Release Update に対応！セキュリティパッチ 14 件入り",
+  "summary": "Amazon RDS for Oracle が Oracle 19c・21c・26ai の 2026 年 10 月 RU と、19c・26ai 向けの SPB に対応したよ。新しいセキュリティパッチは 14 件だよ。",
+  "body_md": "みんな、しぃちゃんだよ！Oracle を RDS で動かしている人に、定期パッチの発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS for Oracle が Oracle の **2026 年 10 月 Release Update（RU）**に対応したと発表されたよ。\n\n- RU の対象: Oracle Database 19c、21c、26ai\n- Supplemental Patch Bundle（SPB）の対象: 19c と 26ai\n\n## なぜ重要なの？\n\nAWS は、この RU へのアップグレードを推奨しているよ。新しいセキュリティパッチが 14 件含まれているからなの。\n\n## これで何が変わるの？\n\nSPB には、Oracle Spatial、Oracle Data Pump、Oracle GoldenGate のような特定の用途向けに Oracle が推奨する追加パッチが入っているよ。\n\nタイムゾーンファイルも更新されて（DST バージョン 47）、2026 年 11 月 1 日に恒久的な UTC オフセットへ移行するカナダのマニトバ州とノースウエスト準州に対応したよ。この地域のタイムゾーン付きタイムスタンプを保存している場合、新しいルールに合ったデータになるの。\n\n## 深く潜ってみよう\n\n適用方法はこうだよ。\n\n- RU: Amazon RDS マネジメントコンソール、AWS SDK、CLI から適用できる\n- メンテナンスウィンドウで自動適用したいときは、Automatic Minor Version Upgrade を有効にする\n- SPB: 新しいインスタンスに適用できる。既存インスタンスは、コンソールで「Supplemental Patch Bundle Engine Versions」のチェックボックスを選んでアップグレードする\n- AWS Organizations のアップグレードロールアウトポリシーを使うと、自動マイナーバージョンアップグレードの適用を段階的にずらせる（たとえば非本番で先に検証してから本番へ）\n\n## まとめ\n\n- 2026 年 10 月 RU は 19c・21c・26ai に対応、SPB は 19c・26ai に対応\n- セキュリティパッチ 14 件を含むので、アップグレードが推奨されている\n- タイムゾーンファイル DST バージョン 47 でカナダの 2 地域の変更に対応\n- ロールアウトポリシーで段階的な適用ができる\n\nRDS for Oracle を運用している DBA さんやインフラ担当さんに刺さるよ！",
+  "title_en": "RDS for Oracle supports the October 2026 Release Update, with 14 new security patches",
+  "summary_en": "Amazon RDS for Oracle now supports the Oracle October 2026 Release Update for 19c, 21c, and 26ai, and the Supplemental Patch Bundle for 19c and 26ai.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's the regular patch news for people running Oracle on RDS.\n\n## What was announced?\n\nIn an AWS What's New post, Amazon RDS for Oracle announced support for the Oracle **October 2026 Release Update (RU)**.\n\n- RU: Oracle Database 19c, 21c, and 26ai\n- Supplemental Patch Bundle (SPB): 19c and 26ai\n\n## Why it matters\n\nAWS recommends upgrading to this RU because it includes 14 new security patches.\n\n## What changes\n\nThe SPB includes additional patches Oracle recommends for specific use cases, such as Oracle Spatial, Oracle Data Pump, and Oracle GoldenGate.\n\nThe release also includes an updated time zone file (DST version 47) that reflects the move to permanent UTC offsets in Manitoba and the Northwest Territories in Canada, effective November 1, 2026. If you store timestamps with time zone information for those areas, your data stays aligned with the new rules.\n\n## Dive Deep\n\nHow to apply:\n\n- RU: use the Amazon RDS Management Console, the AWS SDK, or the CLI\n- To apply updates automatically in your maintenance window, enable Automatic Minor Version Upgrade\n- SPB: apply it to new instances, or upgrade existing instances by selecting the \"Supplemental Patch Bundle Engine Versions\" checkbox in the console\n- AWS Organizations upgrade rollout policy can stagger automatic minor version upgrades, for example validating in non-production before production\n\n## Wrap-up\n\n- October 2026 RU for 19c, 21c, and 26ai; SPB for 19c and 26ai\n- 14 new security patches, so AWS recommends upgrading\n- Time zone file DST version 47 covers the changes in two Canadian regions\n- Rollout policies let you stagger updates\n\nThis is for DBAs and infrastructure teams running RDS for Oracle!",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-08T23:30:00+00:00"
+}

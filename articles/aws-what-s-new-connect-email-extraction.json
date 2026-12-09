@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-email-extraction",
+  "title": "Amazon Connect のメールから注文番号も感情も自動抽出！Information Extraction ブロックが登場",
+  "summary": "Amazon Connect Customer に、お客様メールとその添付ファイルから意図・感情・言語や指定した値を自動で取り出す Information Extraction フローブロックが登場したよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日はコンタクトセンターのお仕事がぐっと楽になりそうな発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer のメール対応に「情報抽出（Information Extraction）」が追加されたと発表されたよ。お客様のメールと添付ファイルから、大事な情報を自動で取り出してくれるんだって。\n\n新しい **Information Extraction フローブロック**が見つけられるのは、次の内容だよ。\n\n- お客様の意図（intent）\n- 感情（sentiment）\n- 言語\n- 注文 ID や申込番号など、自分で指定した値\n\n## これで何が変わるの？\n\n抽出した値をフローの中で使えるから、緊急の依頼を優先したり、適切なチームに振り分けたりできるよ。\n\n原文の例がわかりやすいの。ローンの申込状況を問い合わせるメールが来たら、意図に基づいてローン担当チームに振り分けられるよ。しかも担当者は、添付のローン書類から抽出された申込番号をエージェントワークスペースでそのまま見られて、添付ファイルを開かなくていいんだって！\n\n## 深く潜ってみよう\n\n始め方はこうだよ。\n\n1. Rules セクションの Information Extraction タブで、何を抽出したいかを説明する\n2. 受信（inbound）フローで Information Extraction ブロックを使って、抽出した値に応じた処理をする\n\n利用できるリージョンはこちら。\n\n- 米国東部（バージニア北部）\n- 米国西部（オレゴン）\n- アジアパシフィック（ソウル）\n- アジアパシフィック（シンガポール）\n- アジアパシフィック（シドニー）\n- アジアパシフィック（東京）\n- カナダ（中部）\n- 欧州（フランクフルト）\n- 欧州（ロンドン）\n\n料金は原文の概要からは分からなかったから、詳しくはドキュメントを見てね。\n\n## まとめ\n\n- メールと添付ファイルから、意図・感情・言語・指定した値を自動抽出\n- Rules の Information Extraction タブで設定し、受信フローのブロックで活用\n- 振り分けの自動化と、担当者が添付を開かずに済むのが嬉しいポイント\n- 東京を含む 9 リージョンで利用可能\n\nメール問い合わせが多いコンタクトセンターの運用担当さんに刺さるよ！",
+  "title_en": "Amazon Connect pulls order IDs and sentiment out of emails automatically with the new Information Extraction block",
+  "summary_en": "Amazon Connect Customer now has an Information Extraction flow block that automatically extracts intent, sentiment, language, and values you specify from customer emails and their attachments.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news should make contact center work a lot easier.\n\n## What was announced?\n\nIn an AWS What's New post, Amazon Connect Customer added information extraction for customer emails. It automatically pulls key details out of emails and their attachments.\n\nThe new **Information Extraction flow block** identifies:\n\n- The customer's intent\n- Sentiment\n- Language\n- Values you specify, such as order IDs and application numbers\n\n## What changes\n\nYou can use the extracted values inside your flows to prioritize urgent requests and route emails to the right team.\n\nThe example in the announcement is easy to picture. When a customer emails about the status of a loan application, the flow routes it by intent to the loan servicing team. The specialist then sees the loan application number, extracted from the attached loan documents, right in the agent workspace without opening the attachment.\n\n## Dive Deep\n\nTo get started:\n\n1. Describe what to extract under the Information Extraction tab in the Rules section\n2. Use the Information Extraction block in your inbound flows to act on the extracted values\n\nIt is available in these regions:\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Asia Pacific (Tokyo)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n\nThe announcement doesn't mention pricing, so check the documentation for details.\n\n## Wrap-up\n\n- Extracts intent, sentiment, language, and specified values from emails and attachments\n- Configured in the Rules tab and used through a block in inbound flows\n- Better routing, and agents don't need to open attachments\n- Available in 9 regions, including Tokyo\n\nThis is for contact center teams that handle a lot of email!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer supports information extraction for customer emails",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-08T20:15:00+00:00"
+}
