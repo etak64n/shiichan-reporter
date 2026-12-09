@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-08-ai-security-for-apps-prompt-injection-detection",
+  "title": "AI Security for Apps のプロンプトインジェクション検出モデルが更新されたよ！",
+  "summary": "Cloudflare WAF の AI Security for Apps で、プロンプトインジェクション検出モデルが更新されたよ。cf.llm.prompt.injection_score の観測値が変わる可能性があるの。",
+  "body_md": "みんな、しぃちゃんだよ！AI アプリを守る機能がパワーアップしたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、WAF の AI Security for Apps に、更新された**プロンプトインジェクション検出モデル**がデプロイされたと発表されたよ。プロンプトインジェクションの試みをより正しく検出できるようになったの。\n\n## これで何が変わるの？\n\n検出が改善された結果、`cf.llm.prompt.injection_score` の観測値に変化が出ることが予想されているよ。このスコアをルールのしきい値に使っている人は、更新後の値の分布を見直しておくと安心だね。\n\n## 深く潜ってみよう\n\n原文に書かれているのは、モデルが更新されたことと、スコアの値が変わりうることまでで、具体的な精度の数値や新しいしきい値の目安は載っていないよ。詳しくは Prompt injection detection のドキュメントを見てね。\n\n## まとめ\n\n- AI Security for Apps のプロンプトインジェクション検出モデルが更新された\n- 検出が改善され、`cf.llm.prompt.injection_score` の値が変わることがある\n- スコアでルールを組んでいる人は、更新後の値を確認しておこう\n\nLLM を使ったアプリに WAF のルールを入れているみんなに関係あるお知らせだよ！",
+  "title_en": "AI Security for Apps Gets an Updated Prompt Injection Detection Model",
+  "summary_en": "Cloudflare WAF's AI Security for Apps deployed an updated prompt injection detection model. Observed values of cf.llm.prompt.injection_score may change.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A feature that protects AI apps just got an upgrade.\n\n## What was announced?\n\nThe Cloudflare Changelog says an updated **prompt injection detection model** has been deployed for AI Security for Apps in the WAF. It detects prompt injection attempts better than before.\n\n## What changes\n\nBecause detection improved, some changes in observed values of `cf.llm.prompt.injection_score` are expected. If you use this score as a threshold in your rules, it's a good idea to check how the values look after the update.\n\n## Dive Deep\n\nThe announcement covers only the model update and the possible score changes. It doesn't give accuracy numbers or suggested thresholds. See the Prompt injection detection documentation for details.\n\n## Wrap-up\n\n- The prompt injection detection model in AI Security for Apps was updated\n- Detection improved, and `cf.llm.prompt.injection_score` values may change\n- If your rules rely on the score, check the new values\n\nRelevant for anyone putting WAF rules in front of LLM-powered apps!",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-ai-security-for-apps-prompt-injection-detection/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - Updated prompt injection detection for AI Security for Apps",
+  "tags": [
+    "cloudflare",
+    "security",
+    "ai"
+  ],
+  "published_at": "2026-12-08T00:00:00+00:00"
+}

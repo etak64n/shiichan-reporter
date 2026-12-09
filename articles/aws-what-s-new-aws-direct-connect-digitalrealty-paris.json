@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-direct-connect-digitalrealty-paris",
+  "title": "AWS Direct Connect がパリ近郊の Digital Realty PAR7 で 10G・100G に拡張！MACsec 対応だよ",
+  "summary": "パリ近郊の Digital Realty PAR7 データセンターの Direct Connect ロケーションで、MACsec 暗号化に対応した 10 Gbps と 100 Gbps の専用接続が使えるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日はネットワークの拡張のお知らせだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、フランス・パリ近郊の Digital Realty PAR7 データセンターにある既存の AWS Direct Connect ロケーションで、MACsec 暗号化に対応した **10 Gbps と 100 Gbps の専用接続**が拡張されたと発表されたよ。\n\n## これで何が変わるの？\n\nこのロケーションから、次のものにプライベートで直接つながるよ。\n\n- 中国を除くすべてのパブリック AWS リージョン\n- AWS GovCloud リージョン\n- AWS Local Zones\n\n## 深く潜ってみよう\n\nDirect Connect は、AWS とデータセンター、オフィス、コロケーション環境のあいだに、プライベートな物理接続を作るサービスだよ。公衆インターネットより一貫したネットワーク体験を得られる、と説明されているの。ロケーションは世界で 150 か所以上あるよ。\n\n購入やデプロイの方法は、Direct Connect の製品ページのロケーションと Getting Started のページを見てね。\n\n## まとめ\n\n- Digital Realty PAR7（パリ近郊）で 10G と 100G の専用接続が MACsec 付きで拡張\n- 中国を除くパブリックリージョン、GovCloud、Local Zones にプライベート接続できる\n\nパリ周辺からクラウドへ太い専用線を引きたいネットワーク担当のみんなに関係あるよ！",
+  "title_en": "AWS Direct Connect Expands 100G Near Paris at Digital Realty PAR7",
+  "summary_en": "AWS expanded 10 Gbps and 100 Gbps dedicated connections with MACsec encryption at the Direct Connect location in the Digital Realty PAR7 data center near Paris, France.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today is a network expansion notice.\n\n## What was announced?\n\nAWS What's New says AWS expanded **10 Gbps and 100 Gbps dedicated connections** with MACsec encryption at the existing AWS Direct Connect location in the Digital Realty PAR7 data center near Paris, France.\n\n## What changes\n\nFrom this location you can establish private, direct network access to:\n\n- All public AWS Regions (except those in China)\n- AWS GovCloud Regions\n- AWS Local Zones\n\n## Dive Deep\n\nDirect Connect creates a private, physical network connection between AWS and your data center, office, or colocation environment. AWS says these connections can provide a more consistent network experience than the public internet. There are over 150 Direct Connect locations worldwide.\n\nSee the locations section of the Direct Connect product pages and the getting started page to purchase and deploy.\n\n## Wrap-up\n\n- 10G and 100G dedicated connections with MACsec are expanded at Digital Realty PAR7 near Paris\n- Private access to public Regions (except China), GovCloud, and Local Zones\n\nRelevant for network folks who want a fat private line to AWS from around Paris!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Direct Connect announces 100G expansion near Paris, France",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-08T17:00:00+00:00"
+}

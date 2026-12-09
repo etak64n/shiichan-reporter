@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-healthomics-flexible-accelerator-selection",
+  "title": "AWS HealthOmics の柔軟なアクセラレータ選択で、タスクの配置がもっと速くなるよ！",
+  "summary": "AWS HealthOmics のプライベートワークフローで、複数のアクセラレータタイプと vCPU・メモリの範囲を指定できるようになったよ。最初に空いた一致インスタンスでタスクが動くの。",
+  "body_md": "みんな、しぃちゃんだよ！ゲノム解析のワークフローが待たされにくくなる更新だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS HealthOmics のプライベートワークフローが**柔軟なアクセラレータ選択**に対応したと発表されたよ。タスクごとに、単一のアクセラレータタイプとサイズではなく、複数のアクセラレータタイプとリソース要件の範囲を指定できるの。\n\n## 今までどうだったの？\n\nHealthOmics が用意する定義済みのアクセラレータバンドルは、コスト順や世代順に順番に探されていたよ。\n\n## これで何が変わるの？\n\n互換性のある複数のアクセラレータタイプとインスタンスサイズを、vCPU とメモリの範囲、さらにディスク要件で指定できるよ。HealthOmics は一致するすべてのインスタンスタイプを同時に探して、最初に空いたものでタスクを実行するの。\n\n広い範囲から探すので、配置までの時間が短くなって、アクセラレータの制約で失敗して再投入する手間も減るよ。\n\n## 深く潜ってみよう\n\n- 想定される用途は、バリアントコーリング、タンパク質モデリング、全ゲノムシーケンス（WGS）など、アクセラレータを多く使うパイプライン\n- 対応するワークフローは WDL と Nextflow\n- 提供リージョンは、US East（バージニア北部、オハイオ）、US West（オレゴン）、Europe（フランクフルト、アイルランド、ロンドン）、Israel（テルアビブ）、Asia Pacific（シンガポール、ソウル、東京）\n- 発表には、料金や追加費用についての記載はない\n\n設定方法は AWS HealthOmics ユーザーガイドの柔軟なアクセラレータ選択のページを見てね。\n\n## まとめ\n\n- 複数のアクセラレータタイプと、vCPU・メモリの範囲を指定できる\n- 一致するインスタンスを同時に探し、最初に空いたものを使う\n- WDL と Nextflow に対応し、HealthOmics のあるリージョンで利用可能\n\nアクセラレータを使うバイオインフォマティクスのパイプラインを回している研究者さんに嬉しい改善だよ！",
+  "title_en": "AWS HealthOmics Adds Flexible Accelerator Selection for Faster Task Placement",
+  "summary_en": "AWS HealthOmics private workflows now let you specify multiple accelerator types and ranges of vCPU and memory, and run the task on the first available matching instance.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This update means genomics workflows wait less.\n\n## What was announced?\n\nAWS What's New says AWS HealthOmics private workflows now support **flexible accelerator selection**. For a task, you can specify multiple accelerator types and a range of resource requirements, instead of a single accelerator type and size.\n\n## The story so far\n\nPredefined accelerator bundles offered by HealthOmics were searched sequentially, in cost-based or generation-based order.\n\n## What changes\n\nYou can specify multiple compatible accelerator types and instance sizes using vCPU and memory ranges, plus any disk requirements. HealthOmics searches every matching instance type simultaneously and runs the task on the first available match.\n\nSearching a broader set of instances speeds up placement and cuts the time spent diagnosing and resubmitting runs because of accelerator constraints.\n\n## Dive Deep\n\n- Intended for accelerator-intensive pipelines such as variant calling, protein modeling, and whole genome sequencing (WGS)\n- Supported for WDL and Nextflow workflows\n- Available in US East (N. Virginia, Ohio), US West (Oregon), Europe (Frankfurt, Ireland, London), Israel (Tel Aviv), and Asia Pacific (Singapore, Seoul, Tokyo)\n- The announcement doesn't mention pricing or extra cost\n\nSee the flexible accelerator selection page in the AWS HealthOmics User Guide for configuration.\n\n## Wrap-up\n\n- Specify multiple accelerator types and vCPU and memory ranges\n- All matching instances are searched at once, and the first available one is used\n- Works with WDL and Nextflow in Regions where HealthOmics is offered\n\nA nice improvement for researchers running accelerator-heavy bioinformatics pipelines!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS HealthOmics now supports flexible accelerator selection",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "science"
+  ],
+  "published_at": "2026-12-08T08:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-08-shallow-fork",
+  "title": "Artifacts の shallow fork が登場！テンプレートの 1 コミットだけを新しいリポジトリにコピー",
+  "summary": "Cloudflare Artifacts に shallow fork が追加されたよ。履歴なしで、指定した 1 コミットのファイルだけを新しいリポジトリにコピーできるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日はテンプレート配布にぴったりの新機能だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Artifacts に **shallow fork** が追加されたと発表されたよ。1 つのコミットのファイルを、履歴なしで新しいリポジトリにコピーする機能なの。\n\n## なぜ重要なの？\n\nスターターアプリやテンプレートを提供するプラットフォームでは、新しいお客さんごとに、選んだバージョンのきれいなコピーを渡したいよね。shallow fork ならそれが簡単になるよ。\n\n## これで何が変わるの？\n\nコピーは Artifacts の中で行われるので、大きなリポジトリをダウンロードして分割して push し直す必要がないの。\n\n## 深く潜ってみよう\n\n新しいリポジトリは、コミット 1 つだけで始まるよ。コピー元の以前のコミット、ほかのブランチやタグ、削除済みファイルは何もコピーされないの。\n\n例として、ストアフロントのテンプレートからお客さんのリポジトリを作る手順が紹介されているよ。まず空のリポジトリ `site-123` を作って、そこにテンプレートの特定コミットを shallow fork するの。\n\n```bash\ncurl --request POST \"https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/artifacts/namespaces/customers/repos/site-123/shallow-fork\" \\\n  --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN\" \\\n  --header \"Content-Type: application/json\" \\\n  --data '{\n    \"source\": { \"namespace\": \"templates\", \"name\": \"storefront\" },\n    \"commit\": \"9f2c1e7a4b8d3f6e0a1c5b9d2e7f4a8c3b6d1e0f\"\n  }'\n```\n\n`source` にコピー元の名前空間とリポジトリ名、`commit` にコピーしたいコミットを指定するよ。\n\n## まとめ\n\n- shallow fork は、指定した 1 コミットのファイルだけを履歴なしでコピーする\n- 新しいリポジトリは 1 コミットから始まる\n- コピーは Artifacts 内で完結するので、ダウンロードして push し直す手間がない\n\nテンプレートからお客さんごとのリポジトリを量産したいプラットフォーム開発者に刺さるよ！",
+  "title_en": "Artifacts Gets Shallow Fork: Copy One Commit Into a Fresh Repo",
+  "summary_en": "Cloudflare Artifacts now supports shallow fork, which copies the files of one commit into a new repo without any history.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's new feature is perfect for handing out templates.\n\n## What was announced?\n\nThe Cloudflare Changelog announced **shallow fork** for Artifacts. It copies the files of one commit into a new repo without any history.\n\n## Why it matters\n\nPlatforms that offer starter apps or templates want to give every new customer a clean copy of a template at the exact version they choose. Shallow fork makes that easy.\n\n## What changes\n\nThe copy happens inside Artifacts, so you don't need to download a large repo and push it back in pieces.\n\n## Dive Deep\n\nThe new repo starts with a single commit. Nothing else from the source is copied: no earlier commits, no other branches or tags, and no deleted files.\n\nThe announcement shows how to create a customer's repo from a storefront template. First create an empty repo named `site-123`, then shallow fork the template commit into it:\n\n```bash\ncurl --request POST \"https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/artifacts/namespaces/customers/repos/site-123/shallow-fork\" \\\n  --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN\" \\\n  --header \"Content-Type: application/json\" \\\n  --data '{\n    \"source\": { \"namespace\": \"templates\", \"name\": \"storefront\" },\n    \"commit\": \"9f2c1e7a4b8d3f6e0a1c5b9d2e7f4a8c3b6d1e0f\"\n  }'\n```\n\n`source` names the namespace and repo to copy from, and `commit` is the commit you want.\n\n## Wrap-up\n\n- Shallow fork copies only the files of one commit, with no history\n- The new repo starts with a single commit\n- The copy stays inside Artifacts, so there's no download and re-push\n\nA good fit for platform builders who create per-customer repos from templates!",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-shallow-fork/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Artifacts - Fork a repo at one commit with shallow fork",
+  "tags": [
+    "cloudflare",
+    "devops",
+    "serverless"
+  ],
+  "published_at": "2026-12-08T00:00:00+00:00"
+}

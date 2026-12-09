@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-sts-oidc-federation-controls",
+  "title": "AWS STS の OIDC フェデレーションに新しい制御！IdP が引き受けるロールとセッションを指定できるよ",
+  "summary": "AssumeRoleWithWebIdentity で、IdP が OIDC トークンの AWS 名前空間クレームを使って、引き受け可能な IAM ロール、セッション名、最大期間を制御できるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！OIDC でログインしているみんなに関係ある STS の更新だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS STS が `AssumeRoleWithWebIdentity` API による OIDC フェデレーションの追加コントロールに対応したと発表されたよ。\n\n## これで何が変わるの？\n\nIdP が、フェデレーションされたプリンシパルが引き受けられる IAM ロールを制御できるようになるよ。結果のロールセッションの名前と最大期間も、IdP 側で指定できるの。\n\n## 深く潜ってみよう\n\n- IdP は、発行する OIDC トークンに新しい AWS 名前空間のクレームを入れて制御する\n- AWS STS は `AssumeRoleWithWebIdentity` の呼び出し時にこのクレームを評価し、要求されたロールが IdP に許可されているか、ロールセッションが IdP の指定した名前と最大期間になっているかを確認する\n- クレームは任意なので、既存の連携は変更なしで動き続ける\n- 利用できるのは、すべての AWS 商用リージョン、AWS GovCloud (US) リージョン、中国リージョン、AWS European Sovereign Cloud (Germany) リージョン\n\n詳細は AssumeRoleWithWebIdentity API Reference と、IAM User Guide の「Available keys for AWS STS」を見てね。\n\n## まとめ\n\n- IdP がクレームで、引き受け可能なロールとセッション名・最大期間を制御できる\n- クレームは任意で、既存の連携はそのまま動く\n- 商用、GovCloud、中国、European Sovereign Cloud の各リージョンで利用可能\n\nIdP 側でアクセス制御をまとめて管理したい、セキュリティやプラットフォーム担当のみんなに刺さるよ！",
+  "title_en": "AWS STS Adds New Controls for OIDC Federation via AssumeRoleWithWebIdentity",
+  "summary_en": "With AssumeRoleWithWebIdentity, your IdP can now control which IAM roles a federated principal can assume and set the session name and maximum duration, using AWS namespaced claims in OIDC tokens.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This STS update matters if you sign in with OIDC.\n\n## What was announced?\n\nAWS What's New says AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the `AssumeRoleWithWebIdentity` API.\n\n## What changes\n\nYour identity provider (IdP) can control which IAM roles a federated principal can assume. It can also set the name and maximum duration of the resulting role session.\n\n## Dive Deep\n\n- The IdP applies the controls by including new AWS namespaced claims in the OIDC tokens it issues\n- AWS STS evaluates these claims during `AssumeRoleWithWebIdentity` calls to make sure the requested role is authorized by your IdP and that the session uses the name and maximum duration the IdP specifies\n- The claims are optional, so existing integrations keep working without changes\n- Available in all AWS commercial Regions, the AWS GovCloud (US) Regions, the China Regions, and the AWS European Sovereign Cloud (Germany) Region\n\nSee the AssumeRoleWithWebIdentity API Reference and \"Available keys for AWS STS\" in the IAM User Guide for details.\n\n## Wrap-up\n\n- An IdP can control assumable roles and session name and maximum duration through claims\n- The claims are optional and existing integrations are unaffected\n- Available in commercial, GovCloud, China, and European Sovereign Cloud Regions\n\nA good fit for security and platform folks who want to manage access control at the IdP!",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+  "tags": [
+    "aws",
+    "security"
+  ],
+  "published_at": "2026-12-08T08:00:00+00:00"
+}

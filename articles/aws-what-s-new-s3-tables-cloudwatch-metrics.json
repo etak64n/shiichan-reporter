@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-s3-tables-cloudwatch-metrics",
+  "title": "S3 Tables のレプリケーションが CloudWatch メトリクスで見えるようになったよ！",
+  "summary": "Amazon S3 Tables のテーブルレプリケーションで、遅延や保留中の更新、成功状況を CloudWatch メトリクス（1 分ごと）で追跡できるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！レプリカがどれくらい最新か、数字で見えるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Tables がテーブルレプリケーションの Amazon CloudWatch メトリクスに対応したと発表されたよ。各レプリカテーブルがどれくらい最新かを、1 分ごとに更新されるメトリクスで追跡できるの。\n\n## これで何が変わるの？\n\n追跡できるのはこの 3 つだよ。\n\n- レプリケーションの遅延\n- レプリケーション待ちのテーブル更新\n- テーブル更新が正常にレプリケートされたかどうか\n\n1 つのテーブル単位でも、名前空間やテーブルバケット単位で集計しても見られるの。メトリクスがしきい値を超えたときに知らせる CloudWatch アラームも設定できるよ。\n\n## 深く潜ってみよう\n\n- S3 Tables のレプリケーションが使えるすべてのリージョンで利用可能\n- レプリケーション先ごとに、Amazon S3 コンソール、AWS SDK、S3 Tables API、AWS CLI で有効にできる\n- 標準の CloudWatch 料金がかかる\n\n詳しくは S3 Tables の製品ページ、Amazon S3 User Guide の「Replicating S3 Tables」、CloudWatch の料金ページを見てね。\n\n## まとめ\n\n- レプリカの鮮度を、1 分更新の CloudWatch メトリクスで確認できる\n- 遅延、保留中の更新、成功可否を、テーブル・名前空間・バケット単位で見られる\n- アラーム設定も可能で、標準の CloudWatch 料金がかかる\n\nS3 Tables でマルチリージョン構成を運用しているみんなの監視が楽になるよ！",
+  "title_en": "S3 Tables Replication Now Reports CloudWatch Metrics",
+  "summary_en": "Amazon S3 Tables now supports CloudWatch metrics for table replication, so you can track latency, pending updates, and replication success with per-minute metrics.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Now you can see how up to date your replicas are in numbers.\n\n## What was announced?\n\nAWS What's New says Amazon S3 Tables now supports Amazon CloudWatch metrics for table replication. You can track how up to date each replica table is, with metrics updated every minute.\n\n## What changes\n\nYou can track these three things:\n\n- Replication latency\n- Table updates pending replication\n- Whether table updates replicated successfully\n\nView them for a single table, or aggregated across a namespace or table bucket. You can also set CloudWatch alarms to notify you when a metric crosses a threshold you choose.\n\n## Dive Deep\n\n- Available in all AWS Regions where S3 Tables replication is available\n- You can turn metrics on for each replication destination using the Amazon S3 console, AWS SDKs, S3 Tables API, or AWS CLI\n- Standard CloudWatch charges apply\n\nSee the S3 Tables product page, \"Replicating S3 Tables\" in the Amazon S3 User Guide, and Amazon CloudWatch pricing.\n\n## Wrap-up\n\n- Replica freshness is visible through per-minute CloudWatch metrics\n- Latency, pending updates, and success are available per table, namespace, or bucket\n- Alarms are supported, and standard CloudWatch charges apply\n\nMonitoring just got easier if you run S3 Tables replication!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-08T08:00:00+00:00"
+}

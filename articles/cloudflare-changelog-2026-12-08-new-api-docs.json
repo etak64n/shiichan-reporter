@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-08-new-api-docs",
+  "title": "Cloudflare の新 API ドキュメントは cf コマンドが主役！全エンドポイントでターミナルから実行できるよ",
+  "summary": "Cloudflare が新しい API ドキュメントを公開したよ。全エンドポイントで対応する cf CLI コマンドが最初に表示され、ページの読み込みも速くなったの。",
+  "body_md": "みんな、しぃちゃんだよ！API リファレンスがガラッと変わったみたいだから紹介するね！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、新しい Cloudflare API ドキュメントの公開が発表されたよ。数千のエンドポイントを持つ API リファレンスの読み込みが速くなって、**各エンドポイントに対応する Cloudflare CLI（`cf`）コマンドが最初に表示される**ようになったの。\n\n## これで何が変わるの？\n\nどのエンドポイントにも対応する `cf` コマンドがあるので、ドキュメントに載っている API 操作はぜんぶターミナルから実行できるよ。HTTP リクエストを手で `cf` コマンドに翻訳する必要がなくて、自分でも、コーディングエージェントでも使いやすいの。\n\n## 深く潜ってみよう\n\n変更点はこの 3 つだよ。\n\n- 各エンドポイントで `cf` コマンドが既定で選択され、`curl`、TypeScript、Python、Go、Terraform の例も並ぶ\n- パラメータ、リクエストボディ、`cf` のフラグは同じ Cloudflare API スキーマから生成されるので、新しいエンドポイントが増えても API リファレンスと CLI がずれにくい\n- 大きなプロダクトのリファレンスでも、閲覧やサイドバーの絞り込みの待ち時間が短くなり、各エンドポイントに「Copy page」と「View as Markdown」のワンクリック操作が付く\n\n`cf` 1.0 のインストールも案内されているよ。\n\n## まとめ\n\n- 新 API ドキュメントは、全エンドポイントで `cf` コマンドが先頭に表示される\n- 例は `cf`、`curl`、TypeScript、Python、Go、Terraform から選べる\n- 同じスキーマから生成されるので、ドキュメントと CLI が同期する\n- Markdown 表示やページコピーでエージェントにも渡しやすい\n\nAPI を毎日のように叩く人や、エージェントに Cloudflare を触らせたい人にぴったりだよ！",
+  "title_en": "Cloudflare's New API Docs Put cf CLI Commands First on Every Endpoint",
+  "summary_en": "Cloudflare launched new API documentation. Every endpoint now shows its matching cf CLI command first, and pages load faster.",
+  "body_md_en": "Hi everyone, it's Shii-chan! The API reference just got a big refresh, so let me tell you about it.\n\n## What was announced?\n\nThe Cloudflare Changelog announced new Cloudflare API documentation. The API reference, which covers thousands of endpoints, loads faster, and **every endpoint now shows its matching Cloudflare CLI (`cf`) command first**.\n\n## What changes\n\nBecause every endpoint has a matching `cf` command, anything you can do with the documented API can be run from the terminal. You don't have to translate HTTP requests by hand, which helps both you and your coding agent.\n\n## Dive Deep\n\nThere are three changes:\n\n- Each endpoint opens with its `cf` command selected by default, next to `curl`, TypeScript, Python, Go, and Terraform examples\n- Parameters, request bodies, and `cf` flags are generated from the same Cloudflare API schema, so the reference and the CLI stay in sync as new endpoints ship\n- Browsing and sidebar filtering have lower latency even on large product references, and every endpoint gets one-click \"Copy page\" and \"View as Markdown\" actions\n\nThe page also points you to installing `cf` 1.0.\n\n## Wrap-up\n\n- The new API docs lead with a `cf` command on every endpoint\n- Examples are available in `cf`, `curl`, TypeScript, Python, Go, and Terraform\n- Everything comes from one schema, so docs and CLI stay aligned\n- Markdown view and page copy make it easy to hand pages to an agent\n\nGreat for anyone who calls the API every day, or wants an agent to work with Cloudflare!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-new-api-docs/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare CLI, API documentation - New Cloudflare API documentation with Cloudflare CLI (cf) commands first",
+  "tags": [
+    "cloudflare",
+    "devops",
+    "ai"
+  ],
+  "published_at": "2026-12-08T00:00:00+00:00"
+}

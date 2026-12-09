@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-08-manage-snapshots",
+  "title": "Containers のスナップショットを一覧・取得・削除できるようになったよ！",
+  "summary": "Cloudflare Containers のスナップショットを、cf CLI と API で一覧表示・取得・削除できるようになったよ。これまでは ID を自分で管理する必要があったの。",
+  "body_md": "みんな、しぃちゃんだよ！Containers のスナップショットがやっと管理しやすくなったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Container のスナップショットを Cloudflare CLI（`cf`）と Cloudflare API で、一覧・取得・削除できるようになったと発表されたよ。\n\n## 今までどうだったの？\n\nDurable Object からスナップショットを作成・復元はできたけど、スナップショット ID は自分で控えておく必要があったの。それに、有効期限が来る前に削除することもできなかったよ。\n\n## これで何が変わるの？\n\nアカウント内のスナップショットを一覧できて、Container アプリケーションを指定して絞り込むこともできるよ。いらなくなったものは自分で消せるの。\n\n## 深く潜ってみよう\n\nCLI の例だよ。\n\n```bash\ncf containers snapshots list --application-id {APPLICATION_ID}\ncf containers snapshots delete {SNAPSHOT_ID}\n```\n\nAPI の例だよ。\n\n```bash\ncurl \"https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/containers/snapshots?application_id=$APPLICATION_ID\" \\\n  --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN\"\n\ncurl \"https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/containers/snapshots/$SNAPSHOT_ID\" \\\n  --request DELETE \\\n  --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN\"\n```\n\n気をつけたいポイントはこの 2 つ。\n\n- スナップショットの削除は**元に戻せない**\n- 別のスナップショットのもとになっているスナップショットは、子のスナップショットを先に削除するまで消せない\n\n## まとめ\n\n- スナップショットを `cf` と API で一覧・取得・削除できる\n- Container アプリケーションを指定した絞り込みもできる\n- 削除は永久で、子スナップショットがあると親は消せない\n\nContainers でスナップショットを使っている人は、棚卸しがぐっと楽になるよ！",
+  "title_en": "Containers Snapshots Can Now Be Listed, Fetched, and Deleted",
+  "summary_en": "You can now list, get, and delete Cloudflare Container snapshots with the cf CLI and the API. Previously you had to track snapshot IDs yourself.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Container snapshots just got much easier to manage.\n\n## What was announced?\n\nThe Cloudflare Changelog says you can now list, get, and delete Container snapshots with the Cloudflare CLI (`cf`) and the Cloudflare API.\n\n## The story so far\n\nYou could create and restore snapshots from a Durable Object, but you had to track snapshot IDs yourself, and you couldn't delete snapshots before they expired.\n\n## What changes\n\nYou can list the snapshots in your account, optionally for one Container application, and delete the ones you no longer need.\n\n## Dive Deep\n\nCLI examples:\n\n```bash\ncf containers snapshots list --application-id {APPLICATION_ID}\ncf containers snapshots delete {SNAPSHOT_ID}\n```\n\nAPI examples:\n\n```bash\ncurl \"https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/containers/snapshots?application_id=$APPLICATION_ID\" \\\n  --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN\"\n\ncurl \"https://api.cloudflare.com/client/v4/accounts/$ACCOUNT_ID/containers/snapshots/$SNAPSHOT_ID\" \\\n  --request DELETE \\\n  --header \"Authorization: Bearer $CLOUDFLARE_API_TOKEN\"\n```\n\nTwo things to keep in mind:\n\n- Deleting a snapshot is permanent\n- A snapshot that other snapshots are built on cannot be deleted until its child snapshots are deleted\n\n## Wrap-up\n\n- Snapshots can be listed, fetched, and deleted via `cf` and the API\n- You can filter by Container application\n- Deletion is permanent, and parents can't go before their children\n\nIf you use Container snapshots, cleaning up just got a lot easier!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-manage-snapshots/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Containers - List, get, and delete Container snapshots",
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-08T00:00:00+00:00"
+}

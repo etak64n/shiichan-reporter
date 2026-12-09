@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-08-shell-without-ssh-keys",
+  "title": "SSH キーなしでコンテナにシェルを開ける！cf containers ssh と Wrangler が進化",
+  "summary": "cf containers ssh と wrangler containers ssh が、SSH キーも OpenSSH もなしで実行中の Container にシェルを開けるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！コンテナに入るときのめんどうな準備が減ったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloudflare CLI の `cf containers ssh` と `wrangler containers ssh` が、**SSH キーなしで**実行中の Container にシェルを開けるようになったと発表されたよ。\n\n## 今までどうだったの？\n\n公開鍵を `authorizedKeys`（Wrangler では `authorized_keys`）に追加して、ローカルに OpenSSH を入れる必要があったの。\n\n## これで何が変わるの？\n\nその準備が両方いらなくなるよ。インスタンス ID を指定するだけでシェルに入れるの。\n\n## 深く潜ってみよう\n\n```bash\ncf containers ssh {INSTANCE_ID}\n```\n\nコマンドを実行したいときは `--` のあとに渡すよ。\n\n```bash\ncf containers ssh {INSTANCE_ID} -- ls /\n```\n\n- `cf` と Wrangler は、標準入力と標準出力が端末のときに端末を割り当てる\n- 終了コードはリモートコマンドのものになる\n- 対象は `durable_object` スケジューリングポリシーを使う Container\n- jurisdiction 内の Container と、既定のスケジューリングポリシーの Container は、これまでどおり OpenSSH 接続で、SSH キーが必要\n- ポート転送と SFTP は、`cf` か Wrangler を ProxyCommand にした OpenSSH が必要\n\n## まとめ\n\n- `cf containers ssh` と `wrangler containers ssh` がキーなしでシェルを開く\n- `durable_object` スケジューリングポリシーの Container が対象\n- jurisdiction や既定ポリシーの Container、ポート転送、SFTP は OpenSSH のまま\n\nContainers のデバッグをさっと済ませたいみんなに嬉しい改善だよ！",
+  "title_en": "Open a Shell in a Container Without SSH Keys via cf or Wrangler",
+  "summary_en": "cf containers ssh and wrangler containers ssh now open a shell in a running Container without SSH keys or a local OpenSSH install.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Getting into a container just got less fiddly.\n\n## What was announced?\n\nThe Cloudflare Changelog says `cf containers ssh` in the Cloudflare CLI and `wrangler containers ssh` now open a shell in a running Container **without SSH keys**.\n\n## The story so far\n\nYou had to add a public key to `authorizedKeys` (`authorized_keys` in Wrangler) and install OpenSSH locally.\n\n## What changes\n\nYou need neither anymore. Just give the instance ID and you're in.\n\n## Dive Deep\n\n```bash\ncf containers ssh {INSTANCE_ID}\n```\n\nTo run a command, pass it after `--`:\n\n```bash\ncf containers ssh {INSTANCE_ID} -- ls /\n```\n\n- `cf` and Wrangler allocate a terminal when standard input and output are terminals\n- They exit with the exit code of the remote command\n- This works for Containers that use the `durable_object` scheduling policy\n- Containers in a jurisdiction and Containers using the default scheduling policy keep the OpenSSH connection, which needs SSH keys\n- Port forwarding and SFTP need OpenSSH with `cf` or Wrangler as the ProxyCommand\n\n## Wrap-up\n\n- `cf containers ssh` and `wrangler containers ssh` open shells without keys\n- It applies to Containers with the `durable_object` scheduling policy\n- Jurisdiction and default-policy Containers, port forwarding, and SFTP still use OpenSSH\n\nA nice improvement for anyone who wants quick Container debugging!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-shell-without-ssh-keys/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Containers - Open a shell in a container from the Cloudflare CLI or Wrangler without SSH keys",
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "devops"
+  ],
+  "published_at": "2026-12-08T00:00:00+00:00"
+}
