@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-ecs-console-quick-search",
+  "title": "ECS コンソールで Cmd+K！リソースを ID・ARN・名前で一発検索できるよ",
+  "summary": "Amazon ECS のコンソールに Quick Search が追加されたよ。ID・ARN・名前を貼るだけで、クラスターを知らなくてもリソースの詳細ページに飛べるの！",
+  "body_md": "みんな、しぃちゃんだよ！今日は Amazon ECS のコンソールがぐっと使いやすくなるお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon ECS の AWS マネジメントコンソールに Quick Search が追加されたよ。ECS のリソースを ID、ARN、名前で探せる、ひとつの入口なの。アラームやログ、スタックの出力にある識別子を貼れば、どのクラスターのものか知らなくても、リソースの詳細ページに直接移動できるよ。\n\n## 今までどうだったの？\n\n原文は以前の動作を細かく書いていないけれど、「クラスターを知らなくても」と強調されているよ。つまり、これまでは識別子だけがわかっていても、どのクラスターに属するかを調べてから目的のリソースにたどり着く必要があった、と読めるね。\n\n## これで何が変わるの？\n\n障害対応で「アラートからリソースへ」たどり着くまでの時間が短くなるよ。\n\n- アラームやログの行にあるタスク ID を貼れば、そのリソースのページへ直行できる\n- ARN を貼ってもそのまま移動できる\n- 最近開いたリソースが、Quick Search を開いた瞬間に表示される\n\n## 深く潜ってみよう\n\n使い方と仕様のポイントはこれだよ。\n\n- どの ECS ページからでも、Cmd+K（Windows と Linux は Ctrl+K）で開ける\n- 入力すると、一致したサービス、クラスター、タスク定義、キャパシティプロバイダー、コンテナインスタンスが、リソースの種類のラベルつきで表示される\n- 結果の選択まで、キーボードだけで操作できる\n- 追加料金なしで、すべての AWS 商用リージョンで使える\n\n始めるには、コンソールで Amazon ECS を開いて Cmd+K を押すか、ナビゲーションペインの Quick search を選んでね。\n\n## まとめ\n\n- ECS コンソールに、ID・ARN・名前で探せる Quick Search が追加された\n- Cmd+K（Ctrl+K）で、どのページからでも開ける\n- 最近開いたリソースがすぐ出て、キーボードだけで操作できる\n- 追加料金なし、すべての AWS 商用リージョンで利用可能\n\nECS で障害対応やトラブルシュートをよくやるみんなに、さっそく使ってほしい機能だよ！",
+  "title_en": "Cmd+K in the ECS console: find any resource by ID, ARN, or name",
+  "summary_en": "Amazon ECS now has Quick Search in the AWS Management Console. Paste an ID, ARN, or name and jump to the resource's detail page without knowing its cluster.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news makes the Amazon ECS console a lot easier to use.\n\n## What was announced?\n\nAWS What's New announced Quick Search in the AWS Management Console for Amazon ECS. It's a single entry point to find any ECS resource by its ID, ARN, or name. Paste an identifier from an alarm, log line, or stack output and go straight to the resource's detail page, without knowing which cluster it belongs to.\n\n## The story so far\n\nThe post doesn't describe the old behavior in detail, but it emphasizes not needing to know the cluster. That suggests that having only an identifier meant first working out which cluster it belonged to before you could reach the resource.\n\n## What changes\n\nYou get from an alert to the resource faster when troubleshooting:\n\n- Paste a task ID from an alarm or log line to go straight to that resource\n- Pasting an ARN works too\n- Recently visited resources appear as soon as you open Quick Search\n\n## Dive Deep\n\nKey points:\n\n- Open it from any Amazon ECS page with Cmd+K (Ctrl+K on Windows and Linux)\n- As you type, it shows matching services, clusters, task definitions, capacity providers, and container instances, each labeled by resource type\n- You can navigate results entirely from the keyboard\n- It's available at no additional charge in all AWS commercial Regions\n\nTo get started, open Amazon ECS in the console and press Cmd+K, or choose Quick search in the navigation pane.\n\n## Wrap-up\n\n- The ECS console gains Quick Search by ID, ARN, or name\n- Cmd+K (Ctrl+K) opens it from any page\n- Recent resources show up right away, and everything works from the keyboard\n- No additional charge, in all AWS commercial Regions\n\nIf you do a lot of incident response or troubleshooting on ECS, give it a try right away!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ecs-console-quick-search/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon ECS now provides Quick Search in the AWS Management Console",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-08T21:40:00+00:00"
+}

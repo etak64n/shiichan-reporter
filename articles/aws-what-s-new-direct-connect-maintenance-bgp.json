@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-direct-connect-maintenance-bgp",
+  "title": "Direct Connect のメンテ前に BGP コミュニティで合図！7224:2200 と GRACEFUL_SHUTDOWN",
+  "summary": "AWS Direct Connect が、計画メンテナンスを BGP コミュニティで通知するようになったよ。経路が撤回される前に、自分のルーターでトラフィックを逃がせるの！",
+  "body_md": "やっほー、しぃちゃんだよ！今日はネットワーク好きのみんなに向けた、Direct Connect のお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Direct Connect が計画メンテナンスを BGP コミュニティで通知するようになったよ。経路が撤回される前に、トラフィックを別経路へ切り替える、明示的なきっかけになるの。\n\n## 今までどうだったの？\n\nこれまでの Direct Connect は、メンテナンスの前に AS パスをプリペンドしていたよ。でも、お客さん側のネットワークがいろいろな長さの AS パスプリペンドを使っていると、それだけではトラフィックを移しきれないことがあったんだって。\n\n## これで何が変わるの？\n\nプリペンドはそのまま続けつつ、メンテナンス中のエンドポイントからの経路に、新しく 2 つの BGP コミュニティが付くようになったよ。\n\n- 7224:2200\n- RFC 8326 の GRACEFUL_SHUTDOWN（65535:0）\n\n自分のルーターでこのコミュニティを見て、経路がまだ広告されているうちに、自分のルーティングポリシーに沿ってトラフィックを逃がせるよ。一度ポリシーを設定すれば、以降のメンテナンスにも自動で効くので、イベントごとの作業は要らないの！\n\n## 深く潜ってみよう\n\n使い方の例は、原文にこう書かれているよ。\n\n- インポートポリシーで、7224:2200 が付いているときに local preference を下げる\n- 同じ条件のときに、自分の ASN をプリペンドする\n- RFC 8326 に対応しているルーターなら、GRACEFUL_SHUTDOWN コミュニティを標準の動作として扱える\n\n対象は、プライベート仮想インターフェイスと transit 仮想インターフェイスで、すべての Direct Connect ロケーションで使えるよ。詳しくは、ドキュメントの Direct Connect maintenance のページを見てね。\n\n## まとめ\n\n- Direct Connect が、メンテナンスを BGP コミュニティ（7224:2200 と 65535:0）で通知する\n- 従来の AS パスプリペンドも継続\n- 経路が撤回される前に、自分のポリシーでフェイルオーバーできる\n- プライベート / transit 仮想インターフェイスで、全ロケーションが対象\n\nオンプレと AWS を Direct Connect でつないでいるネットワーク担当のみんなに、ぴったりの更新だよ！",
+  "title_en": "Direct Connect signals maintenance with BGP communities: 7224:2200 and GRACEFUL_SHUTDOWN",
+  "summary_en": "AWS Direct Connect now signals planned maintenance with BGP communities, giving you an explicit trigger to fail traffic over before routes are withdrawn.",
+  "body_md_en": "Hi, it's Shii-chan! Today's news is a Direct Connect update for the networking fans.\n\n## What was announced?\n\nAWS What's New announced that AWS Direct Connect now signals planned maintenance events using BGP communities. This gives you an explicit trigger to fail over traffic before routes are withdrawn.\n\n## The story so far\n\nPreviously, Direct Connect prepended the AS path before maintenance. That wasn't always enough to shift traffic, particularly when customers use AS path prepending at varying lengths in their own networks.\n\n## What changes\n\nThe existing prepend continues, and Direct Connect now also attaches two BGP communities to routes from endpoints under maintenance:\n\n- 7224:2200\n- The RFC 8326 GRACEFUL_SHUTDOWN well-known community (65535:0)\n\nYou can configure your routers to match these communities and reroute traffic according to your own routing policy while routes are still being advertised. Once configured, the policy applies to all future maintenance events automatically, with no per-event action required!\n\n## Dive Deep\n\nExamples given in the post:\n\n- An import policy can lower local preference when 7224:2200 is present\n- The same condition can prepend your own ASN\n- Routers that implement RFC 8326 can also act on the GRACEFUL_SHUTDOWN community natively\n\nIt applies to private virtual interfaces and transit virtual interfaces across all Direct Connect locations. See the Direct Connect maintenance page in the documentation for details.\n\n## Wrap-up\n\n- Direct Connect signals maintenance with BGP communities (7224:2200 and 65535:0)\n- The existing AS path prepending continues\n- You can fail over under your own policy before routes are withdrawn\n- Covers private and transit virtual interfaces at all locations\n\nIf you connect on-premises networks to AWS with Direct Connect, this update fits you well!",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Direct Connect announces maintenance signaling BGP communities",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-09T08:00:00+00:00"
+}

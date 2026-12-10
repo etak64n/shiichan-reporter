@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-09-traffic-profiles",
+  "title": "Gateway ポリシーの条件を使い回せる「traffic profiles」が誕生！",
+  "summary": "Cloudflare Gateway に traffic profiles が追加されたよ。オフィスの IP 範囲やデバイス姿勢チェックなどの条件に名前をつけて、複数のポリシーで再利用できるの！",
+  "body_md": "みんな、しぃちゃんだよ！今日は Cloudflare Gateway の整理が楽になるアップデートを紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Cloudflare Gateway で「traffic profiles」が使えるようになったよ。traffic profile は、セレクターの条件をまとめて名前をつけたもので、複数のポリシーで使い回せるの。\n\nたとえば、オフィスの IP 範囲やデバイス姿勢（device posture）のチェックを一度だけ定義して、必要なポリシーからそのプロファイルを参照できるよ。\n\n## 今までどうだったの？\n\n原文には「以前はこうだった」という説明はないよ。ただ、プロファイルを更新するとそれを参照している全ポリシーが更新される、と書かれているので、これまでは同じ条件を各ポリシーに個別に書いていた、と読めるね。\n\n## これで何が変わるの？\n\n条件の管理が 1 か所で済むようになるよ。\n\n- オフィスの IP 範囲が変わったら、プロファイルを 1 回直せば、参照しているポリシーすべてに反映される\n- 同じ条件をポリシーごとにコピーして書く手間がなくなる\n- どのポリシーがそのプロファイルを使っているか、エディタで確認できる\n\n## 深く潜ってみよう\n\n仕様のポイントはこれだよ。\n\n- 1 つのプロファイルに入れられる条件は、1 つのセクションのものだけ。セクションは traffic、identity、device posture のいずれか\n- プロファイルのエディタには、互換性のあるポリシーの種類と、そのプロファイルを使っているポリシーが表示される\n- 個別のポリシーからプロファイルを切り離す（detach）こともできる。その場合は現在の条件が残り、そのポリシーの中で独立して編集できる\n\n設定は Cloudflare One の **Traffic controls** の **Traffic profiles** から始められるよ。詳しくは、ドキュメントの「Traffic profiles」を見てね。\n\n## まとめ\n\n- Gateway に、条件を名前付きでまとめる traffic profiles が追加された\n- 更新すると、参照しているすべてのポリシーに反映される\n- 1 プロファイルには traffic・identity・device posture のいずれか 1 つのセクションの条件を入れる\n- detach すれば、ポリシー単位で独立して編集できる\n\nGateway のポリシーが増えて管理が大変になってきたみんなに、ぴったりだよ！",
+  "title_en": "Gateway traffic profiles are born: reuse policy conditions everywhere",
+  "summary_en": "Cloudflare Gateway now supports traffic profiles: named groups of selector conditions, such as office IP ranges or device posture checks, that you can reuse across policies.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today I'm sharing an update that makes Cloudflare Gateway easier to manage.\n\n## What was announced?\n\nAccording to Cloudflare's Changelog, Cloudflare Gateway now supports traffic profiles: named groups of selector conditions that you can reuse across policies.\n\nFor example, you can define your office IP ranges or a set of device posture checks once, then reference that profile wherever those conditions apply.\n\n## The story so far\n\nThe post doesn't describe how things used to work. It does say that updating a profile updates every referencing policy, which suggests that the same conditions previously had to be written into each policy separately.\n\n## What changes\n\nManaging conditions is now a one-place job:\n\n- If your office IP ranges change, fix the profile once and every referencing policy follows\n- No more copying the same conditions into each policy\n- The editor shows which policies use a profile\n\n## Dive Deep\n\nKey points:\n\n- Each profile contains conditions from one section only: traffic, identity, or device posture\n- The profile editor shows compatible policy types and the policies using the profile\n- You can detach a profile from an individual policy to keep its current conditions and edit them independently\n\nTo get started, go to **Traffic controls** > **Traffic profiles** in Cloudflare One. See the \"Traffic profiles\" page in the docs for details.\n\n## Wrap-up\n\n- Gateway gains traffic profiles, named groups of conditions\n- Updating a profile updates all referencing policies\n- A profile holds conditions from just one of traffic, identity, or device posture\n- Detaching lets a policy edit its conditions independently\n\nIf your Gateway policies are multiplying and getting hard to manage, this is a great fit!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-09-traffic-profiles/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Gateway, Cloudflare One - Reuse Gateway policy conditions with traffic profiles",
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-09T00:00:00+00:00"
+}

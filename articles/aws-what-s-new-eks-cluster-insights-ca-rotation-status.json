@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-eks-cluster-insights-ca-rotation-status",
+  "title": "EKS の CA ローテーション前にチェック！Cluster Insights がワーカーノードの準備状況を教えてくれるよ",
+  "summary": "Amazon EKS の Cluster Insights に、CA ローテーションに向けたワーカーノードの準備状況を示す新しいインサイトが追加されたよ。設定は不要で、追加料金もかからないの！",
+  "body_md": "みんな、しぃちゃんだよ！今日は EKS の証明書まわりを安心して進められる、新しいインサイトの話だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EKS の Cluster Insights に、ワーカーノードが認証局（CA）のローテーションに備えられているかを示すインサイトが追加されたよ。Cluster Insights は、運用やアップグレードに影響しうる問題を自動でスキャンしてくれる機能で、今回はプラットフォームチームがクラスターの CA ローテーション中もワーカーノードの接続を保てるように助けてくれるの。\n\n## なぜ重要なの？\n\nクラスターの CA ローテーションでは、後継の CA が有効化されたとき、その CA を信頼していないワーカーノードはクラスターとの接続を失うよ。ローテーション前に、どのノードが対応済みかを知りたいよね。\n\n## これで何が変わるの？\n\nCA ローテーションがクラスターで何らかの対応を必要とするとき、インサイトが自動で表示されるよ。表示される内容はこれだよ。\n\n- 各ワーカーノードの準備状況\n- 後継の CA が有効になる日付\n- おすすめの次のステップ\n\n## 深く潜ってみよう\n\nノードの種類によって、対応の担当が違うよ。\n\n- Amazon EKS Auto Mode と AWS Fargate のワーカーノード：AWS が自動で更新して、接続が保たれる\n- マネージドノードグループなど、自分で管理しているノード：自分で更新する必要がある\n\nこのインサイトは、Amazon EKS のコンソールと API で、追加料金なしで使えるよ。有効化する操作は要らないんだって。EKS の CA ローテーションが使えるすべての AWS リージョンで利用できるよ。詳しくは、ドキュメントの「Rotate the EKS cluster certificate authority (CA)」と Cluster Insights のページを見てね。\n\n## まとめ\n\n- Cluster Insights に、CA ローテーション向けのワーカーノード準備状況のインサイトが追加された\n- ノードごとの状況、有効化の日付、次のステップが表示される\n- Auto Mode と Fargate は AWS が自動更新、自分で管理するノードは自分で更新が必要\n- コンソールと API で、設定不要・追加料金なし\n\nEKS のマネージドノードグループなどを自分で運用しているプラットフォームチームのみんなに刺さるよ！",
+  "title_en": "Check before an EKS CA rotation: Cluster Insights shows worker node readiness",
+  "summary_en": "Amazon EKS Cluster Insights adds a new insight that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Nothing to enable, and no additional cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today I'm covering a new insight that makes EKS certificate work less stressful.\n\n## What was announced?\n\nAWS What's New announced a new Amazon EKS Cluster Insights item that shows whether your worker nodes are ready for a certificate authority (CA) rotation. Cluster Insights automatically scans your clusters for issues that can affect operations and upgrades. This insight helps platform teams keep worker nodes connected during a cluster CA rotation.\n\n## Why it matters\n\nDuring a cluster CA rotation, worker nodes that don't trust the successor CA lose connectivity to the cluster when it is activated. You'll want to know which nodes are ready before that happens.\n\n## What changes\n\nWhen a CA rotation on your cluster requires action, the insight appears automatically. It shows:\n\n- The readiness status of each worker node\n- The activation date\n- A recommended next step\n\n## Dive Deep\n\nResponsibility depends on the node type:\n\n- Amazon EKS Auto Mode and AWS Fargate worker nodes: AWS updates them automatically so they stay connected\n- Nodes you manage, such as managed node groups: you update them yourself\n\nThe insight is available in the Amazon EKS console and API at no additional cost, and there is nothing to enable. It's available in all AWS Regions where EKS CA rotation is available. See \"Rotate the EKS cluster certificate authority (CA)\" and the cluster insights documentation for details.\n\n## Wrap-up\n\n- Cluster Insights gains a worker node readiness insight for CA rotation\n- It shows per-node status, the activation date, and a next step\n- Auto Mode and Fargate are updated by AWS; nodes you manage need your updates\n- In the console and API, with nothing to enable and no additional cost\n\nIf you run managed node groups or other self-managed nodes on EKS, this one is for you!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-cluster-insights-ca-rotation-status/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EKS Cluster Insights now provides CA rotation worker node status",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "security"
+  ],
+  "published_at": "2026-12-09T08:00:00+00:00"
+}

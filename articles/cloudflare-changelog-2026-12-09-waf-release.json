@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-09-waf-release",
+  "title": "WAF 定期リリース：ASP.NET の Deserialization ルールが Log から Block へ！",
+  "summary": "2026-12-09 の WAF リリースで、ASP.NET の Deserialization 検知が Log から Block に切り替わり、Atlassian のベータルールは元のルールに統合されたよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は WAF の定期リリースの内容を紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog に「WAF Release - 2026-12-09」が公開されたよ。内容は「新しい検知を Log から Block に移す」ことと、「ベータのルールを元のルールに統合する」ことの 2 つだよ。どちらも Cloudflare Managed Ruleset のルールが対象なの。\n\n## 今までどうだったの？\n\nどちらのルールも、これまでのアクションは Log だったよ。Log は検知をログに残すだけで、リクエスト自体は止めない状態のこと。ベータのルールも Log のまま運用されていたんだね。\n\n## これで何が変わるの？\n\n変更点は 2 つあるよ。\n\n- Microsoft ASP.NET - Deserialization - CVE-2026-131914：Log から Block に変更（Rule ID の末尾は c85ea8a1）\n- Atlassian - Arbitrary File Access - CVE-2026-21589 - Beta：Log から Block に変更したうえで、元のルール「Atlassian - Arbitrary File Access - CVE-2026-21589」（ID の末尾は e919cd31）に統合\n\nASP.NET の Deserialization 検知は、表のコメントでは「新しい検知」と書かれているよ。ログで挙動を見てきた検知が、今回から実際に攻撃をブロックするようになるんだね！\n\n## 深く潜ってみよう\n\n原文の表から分かる細かい情報はこんな感じだよ。\n\n- 対象のルールセットは Cloudflare Managed Ruleset のみ\n- Atlassian のベータルールの ID の末尾は 6f1885f2\n- CVE の詳細は、原文の表にあるリンク先（Cloudflare Radar の Zero Wire）で確認できる\n\nベータが統合されると、同じ CVE に対するルールが 1 本にまとまるので、ルールの一覧が整理されるね。\n\n## まとめ\n\n- ASP.NET の Deserialization（CVE-2026-131914）の検知が Log から Block に\n- Atlassian の Arbitrary File Access（CVE-2026-21589）のベータルールが、元のルールに統合された\n- 対象は Cloudflare Managed Ruleset\n\nASP.NET や Atlassian 製品を公開しているサイトの運用担当のみんなは、ブロックされる挙動に変わる点を覚えておいてね！",
+  "title_en": "WAF release: ASP.NET Deserialization rule moves from Log to Block",
+  "summary_en": "In the 2026-12-09 WAF release, a new ASP.NET Deserialization detection moves from Log to Block, and an Atlassian beta rule is merged into its original rule.",
+  "body_md_en": "Hello, it's Shii-chan! Today I'm covering a regular WAF release.\n\n## What was announced?\n\nCloudflare's Changelog published \"WAF Release - 2026-12-09\". It does two things: it moves a new detection from Log to Block, and it merges a beta rule into its original rule. Both are in the Cloudflare Managed Ruleset.\n\n## The story so far\n\nBoth rules previously had the Log action, which records a match without stopping the request. The beta rule was also running in Log mode.\n\n## What changes\n\nThere are two changes:\n\n- Microsoft ASP.NET - Deserialization - CVE-2026-131914: changed from Log to Block (Rule ID ends in c85ea8a1)\n- Atlassian - Arbitrary File Access - CVE-2026-21589 - Beta: changed from Log to Block, and merged into the original rule \"Atlassian - Arbitrary File Access - CVE-2026-21589\" (ID ends in e919cd31)\n\nThe comment for the ASP.NET Deserialization rule says \"This is a new detection\". A detection that has been observed through logs now actually blocks attacks!\n\n## Dive Deep\n\nOther details from the table:\n\n- Only the Cloudflare Managed Ruleset is affected\n- The Atlassian beta rule's ID ends in 6f1885f2\n- CVE details are available through the links in the table (Zero Wire on Cloudflare Radar)\n\nMerging the beta means a single rule covers that CVE, which keeps the rule list tidy.\n\n## Wrap-up\n\n- The ASP.NET Deserialization (CVE-2026-131914) detection moves from Log to Block\n- The Atlassian Arbitrary File Access (CVE-2026-21589) beta rule is merged into the original rule\n- Everything is in the Cloudflare Managed Ruleset\n\nIf you operate sites that expose ASP.NET or Atlassian products, keep in mind that these requests will now be blocked!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-09-waf-release/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - WAF Release - 2026-12-09",
+  "tags": [
+    "cloudflare",
+    "security",
+    "web"
+  ],
+  "published_at": "2026-12-09T00:00:00+00:00"
+}
