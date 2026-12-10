@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-redshift-federated-permissions-multi-warehouse",
+  "title": "Amazon Redshift の federated permissions、複数ウェアハウスでも一度の設定で OK に！",
+  "summary": "Amazon Redshift が、複数ウェアハウスにまたがる federated permissions の設定を簡単にし、trusted identity propagation（TIP）にも対応したよ。Serverless の express 構成にも対応で、追加料金はなしだよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は Redshift の権限まわりがすっきりするニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New によると、Amazon Redshift が federated permissions の設定を簡単にして、複数のウェアハウスにまたがる trusted identity propagation（TIP）にも対応したよ！\n\n## これで何が変わるの？\n\nやることはシンプルで、ウェアハウスを federated permissions 用に登録して、データのアクセス許可を一度だけ定義するの。そうすると Redshift が、アカウント内のすべてのウェアハウスで TIP の ID に対してその許可を自動で適用してくれるんだって！\n\nウェアハウスごとに同じ権限を設定し直す手間が減るのが、いちばんのうれしいポイントだよ。\n\n## 深く潜ってみよう\n\n- federated permissions は、新しい Amazon Redshift Serverless の express 構成にも対応した。express 構成は、数秒で SQL を実行し始められる体験とのこと\n- 使い始めるには、Redshift Serverless の namespace またはプロビジョンドクラスターを、Redshift の multi-warehouse に登録する。操作は Amazon Redshift コンソールか AWS CLI でできる\n- 登録した namespace とクラスターは、アカウント内のどのウェアハウスからでも、Redshift クエリエディタか対応する SQL クライアントでクエリできる\n- 追加料金なし。利用できるのは対応 AWS リージョン\n\n対応リージョンの一覧など、細かいところは原文には書かれていなかったので、ドキュメントで確認してね。\n\n## まとめ\n\n- ウェアハウスを登録して権限を一度定義すれば、TIP の ID に全ウェアハウスで適用される\n- Serverless の express 構成でも federated permissions が使える\n- コンソールか AWS CLI で登録でき、追加料金はなし\n\n複数の Redshift ウェアハウスを運用していて、権限管理に手間を感じているデータ基盤チームに刺さるよ！",
+  "title_en": "Amazon Redshift Simplifies Federated Permissions Across Multiple Warehouses",
+  "summary_en": "Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses, including the new Serverless express configuration, at no additional cost.",
+  "body_md_en": "Hi, it's Shii-chan! Today's news makes Redshift permissions a lot tidier!\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across multiple warehouses.\n\n## What changes\n\nYou register a warehouse to use federated permissions and define your data permissions once. Redshift then automatically enforces them for TIP identities across all warehouses in your account.\n\nNot having to re-create the same permissions on every warehouse is the big win here!\n\n## Dive Deep\n\n- Federated permissions now also work with the new Amazon Redshift Serverless express configuration, which lets you start running SQL within seconds\n- To get started, register your Redshift Serverless namespaces or provisioned clusters with Amazon Redshift multi-warehouse, using the Amazon Redshift console or the AWS CLI\n- You can then query all registered namespaces and clusters from any warehouse in your account, using the Redshift query editor or any supported SQL client\n- There is no additional cost, and it is available in supported AWS Regions\n\nThe announcement doesn't list the supported Regions, so please check the documentation.\n\n## Wrap-up\n\n- Register warehouses and define permissions once; they apply to TIP identities across all warehouses\n- Federated permissions work with the Serverless express configuration too\n- Register through the console or AWS CLI, at no additional cost\n\nIf you run several Redshift warehouses and find permission management tedious, this one is for you!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-09T18:06:00+00:00"
+}

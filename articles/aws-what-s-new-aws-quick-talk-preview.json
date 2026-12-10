@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-quick-talk-preview",
+  "title": "AWS Quick と声でおしゃべり！カレンダーもメールも話しかけるだけのプレビューが登場",
+  "summary": "AWS Quick で、カレンダー・メール・メッセージについて音声で会話できる voice mode がプレビューで登場したよ。デスクトップとモバイルで使えて、US East (N. Virginia) と US West (Oregon) が対象だよ。",
+  "body_md": "みんな、しぃちゃんだよ！今日は AWS Quick に話しかけられるようになったよ、わくわくだね！\n\n## なにが発表されたの？\n\nAWS の What's New によると、AWS Quick で、カレンダー・メール・メッセージについて音声で会話できるようになったよ。デスクトップとモバイルの両方で、プレビューでの提供だって！\n\n## なぜ重要なの？\n\n会議の合間や席を離れているときなど、タイピングしにくい場面のための機能なんだって。たとえば、次の会議室へ歩きながら未読メールの内容を聞いて、返信の下書きをお願いする、といった使い方が例に挙がっているよ。\n\n## これで何が変わるの？\n\n調べものなどの複数ステップが必要な依頼は、voice mode が Quick に作業を引き渡して、結果が出たら知らせてくれるよ。話しかけて待ちっぱなしにならないのがいいところ！\n\nメール送信のように承認が必要な操作は、画面上で自分が承認する仕組みだから、声だけで勝手に送られてしまう心配はなさそうだよ。\n\n## 深く潜ってみよう\n\n- 提供状態はプレビュー\n- 利用できるリージョンは US East (N. Virginia) と US West (Oregon)\n- 使い方の詳細は AWS Quick User Guide の「Using voice mode」にまとまっている\n\n細かい仕様や料金は、今回の発表には書かれていなかったよ。\n\n## まとめ\n\n- カレンダー・メール・メッセージについて、声で Quick と会話できる\n- 複数ステップの依頼は Quick に引き渡され、完了したら通知される\n- メール送信などは画面上で承認する\n- プレビューで、US East (N. Virginia) と US West (Oregon) が対象\n\n移動中や手が離せない時間に、メールやスケジュールをさばきたい人に刺さるよ！",
+  "title_en": "Talk with AWS Quick: Voice Mode for Calendar, Email and Messages Arrives in Preview",
+  "summary_en": "AWS Quick now supports spoken conversations about your calendar, email and messages on desktop and mobile, in preview in US East (N. Virginia) and US West (Oregon).",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today you can talk to AWS Quick, and I'm so excited!\n\n## What was announced?\n\nAccording to AWS What's New, you can now have a spoken conversation with AWS Quick about your calendar, email and messages. It works on desktop and mobile, and it's in preview.\n\n## Why it matters\n\nIt's built for moments when typing isn't practical, like between meetings or away from your desk. One example: catch up on unread email and ask Quick to draft replies while walking to your next meeting.\n\n## What changes\n\nFor multi-step requests such as research, voice mode hands the work to Quick and tells you when the results are ready. You don't have to sit and wait.\n\nWhen an action needs your approval, such as sending an email, you approve it on screen. So nothing gets sent on voice alone.\n\n## Dive Deep\n\n- It's available in preview\n- Supported Regions are US East (N. Virginia) and US West (Oregon)\n- Details are in \"Using voice mode\" in the AWS Quick User Guide\n\nThe announcement doesn't mention pricing or other specifics.\n\n## Wrap-up\n\n- Talk to Quick about your calendar, email and messages\n- Multi-step requests are handed off to Quick and you're notified when done\n- Actions like sending email are approved on screen\n- In preview in US East (N. Virginia) and US West (Oregon)\n\nIf you want to handle email and schedules while on the move, this one's for you!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
+  "source_name": "AWS What's New",
+  "og_title": "You can now talk with AWS Quick (Preview)",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-09T18:44:00+00:00"
+}
