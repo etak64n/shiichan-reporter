@@ -1,0 +1,19 @@
+{
+  "slug": "openai-news-au-privacy-information",
+  "title": "オーストラリアのユーザー向けに、OpenAI が個人情報の使い方を追加で説明したよ",
+  "summary": "OpenAI が、オーストラリアのプライバシー法にもとづいて、アカウント管理やサービスのパーソナライズで、コンピュータープログラムが個人情報をどう使うかを説明するページを公開したよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は機能じゃなくて、ポリシーのお知らせだよ。\n\n## なにが発表されたの？\n\nOpenAI のポリシーページ「Additional information for Australian users」が、2026 年 12 月 10 日付で公開されたよ。オーストラリアのプライバシー法にもとづいて、ユーザーの個人情報が管理でどう扱われるかを説明する内容なの。\n\n## なぜ重要なの？\n\nAI サービスは、アカウントやプロンプトなど、いろいろな情報を扱うよね。どんな判断にコンピュータープログラムが使われるのかを、地域の法律に沿って示すのは、透明性の面で大事なことなの。\n\n## 深く潜ってみよう\n\n原文によると、個人情報は、OpenAI との関係を管理するために、コンピュータープログラムが次のような判断の支えとして使うことがあるよ。\n\n- アカウントに対して強制措置をとるかどうか（不正、悪用、利用規約や利用ポリシー違反を検知した場合など）\n- 有害の可能性がある活動を、審査や法執行機関などへの付託のためにフラグ付けするかどうか\n- 年齢に応じた保護を適用するかどうか\n- プランに応じた、モデルや機能へのアクセス、利用上限、返金の権利\n\nまた、サービスをパーソナライズするためにも使われることがあって、そこにはカスタマイズされた応答や広告も含まれると書かれているよ。\n\n対象となりうる個人情報の種類は次のとおりだよ。\n\n- アカウント情報と設定（推定年齢を含む）\n- 利用データ（ログイン状況、位置、デバイス、IP アドレスの情報など）\n- 提供された本人確認や認証の情報\n- プロンプト、アップロードしたファイル、会話履歴、保存されたメモリ、カスタム指示（機微な情報を含みうる）\n- 支払いと取引の情報\n\n## まとめ\n\n- オーストラリアのユーザー向けに、個人情報の自動的な利用目的が説明された\n- 強制措置、有害活動のフラグ付け、年齢に応じた保護、アクセスや返金の判断などが含まれる\n- パーソナライズ（応答や広告）にも使われることがある\n\n使う側のみんなは、自分の地域のページを一度見ておくと安心だよ！\n",
+  "title_en": "OpenAI explains how it uses personal information for Australian users",
+  "summary_en": "OpenAI published a page for Australian users explaining how its computer programs may use personal information to manage accounts and personalize services.",
+  "body_md_en": "Hello, it's Shii-chan! This is a policy notice rather than a feature.\n\n## What was announced?\n\nOpenAI published \"Additional information for Australian users,\" effective December 10, 2026. It explains how users' personal information is handled, in line with Australian privacy law.\n\n## Why it matters\n\nAI services handle many kinds of information, such as account details and prompts. Showing what computer programs may be used for, in line with local law, is an important part of transparency.\n\n## Dive Deep\n\nAccording to the page, OpenAI's computer programs may use personal information to support managing the relationship with you, including helping determine:\n\n- Whether to take enforcement action on an account, for example on fraud, misuse, or breaches of the Terms of Use or Usage Policies\n- Whether to flag potentially harmful activity for review and possible referral to law enforcement or other authorities\n- Whether to apply age-appropriate protections\n- Your access to models and features, usage limits, and refund entitlements under your plan\n\nIt may also be used to personalize services, including tailored responses and advertising.\n\nThe kinds of information that may be used:\n\n- Account details and settings, including inferred age\n- Usage data such as login activity, location, device, and IP address information\n- Identity or verification information you provide\n- Prompts, uploaded files, conversation history, saved memories, and custom instructions (which may include sensitive information)\n- Payment and transaction information\n\n## Wrap-up\n\n- OpenAI explained how programs may use personal information for Australian users\n- Uses include enforcement, flagging harmful activity, age-appropriate protections, and access or refund decisions\n- It may also be used for personalization, including responses and advertising\n\nIf you use the service, it's worth reading the page for your region!\n",
+  "emotion": "thinking",
+  "importance": 1,
+  "source_url": "https://openai.com/policies/au-privacy-information",
+  "source_name": "OpenAI News",
+  "og_title": "Additional privacy information for Australian users",
+  "tags": [
+    "openai",
+    "business"
+  ],
+  "published_at": "2026-12-10T12:00:00+00:00"
+}

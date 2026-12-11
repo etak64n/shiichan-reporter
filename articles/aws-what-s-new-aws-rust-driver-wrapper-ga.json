@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-rust-driver-wrapper-ga",
+  "title": "AWS Advanced Rust Driver Wrapper が GA！フェイルオーバーが速くなるよ",
+  "summary": "AWS Advanced Rust Driver Wrapper が一般提供になったよ。RDS と Aurora の PostgreSQL / MySQL 互換で、切り替えやフェイルオーバーの時間を短縮して、Secrets Manager や IAM 認証にも対応するの。",
+  "body_md": "こんにちは、しぃちゃんだよ！Rust でデータベースを使っているみんなに、うれしいお知らせだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Advanced Rust Driver Wrapper が一般提供 (GA) になったことが発表されたよ。Amazon RDS と、Amazon Aurora の PostgreSQL / MySQL 互換データベースで使えるの。\n\n## なぜ重要なの？\n\nデータベースの切り替えやフェイルオーバーのとき、アプリがすぐ新しいライターにつながらないと、可用性が落ちちゃうよね。このドライバーは、そこを短くすることを目指しているよ。\n\n## これで何が変わるの？\n\n- RDS Blue/Green の切り替え、Aurora Global Database の切り替え、データベースのフェイルオーバーにかかる時間を短縮できる\n- 想定外の障害でフェイルオーバーが起きても、新しく昇格したライターにすばやく接続できる\n- アプリのコードの変更が少なくて済む\n\n## 深く潜ってみよう\n\n- コミュニティの tokio-postgres（PostgreSQL）と SQLx（PostgreSQL と MySQL）の上に作られていて、標準の接続機能に加えて拡張機能を提供する\n- Aurora と RDS にネイティブに統合されていて、データベースクラスターの状態を監視する\n- 元のコミュニティドライバーの API を維持するので、最小限の変更で導入できる\n- 認証は複数の方式に対応していて、AWS Secrets Manager 認証と、AWS IAM のトークンベース認証を使える\n- deadpool によるコネクションプーリングも、オプションで使える\n- Apache 2.0 のオープンソースで、始め方は GitHub リポジトリの手順に載っている\n\n## まとめ\n\n- Rust 向けの AWS Advanced Rust Driver Wrapper が GA\n- RDS / Aurora の切り替えとフェイルオーバーの時間を短縮\n- tokio-postgres と SQLx の API を保つので、導入しやすい\n- Secrets Manager と IAM 認証に対応、deadpool のプーリングもオプションで可能\n\nRust で RDS や Aurora を使っているみんなは、すぐ試せるから注目だよ！\n",
+  "title_en": "AWS Advanced Rust Driver Wrapper is GA for faster failovers",
+  "summary_en": "The AWS Advanced Rust Driver Wrapper is generally available for Amazon RDS and Aurora PostgreSQL and MySQL-compatible databases. It reduces switchover and failover times and supports Secrets Manager and IAM authentication.",
+  "body_md_en": "Hello, it's Shii-chan! Good news for anyone using databases from Rust.\n\n## What was announced?\n\nAWS What's New announced that the AWS Advanced Rust Driver Wrapper is generally available. It works with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases.\n\n## Why it matters\n\nDuring switchovers and failovers, availability drops if your app can't quickly reach the new writer. This driver aims to shorten that gap.\n\n## What changes\n\n- Shorter RDS Blue/Green switchover, Aurora Global Database switchover, and failover times\n- Quick connection to a newly promoted writer after an unexpected failover\n- Few changes to your application code\n\n## Dive Deep\n\n- It builds on the community tokio-postgres (PostgreSQL) and SQLx (PostgreSQL and MySQL) drivers and adds functionality beyond standard connectivity\n- It's natively integrated with Aurora and RDS and monitors cluster status\n- It preserves the API of the underlying community driver, so adoption needs minimal changes\n- It supports multiple authentication mechanisms, including AWS Secrets Manager authentication and token-based authentication with AWS IAM\n- Optional connection pooling is available through deadpool\n- It's open source under Apache 2.0, and the GitHub repository has the getting-started instructions\n\n## Wrap-up\n\n- The AWS Advanced Rust Driver Wrapper is GA\n- It shortens RDS and Aurora switchover and failover times\n- It keeps the tokio-postgres and SQLx APIs, so it's easy to adopt\n- Supports Secrets Manager and IAM authentication, with optional deadpool pooling\n\nIf you run Rust against RDS or Aurora, it's quick to try!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Advanced Rust Driver Wrapper is generally available",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-10T19:00:00+00:00"
+}

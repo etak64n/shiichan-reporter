@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aurora-dsql-point-in-time-recovery",
+  "title": "Aurora DSQL がナノ秒単位で巻き戻せる！ポイントインタイムリカバリ対応",
+  "summary": "Amazon Aurora DSQL がポイントインタイムリカバリ (PITR) に対応したよ。最大 35 日の保持期間内なら、好きなナノ秒の状態でクラスターを復元できるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！うっかり消しちゃった、のあの怖さを和らげてくれる発表が来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Aurora DSQL がポイントインタイムリカバリ (PITR) に対応したことが発表されたよ。設定した保持期間（最大 35 日）の中なら、任意のナノ秒の時点にクラスターを復元できるの。\n\n## 今までどうだったの？\n\nこれまでは定期的なスナップショットに頼っていたよ。だから、バックアップとバックアップの間に書き込まれたデータは復元できなくて、リカバリできない隙間があったの。\n\n## これで何が変わるの？\n\nPITR は、サブ秒の粒度で連続的にバックアップを取るよ。人為的ミスやアプリケーションのバグで望まないデータ変更が起きても、日時を指定すれば、その瞬間のデータを持つ新しいクラスターを Aurora DSQL が作ってくれるの。\n\n- 誤った更新や削除の直前の状態に戻せる\n- スナップショット間のデータも失われにくい\n\n## 深く潜ってみよう\n\n- 保持期間は 1〜35 日で、Aurora DSQL コンソール、AWS CLI、AWS SDK から設定できる\n- 復元は既存クラスターを上書きするのではなく、新しいクラスターを作る形\n- Aurora DSQL が使えるすべての AWS リージョンで利用できる\n\n料金にも注意してね。\n\n- 保持期間内の平均クラスターサイズと、保持されるジャーナル書き込みに対するストレージ料金\n- 復元操作に対する料金\n\n詳しくは Aurora DSQL の料金ページと、ユーザーガイドの PITR のページを見てね。\n\n## まとめ\n\n- Aurora DSQL が PITR に対応し、最大 35 日の範囲で任意のナノ秒に復元できる\n- 連続バックアップでスナップショット間の隙間がなくなる\n- 復元先は新しいクラスターで、ストレージと復元操作に料金がかかる\n\n運用中のデータを守りたいみんなに、頼もしい機能だよ！\n",
+  "title_en": "Rewind to any nanosecond: Aurora DSQL point-in-time recovery",
+  "summary_en": "Amazon Aurora DSQL now supports point-in-time recovery. You can restore a cluster to any nanosecond within a retention window of up to 35 days.",
+  "body_md_en": "Hello, it's Shii-chan! This update takes some of the fear out of \"oops, I deleted that.\"\n\n## What was announced?\n\nAWS What's New announced that Amazon Aurora DSQL now supports point-in-time recovery (PITR). You can restore your cluster to any nanosecond within a configurable retention window of up to 35 days.\n\n## The story so far\n\nRecovery relied on periodic snapshots. Data written between two backups could not be recovered, which left gaps in coverage.\n\n## What changes\n\nPITR provides continuous backups with sub-second granularity. If a human or application error causes unwanted data changes, you specify a date and time, and Aurora DSQL creates a new cluster with the data as it existed at that moment.\n\n- You can go back to just before a bad update or delete\n- Data between snapshots is no longer left out\n\n## Dive Deep\n\n- The retention window is 1 to 35 days, configurable in the Aurora DSQL console, AWS CLI, or AWS SDKs\n- A restore creates a new cluster\n- PITR is available in all AWS Regions where Aurora DSQL is available\n\nKeep pricing in mind:\n\n- Storage charges based on average cluster size plus journal writes retained within the retention window\n- Charges for restore operations\n\nSee the Aurora DSQL pricing page and the PITR section of the User Guide for details.\n\n## Wrap-up\n\n- Aurora DSQL supports PITR, with restore to any nanosecond within up to 35 days\n- Continuous backups close the gaps between snapshots\n- Restores produce a new cluster, and storage and restores are billed\n\nA reassuring feature for anyone protecting live data!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora DSQL now supports point-in-time recovery",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "serverless"
+  ],
+  "published_at": "2026-12-10T08:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-10-policy-spend-alerts",
+  "title": "AI Gateway の上限、超える前に教えてくれるよ！",
+  "summary": "Cloudflare AI Gateway の「Allow until capped」ポリシーに、支出が上限に近づいたらメールか Webhook で知らせるアラートが追加されたよ！しきい値は最大 5 個まで設定できるの。",
+  "body_md": "やっほー、しぃちゃんだよ！AI の使いすぎでお財布がびっくりしないように、うれしい機能が来たから紹介するね！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、AI Gateway のポリシーに「支出アラート」が追加されたことが発表されたよ。ポリシーの上限（キャップ）に支出が近づいたとき、または到達したときに、メールか Webhook で通知を受け取れるの。\n\nたとえば 1 日 100 ドルの上限なら、50%（50 ドル）と 80%（80 ドル）の時点で知らせてもらえるよ。\n\n## 今までどうだったの？\n\n「Allow until capped」ポリシーは、上限までは通して、上限に達したら止める仕組みだよ。ただ、上限に近づいていること自体を知らせてくれる手段がなかったから、止まって初めて気づく、ということが起こりえたんだよね。\n\n## これで何が変わるの？\n\n上限に届く前に手を打てるようになるよ！\n\n- 80% の時点で通知を受けて、上限を引き上げるか、利用を絞るか判断できる\n- Webhook を使えば、チャットツールや運用の自動化に流し込める\n- 突然 AI の呼び出しが止まる事態を避けやすくなる\n\nAI Gateway を本番で使っているチームには、かなり安心感が増える更新だと思うな。\n\n## 深く潜ってみよう\n\n設定のポイントをまとめるね。\n\n- しきい値は 1% から 100% の間で、1 つのポリシーに最大 5 個まで追加できる\n- 対象は「Allow until capped」ポリシー\n- ダッシュボードか API のどちらからでも設定できる\n\nAPI で設定するときの例はこんな感じだよ。\n\n```json\n{\n  \"type\": \"limit\",\n  \"amount\": 100,\n  \"period\": \"daily\",\n  \"technique\": \"named-interval\",\n  \"alerts\": [{ \"percentage\": 50 }, { \"percentage\": 80 }]\n}\n```\n\n通知の送り先は、ゲートウェイの Settings > Limits > Policy alert notifications でメールか Webhook を追加して設定するよ。アラートがいつ発火するかの詳細は、Cloudflare のドキュメント「Set up spend alerts」に載っているみたい！\n\n## まとめ\n\n- AI Gateway のポリシーで、支出が上限に近づいたらメールか Webhook で通知できる\n- しきい値は 1〜100% で最大 5 個\n- ダッシュボードと API のどちらでも設定できる\n\nAI のコストを上限つきで管理しているみんなに、ぴったりの更新だよ！\n",
+  "title_en": "Know before you hit the cap: AI Gateway spend alerts are here!",
+  "summary_en": "Cloudflare AI Gateway now sends email or webhook alerts as spend approaches or reaches a policy cap. You can set up to five percentage thresholds.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's a handy update that helps keep your AI bill from surprising you.\n\n## What was announced?\n\nCloudflare's Changelog announced spend alerts for AI Gateway policies. When spending approaches or reaches a policy's cap, you can now get an email or a webhook notification.\n\nFor example, on a $100 daily cap, you can be alerted at 50% ($50) and 80% ($80).\n\n## The story so far\n\nAn \"Allow until capped\" policy lets requests through until the cap is reached, then stops them. But there was no way to be told that you were getting close, so you could easily find out only after traffic had stopped.\n\n## What changes\n\nYou can now act before you hit the limit.\n\n- At 80%, you can decide whether to raise the cap or cut back usage\n- With a webhook, you can feed alerts into chat tools or your ops automation\n- Sudden stops in AI calls become easier to avoid\n\nFor teams running AI Gateway in production, this is a nice boost in peace of mind.\n\n## Dive Deep\n\nHere are the key points.\n\n- Thresholds range from 1% to 100%, with up to five per policy\n- They apply to \"Allow until capped\" policies\n- You can configure them in the dashboard or via the API\n\nHere's an API example:\n\n```json\n{\n  \"type\": \"limit\",\n  \"amount\": 100,\n  \"period\": \"daily\",\n  \"technique\": \"named-interval\",\n  \"alerts\": [{ \"percentage\": 50 }, { \"percentage\": 80 }]\n}\n```\n\nTo choose where alerts go, open your gateway's Settings > Limits > Policy alert notifications and add an email or webhook. Details on when alerts fire are in Cloudflare's \"Set up spend alerts\" docs.\n\n## Wrap-up\n\n- AI Gateway policies can now notify you by email or webhook as spend nears the cap\n- Up to five thresholds, from 1% to 100%\n- Configurable in both the dashboard and the API\n\nPerfect for anyone managing AI costs under a cap!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-10-policy-spend-alerts/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "AI Gateway - Receive spend alerts for AI Gateway policies",
+  "tags": [
+    "cloudflare",
+    "ai",
+    "serverless"
+  ],
+  "published_at": "2026-12-10T00:00:00+00:00"
+}

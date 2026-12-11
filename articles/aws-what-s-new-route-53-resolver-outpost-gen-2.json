@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-route-53-resolver-outpost-gen-2",
+  "title": "第 2 世代 Outposts でも Route 53 Resolver エンドポイントが使えるよ！",
+  "summary": "Amazon Route 53 Resolver エンドポイントが、マルチラックの第 2 世代 AWS Outposts で使えるようになったよ。Outpost 上でローカルに動くから、リージョンとの接続が切れても DNS が止まらないの。",
+  "body_md": "みんな、しぃちゃんだよ！今日はオンプレミスとつなぐ DNS のお話だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Route 53 Resolver エンドポイントが、マルチラックの第 2 世代 AWS Outposts ラックで使えるようになったことが発表されたよ。Outpost とオンプレミスネットワークの間で、マネージドな DNS 名前解決ができる機能で、Outpost 上でローカルに動くの。\n\n## 今までどうだったの？\n\nこの機能は第 1 世代の Outposts ラックでは使えていたんだよ。第 2 世代のマルチラックでは、まだ使えなかったということだね。\n\n## これで何が変わるの？\n\n- 第 2 世代 Outposts でも、オンプレミスとの DNS 連携をマネージドで構成できる\n- 名前解決がラック上で動くので、Outpost が親リージョンとの接続を失っても DNS が動き続ける\n\n## 深く潜ってみよう\n\n作れるエンドポイントは、IPv4 の 2 種類だよ。\n\n- インバウンドエンドポイント: オンプレミスのシステムが、Outpost 上でホストされている名前を解決する\n- アウトバウンドエンドポイント: Outpost がオンプレミスの名前を解決する\n\n提供リージョンと料金は次のとおりだよ。\n\n- 提供リージョン: US East (N. Virginia)、US East (Ohio)、US West (N. California)、US West (Oregon)\n- 料金: 第 1 世代と同じで、ENI あたり 1 時間 0.125 ドル\n\n始め方は、Route 53 Resolver on Outposts のドキュメントを見てね。\n\n## まとめ\n\n- 第 2 世代のマルチラック Outposts で Route 53 Resolver エンドポイントが利用可能に\n- インバウンドとアウトバウンドの IPv4 エンドポイントを作れる\n- ラック上で動くので、リージョンとの接続断でも DNS が継続\n- 料金は ENI あたり 1 時間 0.125 ドル\n\nOutposts でオンプレミスと DNS を連携させているみんなに、うれしい更新だよ！\n",
+  "title_en": "Route 53 Resolver endpoints land on second-generation Outposts",
+  "summary_en": "Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks, and they run locally so DNS keeps working if the Region connection drops.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today it's all about DNS between your Outpost and on-premises.\n\n## What was announced?\n\nAWS What's New announced that Amazon Route 53 Resolver endpoints are now available on multi-rack second-generation AWS Outposts racks. They provide managed DNS resolution between your Outpost and your on-premises network, and they run locally on the Outpost.\n\n## The story so far\n\nThis capability was already available on first-generation Outposts racks, but not yet on second-generation multi-rack Outposts.\n\n## What changes\n\n- You can set up managed DNS integration with on-premises on second-generation Outposts too\n- Resolution runs on the rack, so DNS keeps working even when the Outpost loses its connection to the parent Region\n\n## Dive Deep\n\nYou can create two kinds of IPv4 endpoints:\n\n- Inbound endpoints: on-premises systems resolve names hosted on your Outpost\n- Outbound endpoints: your Outpost resolves on-premises names\n\nAvailability and pricing:\n\n- Regions: US East (N. Virginia), US East (Ohio), US West (N. California), US West (Oregon)\n- Pricing: same as first-generation Outposts racks, $0.125 per ENI per hour\n\nSee the Route 53 Resolver on Outposts documentation to get started.\n\n## Wrap-up\n\n- Route 53 Resolver endpoints now work on second-generation multi-rack Outposts\n- Inbound and outbound IPv4 endpoints are supported\n- DNS keeps working during a Region connection loss\n- $0.125 per ENI per hour\n\nGood news for anyone linking Outposts DNS with on-premises!\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/",
+  "source_name": "AWS What's New",
+  "og_title": "Route 53 Resolver endpoints is now  available on Second Generation Outpost",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-10T08:00:00+00:00"
+}

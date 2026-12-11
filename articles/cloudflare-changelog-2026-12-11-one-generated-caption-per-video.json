@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-11-one-generated-caption-per-video",
+  "title": "Stream の自動生成字幕は 1 動画に 1 つだけ！2 つ目は 409 になるよ",
+  "summary": "Cloudflare Stream で、自動生成キャプションが 1 動画につき 1 つに制限されたよ。別の言語を要求すると 409 Conflict が返るの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Stream の字幕の仕様変更だよ。小さいけど、知らないとハマるかもしれないから紹介するね！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Stream の動画ごとの自動生成キャプションが 1 つに制限されたことが発表されたよ。別の言語を要求すると、409 Conflict のレスポンスが返るの。\n\n## これで何が変わるの？\n\n1 本の動画に、言語違いの自動生成キャプションを何個も作るやり方は、できなくなったよ。自動化のスクリプトで複数言語を生成している人は、409 が返ってくるようになるから注意してね。\n\n## 深く潜ってみよう\n\n仕様のポイントはこうだよ。\n\n- 生成されるキャプションは、音声の書き起こし。翻訳はしない\n- 生成キャプションを差し替えたいときは、削除してから新しく生成する\n- 翻訳を追加したいときは、別のキャプションファイルをアップロードする\n- キャプション生成が失敗したときは、リクエストを再試行すればよく、失敗したキャプションを先に削除する必要はない\n\n詳しくは、ドキュメントの「Add captions」を見てね。\n\n## まとめ\n\n- 自動生成キャプションは 1 動画につき 1 つまで。追加の言語は 409 Conflict\n- 生成は書き起こしで、翻訳ではない\n- 差し替えは削除してから再生成、翻訳は別ファイルをアップロード\n\nStream で字幕を自動化しているみんなは、スクリプトの挙動を確認してね！\n",
+  "title_en": "Stream now allows one generated caption per video",
+  "summary_en": "Cloudflare Stream now limits each video to one generated caption. Requests for another language return a 409 Conflict response.",
+  "body_md_en": "Hello, it's Shii-chan! Today's a small change to Stream captions, but it could trip you up if you miss it.\n\n## What was announced?\n\nCloudflare's Changelog announced that Stream now limits each video to one generated caption. Requests for another language return a 409 Conflict response.\n\n## What changes\n\nYou can no longer generate several captions in different languages for the same video. If your automation generates multiple languages, expect 409 responses.\n\n## Dive Deep\n\nKey points:\n\n- Generated captions transcribe spoken audio. They do not translate it\n- To replace a generated caption, delete it and generate a new one\n- To add translations, upload separate caption files\n- If caption generation fails, retry the request. You don't need to delete the failed caption\n\nSee \"Add captions\" in the docs for details.\n\n## Wrap-up\n\n- One generated caption per video, and extra languages return 409 Conflict\n- Generation is transcription, not translation\n- Replace by deleting and regenerating, and add translations by uploading files\n\nIf you automate captions on Stream, check how your scripts behave!\n",
+  "emotion": "confused",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-one-generated-caption-per-video/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Stream - One generated caption per Stream video",
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "web"
+  ],
+  "published_at": "2026-12-11T09:13:37+00:00"
+}

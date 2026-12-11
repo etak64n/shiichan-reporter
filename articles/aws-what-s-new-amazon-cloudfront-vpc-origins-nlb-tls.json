@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-cloudfront-vpc-origins-nlb-tls",
+  "title": "CloudFront の VPC オリジンが TLS 終端 NLB に対応！プライベートサブネットに隠せるよ",
+  "summary": "Amazon CloudFront の VPC オリジンで、TLS リスナーを持つ NLB が使えるようになったよ。TLS を終端する NLB をプライベートサブネットに置いたまま、CloudFront だけを入口にできるの。",
+  "body_md": "みんな、しぃちゃんだよ！セキュリティ好きのみんなに嬉しいお知らせが来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon CloudFront の VPC オリジンが、TLS リスナーを持つ Network Load Balancer (NLB) に対応したことが発表されたよ。TLS を終端する NLB をプライベートサブネットに置いたまま、CloudFront と接続できるの。\n\n## 今までどうだったの？\n\nVPC オリジンが対応していたのは、TCP リスナーの NLB だけだったよ。NLB で TLS を終端したい場合は、NLB をパブリックサブネットに置いて、セキュリティグループやアクセスコントロールリストなどで守る必要があったの。そのルールは、ずっと自分たちで維持しなきゃいけなかったんだよね。\n\n## これで何が変わるの？\n\n- TLS 終端の NLB をプライベートサブネットに置ける\n- CloudFront を唯一の入口にできるので、攻撃対象領域が小さくなる\n- 証明書の管理と復号は NLB が担当するので、バックエンドのターゲットは身軽なまま\n- 公開用のアクセス制限ルールを維持する手間が減る\n\n## 深く潜ってみよう\n\n- 設定は、TLS リスナーの NLB を、他の NLB と同じ手順で VPC オリジンとして追加するだけ\n- VPC オリジンに対応している AWS の商用リージョンすべてで使える\n- TLS リスナーの NLB を VPC オリジンにすることに、追加料金はかからない\n\n## まとめ\n\n- VPC オリジンが TLS リスナーの NLB に対応した\n- NLB をプライベートサブネットに置いたまま CloudFront と接続できる\n- 追加料金なし、VPC オリジン対応の商用リージョンで利用可能\n\nTLS をロードバランサーで終わらせたい構成を、公開せずに守りたいみんなに刺さる更新だよ！\n",
+  "title_en": "CloudFront VPC origins now work with TLS-terminating NLBs",
+  "summary_en": "Amazon CloudFront VPC origins now support Network Load Balancers with TLS listeners, so you can keep TLS-terminating NLBs in private subnets with CloudFront as the only entry point.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's good news for the security-minded.\n\n## What was announced?\n\nAWS What's New announced that Amazon CloudFront VPC origins now support Network Load Balancers (NLBs) with TLS listeners. You can keep a TLS-terminating NLB in a private subnet and still connect it to CloudFront.\n\n## The story so far\n\nVPC origins used to support only NLBs with TCP listeners. To terminate TLS at the NLB, you had to put it in a public subnet and restrict access with security groups, access control lists, and other controls, which you then had to maintain over time.\n\n## What changes\n\n- TLS-terminating NLBs can live in private subnets\n- CloudFront becomes the only entry point, which reduces your attack surface\n- The NLB handles certificates and decryption, so backend targets stay lean\n- Less effort keeping public-facing access rules up to date\n\n## Dive Deep\n\n- Setup is the same as for any NLB: add the NLB with a TLS listener as a VPC origin\n- It's available in all AWS Commercial Regions where VPC origins is supported\n- There is no additional cost for using NLBs with TLS listeners as VPC origins\n\n## Wrap-up\n\n- VPC origins now support NLBs with TLS listeners\n- The NLB can stay in a private subnet while connected to CloudFront\n- No extra cost, in all Commercial Regions that support VPC origins\n\nA great fit if you want TLS at the load balancer without exposing it to the internet!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon CloudFront VPC origins now support NLBs with TLS listeners",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-10T05:30:00+00:00"
+}

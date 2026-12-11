@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-quick-available-in-south-america-sao-paulo-region",
+  "title": "サンパウロリージョンに AWS Quick が登場、リサーチもエージェントも！",
+  "summary": "AWS Quick が 南米 (サンパウロ) リージョンで使えるようになったよ。チャット、リサーチ、エージェント、スペースがダッシュボードに加わるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日も AWS Quick のリージョン拡大だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Quick が 南米 (サンパウロ) リージョンで使えるようになったことが発表されたよ。このリージョンでは、すでに使えていたダッシュボードに加えて、チャット、リサーチ、エージェント、スペースが使えるようになったの。\n\n## これで何が変わるの？\n\nビジネスデータや接続したアプリをまたいで質問して、その答えをドキュメント、プレゼンテーション、スプレッドシートにまとめられるよ。\n\n## 深く潜ってみよう\n\nビジネスチームができることはこれだよ。\n\n- 出典つきでリサーチを実行する\n- カスタムエージェントを作る\n- ナレッジ、エージェント、ダッシュボードをチームと共有する\n\nたとえば、Quick に「今四半期の支出を計画と比べて」と頼んで、メールから文脈を引っ張ってきて、共有用のまとめを下書きしてもらえるの。\n\nそのほかのポイントだよ。\n\n- 組み込みのコネクターで、ビジネスアプリやナレッジベースにつながる\n- 承認待ちの項目が、ひとつのアクティビティフィードにまとまる\n- 管理者は、アクセスやガバナンスを管理できて、カスタマーマネージドキーによる暗号化も含まれる\n\n詳しくは、AWS Quick ユーザーガイドの AWS Regions と、AWS Quick の製品ページを見てね。\n\n## まとめ\n\n- AWS Quick が 南米 (サンパウロ) リージョンで利用可能に\n- 既存のダッシュボードに、チャット、リサーチ、エージェント、スペースが加わった\n- 管理者向けにカスタマーマネージドキーなどの統制がある\n\nサンパウロリージョンでデータの近くに Quick を置きたいみんなに、ぴったりの更新だよ！\n",
+  "title_en": "AWS Quick arrives in the South America (São Paulo) Region",
+  "summary_en": "AWS Quick is now available in the South America (São Paulo) Region, adding chat, research, agents, and spaces alongside dashboards.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's a regional expansion update.\n\n## What was announced?\n\nAWS What's New announced that AWS Quick is now available in the South America (São Paulo) Region. In this Region, business teams get chat, research, agents, and spaces, alongside the dashboards that were already available there.\n\n## What changes\n\nYou can ask questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets.\n\n## Dive Deep\n\nWhat business teams can do:\n\n- Run research with cited sources\n- Build custom agents\n- Share knowledge, agents, and dashboards with the team\n\nFor example, you can ask Quick to compare this quarter's spending against plan, pull in context from your email, and draft a summary to share.\n\nMore details:\n\n- Quick connects to business apps and knowledge bases through built-in connectors\n- Pending approvals are brought into one activity feed\n- Administrators can manage access and governance, including encryption with customer managed keys\n\nSee AWS Regions in the AWS Quick User Guide and the AWS Quick product page for more.\n\n## Wrap-up\n\n- AWS Quick is now available in South America (São Paulo)\n- Chat, research, agents, and spaces join the existing dashboards\n- Admin controls include customer managed keys\n\nGood news if you want Quick close to your data in this Region!\n",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick is now available in the South America (São Paulo) Region",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-10T19:57:00+00:00"
+}
