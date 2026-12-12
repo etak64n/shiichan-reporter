@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-rds-additional-storage-volumes-cross-region-automated-backup",
+  "title": "RDS for SQL Server / Oracle で、追加ストレージボリュームもリージョン間の自動バックアップに対応したよ！",
+  "summary": "Amazon RDS for SQL Server と RDS for Oracle で、追加ストレージボリュームを使う DB インスタンスでも、クロスリージョンの自動バックアップが使えるようになったよ。災害復旧の選択肢が増えるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は RDS の災害対策がひとつ広がったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS for SQL Server と Amazon RDS for Oracle が、追加ストレージボリュームを使う DB インスタンスのクロスリージョン自動バックアップに対応したと発表されたよ。\n\n## 今までどうだったの？\n\n追加ストレージボリュームを使う構成では、このリージョン間の自動バックアップが使えなかったの。大きな DB で追加ボリュームを使っている人は、災害復旧の選択肢が限られていたんだね。\n\n## これで何が変わるの？\n\nソースとターゲットのリージョンを選んで、数ステップでバックアップのレプリケーションを設定できるよ。RDS が自動スナップショットとトランザクションログをターゲットリージョンにコピーしてくれるから、自分でコピーを管理する必要はないの。\n\n## 深く潜ってみよう\n\n- 追加ボリュームは最大 3 つまで足せて、合計のストレージは最大 256 TiB\n- RDS は、自動スナップショットとトランザクションログを、準備ができ次第ターゲットリージョンにコピーする\n- トランザクションログのアップロードが頻繁だから、RPO(目標復旧時点)は直近の数分以内になりうる\n- ソースのリージョンで障害が起きたら、ポイントインタイムリストアを数分で実行して、ターゲットリージョンでインスタンスを最小限のデータ損失で復旧できる\n- 提供範囲は、クロスリージョン自動バックアップに対応している、すべての商用 AWS リージョンと AWS GovCloud (US) リージョン\n- 設定手順と、対応しているリージョンのペアは RDS ユーザーガイドにあるよ\n\n## まとめ\n\n- 追加ストレージボリュームを使う RDS for SQL Server / Oracle でも、リージョン間の自動バックアップが使える\n- スナップショットとトランザクションログが自動でコピーされる\n- RPO は直近数分以内、復旧は数分でできる\n- 商用リージョンと GovCloud (US) で利用可能\n\n大きな SQL Server や Oracle を RDS で動かして、リージョン障害への備えを固めたい人に刺さるよ！\n",
+  "title_en": "RDS for SQL Server and Oracle now support cross-Region automated backups with additional storage volumes!",
+  "summary_en": "Amazon RDS for SQL Server and RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes, adding a disaster recovery option.",
+  "body_md_en": "Hi, it's Shii-chan! Today RDS gets a wider disaster recovery option!\n\n## What was announced?\n\nOn AWS What's New, Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes.\n\n## The story so far\n\nInstances using additional storage volumes couldn't use cross-Region automated backups, so large databases with extra volumes had fewer disaster recovery choices.\n\n## What changes\n\nYou pick a source and a target Region and set up backup replication in a few steps. RDS copies automated snapshots and transaction logs to the target Region for you, so you don't manage the copying yourself.\n\n## Dive Deep\n\n- You can add up to three extra volumes, for up to 256 TiB of total storage\n- RDS copies automated snapshots and transaction logs to the target Region as soon as they are ready\n- Because transaction logs upload frequently, the RPO can be within the last few minutes\n- If the source Region fails, you can do a point-in-time restore within minutes and recover the instance in the target Region with minimal data loss\n- Available in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported\n- The RDS user guide covers setup steps and supported Region pairs\n\n## Wrap-up\n\n- Cross-Region automated backups now work with additional storage volumes on RDS for SQL Server and Oracle\n- Snapshots and transaction logs are copied automatically\n- RPO within minutes and restore within minutes\n- Available in commercial Regions and GovCloud (US)\n\nA good fit if you run big SQL Server or Oracle databases on RDS and want stronger protection against Region failures!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-11T15:58:00+00:00"
+}

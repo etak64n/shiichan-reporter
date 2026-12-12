@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-vectors-server-access-logging",
+  "title": "Amazon S3 Vectors がサーバーアクセスログに対応！ベクトルの書き込みやクエリを記録できるよ",
+  "summary": "Amazon S3 Vectors でサーバーアクセスログが使えるようになったよ。ベクトルバケットとインデックスへのリクエストを記録できて、ログ配信の追加料金はなく、ログファイルの保存料金だけなの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は S3 Vectors の「誰がいつ何をしたか」が見えるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Vectors がサーバーアクセスログに対応したと発表されたよ。ベクトルバケットへのリクエストを詳しく記録できるの。\n\n## これで何が変わるの？\n\nベクトルの書き込みやクエリを含む、ベクトルバケットとインデックスへのリクエストを記録できるから、セキュリティ監査・アクセス分析・コストの配分に使えるよ。\n\n## 深く潜ってみよう\n\n- **料金**: ログ配信に追加料金はなくて、ログファイルの保存料金だけ\n- **範囲と配信先**: ベクトルバケットでログを有効にすると、そのすべてのベクトルインデックスへのリクエストのログが、同じ AWS アカウント・同じリージョンの汎用バケットに配信される\n- **記録される内容**: リクエスト元・操作・ベクトルバケット・ベクトルインデックス・レスポンスステータス・リクエストの時間\n- **形式**: 汎用バケットの S3 サーバーアクセスログと同じ、スペース区切りの形式\n- **クエリの記録**: クエリベクトル・クエリテキスト・メタデータフィルター・ページネーショントークンが含まれていたかどうかが分かる\n- **分析**: 既存のログ分析の流れをそのまま使えて、Amazon Athena や DuckDB のようなクエリエンジンで分析できる\n- **提供範囲**: AWS GovCloud (US) リージョンを除くすべてのリージョン\n- **有効化の方法**: AWS マネジメントコンソール・AWS CLI・S3 Vectors API\n\n## まとめ\n\n- S3 Vectors のリクエストをサーバーアクセスログで記録できる\n- ログ配信は無料で、保存料金のみ\n- 既存の S3 サーバーアクセスログと同じ形式で、Athena や DuckDB で分析できる\n- GovCloud (US) 以外のすべてのリージョンで利用可能\n\nRAG などで S3 Vectors を使っていて、監査やコストの見える化をしたい人に刺さるよ！\n",
+  "title_en": "Amazon S3 Vectors now supports server access logging for vector writes and queries!",
+  "summary_en": "Amazon S3 Vectors now supports server access logging that records requests to vector buckets and indexes, with no extra charge for log delivery beyond storing the log files.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today you can finally see who did what, and when, in S3 Vectors!\n\n## What was announced?\n\nOn AWS What's New, Amazon S3 Vectors announced support for server access logging, which records detailed requests made to your vector buckets.\n\n## What changes\n\nThe logs cover requests to vector buckets and indexes, including vector writes and queries, so you can use them for security audits, access analysis, and cost attribution.\n\n## Dive Deep\n\n- **Cost**: log delivery is free; you pay only for storing the log files\n- **Scope and destination**: enabling logging on a vector bucket delivers logs for requests to all of its vector indexes to a general purpose bucket in the same AWS account and Region\n- **Contents**: requester, operation, vector bucket, vector index, response status, and request timing\n- **Format**: the same space-delimited format as S3 server access logs for general purpose buckets\n- **Query details**: shows whether a request included a query vector, query text, a metadata filter, or a pagination token\n- **Analysis**: reuse existing log analysis workflows with engines such as Amazon Athena or DuckDB\n- **Availability**: all AWS Regions except the AWS GovCloud (US) Regions\n- **How to enable**: AWS Management Console, AWS CLI, or the S3 Vectors API\n\n## Wrap-up\n\n- Requests to S3 Vectors can be recorded with server access logging\n- Log delivery is free; only storage is billed\n- Same format as S3 server access logs, so Athena and DuckDB work\n- Available in all Regions except GovCloud (US)\n\nGreat for anyone running RAG on S3 Vectors who wants auditing and cost visibility!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Vectors now supports server access logging",
+  "tags": [
+    "aws",
+    "ai",
+    "security"
+  ],
+  "published_at": "2026-12-11T14:00:00+00:00"
+}

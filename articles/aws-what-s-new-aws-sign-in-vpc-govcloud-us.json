@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-sign-in-vpc-govcloud-us",
+  "title": "AWS Sign-In が GovCloud (US) で VPC エンドポイントに対応したよ！",
+  "summary": "AWS Sign-In のインターフェイス VPC エンドポイントが、AWS GovCloud (US-East) と (US-West) で使えるようになったよ。サインインの通信をパブリックインターネットに出さずに済むの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は GovCloud のサインイン経路がプライベートになるお知らせだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Sign-In が AWS GovCloud (US-East) と AWS GovCloud (US-West) でインターフェイス VPC エンドポイントに対応したと発表されたよ。\n\n## これで何が変わるの？\n\nAmazon VPC や、つながっているオンプレミスのネットワークから、Sign-In のエンドポイントへパブリックインターネットを通さずにアクセスできるの。さらに、VPC エンドポイントポリシーをつけてアクセスを制御できるから、サインインや認可のワークフローで、ネットワークの分離とアクセス制御の要件を満たしやすくなるよ。\n\n## 深く潜ってみよう\n\n- この機能は、すでにすべての商用 AWS リージョンで使えていて、今回 GovCloud (US) に広がった形\n- 追加料金はなく、標準の AWS PrivateLink の料金のみ\n- 詳細は AWS Sign-In ユーザーガイドを見てね\n\n## まとめ\n\n- GovCloud (US-East / US-West) で Sign-In の VPC エンドポイントが利用可能\n- サインイン通信をインターネットに出さずに済む\n- VPC エンドポイントポリシーでアクセス制御ができる\n- 料金は標準の PrivateLink のみ\n\n政府系や規制の厳しい環境で、閉じたネットワークの運用をしている人に嬉しいよ！\n",
+  "title_en": "AWS Sign-In now supports interface VPC endpoints in GovCloud (US)!",
+  "summary_en": "AWS Sign-In interface VPC endpoints are now available in AWS GovCloud (US-East) and (US-West), so sign-in traffic no longer has to cross the public internet.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today the sign-in path in GovCloud gets private!\n\n## What was announced?\n\nOn AWS What's New, AWS Sign-In now supports interface VPC endpoints in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions.\n\n## What changes\n\nYou can reach Sign-In endpoints from your Amazon VPC or a connected on-premises network without routing traffic over the public internet. You can also attach VPC endpoint policies to control access, which helps meet network isolation and access-control requirements for sign-in and authorization workflows.\n\n## Dive Deep\n\n- The feature was already available in all commercial AWS Regions, and now extends to GovCloud (US)\n- No extra charge beyond standard AWS PrivateLink pricing\n- See the AWS Sign-In User Guide for details\n\n## Wrap-up\n\n- Sign-In VPC endpoints are available in GovCloud (US-East / US-West)\n- Sign-in traffic can stay off the public internet\n- VPC endpoint policies control access\n- Only standard PrivateLink pricing applies\n\nGood news for teams running closed networks in government or regulated environments!\n",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-11T08:00:00+00:00"
+}

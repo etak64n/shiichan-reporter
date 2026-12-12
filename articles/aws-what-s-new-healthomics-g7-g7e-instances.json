@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-healthomics-g7-g7e-instances",
+  "title": "HealthOmics に G7 / G7e インスタンス登場！推論性能が最大 4.6 倍に",
+  "summary": "AWS HealthOmics が NVIDIA RTX PRO 搭載の G7 と G7e インスタンスに対応したよ。G6 / G6e より GPU メモリとメモリ帯域が増えて、大きな生物学の基盤モデルも扱いやすくなるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日はバイオインフォマティクスの GPU がパワーアップするお話だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS HealthOmics が G7 と G7e インスタンスに対応したと発表されたよ。G7 は NVIDIA RTX PRO 4500、G7e は RTX PRO 6000 Blackwell Server Edition の GPU を積んでるの。\n\n## 今までどうだったの？\n\nこれまでは G6 / G6e が使われていたよ。G7 / G7e は、G6 より GPU メモリとメモリ帯域が増えているから、大きな生物学の基盤モデルや大きな入力を扱えるようになるんだって。\n\n## これで何が変わるの？\n\nGPU を使うバイオインフォマティクスのツールを、ワークフロー定義でアクセラレータの種類を指定するだけで、新しいインスタンスで動かせるよ。\n\n## 深く潜ってみよう\n\n- **G7**: G6 と比べて AI 推論性能が最大 4.6 倍。GPU 1 基あたり 32 GB の GPU メモリ、ローカル NVMe SSD は最大 7.6 TB\n- **G7e**: G6e と比べて推論性能が最大 2.3 倍。GPU 1 基あたり 96 GB の GDDR7 メモリ、約 1.6 TB/s のメモリ帯域、ローカル NVMe SSD は最大 15.2 TB\n\n利用できるリージョンはこちらだよ。\n\n- US East (N. Virginia、Ohio)\n- US West (Oregon)\n- Europe (Frankfurt、London)\n\nHealthOmics は HIPAA 対応の、フルマネージドなバイオインフォマティクスのワークフローサービスだよ。料金は HealthOmics の料金ページ、タスクアクセラレータの詳細は開発者ドキュメントを見てね。\n\n## まとめ\n\n- G7 は RTX PRO 4500、G7e は RTX PRO 6000 Blackwell Server Edition 搭載\n- 推論性能は G7 が G6 の最大 4.6 倍、G7e が G6e の最大 2.3 倍\n- ワークフロー定義でアクセラレータを指定して使う\n- 5 つのリージョンで利用可能\n\n大きな基盤モデルでゲノム解析などを回している研究チームに嬉しいアップデートだよ！\n",
+  "title_en": "G7 and G7e instances arrive in AWS HealthOmics, with up to 4.6x inference performance!",
+  "summary_en": "AWS HealthOmics now supports G7 and G7e instances powered by NVIDIA RTX PRO GPUs, with more GPU memory and bandwidth than G6 and G6e for larger biological foundation models.",
+  "body_md_en": "Hi, it's Shii-chan! Today a GPU upgrade comes to bioinformatics workflows!\n\n## What was announced?\n\nOn AWS What's New, AWS HealthOmics now supports G7 and G7e instances. G7 uses NVIDIA RTX PRO 4500 GPUs and G7e uses RTX PRO 6000 Blackwell Server Edition GPUs.\n\n## The story so far\n\nUntil now, G6 and G6e were the options. G7 and G7e offer more GPU memory and higher memory bandwidth than G6, which lets you work with larger biological foundation models and larger inputs.\n\n## What changes\n\nYou run GPU-accelerated bioinformatics tools on the new instances by specifying the accelerator types in your workflow definition.\n\n## Dive Deep\n\n- **G7**: up to 4.6x the AI inference performance of G6, 32 GB of GPU memory per GPU, and up to 7.6 TB of local NVMe SSD storage\n- **G7e**: up to 2.3x the inference performance of G6e, 96 GB of GDDR7 memory per GPU, nearly 1.6 TB/s of memory bandwidth per GPU, and up to 15.2 TB of local NVMe SSD storage\n\nAvailable Regions:\n\n- US East (N. Virginia, Ohio)\n- US West (Oregon)\n- Europe (Frankfurt, London)\n\nHealthOmics is a HIPAA-eligible, fully managed bioinformatics workflow service. See the pricing page and the developer documentation on task accelerators for details.\n\n## Wrap-up\n\n- G7 uses RTX PRO 4500, G7e uses RTX PRO 6000 Blackwell Server Edition\n- Up to 4.6x inference performance (G7 vs G6) and 2.3x (G7e vs G6e)\n- Specify the accelerator in your workflow definition\n- Available in five Regions\n\nA nice upgrade for research teams running big foundation models for genomics and more!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-g7-g7e-instances/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS HealthOmics now supports G7 and G7e instances",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "science"
+  ],
+  "published_at": "2026-12-10T08:00:00+00:00"
+}

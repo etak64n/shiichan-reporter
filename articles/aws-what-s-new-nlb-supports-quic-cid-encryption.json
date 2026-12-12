@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-nlb-supports-quic-cid-encryption",
+  "title": "NLB が QUIC Connection ID の暗号化に対応！経路情報を外から見えなくするよ",
+  "summary": "AWS Network Load Balancer が QUIC Connection ID (CID) Encryption に対応したよ。ルーティング情報を暗号化して、通信の追跡やバックエンド構成の推測を防ぐの。追加料金はなしだよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は QUIC のプライバシーを守る新機能だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Network Load Balancer (NLB) が QUIC Connection ID (CID) Encryption に対応したと発表されたよ。QUIC の Connection ID に含まれるルーティング情報を暗号化して、セッションのプライバシーを守る機能なの。\n\n## 今までどうだったの？\n\nNLB はすでに QUIC パススルーに対応していたよ。ただ、Connection ID にルーティング情報が入っていると、外から見ている人が接続を追跡したり、バックエンドの構成を推測したりできる余地があったの。\n\n## これで何が変わるの？\n\nCID を暗号化すると、NLB だけがセッションを維持するためのルーティング情報を読めて、ネットワークの観測者には意味のない値にしか見えなくなるよ。\n\n## 深く潜ってみよう\n\n仕組みはこうだよ。\n\n- NLB が暗号鍵を生成して、ELB が管理するシークレットとして AWS Secrets Manager に保存する\n- ターゲットはその鍵を使って、IETF の QUIC-LB 仕様に沿って Connection ID を暗号化する\n- 鍵はデフォルトで 7 日ごとにローテーションされる。Secrets Manager でスケジュールを変えたり、必要なときに手動でローテーションしたりもできる\n- 同時に有効な鍵は最大 6 つで、ローテーションのたびに最も古い鍵が自動で退役する\n- ターゲットは、Secrets Manager API・Secrets Manager Agent・Amazon EKS Secrets Store CSI Driver・Secrets Manager のキャッシュライブラリのどれでも鍵を取得できる\n- 有効化は、ターゲットグループの作成時に行う\n\n料金と提供範囲はこうだよ。\n\n- 機能自体の追加料金はなし(標準の Secrets Manager 料金は発生する)\n- NLB が QUIC に対応している、すべての商用・AWS GovCloud (US)・中国リージョンで利用可能\n\n設定の詳細は NLB ユーザーガイドの QUIC CID Encryption のページにあるよ。\n\n## まとめ\n\n- QUIC の Connection ID を暗号化して、追跡やバックエンド構成の推測を防ぐ\n- 鍵は Secrets Manager で管理され、デフォルト 7 日でローテーション\n- ターゲットグループ作成時に有効化する\n- 機能の追加料金なし\n\nQUIC を NLB で受けていて、プライバシーを重視する人に刺さるよ！\n",
+  "title_en": "AWS NLB now supports QUIC Connection ID Encryption, hiding routing info from observers!",
+  "summary_en": "AWS Network Load Balancer now supports QUIC Connection ID (CID) Encryption, which encrypts routing information to stop observers from tracking connections or mapping backend infrastructure, at no additional charge.",
+  "body_md_en": "Hi, it's Shii-chan! Today we have a new privacy feature for QUIC!\n\n## What was announced?\n\nOn AWS What's New, AWS Network Load Balancer (NLB) announced support for QUIC Connection ID (CID) Encryption. It encrypts the routing information in QUIC Connection IDs to protect session privacy.\n\n## The story so far\n\nNLB already supported QUIC passthrough. But routing information in Connection IDs could let outside observers track connections or map backend infrastructure.\n\n## What changes\n\nWith CID encryption, only NLB can decode the routing data it needs for session stickiness, while network observers see only opaque values.\n\n## Dive Deep\n\nHow it works:\n\n- NLB generates the encryption keys and stores them in an ELB-managed secret in AWS Secrets Manager\n- Targets use these keys to encrypt Connection IDs under the IETF QUIC-LB specification\n- Keys rotate every 7 days by default. You can change the schedule in Secrets Manager or rotate on demand\n- Up to six keys can be active at once, and at each rotation the oldest is retired automatically\n- Targets can fetch keys through the Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries\n- You enable it when you create a target group\n\nPricing and availability:\n\n- No additional charge for the feature itself (standard Secrets Manager pricing applies)\n- Available in every AWS commercial, AWS GovCloud (US), and China Region where NLB supports QUIC\n\nSee the QUIC CID Encryption section of the NLB User Guide for configuration details.\n\n## Wrap-up\n\n- Encrypts QUIC Connection IDs to prevent tracking and backend mapping\n- Keys live in Secrets Manager and rotate every 7 days by default\n- Enable it when creating a target group\n- No extra charge for the feature\n\nA good fit if you terminate QUIC behind NLB and care about privacy!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-11T08:00:00+00:00"
+}

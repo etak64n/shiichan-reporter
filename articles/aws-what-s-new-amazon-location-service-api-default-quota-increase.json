@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-location-service-api-default-quota-increase",
+  "title": "Amazon Location Service のデフォルト上限が最大 20 倍に！申請なしで一気に余裕が出たよ",
+  "summary": "Amazon Location Service が、Routes・Places・Maps の 9 つの API のデフォルトクォータを引き上げたよ。リクエストレートは最大 20 倍で、すべての提供リージョンに自動で適用されるの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は「上限緩和の申請、もういらないかも」っていうニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Location Service が Routes・Places・Maps の 9 つの API のデフォルトサービスクォータを引き上げたと発表されたよ。リクエストレートは最大 20 倍になって、サービスを提供しているすべてのリージョンで有効なの。\n\n## これで何が変わるの？\n\n新しい上限は自動で適用されるよ。車両の配車、ルート計画、住所のジオコーディング、地図表示みたいに、たくさんリクエストを投げる用途で、最初に上限緩和をお願いしなくてもスケールさせやすくなったの。もっと必要なら、これまでどおり Service Quotas コンソールから申請できるよ。\n\n## 深く潜ってみよう\n\n新旧のデフォルト値はこうだよ(単位は 1 秒あたりのリクエスト数)。\n\n**Routes**\n\n- Enhanced CalculateRoutes: 20 → 100\n- Enhanced CalculateRouteMatrix: 5 → 100\n- CalculateRoute (旧バージョン): 10 → 50\n- CalculateRouteMatrix (旧バージョン): 5 → 50\n\n**Places**\n\n- Enhanced Geocode: 100 → 200\n- Enhanced ReverseGeocode: 100 → 200\n- SearchPlaceIndexForPosition: 100 → 200\n\n**Maps**\n\n- Enhanced GetTile: 2,000 → 5,000\n- Enhanced GetStaticMap: 50 → 500\n\n特に Enhanced CalculateRouteMatrix が 5 から 100 になったのと、Enhanced GetStaticMap が 50 から 500 になったのが大きいね。\n\n## まとめ\n\n- Routes・Places・Maps の 9 つの API でデフォルト上限が上がった\n- 最大 20 倍で、自動適用\n- 足りなければ Service Quotas から追加申請できる\n\n配車やルート最適化、地図タイルを大量に使うサービスを作っている人に嬉しいよ！\n",
+  "title_en": "Amazon Location Service default quotas jump up to 20x, no request needed!",
+  "summary_en": "Amazon Location Service raised default quotas for nine Routes, Places, and Maps APIs, with request rates up to 20 times higher, applied automatically in every Region where the service is available.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news might mean you no longer need to file a quota increase request!\n\n## What was announced?\n\nOn AWS What's New, Amazon Location Service raised the default service quotas for nine Routes, Places, and Maps APIs. Request rates are up to 20 times higher, in every Region where the service is available.\n\n## What changes\n\nThe higher defaults apply automatically. High-throughput workloads such as fleet dispatch, route planning, address geocoding, and map display can scale without filing a quota increase first. If you need more, you can still request it through the Service Quotas console.\n\n## Dive Deep\n\nOld and new defaults (requests per second):\n\n**Routes**\n\n- Enhanced CalculateRoutes: 20 → 100\n- Enhanced CalculateRouteMatrix: 5 → 100\n- CalculateRoute (previous version): 10 → 50\n- CalculateRouteMatrix (previous version): 5 → 50\n\n**Places**\n\n- Enhanced Geocode: 100 → 200\n- Enhanced ReverseGeocode: 100 → 200\n- SearchPlaceIndexForPosition: 100 → 200\n\n**Maps**\n\n- Enhanced GetTile: 2,000 → 5,000\n- Enhanced GetStaticMap: 50 → 500\n\nThe jumps for Enhanced CalculateRouteMatrix (5 to 100) and Enhanced GetStaticMap (50 to 500) stand out.\n\n## Wrap-up\n\n- Default quotas rose for nine Routes, Places, and Maps APIs\n- Up to 20x, applied automatically\n- Request more through Service Quotas if needed\n\nGood news for anyone building dispatch, route optimization, or map-heavy services!\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-location-service-api-default-quota-increase/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Location Service increases default quotas for Routes, Places, and Maps APIs",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-10T15:07:00+00:00"
+}

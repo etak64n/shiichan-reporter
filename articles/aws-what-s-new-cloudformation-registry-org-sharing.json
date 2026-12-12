@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-cloudformation-registry-org-sharing",
+  "title": "CloudFormation のプライベートタイプ、組織全体で共有できるようになったよ！",
+  "summary": "AWS CloudFormation で、プライベートリソースタイプを 1 回登録するだけで AWS Organizations の組織内アカウントに共有できるようになったよ。アカウントごとの再登録とバージョンのズレが不要になるの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は CloudFormation の「登録しなおし地獄」が終わるニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS CloudFormation がプライベートリソースタイプの組織全体での共有に対応したと発表されたよ。プライベートリソースタイプを 1 回登録すれば、AWS Organizations の組織内のアカウントと共有できるの。各アカウントでもう一度登録する必要はないんだよ。\n\n## 今までどうだったの？\n\nプライベートリソースタイプを使いたいアカウントは、それぞれ自分で登録する必要があったの。そのせいで運用の手間が増えて、チームごとに使っているバージョンがズレる問題も起きてたみたい。\n\n## これで何が変わるの？\n\nプラットフォームチームが承認済みのバージョンをひとつ公開して、必要なアカウントみんなに配れるようになるよ。原文の例では、管理アカウントから共有して、メンバーアカウントのアプリチームが同じ検証済みバージョンをデプロイする形だよ。\n\n## 深く潜ってみよう\n\n- 対象リージョンは、すべての商用 AWS リージョンと AWS GovCloud (US) リージョン\n- クォータ・料金・前提条件は発表ページには書かれていなくて、詳細は CloudFormation ユーザーガイドの「Sharing Private Resource Types」を見てね、とのこと\n\n## まとめ\n\n- プライベートリソースタイプを 1 回登録すれば、組織内に共有できる\n- アカウントごとの再登録と、バージョンのズレがなくなる\n- 商用リージョンと GovCloud (US) で利用可能\n\nマルチアカウント環境でカスタムリソースタイプを配っているプラットフォームチームに刺さるよ！\n",
+  "title_en": "CloudFormation private types can now be shared across your whole organization!",
+  "summary_en": "AWS CloudFormation lets you register a private resource type once and share it with accounts across your AWS Organizations organization, so you no longer re-register it in every account or suffer version drift.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news ends the \"register it again in every account\" chore in CloudFormation!\n\n## What was announced?\n\nOn AWS What's New, AWS CloudFormation announced organization-wide sharing of private resource types. You register a private resource type once and share it with accounts in your AWS Organizations organization, without registering it again in each account.\n\n## The story so far\n\nEach account that wanted to use a private resource type had to register it separately. That added operational overhead and caused version drift across teams.\n\n## What changes\n\nA platform team can publish one approved version and make it available to every account that needs it. In the announcement's example, you share from the management account so application teams in member accounts deploy the same vetted version.\n\n## Dive Deep\n\n- Available in all commercial AWS Regions and the AWS GovCloud (US) Regions\n- The page doesn't list quotas, pricing, or prerequisites. See \"Sharing Private Resource Types\" in the CloudFormation User Guide for details\n\n## Wrap-up\n\n- Register a private resource type once and share it across the organization\n- No more per-account re-registration or version drift\n- Available in commercial Regions and GovCloud (US)\n\nGreat for platform teams who distribute custom resource types in multi-account setups!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-registry-org-sharing/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS CloudFormation now supports organization-wide private type sharing",
+  "tags": [
+    "aws",
+    "devops",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-09T19:53:00+00:00"
+}

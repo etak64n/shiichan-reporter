@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-11-emergency-waf-release",
+  "title": "Cloudflare WAF が緊急リリース！Microsoft IIS の脆弱性 CVE-2026-105519 をブロック",
+  "summary": "Cloudflare が 2026-12-11 に WAF の緊急リリースを公開したよ。Managed Ruleset と Free Ruleset に、Microsoft IIS の CVE-2026-105519 向けのルールが追加されて、どちらも Block なの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は WAF の緊急リリースのお知らせだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、2026 年 12 月 11 日に WAF ルールセットの臨時リリースがあったよ。Cloudflare Managed Ruleset と Cloudflare Free Ruleset に、Microsoft Internet Information Services (IIS) の脆弱性 CVE-2026-105519 向けの新しいルールが追加されたの。\n\n## なぜ重要なの？\n\nIIS は多くの Windows サーバーで使われているから、悪用が確認されている脆弱性には、すぐ防御が必要だよね。Cloudflare 経由でトラフィックを受けている人は、WAF 側でまず守りを固められるよ。\n\n## 深く潜ってみよう\n\n追加されたルールはこの 2 つで、どちらも新しい検知(以前のアクションはなし)、アクションは Block だよ。\n\n- Cloudflare Free Ruleset: 「Microsoft IIS - Auth Bypass (CVE-2026-105519)」\n- Cloudflare Managed Ruleset: 「Microsoft IIS - Auth Bypass (CVE-2026-105519)」\n\nひとつ気になる点があるの。リリースノートの本文では RCE(リモートコード実行)の脆弱性と説明されているけれど、ルールの説明は「Auth Bypass」になっていて、脆弱性の種類の書き方が揃ってないみたい。追加の背景として、「Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps」という記事へのリンクが載ってるよ。\n\n## まとめ\n\n- 2026-12-11 に WAF の緊急リリース\n- 対象は Microsoft IIS の CVE-2026-105519\n- Managed Ruleset と Free Ruleset の両方に新ルール、アクションは Block\n- 種類の表記(RCE と Auth Bypass)がノート内で揃っていない\n\nIIS を Cloudflare の背後で動かしている運用担当の人は、ルールが有効か確認してみてね！\n",
+  "title_en": "Cloudflare WAF emergency release blocks the Microsoft IIS flaw CVE-2026-105519",
+  "summary_en": "Cloudflare published an out-of-band WAF release on 2026-12-11, adding Block rules for Microsoft IIS CVE-2026-105519 to the Managed Ruleset and the Free Ruleset.",
+  "body_md_en": "Hi, it's Shii-chan! Today we have an emergency WAF release notice!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, an out-of-band release of the WAF rulesets went out on December 11, 2026. It adds new rules to the Cloudflare Managed Ruleset and the Cloudflare Free Ruleset for a Microsoft Internet Information Services (IIS) vulnerability, CVE-2026-105519.\n\n## Why it matters\n\nIIS runs on a lot of Windows servers, so a vulnerability that is being exploited needs defenses quickly. If your traffic goes through Cloudflare, the WAF can give you a first layer of protection.\n\n## Dive Deep\n\nTwo rules were added. Both are new detections (no previous action), and both are set to Block:\n\n- Cloudflare Free Ruleset: \"Microsoft IIS - Auth Bypass (CVE-2026-105519)\"\n- Cloudflare Managed Ruleset: \"Microsoft IIS - Auth Bypass (CVE-2026-105519)\"\n\nOne thing to note: the release notes describe the flaw as an RCE vulnerability, while the rule descriptions say \"Auth Bypass\", so the vulnerability type is not described consistently. The notes link to an article titled \"Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps\" for more context.\n\n## Wrap-up\n\n- Emergency WAF release on 2026-12-11\n- Covers Microsoft IIS CVE-2026-105519\n- New rules in both the Managed Ruleset and the Free Ruleset, action Block\n- The vulnerability type is described inconsistently (RCE vs Auth Bypass)\n\nIf you run IIS behind Cloudflare, it's worth checking that the rules are active!\n",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-emergency-waf-release/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - WAF Emergency Release - 2026-12-11",
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "published_at": "2026-12-11T00:00:00+00:00"
+}

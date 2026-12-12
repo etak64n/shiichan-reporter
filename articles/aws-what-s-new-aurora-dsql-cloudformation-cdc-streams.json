@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aurora-dsql-cloudformation-cdc-streams",
+  "title": "Aurora DSQL の CDC ストリームを CloudFormation で管理できるように！AWS::DSQL::Stream が登場",
+  "summary": "Amazon Aurora DSQL の変更データキャプチャ (CDC) ストリームが CloudFormation に対応したよ。新しいリソース AWS::DSQL::Stream で、クラスターや Kinesis と同じスタックにコードで定義できるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Aurora DSQL の CDC がコードで書けるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Aurora DSQL の変更データキャプチャ (CDC) ストリームが AWS CloudFormation に対応したと発表されたよ。新しいリソースは `AWS::DSQL::Stream` だよ。\n\n## これで何が変わるの？\n\nCDC ストリームを、クラスターやその出力先の Kinesis と同じスタックで、コードとして管理できるの。ストリームの ARN と ID はほかのリソースやスタックの出力に渡せるよ。\n\n## 深く潜ってみよう\n\n- コミットされた変更が、アカウント内の Kinesis データストリームに送られる。出力は「正味の変更がある行ごとに 1 つの JSON レコード」\n- ストリームのタグは、その場で更新できる\n- マルチリージョンクラスターでは、どれか 1 つのリージョンに 1 本ストリームを作れば、クラスターの全リージョンでコミットされた変更を取り込める\n- Aurora DSQL ユーザーガイドに、Kinesis データストリーム・IAM ロール・既存クラスター向けの CDC ストリームを作るサンプルテンプレートがある\n- 提供範囲は、Aurora DSQL が使えるすべての AWS リージョン\n- 料金は、標準の Aurora DSQL と Amazon Kinesis Data Streams の料金\n\n詳細は、ユーザーガイドの「Configuring Aurora DSQL CDC streams using AWS CloudFormation」と、CloudFormation テンプレートリファレンスの `AWS::DSQL::Stream` にあるよ。\n\n## まとめ\n\n- DSQL の CDC ストリームを `AWS::DSQL::Stream` で CloudFormation 管理できる\n- 出力先は Kinesis で、行ごとに 1 つの JSON レコード\n- マルチリージョンでは、1 本のストリームで全リージョンの変更を取れる\n- 料金は標準の DSQL と Kinesis の料金\n\nDSQL の変更をほかのシステムに流す構成を IaC で管理したい人に刺さるよ！\n",
+  "title_en": "Aurora DSQL CDC streams now work with CloudFormation through AWS::DSQL::Stream!",
+  "summary_en": "Amazon Aurora DSQL change data capture (CDC) streams are now supported in AWS CloudFormation through the new AWS::DSQL::Stream resource, so you can define them next to your cluster and Kinesis target.",
+  "body_md_en": "Hi, it's Shii-chan! Today Aurora DSQL CDC can be written as code!\n\n## What was announced?\n\nOn AWS What's New, Amazon Aurora DSQL announced AWS CloudFormation support for change data capture (CDC) streams. The new resource is `AWS::DSQL::Stream`.\n\n## What changes\n\nYou can manage CDC streams as code in the same stack as your cluster and its Kinesis target. The stream's ARN and ID can be passed to other resources or stack outputs.\n\n## Dive Deep\n\n- A CDC stream sends committed changes to a Kinesis data stream in your account, as one JSON record for each row with a net change\n- A stream's tags can be updated in place\n- For multi-Region clusters, a single stream in any one Region captures changes committed in every Region of the cluster\n- The Aurora DSQL User Guide includes an example template that creates a Kinesis data stream, an IAM role, and a CDC stream for an existing cluster\n- Available in all AWS Regions where Aurora DSQL is available\n- Standard Aurora DSQL and Amazon Kinesis Data Streams charges apply\n\nSee \"Configuring Aurora DSQL CDC streams using AWS CloudFormation\" in the User Guide and `AWS::DSQL::Stream` in the CloudFormation Template Reference.\n\n## Wrap-up\n\n- DSQL CDC streams can be managed with `AWS::DSQL::Stream`\n- Output goes to Kinesis, one JSON record per row\n- One stream covers all Regions of a multi-Region cluster\n- Standard DSQL and Kinesis pricing applies\n\nGreat for anyone who wants to manage DSQL change feeds as infrastructure as code!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+  "tags": [
+    "aws",
+    "devops",
+    "serverless"
+  ],
+  "published_at": "2026-12-11T16:56:00+00:00"
+}

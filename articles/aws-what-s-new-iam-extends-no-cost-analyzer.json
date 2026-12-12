@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-iam-extends-no-cost-analyzer",
+  "title": "IAM の無料「未使用アクセスアナライザー」が 120 日に延長！ロールマネージャーを無効にした全アカウントが対象",
+  "summary": "IAM が、ロールマネージャーを無効にしたすべてのアカウントに、無料の未使用アクセスアナライザーを提供するようになったよ。無料期間は 90 日から 120 日に延びたの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は最小権限に近づくための無料枠が広がったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS IAM が、ロールマネージャーを無効にしたすべてのアカウントに、IAM Access Analyzer の無料の未使用アクセスアナライザーを提供すると発表されたよ。\n\n## 今までどうだったの？\n\n以前は、無料期間が 90 日で、ロールマネージャーがデフォルトで有効な新しい AWS のエクスペリエンスで作られたアカウントだけが対象だったの。\n\n## これで何が変わるの？\n\nこのアナライザーは、ロールや権限を変えずに未使用の権限をレポートしてくれるよ。それを見ながら、ロールを最小権限に近づけていけるの。今回、対象のアカウントが広がって、期間も長くなったんだね。\n\n## 深く潜ってみよう\n\n- **無料期間**: アカウントごとに 1 回、120 日間\n- **すでに無料のアナライザーがある場合**: 無料期間が 90 日から 120 日に延びる。起算は AWS がアナライザーを作った時点\n- **以前にロールマネージャーを無効にして、アナライザーを受け取っていない場合**: 次に無効にしたときに提供される\n- **無料期間のあと**: アナライザーとその検出結果は削除される。ロール・権限・課金には影響なし\n- **検出結果を使い続けたい場合**: ほかに未使用アクセスのアナライザーがなければ、標準の IAM Access Analyzer の料金で作成できる\n- **提供範囲**: すべての商用 AWS リージョン\n\n詳しくは IAM ユーザーガイドを見てね。\n\n## まとめ\n\n- ロールマネージャーを無効にした全アカウントに、無料の未使用アクセスアナライザー\n- 無料期間は 120 日(アカウントにつき 1 回)\n- 期間後は自動で削除されるけど、権限や課金には影響なし\n- 続けたいときは通常料金で新規作成\n\n権限の棚卸しを始めたい人が、まず無料で試せるのが嬉しいよ！\n",
+  "title_en": "IAM's no-cost unused access analyzer now covers all accounts that disable role manager, for 120 days!",
+  "summary_en": "AWS IAM now provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer, and the free period grows from 90 to 120 days.",
+  "body_md_en": "Hi, it's Shii-chan! Today the free tier for moving toward least privilege gets bigger!\n\n## What was announced?\n\nOn AWS What's New, AWS IAM announced that every account that disables role manager now gets a no-cost unused access analyzer in IAM Access Analyzer.\n\n## The story so far\n\nPreviously the free period was 90 days, and only accounts created in the new AWS experience, where role manager is on by default, received one.\n\n## What changes\n\nThe analyzer reports unused permissions without changing any roles or permissions, so you can narrow roles toward least privilege. Now more accounts are covered, for longer.\n\n## Dive Deep\n\n- **Free period**: 120 days, once per account\n- **If you already have a no-cost analyzer**: its free period grows from 90 to 120 days, counted from when AWS created it\n- **If you disabled role manager earlier and never got one**: AWS provides one the next time you disable it\n- **After the free period**: AWS deletes the analyzer and its findings. Your roles, permissions, and charges are not affected\n- **To keep receiving findings**: if you have no other unused access analyzer, create one at standard IAM Access Analyzer pricing\n- **Availability**: all commercial AWS Regions\n\nSee the IAM User Guide for more.\n\n## Wrap-up\n\n- A no-cost unused access analyzer for every account that disables role manager\n- 120 days free, once per account\n- It is deleted afterward, with no effect on permissions or charges\n- Create a new one at standard pricing if you want to continue\n\nA nice free way to start a permissions cleanup!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+  "tags": [
+    "aws",
+    "security"
+  ],
+  "published_at": "2026-12-11T08:00:00+00:00"
+}
