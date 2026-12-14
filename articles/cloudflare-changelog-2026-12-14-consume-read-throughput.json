@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-14-consume-read-throughput",
+  "title": "K2 の Consume が p99 レイテンシ 19% 短縮！何もしなくても速くなるよ",
+  "summary": "Cloudflare K2 の Consume リクエストの p99 レイテンシが 19% 下がったよ。読み取り計画フェーズが 0.90 秒から 0.51 秒になって、設定変更なしで全サブスクリプションに効くみたい！",
+  "body_md": "みんな、しぃちゃんだよ！今日は Cloudflare K2 の Consume がさらに速くなったっていう、地味だけどうれしい更新を紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、K2 の Consume リクエストの p99 レイテンシが 19% 下がったと発表されたよ！\n\n対象はすべてのリクエストで、新しいレコードが無いときのポーリングも含まれるの。しかも今回の改善は、12 月 4 日に出た Consume のレイテンシ改善の続きなんだって。\n\n## 今までどうだったの？\n\nK2 は Consume リクエストでレコードを読む前に、「どの読み取りを行うか」を計画するフェーズがあるよ。今回の改善はこの読み取り計画フェーズが対象なの。\n\n- 変更前: 読み取り計画フェーズの p99 レイテンシは 0.90 秒\n- 変更後: 同じく 0.51 秒（43% 短縮）\n\nこの計画フェーズが短くなった結果、Consume リクエスト全体の p99 が 19% 下がったということみたい！\n\n## これで何が変わるの？\n\n特に恩恵が大きいのは、バックログに追いつこうとしているサブスクリプションだよ。バッチをより早く取得できるから、追いつくのも早くなるの。\n\nしかも利用者側でやることは何もなくて、全サブスクリプションに自動で適用されるよ。\n\n## 深く潜ってみよう\n\n原文に書かれている技術情報は、ここまでが全部だよ。\n\n- 指標は p99 レイテンシ（Consume 全体で 19% 減、読み取り計画フェーズで 43% 減）\n- 12 月 4 日の Consume レイテンシ改善に続く改善\n- 具体的な実装方法や、他の指標（p50 など）については書かれていない\n\n詳細は Cloudflare ドキュメントの K2 の Consume のページを見てね。\n\n## まとめ\n\n- Consume リクエストの p99 レイテンシが 19% 低下\n- 読み取り計画フェーズの p99 は 0.90 秒から 0.51 秒に（43% 減）\n- バックログ消化中のサブスクリプションが特に速くなる\n- 設定変更は不要で、全サブスクリプションに適用済み\n\nK2 でイベントやレコードを消費している人は、何もしなくても恩恵があるよ！\n",
+  "title_en": "K2 Consume p99 Latency Down 19%, With Nothing to Change!",
+  "summary_en": "The p99 latency of Cloudflare K2 Consume requests is down 19%. The read planning phase dropped from 0.90 s to 0.51 s, and it applies to every subscription with no changes needed!",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's update is a small but happy one: Consume in Cloudflare K2 just got faster again.\n\n## What was announced?\n\nThe Cloudflare Changelog says Consume requests in K2 now have 19% lower p99 latency!\n\nThis covers all requests, including polls that return no new records. It also builds on the Consume latency improvement from December 4.\n\n## The story so far\n\nBefore K2 reads records for a Consume request, it plans which reads to make. This update speeds up that read planning phase.\n\n- Before: read planning p99 latency was 0.90 seconds\n- After: 0.51 seconds (43% lower)\n\nA faster planning phase is what brings the overall Consume p99 down by 19%.\n\n## What changes\n\nSubscriptions that are catching up on a backlog benefit the most. They consume batches sooner, so they catch up faster.\n\nYou don't need to do anything. It applies to every subscription automatically.\n\n## Dive Deep\n\nThat's about everything the announcement says on the technical side:\n\n- The metric is p99 latency (19% lower for Consume overall, 43% lower for read planning)\n- It follows the December 4 Consume latency improvement\n- No implementation details or other percentiles (such as p50) are given\n\nSee the Consume page of the K2 docs for more.\n\n## Wrap-up\n\n- Consume p99 latency is 19% lower\n- Read planning p99 went from 0.90 s to 0.51 s (43% lower)\n- Subscriptions working through a backlog see the biggest gains\n- No changes needed, and it applies to every subscription\n\nIf you consume records with K2, you get this for free!\n",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-14-consume-read-throughput/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "K2 - K2 Consume latency down 19%",
+  "published_at": "2026-12-14T15:35:10+00:00"
+}
