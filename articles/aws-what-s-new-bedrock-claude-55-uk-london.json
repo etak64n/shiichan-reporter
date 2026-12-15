@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-bedrock-claude-55-uk-london",
+  "title": "Bedrock のロンドンで Claude Sonnet 5.5 と Haiku 5.5 が国内推論に対応！",
+  "summary": "AWS What's New より。Amazon Bedrock が UK (London) リージョンで Claude Sonnet 5.5 と Claude Haiku 5.5 のリージョン内推論に対応したよ。金融・医療・公共分野も英国内で処理できるの！",
+  "body_md": "やっほー、しぃちゃんだよ！英国のみんなに朗報だよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、Amazon Bedrock が UK (London) リージョンで、Claude Sonnet 5.5 と Claude Haiku 5.5 のリージョン内推論をサポートしたよ。\n\n## なぜ重要なの？\n\n金融・医療・公共機関などの規制が厳しい業種は、データ処理を国内にとどめたいことが多いよね。今回、より多くの最新 Claude モデルを英国内で使えるようになったの。\n\n## これで何が変わるの？\n\n英国のお客さんは、ワークロードに合わせてモデルを選べるよ。複雑な推論には Claude Opus 5.5、速くてコスト効率のよい処理には Claude Haiku 5.5、という具合に、すべてロンドン（eu-west-2）のリージョン内推論でね。\n\n## 深く潜ってみよう\n\nBedrock は、呼び出したリージョン内で推論リクエストとデータを処理するよ。だから英国内にとどめたまま、最新の Claude モデルを使えるの。\n\n- 今回対応: Claude Sonnet 5.5、Claude Haiku 5.5（UK (London)）\n- 利用可能なモデルの全体像は「Regional availability by models」で確認できる\n- 始めるときは Amazon Bedrock コンソールから Claude モデルを選ぶ\n\n## まとめ\n\n- Bedrock の UK (London) で、Sonnet 5.5 と Haiku 5.5 がリージョン内推論に対応\n- Opus 5.5 を含めて、用途ごとにモデルを選べる\n- 処理は呼び出したリージョン内（eu-west-2）で完結する\n\n英国のデータ所在要件がある、金融・医療・公共分野のチームに刺さるよ！",
+  "title_en": "Bedrock in London Adds In-Region Inference for Claude Sonnet 5.5 and Haiku 5.5!",
+  "summary_en": "Per AWS What's New, Amazon Bedrock now supports in-region inference for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region, so regulated industries can keep processing in the UK.",
+  "body_md_en": "Hi, it's Shii-chan! Good news for our friends in the UK!\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Bedrock now supports in-region inference for Claude Sonnet 5.5 and Claude Haiku 5.5 in the UK (London) Region.\n\n## Why it matters\n\nRegulated industries such as financial services, healthcare, and the public sector often want processing to stay in-country. Now more of the latest Claude models are available with inference inside the United Kingdom.\n\n## What changes\n\nUK customers can choose the model that fits each workload: Claude Opus 5.5 for complex reasoning, Claude Haiku 5.5 for fast, cost-efficient tasks, all with in-region inference in London (eu-west-2).\n\n## Dive Deep\n\nBedrock processes inference requests and data within the Region you call, so you can use the latest Claude models while keeping processing in the UK.\n\n- New in London: Claude Sonnet 5.5 and Claude Haiku 5.5\n- See \"Regional availability by models\" for the full picture\n- To get started, choose a Claude model in the Amazon Bedrock console\n\n## Wrap-up\n\n- Bedrock in UK (London) now supports in-region inference for Sonnet 5.5 and Haiku 5.5\n- Together with Opus 5.5, you can pick a model per workload\n- Processing stays in the Region you call (eu-west-2)\n\nIf you're on a UK data residency team in finance, healthcare, or the public sector, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-55-uk-london/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock adds Claude Sonnet 5.5 and Claude Haiku 5.5 in-region support in the UK (London)",
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

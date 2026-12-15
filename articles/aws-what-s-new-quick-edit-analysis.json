@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-quick-edit-analysis",
+  "title": "AWS Quick で分析を自然言語で編集！クリック地獄にサヨナラ",
+  "summary": "AWS What's New より。AWS Quick の Generate Analysis が拡張され、既存の分析を自然言語のチャットで編集できるようになったよ。Enterprise ユーザー向け！",
+  "body_md": "みんな、しぃちゃんだよ！ダッシュボード作りが楽になる更新だよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、AWS Quick の Quick Sight ダッシュボード作成者が、既存の分析を自然言語で編集できるようになったよ。これは Generate Analysis の拡張なの。\n\n## 今までどうだったの？\n\nメニュー、シート、数式を何度もクリックして回る作業が必要だったんだね。\n\n## これで何が変わるの？\n\n分析の編集も生成も、同じチャットで「こうしたい」と伝えれば AWS Quick が更新してくれるよ。\n\n## 深く潜ってみよう\n\nチャットでできることはこれだよ。\n\n- シートの追加\n- グラフの種類の変更\n- すべてのシートへのフィルター適用\n- KPI を上に移動\n- 計算フィールドの追加・変更・名前変更・削除（欲しい指標を説明すると、AWS Quick が式を書いて、保存前に検証する）\n- ネイティブにないグラフ（Pareto、bullet、sunburst など）を、説明すると Highcharts で作成\n\n使い方は、データセットを元にした分析を開いて、チャットアイコンを選ぶだけだよ。\n\n提供範囲は、AWS Quick が使えるリージョンの Enterprise ユーザーだよ。\n\n## まとめ\n\n- 既存の分析を、自然言語のチャットで編集できる\n- 計算フィールドは式の作成と検証までやってくれる\n- ネイティブにないグラフは Highcharts で作れる\n- Enterprise ユーザー向け\n\nBI ダッシュボードを日々作っているアナリストや、作り込みの手間を減らしたい人に刺さるよ！",
+  "title_en": "Edit Analyses in AWS Quick With Natural Language: Say Goodbye to Click Hell",
+  "summary_en": "Per AWS What's New, AWS Quick expands Generate Analysis so dashboard authors can edit existing analyses with natural language chat. It is available for Enterprise users.",
+  "body_md_en": "Hi everyone, it's Shii-chan! An update that makes building dashboards easier!\n\n## What was announced?\n\nAccording to AWS What's New, Quick Sight dashboard authors can now edit analyses with natural language in AWS Quick. It is an expansion of Generate Analysis.\n\n## The story so far\n\nYou had to click through menus, sheets, and formulas over and over.\n\n## What changes\n\nBoth editing and generating analyses now happen in the same chat. Describe what you want and AWS Quick updates the analysis for you.\n\n## Dive Deep\n\nHere is what you can do in chat.\n\n- Add a sheet\n- Change a chart type\n- Apply a filter to every sheet\n- Move KPIs to the top\n- Add, change, rename, and delete calculated fields. Describe the metric and AWS Quick writes the expression and checks it before saving\n- For chart types not available natively, such as Pareto, bullet, or sunburst, describe it and AWS Quick builds it with Highcharts\n\nTo get started, open an analysis built on datasets and choose the chat icon.\n\nIt is available for Enterprise users in the AWS Regions where AWS Quick is available.\n\n## Wrap-up\n\n- Edit existing analyses with natural language chat\n- It writes and validates calculated field expressions\n- Charts not available natively can be built with Highcharts\n- For Enterprise users\n\nIf you build BI dashboards every day, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-edit-analysis/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick expands Generate Analysis to edit existing analyses with natural language",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

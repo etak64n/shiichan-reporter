@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aurora-dsql-expands-to-three-regions",
+  "title": "Aurora DSQL のマルチリージョンがメルボルン・シドニー間に対応！",
+  "summary": "AWS What's New より。Amazon Aurora DSQL が、メルボルンとシドニー間のマルチリージョンピアリングをサポートしたよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！分散データベースの選択肢が広がったよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、Amazon Aurora DSQL が、メルボルンとシドニーの間のマルチリージョンピアリングをサポートしたよ。マルチリージョンクラスターを作るとき、この 2 つの Asia Pacific リージョンをピアまたはウィットネスのリージョンに選べるの。\n\n## なぜ重要なの？\n\nAurora DSQL は、トランザクション処理に最適化されたサーバーレスの分散リレーショナルデータベースで、アクティブ・アクティブの高可用性アーキテクチャなんだって。\n\n## これで何が変わるの？\n\nオーストラリアの 2 リージョンで、国内完結のマルチリージョン構成を選びやすくなるよ。\n\n## 深く潜ってみよう\n\nマルチリージョンのピアクラスターは、アクティブなリージョナルエンドポイントを持って、1 つの論理データベースとして、強い整合性で同時の読み書きができるよ。\n\n- ピアクラスターには、利用できるリージョンのうち任意の 2 つを使える\n- ウィットネスリージョンには、一覧にある別のリージョンを選べる\n\n対応リージョンの一覧は、Aurora DSQL ユーザーガイドで確認してね。\n\n## まとめ\n\n- Aurora DSQL が、メルボルンとシドニー間のマルチリージョンピアリングに対応\n- ピアにもウィットネスにも選べる\n- 強い整合性で、1 つの論理データベースとして読み書きできる\n\nオーストラリアで、リージョンをまたぐ高可用な DB を考えているチームに刺さるよ！",
+  "title_en": "Aurora DSQL Multi-Region Now Supports Melbourne and Sydney Peering!",
+  "summary_en": "Per AWS What's New, Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney.",
+  "body_md_en": "Hello, it's Shii-chan! More options for the distributed database!\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Aurora DSQL now supports Multi-Region peering between Melbourne and Sydney. When you create a multi-Region cluster, you can choose these two Asia Pacific Regions as peer or witness Regions.\n\n## Why it matters\n\nAurora DSQL is a serverless, distributed relational database optimized for transactional workloads, with an active-active, highly available architecture.\n\n## What changes\n\nIn Australia, it is easier to choose a multi-Region setup that stays within the country.\n\n## Dive Deep\n\nMulti-Region peered clusters provide active Regional endpoints that present a single logical database for concurrent read and write operations with strong data consistency.\n\n- Peer clusters can use any two of the available Regions\n- The witness Region can be any other Region from the list\n\nSee the Aurora DSQL User Guide for the list of supported Regions.\n\n## Wrap-up\n\n- Aurora DSQL supports multi-Region peering between Melbourne and Sydney\n- They can be chosen as peers or as the witness\n- Reads and writes act as one logical database with strong consistency\n\nIf you're planning a highly available cross-Region database in Australia, this one's for you!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora DSQL now supports multi-Region clusters in three additional regions",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

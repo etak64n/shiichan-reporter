@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-assistant-without-iam-permissions",
+  "title": "AWS assistant が IAM 権限なしでも使えるようになったよ！",
+  "summary": "AWS What's New より。AWS assistant が、IAM 権限を設定していない Management Console ユーザーにも、公開 AWS 知識に基づく一般的なガイダンスを追加料金なしで返してくれるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！コンソールで困ったときの心強い更新が来たよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、AWS assistant が、すべての AWS Management Console ユーザーに、公開されている AWS の知識に基づくガイダンスを返すようになったよ。IAM の権限を設定していなくても使えるの。追加料金はなくて、管理者の作業も要らないよ。すでにフル権限があるユーザーには変化なし！\n\n## 今までどうだったの？\n\nこれまでは、assistant を使うために IAM 権限の設定が必要だったんだね。\n\n## これで何が変わるの？\n\n権限のないユーザーも、操作の手順をその場で聞けるよ。たとえば「S3 バケットでバージョニングを有効にするには？」と聞くと、関連ドキュメントとコンソール画面へのリンク付きで答えてくれるの。\n\n## 深く潜ってみよう\n\n権限なしの場合の挙動と制限はこうだよ。\n\n- アカウントのリソースにはアクセスしない\n- 会話履歴をサーバー側に保存しない\n- 「自分の S3 バケットを一覧して」のような質問には、リソースにアクセスできないと説明して、自分で調べる手順を案内する\n\nフル機能が必要なときは、assistant 設定の「Add permission」リンクから権限を設定するか、「Copy request to admin」で管理者に依頼を送れるよ。\n\n提供範囲も大事だよ。\n\n- AWS assistant が使えるすべてのリージョンの Management Console ユーザーが対象\n- 権限のないユーザーのプロンプトは US East (N. Virginia) リージョンで処理される\n\n## まとめ\n\n- IAM 権限なしでも、AWS assistant が一般的なガイダンスを返す\n- 追加料金なし、管理者の作業も不要\n- アカウントのリソースには触れず、会話履歴も保存しない\n- プロンプトは US East (N. Virginia) で処理される\n\n新しくコンソールを触る人や、権限が限られたメンバーを抱えるチームに刺さる更新だよ！",
+  "title_en": "AWS Assistant Now Works Without IAM Permissions!",
+  "summary_en": "Per AWS What's New, the AWS assistant now gives general guidance based on public AWS knowledge to all Management Console users who haven't set up IAM permissions, at no extra cost.",
+  "body_md_en": "Hello, it's Shii-chan! A reassuring update for when you're stuck in the console!\n\n## What was announced?\n\nAccording to AWS What's New, the AWS assistant now provides guidance based on public AWS knowledge to all AWS Management Console users, without requiring IAM permissions. There's no additional cost and administrators don't need to do anything. Users who already have full permissions see no change.\n\n## The story so far\n\nUntil now, using the assistant required setting up IAM permissions.\n\n## What changes\n\nUsers without permissions can ask how to do things on the spot. For example, asking \"How do I enable versioning on an Amazon S3 bucket?\" gets an answer with links to the relevant documentation and console page.\n\n## Dive Deep\n\nHere is how it behaves without permissions.\n\n- It doesn't access account resources\n- It doesn't store conversation history on the server\n- For a question like \"List my S3 buckets\", it explains that it can't access account resources and gives steps to find the answer yourself\n\nFor full functionality, use the \"Add permission\" link in the assistant settings, or choose \"Copy request to admin\" to send a request to your administrator.\n\nAvailability matters too.\n\n- Available to Management Console users in all regions where the AWS assistant is available\n- Prompts from users without IAM permissions are processed in the US East (N. Virginia) Region\n\n## Wrap-up\n\n- The AWS assistant gives general guidance even without IAM permissions\n- No extra cost and no admin action needed\n- It doesn't touch account resources or store history\n- Prompts are processed in US East (N. Virginia)\n\nIf you're new to the console or on a team with limited permissions, this one's for you!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
+  "source_name": "AWS What's New",
+  "og_title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

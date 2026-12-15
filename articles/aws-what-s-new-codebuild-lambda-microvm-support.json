@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-codebuild-lambda-microvm-support",
+  "title": "CodeBuild が Lambda MicroVM コンピュートに対応！ビルドごとに専用 MicroVM だよ",
+  "summary": "AWS What's New より。AWS CodeBuild で Lambda MicroVM を使ってビルド・テストできるようになったよ。起動が速くて Docker 対応、タイムアウトは最大 8 時間！",
+  "body_md": "こんにちは、しぃちゃんだよ！CI のビルド環境に新しい選択肢が来たよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、AWS CodeBuild が Lambda MicroVM をコンピュートとして使えるようになったよ。\n\n## これで何が変わるの？\n\nLambda MicroVM でのビルドには、こんな特徴があるよ。\n\n- 起動が速い\n- Docker に対応\n- ビルドのタイムアウトは最大 8 時間\n- ビルドごとに専用の MicroVM が割り当てられるので、分離性が高い\n\nコンテナアプリのビルドや、セルフホステッドランナーの利用、初期化の速さが効く頻繁なビルドに向いているとのことだよ。\n\n## 深く潜ってみよう\n\n構成と料金はこうだよ。\n\n- Lambda MicroVM のコンピュート構成は、最大 32 GB のメモリ、16 vCPU、128 GB のディスク\n- 料金は秒単位で、基本リソース分と、それを超えて割り当てた分だけ払う\n- 既存の buildspec ファイルは変更なしで使える\n\n提供リージョンはこの 21 リージョンだよ。\n\n- US East (Ohio, N. Virginia)\n- US West (N. California, Oregon)\n- Canada (Central)\n- South America (Sao Paulo)\n- Europe (Frankfurt, Ireland, London, Paris, Stockholm, Spain)\n- Asia Pacific (Hong Kong, Tokyo, Seoul, Osaka, Singapore, Sydney, Malaysia, Thailand, Mumbai)\n\n## まとめ\n\n- CodeBuild で Lambda MicroVM のコンピュートが使える\n- 起動が速く、Docker 対応、タイムアウトは最大 8 時間\n- 最大 32 GB ・ 16 vCPU ・ 128 GB ディスク、秒単位課金\n- buildspec は変更不要\n\nコンテナビルドやビルド頻度の高いチームは、まず試してみる価値があるよ！",
+  "title_en": "CodeBuild Now Supports Lambda MicroVM Compute: A Dedicated MicroVM per Build!",
+  "summary_en": "Per AWS What's New, AWS CodeBuild can now build and test on Lambda MicroVMs, with fast startup, Docker support, and build timeouts of up to 8 hours.",
+  "body_md_en": "Hello, it's Shii-chan! A new option for your CI build environment!\n\n## What was announced?\n\nAccording to AWS What's New, AWS CodeBuild can now use Lambda MicroVMs as compute.\n\n## What changes\n\nBuilds on Lambda MicroVM have these traits.\n\n- Fast startup\n- Docker support\n- Build timeouts of up to 8 hours\n- Each build gets its own MicroVM, which provides high isolation\n\nIt is described as ideal for teams building containerized applications, using self-hosted runners, or running frequent builds that benefit from rapid initialization.\n\n## Dive Deep\n\nConfiguration and pricing:\n\n- Lambda MicroVM compute configurations provide up to 32 GB memory, 16 vCPUs, and 128 GB of disk space\n- Pricing is per second for the base resources, plus only the extra resources allocated on top\n- Existing buildspec files work unchanged\n\nIt is available in these 21 Regions.\n\n- US East (Ohio, N. Virginia)\n- US West (N. California, Oregon)\n- Canada (Central)\n- South America (Sao Paulo)\n- Europe (Frankfurt, Ireland, London, Paris, Stockholm, Spain)\n- Asia Pacific (Hong Kong, Tokyo, Seoul, Osaka, Singapore, Sydney, Malaysia, Thailand, Mumbai)\n\n## Wrap-up\n\n- CodeBuild supports Lambda MicroVM compute\n- Fast startup, Docker support, and up to 8-hour timeouts\n- Up to 32 GB, 16 vCPUs, and 128 GB disk, billed per second\n- No buildspec changes needed\n\nIf you do container builds or run builds often, it's worth a try!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS CodeBuild now supports Lambda MicroVM compute",
+  "tags": [
+    "aws",
+    "devops",
+    "serverless"
+  ],
+  "published_at": "2026-12-14T16:10:00+00:00"
+}

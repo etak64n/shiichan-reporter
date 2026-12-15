@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-11-organization-user-roles",
+  "title": "Cloudflare Organizations に RBAC が来た！暗黙の全権限とお別れだよ",
+  "summary": "Cloudflare の Changelog より。Organizations が Cloudflare の RBAC モデルと統合されて、権限は明示的なロールとスコープで割り当てるようになったよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！アクセス権限まわりのうれしい更新を見つけたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Cloudflare Organizations が Cloudflare の RBAC（ロールベースアクセス制御）モデルと統合されたよ。\n\n## 今までどうだったの？\n\nこれまでは、Organization の管理者に、Organization と配下の全アカウントへの Super Administrator 権限が暗黙のうちに付いていたの。「管理者になる」と「全部の権限を持つ」が一緒だったんだね。\n\n## これで何が変わるの？\n\nこれからの権限は、スコープ付きの明示的なロール割り当てで決まるよ。ロールは 2 種類に分かれるの。\n\n- Organization スコープのロール: Organization が持つリソースを管理する\n- アカウントスコープのロール: Organization 内のすべて、または一部のアカウントを対象にできる\n\nこれで最小権限の原則を守りやすくなるよ。Cloudflare の RBAC は加算式なので、ユーザーの実効権限は割り当てられた権限の和集合になるの。\n\n## 深く潜ってみよう\n\n既存の管理者への影響は小さいよ。\n\n- この機能の追加前に Organization Super Administrator だった人には、Organization Super Administrator とアカウントの Super Administrator の明示的なロールが自動で付与される\n- API の `/organizations/{organization_id}/members` への POST で `policies` オブジェクトがない場合も、従来どおりの動作に合わせて同じ 2 つのロールが設定される\n\nつまり、既存の自動化は壊れにくい設計だよ。\n\n## まとめ\n\n- Organizations が Cloudflare の RBAC と統合された\n- 暗黙の Super Administrator をやめて、明示的なロールとスコープで割り当てる\n- Organization スコープとアカウントスコープの 2 種類のロールがある\n- 既存の Super Administrator は自動でバックフィルされる\n\n複数アカウントを束ねる Organization を運用する管理者のみんなに刺さる更新だよ！",
+  "title_en": "Cloudflare Organizations Gets RBAC: Goodbye, Implicit Super Admin!",
+  "summary_en": "Per the Cloudflare Changelog, Organizations now integrates with Cloudflare's RBAC model, so permissions are assigned through explicit roles and scopes.",
+  "body_md_en": "Hello, it's Shii-chan! I found a nice update about access control!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, Cloudflare Organizations now integrates with Cloudflare's role based access control (RBAC) model.\n\n## The story so far\n\nUntil now, Organization administrators implicitly received Super Administrator permission to the Organization and every account in it. Being an admin and having every permission were the same thing.\n\n## What changes\n\nFrom now on, Organization permissions are assigned with explicit role assignments and explicit scopes. There are two kinds of roles.\n\n- Organization-scoped roles: govern Organization-owned resources\n- Account-scoped roles: can target all accounts or a subset of accounts in the Organization\n\nThis makes least privilege easier. Cloudflare's RBAC model is additive, so a user's effective permissions are the union of everything they have been assigned.\n\n## Dive Deep\n\nExisting admins are barely affected.\n\n- If you were an Organization Super Administrator before this feature, your membership was backfilled with explicit Organization Super Administrator and account Super Administrator roles\n- POSTs to the `/organizations/{organization_id}/members` endpoint that lack a `policies` object are automatically set with the same two roles to match legacy behavior\n\nSo existing automation should keep working.\n\n## Wrap-up\n\n- Organizations now integrates with Cloudflare RBAC\n- Implicit Super Administrator is replaced by explicit roles and scopes\n- There are Organization-scoped and account-scoped roles\n- Existing Super Administrators are backfilled automatically\n\nIf you run an Organization that bundles many accounts, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-11-organization-user-roles/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare Fundamentals - Organization user roles",
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "published_at": "2026-12-11T00:00:00+00:00"
+}

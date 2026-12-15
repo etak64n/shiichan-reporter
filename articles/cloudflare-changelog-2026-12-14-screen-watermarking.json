@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-14-screen-watermarking",
+  "title": "Browser Isolation に画面ウォーターマーク！スクショ 1 枚でも持ち主が分かるよ",
+  "summary": "Cloudflare の Changelog より。Browser Isolation が目に見えるウォーターマークをベータで提供開始。ユーザーのメールや時刻を画面全体に重ねて、切り取ったスクリーンショットも追跡できるよ！",
+  "body_md": "おつかれさま、しぃちゃんだよ！情報漏えい対策のうれしい新機能を見つけたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Browser Isolation が目に見えるウォーターマークに対応したよ（ベータ）。HTTP の isolation ポリシーにウォーターマークを付けておくと、一致したページに識別情報が重ねて表示されるの。\n\n## これで何が変わるの？\n\nウォーターマークはビューポート全体にタイル状に並んで、ブラウザウィンドウに固定されるよ。だから切り取ったスクリーンショットでも、誰が見ていたか追跡できるの。\n\n## 深く潜ってみよう\n\n設定できる内容はこちら！\n\n- テキストにはテンプレート変数が使える（`{{user.email}}`、`{{timestamp}}`、`{{rule.id}}` など）\n- 会社のロゴを追加できる\n- 不透明度と回転を調整できる\n\n知っておきたい挙動と制限もあるよ。\n\n- ウォーターマークを読み込めないときは、ウォーターマークなしで表示せずにページをブロックする\n- 対象は画面表示だけ。ポリシーが印刷を許可していると、印刷はできるけれど印刷物にウォーターマークは入らない\n\n始め方は次のとおりだよ。\n\n- Zero Trust の Reusable components から Watermarks を開いて、ウォーターマークを作る\n- Isolate アクションの HTTP ポリシーで、Isolation settings の Watermarks から選ぶ\n\n## まとめ\n\n- Browser Isolation の画面ウォーターマークがベータで登場\n- メールや時刻などをテンプレート変数で表示できる\n- 読み込めないときはページをブロックする安全側の設計\n- 印刷物にはウォーターマークが入らないので注意\n\n機密情報を扱う画面の持ち出しを抑止したいセキュリティ担当のみんなに刺さる機能だよ！",
+  "title_en": "Screen Watermarking Lands in Browser Isolation: Even a Cropped Screenshot Is Traceable!",
+  "summary_en": "Per the Cloudflare Changelog, Browser Isolation now supports visible watermarks in beta. They overlay the user's email and a timestamp across the whole viewport, so even a cropped screenshot is traceable.",
+  "body_md_en": "Hi, it's Shii-chan! I found a nice new feature for preventing data leaks!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, Browser Isolation now supports visible watermarks in beta. When a page matches an HTTP isolation policy with a watermark, identifying information is overlaid on the page.\n\n## What changes\n\nThe watermark tiles across the full viewport and stays fixed on the browser window, so even a cropped screenshot is traceable.\n\n## Dive Deep\n\nHere is what you can configure.\n\n- Watermark text supports template variables such as `{{user.email}}`, `{{timestamp}}`, and `{{rule.id}}`\n- You can add a company logo\n- You can adjust opacity and rotation\n\nThere are some behaviors and limits to know.\n\n- If a watermark cannot be loaded, the page is blocked instead of being served without one\n- Watermarks apply to what users see on screen. If a policy allows printing, users can still print, but the printed copy does not include the watermark\n\nTo get started:\n\n- Go to Zero Trust, then Reusable components, then Watermarks, and create a watermark\n- Select it under Isolation settings, then Watermarks, in an HTTP policy with the Isolate action\n\n## Wrap-up\n\n- Browser Isolation screen watermarking is now in beta\n- Template variables can show things like email and time\n- It fails closed: the page is blocked if the watermark can't load\n- Printed copies don't include the watermark\n\nIf you want to deter people from carrying sensitive screens out, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-14-screen-watermarking/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Browser Isolation, Cloudflare One - Use screen watermarking with Browser Isolation to protect sensitive data (beta)",
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "published_at": "2026-12-14T00:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-s3-express-one-zone-6-additional-regions",
+  "title": "S3 Express One Zone が 6 つの新リージョンに！これで 25 リージョンだよ",
+  "summary": "AWS What's New より。Amazon S3 Express One Zone が大阪・ミラノ・テルアビブなど 6 つの追加リージョンで使えるようになって、合計 25 リージョンになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！高速ストレージの提供リージョンが広がったよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、Amazon S3 Express One Zone ストレージクラスが、新たに 6 つの AWS リージョンで利用可能になったよ。\n\n- Asia Pacific (Osaka)\n- Europe (Milan)\n- Israel (Tel Aviv)\n- Asia Pacific (Hyderabad)\n- Asia Pacific (Melbourne)\n- Asia Pacific (Thailand)\n\n今回の拡大で、S3 Express One Zone は合計 25 リージョンで使えるよ。\n\n## なぜ重要なの？\n\nS3 Express One Zone は、単一のアベイラビリティーゾーンの高性能ストレージクラスで、ミリ秒一桁台の一貫したデータアクセスを目指して作られているよ。\n\n## これで何が変わるの？\n\n近いリージョンで使えると、データを置くリージョンの選択肢が増えるね。AWS によると、S3 Standard と比べてデータアクセスが最大 10 倍速く、リクエストコストは最大 80% 低いんだって。\n\n## 深く潜ってみよう\n\n向いているワークロードは次のとおりだよ。\n\n- 機械学習のトレーニング\n- インタラクティブな分析\n- AI 検索エンジンでのキーバリューキャッシュ\n\n料金の詳細は S3 の料金ページ、使い始めるときは Express One Zone のドキュメントを見てね。\n\n## まとめ\n\n- S3 Express One Zone が 6 つの追加リージョンで利用可能に\n- 合計 25 リージョン\n- S3 Standard 比で、アクセスは最大 10 倍速く、リクエストコストは最大 80% 低い\n\n大阪などの近いリージョンで、レイテンシーに敏感なワークロードを動かしたいチームに刺さるよ！",
+  "title_en": "S3 Express One Zone Arrives in 6 More Regions, Now 25 in Total!",
+  "summary_en": "Per AWS What's New, Amazon S3 Express One Zone is now available in 6 additional Regions, including Osaka, Milan, and Tel Aviv, bringing the total to 25.",
+  "body_md_en": "Hi, it's Shii-chan! The high-speed storage class is available in more places!\n\n## What was announced?\n\nAccording to AWS What's New, the Amazon S3 Express One Zone storage class is now available in 6 additional AWS Regions.\n\n- Asia Pacific (Osaka)\n- Europe (Milan)\n- Israel (Tel Aviv)\n- Asia Pacific (Hyderabad)\n- Asia Pacific (Melbourne)\n- Asia Pacific (Thailand)\n\nWith this expansion, S3 Express One Zone is available in 25 AWS Regions.\n\n## Why it matters\n\nS3 Express One Zone is a high-performance, single-Availability Zone storage class purpose-built for consistent single-digit millisecond data access.\n\n## What changes\n\nMore Regions means more choice about where to place data. AWS says data access is up to 10x faster and request costs are up to 80% lower than S3 Standard.\n\n## Dive Deep\n\nWorkloads it suits:\n\n- Machine learning training\n- Interactive analytics\n- Key-value caching in AI search engines\n\nSee the S3 pricing page for pricing and the Express One Zone documentation to get started.\n\n## Wrap-up\n\n- S3 Express One Zone is now in 6 more Regions\n- 25 Regions in total\n- Up to 10x faster access and up to 80% lower request costs than S3 Standard\n\nIf you want latency-sensitive workloads close to you, such as in Osaka, this one's for you!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Express One Zone is now available in 6 additional AWS Regions",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

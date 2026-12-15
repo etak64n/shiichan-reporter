@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-14-lab-webgl",
+  "title": "Browser Run が Chrome 159 に！WebGL は lab セッション限定になったよ",
+  "summary": "Cloudflare の Changelog より。Browser Run が Chrome 159 になり、WebGL は標準セッションと Quick Actions では使えず、lab セッションでだけ動くようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！Browser Run で WebGL を使う人は要チェックの更新だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Browser Run が Chrome 159 で動くようになって、WebGL の扱いが変わったよ。\n\n## 今までどうだったの？\n\nBrowser Run にはハードウェア GPU がないので、WebGL にはソフトウェアレンダラーの SwiftShader が必要なの。ところが Chrome 159 からは、SwiftShader が信頼できるコンテンツだけに許可されるんだって。Chrome が GPU プロセスを自前のサンドボックスなしで動かすのが理由だよ。\n\n## これで何が変わるの？\n\n- 標準セッションと Quick Actions: `canvas.getContext(\"webgl\")` と `canvas.getContext(\"webgl2\")` が `null` を返す。3D ビューアー、地図、`three.js` のシーンなどは WebGL の部分が描画されない\n- lab セッション: WebGL と WebGL2 が使える。Browser Run が lab ブラウザの GPU プロセスを追加のサンドボックスで包むため\n\n## 深く潜ってみよう\n\nlab セッションは、セッション取得時に `lab=true` を付けるか、`launch()` に `lab: true` を渡して始めるよ。\n\n```\nconst browser = await puppeteer.launch(env.MYBROWSER, { lab: true });\n```\n\n制限もあるから気をつけてね。\n\n- WebGL はソフトウェアレンダリングなので、複雑な 3D シーンは遅い\n- lab セッションは実験的で、本番ワークロードには使わない\n- Quick Actions は lab セッションでは動かない\n\n## まとめ\n\n- Browser Run は Chrome 159 になった\n- 標準セッションと Quick Actions では WebGL が使えない\n- lab セッションなら WebGL と WebGL2 が動く（`lab: true`）\n- ただし遅くて実験的なので、本番には向かない\n\n3D や地図を含むページをスクレイピング・スクリーンショットしている開発者のみんなに関係する話だよ！",
+  "title_en": "Browser Run Moves to Chrome 159, and WebGL Is Now Lab-Only!",
+  "summary_en": "Per the Cloudflare Changelog, Browser Run now runs Chrome 159. WebGL no longer works in standard sessions or Quick Actions, and renders only in lab sessions.",
+  "body_md_en": "Hi, it's Shii-chan! This update matters if you use WebGL in Browser Run!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, Browser Run now runs Chrome 159, and the way WebGL works has changed.\n\n## The story so far\n\nBrowser Run does not use a hardware GPU, so WebGL needs Chrome's software renderer, SwiftShader. From Chrome 159, Chrome allows SwiftShader only for trusted content, because Chrome then runs its GPU process without its own sandbox.\n\n## What changes\n\n- Standard sessions and Quick Actions: `canvas.getContext(\"webgl\")` and `canvas.getContext(\"webgl2\")` return `null`. Pages such as 3D viewers, maps, or `three.js` scenes do not render their WebGL content\n- Lab sessions: WebGL and WebGL2 work, because Browser Run runs the GPU process of lab browsers in an additional sandbox of its own\n\n## Dive Deep\n\nStart a lab session by adding `lab=true` when you acquire a session, or by passing `lab: true` to `launch()`.\n\n```\nconst browser = await puppeteer.launch(env.MYBROWSER, { lab: true });\n```\n\nWatch out for these limits.\n\n- WebGL uses software rendering, so complex 3D scenes render slowly\n- Lab sessions are experimental, so don't use them for production workloads\n- Quick Actions do not run in lab sessions\n\n## Wrap-up\n\n- Browser Run now runs Chrome 159\n- WebGL isn't available in standard sessions or Quick Actions\n- Lab sessions render WebGL and WebGL2 (`lab: true`)\n- They are slow and experimental, so not for production\n\nIf you scrape or screenshot pages with 3D or maps, this affects you!",
+  "emotion": "confused",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-14-lab-webgl/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Browser Run - Browser Run: WebGL in lab sessions",
+  "tags": [
+    "cloudflare",
+    "web",
+    "serverless"
+  ],
+  "published_at": "2026-12-14T00:00:00+00:00"
+}

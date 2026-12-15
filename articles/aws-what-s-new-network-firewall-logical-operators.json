@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-network-firewall-logical-operators",
+  "title": "Network Firewall のコンテナフィルターに OR と NOT が来たよ！",
+  "summary": "AWS What's New より。AWS Network Firewall の EKS ・ ECS 向けコンテナ属性フィルターで、論理演算子の OR と NOT が使えるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！ルールが書きやすくなる更新だよ！\n\n## なにが発表されたの？\n\nAWS What's New によると、AWS Network Firewall が、Amazon EKS と Amazon ECS のコンテナ属性ベースの検査フィルターで、論理演算子 OR と NOT をサポートしたよ。\n\n## 今までどうだったの？\n\nこれまでは、フィルターのすべての条件が厳密な AND として扱われていたの。そのため、ラベルの組み合わせごとに別々のコンテナアソシエーションが必要だったんだね。\n\n## これで何が変わるの？\n\nOR と NOT で、1 つのコンテナアソシエーションに複数の条件を入れられるよ。ワークロードの考え方に沿ってルールを書けるの。\n\n- コンテナアソシエーションの数が大きく減る\n- ファイアウォールポリシーが管理しやすくなる\n- コンテナ環境が増えても、カバレッジが揃いやすい\n\n## 深く潜ってみよう\n\n書き方の例はこんな感じ！\n\n- `app=payments OR app=checkout` で、関連する 2 つのアプリに 1 つのポリシーを適用\n- `!sys:cluster` で、システムのワークロードをルールから除外\n- `app=payments-*` のようなワイルドカードとも組み合わせられる\n\n提供リージョンは、コンテナ属性ベースの検査に対応している AWS Network Firewall のすべてのリージョンだよ。\n\n## まとめ\n\n- EKS ・ ECS のコンテナ属性フィルターで OR と NOT が使える\n- これまでは AND のみで、組み合わせごとに別のアソシエーションが必要だった\n- ワイルドカードとの併用もできる\n\nKubernetes や ECS で、ネットワーク制御のルールが増えすぎて困っているセキュリティ担当のみんなに刺さるよ！",
+  "title_en": "Network Firewall Container Filters Get OR and NOT!",
+  "summary_en": "Per AWS What's New, AWS Network Firewall now supports the logical operators OR and NOT in container attribute-based inspection filters for Amazon EKS and Amazon ECS.",
+  "body_md_en": "Hi, it's Shii-chan! An update that makes rules easier to write!\n\n## What was announced?\n\nAccording to AWS What's New, AWS Network Firewall now supports logical operators (OR and NOT) in container attribute-based inspection filters for Amazon EKS and Amazon ECS.\n\n## The story so far\n\nUntil now, filters treated every condition as a strict AND, so you needed a separate container association for each label combination.\n\n## What changes\n\nWith OR and NOT, you can put several conditions in one container association, writing rules the way you think about your workloads.\n\n- Far fewer container associations\n- Firewall policies are simpler to manage\n- Coverage stays consistent as your container environments grow\n\n## Dive Deep\n\nHere are some examples.\n\n- `app=payments OR app=checkout` applies one policy to two related applications\n- `!sys:cluster` excludes system workloads from a rule\n- It also works with wildcard patterns such as `app=payments-*`\n\nIt is available in all AWS Regions where AWS Network Firewall supports container attribute-based inspection.\n\n## Wrap-up\n\n- OR and NOT work in container attribute filters for EKS and ECS\n- Before, it was AND only, so each combination needed its own association\n- Wildcards can be combined too\n\nIf your container network rules are piling up, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Network Firewall adds logical operators for container attribute filters",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

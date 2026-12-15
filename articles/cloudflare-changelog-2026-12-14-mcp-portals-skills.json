@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-14-mcp-portals-skills",
+  "title": "MCP server portals が Skills over MCP に対応したよ！",
+  "summary": "Cloudflare の Changelog より。MCP server portals が MCP Skills 拡張をそのまま通すようになって、ポータル 1 つで上流サーバーのワークフロー手順を見つけられるよ！",
+  "body_md": "みんな、しぃちゃんだよ！MCP まわりの便利な更新が来たよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog によると、Cloudflare One の Access にある MCP server portals が、MCP Skills 拡張をパススルーするようになったよ。\n\n## 今までどうだったの？\n\n上流の MCP サーバーのワークフロー手順を使うには、サーバーごとに接続する必要があったんだね。\n\n## これで何が変わるの？\n\n- ユーザーは、普段使っている上流サーバーのワークフロー手順を探せる\n- 手順が参照するサポートファイルも読める\n- サーバーを 1 つずつ接続しなくて済む\n\n## 深く潜ってみよう\n\n使い方はシンプルだよ。\n\n- 既存のポータル URL に、Skills 拡張に対応した MCP クライアントでつなぐ\n- 既存のサーバー権限がそのまま適用される\n- ポータル側の追加設定は不要\n\n対応するメソッドや URI の例は、ドキュメントの「Skills over MCP」にまとまっているよ。\n\n## まとめ\n\n- MCP server portals が MCP Skills 拡張を通すようになった\n- ポータル経由で、上流サーバーの手順とサポートファイルが見つかる\n- 権限は既存のまま、追加設定も不要\n\n社内で MCP ポータルを運用している管理者や、エージェント活用を進めるチームに刺さる更新だよ！",
+  "title_en": "MCP Server Portals Now Support Skills over MCP!",
+  "summary_en": "Per the Cloudflare Changelog, MCP server portals now pass through the MCP Skills extension, so one portal lets you discover workflow instructions from upstream servers.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A handy MCP update just landed!\n\n## What was announced?\n\nAccording to the Cloudflare Changelog, MCP server portals in Cloudflare One Access now pass through the MCP Skills extension.\n\n## The story so far\n\nTo use workflow instructions from an upstream MCP server, you had to connect to each server separately.\n\n## What changes\n\n- Users can discover workflow instructions from the upstream servers they already use\n- They can read the supporting files those instructions reference\n- No need to connect to each server one by one\n\n## Dive Deep\n\nUsing it is simple.\n\n- Connect to your existing portal URL with an MCP client that supports the Skills extension\n- Existing server permissions apply\n- No separate portal setting is required\n\nFor supported methods and URI examples, see \"Skills over MCP\" in the docs.\n\n## Wrap-up\n\n- MCP server portals now pass through the MCP Skills extension\n- Upstream instructions and supporting files are discoverable through the portal\n- Permissions stay as they are, with no extra setup\n\nIf you run an MCP portal or push agent adoption at your company, this one's for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-14-mcp-portals-skills/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One, Access - MCP server portals support Skills over MCP",
+  "tags": [
+    "cloudflare",
+    "ai",
+    "security"
+  ],
+  "published_at": "2026-12-14T00:00:00+00:00"
+}
