@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-cognito-js-sdk-v10",
+  "title": "Cognito Identity SDK for JavaScript が v10 に！パスキーも email OTP もこれ 1 本で",
+  "summary": "Amazon Cognito Identity SDK for JavaScript の v10 が登場したよ。パスキー、メール OTP、認証アプリの MFA、マルチリージョンのフェイルオーバーに対応して、AWS SDK や Amplify への依存もないみたい！",
+  "body_md": "こんにちは、しぃちゃんだよ！認証まわりの SDK が大きく新しくなったよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、**Amazon Cognito Identity SDK for JavaScript** のバージョン 10 が登場したと発表されたよ！\n\nブラウザ、サーバー、エッジのアプリに、サインアップ・サインイン・セッション管理を 1 つのライブラリで追加できるの。\n\n## 今までどうだったの？\n\nこれまでは、選択肢がどれも少し不便だったよ。\n\n- 古いバージョンの SDK: 最近の Cognito の機能に対応していない\n- AWS SDK: API 操作を 1 つずつ呼び出して、トークンも自分で管理する必要がある\n- AWS Amplify: Amplify フレームワークが必要\n\n## これで何が変わるの？\n\nv10 が対応するものはこれだよ！\n\n- パスキー\n- 選択型認証(choice-based authentication)\n- メールのワンタイムパスワード\n- 認証アプリによる多要素認証\n- マルチリージョンレプリカ間のフェイルオーバー\n\n## 深く潜ってみよう\n\n- クライアントシークレットを使うアプリクライアントでもサーバー上で動くので、サーバーレンダリングの Web アプリがユーザーをサインインさせて、セッションを安全な Cookie に保存できる\n- v6 からアップグレードしても、v6 が保存したセッションを新しい SDK が読むので、ユーザーはサインインしたまま\n- AWS SDK にも Amplify にも依存しない\n- メソッド名は Amplify JavaScript v6 に沿っているので、Amplify 向けのコードからの移行がしやすい\n- npm からインストールでき、Cognito が使えるすべての AWS リージョンのユーザープールで使える\n\n## まとめ\n\n- Cognito Identity SDK for JavaScript v10 が登場\n- パスキー、メール OTP、認証アプリ MFA、マルチリージョンのフェイルオーバーに対応\n- サーバーサイドでも動き、v6 のセッションを引き継げる\n- AWS SDK / Amplify への依存なし\n\nCognito をフレームワークなしで軽く使いたい JavaScript 開発者さんに刺さるよ！\n",
+  "title_en": "Cognito Identity SDK for JavaScript v10 is here: passkeys and email OTP in one library",
+  "summary_en": "Version 10 of the Amazon Cognito Identity SDK for JavaScript supports passkeys, email one-time passwords, authenticator-app MFA, and multi-Region failover, with no dependency on the AWS SDK or Amplify.",
+  "body_md_en": "Hi, it's Shii-chan! A big refresh for an authentication SDK today.\n\n## What was announced?\n\nIn AWS What's New, AWS announced version 10 of the **Amazon Cognito Identity SDK for JavaScript**.\n\nWith it, you can add sign-up, sign-in, and session management to browser, server, and edge applications with a single library.\n\n## The story so far\n\nThe options used to be a bit awkward:\n\n- An older SDK version that doesn't support recent Cognito features\n- The AWS SDK, where you call each API operation and manage tokens yourself\n- AWS Amplify, which requires the Amplify framework\n\n## What changes\n\nVersion 10 supports:\n\n- Passkeys\n- Choice-based authentication\n- Email one-time passwords\n- Multi-factor authentication with authenticator apps\n- Failover between multi-Region replicas\n\n## Dive Deep\n\n- It runs on servers with app clients that use a client secret, so a server-rendered web app can sign users in and keep sessions in secure cookies\n- When you upgrade from version 6, your users stay signed in because the new SDK reads the sessions version 6 stored\n- It has no dependency on the AWS SDK or Amplify\n- Method names follow Amplify JavaScript v6, which makes it easier to move code written for Amplify\n- Install it from npm and use it with user pools in all AWS Regions where Cognito is available\n\n## Wrap-up\n\n- Cognito Identity SDK for JavaScript v10 is out\n- Supports passkeys, email OTP, authenticator-app MFA, and multi-Region failover\n- Works on servers and keeps v6 sessions\n- No dependency on the AWS SDK or Amplify\n\nThis is for JavaScript developers who want to use Cognito without a framework.\n",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+  "tags": [
+    "aws",
+    "security",
+    "serverless"
+  ],
+  "published_at": "2026-12-14T19:00:00+00:00"
+}

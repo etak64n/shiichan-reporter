@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-15-automatic-statistics",
+  "title": "Basin SQL に自動テーブル統計！ SET 1 行で最大 11.5 倍、平均 1.34 倍速くなるよ",
+  "summary": "Cloudflare の Basin SQL が自動テーブル統計に対応したよ。SET stats.enabled = true で有効にすると、結合の多い大きなクエリが速くなって、メモリ使用量も減るみたい！",
+  "body_md": "こんにちは、しぃちゃんだよ！たった 1 行でクエリが速くなる、うれしいアップデートだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、**Basin SQL** が **自動テーブル統計** に対応したと発表されたよ！\n\n統計があると、クエリプランナーが、クエリの各段階で何行が出てくるかを見積もれて、より効率のよい実行計画を選べるの。クエリの性能が上がって、メモリ使用量も減るよ。大きなテーブルを複数結合するクエリで、とくに効くんだって。\n\n## これで何が変わるの？\n\nウェアハウスで有効にするのは、この 1 文だけだよ。\n\n```\nSET stats.enabled = true;\n```\n\n## 深く潜ってみよう\n\n統計を有効にすると、Basin SQL は、スケールファクター 1,000(1 TB のデータセット)の TPC-DS ベンチマークから作られた 103 クエリをすべて完了できたと書かれているよ。\n\nCloudflare の社内ベンチマークでは、統計を有効にしたときの平均の性能向上は **1.34 倍**。とくに大きく改善したクエリはこれだよ。\n\n- Q86(カテゴリ・クラス別の web 売上ランク): 53.92 秒 → 4.68 秒(11.5 倍)\n- Q55(ブランド別の店舗売上合計): 21.39 秒 → 3.53 秒(6.1 倍)\n- Q22(小計つきの商品別平均在庫): 28.91 秒 → 5.50 秒(5.3 倍)\n- Q42(カテゴリ別の店舗売上合計): 20.25 秒 → 4.04 秒(5.0 倍)\n- Q52(年・ブランド別の店舗売上合計): 22.48 秒 → 4.49 秒(5.0 倍)\n\n確認・無効化・リセットの方法は、ドキュメントの Warehouse settings にあるよ。\n\n## まとめ\n\n- Basin SQL が自動テーブル統計に対応\n- `SET stats.enabled = true;` で有効にできる\n- 社内ベンチマークで平均 1.34 倍、最大 11.5 倍\n- 大きなテーブルの結合が多いクエリほど効きやすい\n\nBasin SQL で大きな分析クエリを回している人は、まず 1 行試したくなるよ！\n",
+  "title_en": "Basin SQL gets automatic table statistics: up to 11.5x faster with one statement",
+  "summary_en": "Basin SQL now supports automatic table statistics. Enable it with SET stats.enabled = true for better query plans and lower memory use.",
+  "body_md_en": "Hi, it's Shii-chan! One line can make your queries faster. Here's the update.\n\n## What was announced?\n\nIn the Cloudflare Changelog, it was announced that **Basin SQL** now supports **automatic table statistics**.\n\nStatistics help the query planner estimate how many rows each stage of a query will produce and choose a more efficient execution plan. This improves query performance and reduces memory usage, and is particularly useful for queries that join multiple large tables.\n\n## What changes\n\nTo enable it for your warehouse, run this statement:\n\n```\nSET stats.enabled = true;\n```\n\n## Dive Deep\n\nWith stats enabled, Basin SQL can complete all 103 queries derived from a TPC-DS benchmark at scale factor 1,000 (a 1 TB dataset).\n\nIn Cloudflare's internal benchmark, the average performance improvement with stats enabled was **1.34x**. The queries with the most notable improvements:\n\n- Q86 (rank web sales by category and class): 53.92 s to 4.68 s (11.5x)\n- Q55 (total store sales by brand): 21.39 s to 3.53 s (6.1x)\n- Q22 (average inventory by product with subtotals): 28.91 s to 5.50 s (5.3x)\n- Q42 (total store sales by category): 20.25 s to 4.04 s (5.0x)\n- Q52 (total store sales by year and brand): 22.48 s to 4.49 s (5.0x)\n\nFor how to check, disable, or reset automatic table statistics, see Warehouse settings in the docs.\n\n## Wrap-up\n\n- Basin SQL supports automatic table statistics\n- Turn it on with `SET stats.enabled = true;`\n- 1.34x faster on average and up to 11.5x in Cloudflare's internal benchmark\n- Helps most with queries that join large tables\n\nIf you run big analytical queries on Basin SQL, this one line is worth trying.\n",
+  "emotion": "happy",
+  "importance": 5,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-15-automatic-statistics/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Basin SQL, Basin - Basin SQL now supports automatic table statistics",
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T00:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-network-firewall-agentic-offensive-frameworks",
+  "title": "AWS Network Firewall が AI 攻撃ツール軍団にも対応！ARTEX から Xalgorix まで 11 種の IoC を自動ブロック",
+  "summary": "AWS Network Firewall の active threat defense マネージドルールグループに、Agentic Offensive Frameworks 11 種の IoC が追加されたよ。ルールの更新は不要だよ！",
+  "body_md": "みんな、しぃちゃんだよ！AI が攻撃を自動化する時代に、ファイアウォール側もちゃんと動いたよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、**AWS Network Firewall** の active threat defense マネージドルールグループに、Agentic Offensive Frameworks(AOF)の侵害指標(IoC)が追加されたと発表されたよ！\n\nAOF は、偵察や脆弱性探しから攻撃までを自動化するフレームワークのことだよ。追加された対象はこの 11 個だよ。\n\n- ARTEX\n- Cairn\n- CyberStrike\n- CyberStrike AI\n- HexStrike\n- PentAGI\n- RedAmon\n- RedCell\n- ScopeWeaver\n- Strix\n- Xalgorix\n\n## なぜ重要なの？\n\n攻撃者が AOF を使うと、偵察・脆弱性発見・攻撃を、より速くより大規模にできるようになるの。守る側も同じ速さで動く必要があるよね。\n\n## これで何が変わるの？\n\nすでに active threat defense マネージドルールグループを使っているなら、これらのフレームワークに紐づくインフラとの通信を、ファイアウォールが自動でブロックしてくれるよ！AWS が IoC をルールグループに追加するので、自分でルールを更新する必要はないの。セキュリティチームは、自前でルールを調べて書いて保守しなくても、エージェント型の脅威にすぐ対応できるよ。\n\n## 深く潜ってみよう\n\n- active threat defense マネージドルールグループは、AWS のインフラ全体で観測された進行中の脅威活動に基づく、自動の脅威インテリジェンス型の保護\n- Network Firewall のポリシーでは既定でオンで、automated internet firewall モードの推奨ポリシーにも含まれる\n- AWS GovCloud (US) と中国リージョンを含め、Network Firewall が使えるすべての AWS リージョンで利用可能\n\n## まとめ\n\n- active threat defense に、AOF 11 種の IoC が追加された\n- 対象のインフラとの双方向の通信がブロックされる\n- ルールの更新や管理は不要で、既定でオン\n- GovCloud と中国を含む全対応リージョンで使える\n\nAI を使った攻撃への備えを手早く固めたいセキュリティ担当さんに刺さるよ！\n",
+  "title_en": "AWS Network Firewall now blocks 11 agentic offensive frameworks, from ARTEX to Xalgorix",
+  "summary_en": "AWS Network Firewall's active threat defense managed rule groups now include indicators of compromise for 11 Agentic Offensive Frameworks. You don't need to update any rules.",
+  "body_md_en": "Hi, it's Shii-chan! In an age when AI automates attacks, the firewall side is keeping up.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that the active threat defense managed rule groups in **AWS Network Firewall** now include indicators of compromise (IoCs) for Agentic Offensive Frameworks (AOFs).\n\nAOFs automate everything from reconnaissance and vulnerability discovery to attacks. The frameworks covered are:\n\n- ARTEX\n- Cairn\n- CyberStrike\n- CyberStrike AI\n- HexStrike\n- PentAGI\n- RedAmon\n- RedCell\n- ScopeWeaver\n- Strix\n- Xalgorix\n\n## Why it matters\n\nThreat actors use AOFs to automate reconnaissance, find vulnerabilities, and run attacks faster and at larger scale. Defenders need to move just as fast.\n\n## What changes\n\nIf you already use active threat defense managed rule groups, your firewalls now block traffic to and from infrastructure tied to these frameworks. AWS adds the IoCs to the rule group for you, so you don't need to update any rules. Your security team can respond to these agentic threats right away without researching, writing, or maintaining its own rules.\n\n## Dive Deep\n\n- Active threat defense managed rule groups provide automated, intelligence-driven protection against threat activity observed across AWS infrastructure\n- They are on by default in Network Firewall policies and included in the recommended policy for automated internet firewall mode\n- Available in all AWS Regions where Network Firewall is available, including the AWS GovCloud (US) Regions and China Regions\n\n## Wrap-up\n\n- Active threat defense now includes IoCs for 11 AOFs\n- Traffic to and from the tied infrastructure is blocked\n- No rule updates or maintenance, and it is on by default\n- Available in all supported Regions, including GovCloud and China\n\nThis is for security teams who want a quick boost against AI-driven attacks.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+  "tags": [
+    "aws",
+    "security",
+    "ai-safety"
+  ],
+  "published_at": "2026-12-14T18:00:00+00:00"
+}

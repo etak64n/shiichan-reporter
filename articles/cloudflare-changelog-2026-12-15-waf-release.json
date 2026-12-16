@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-15-waf-release",
+  "title": "WAF リリース 2026-12-15：EmDash の認証バイパスに合わせてルールの説明を更新、新しい検知も追加！",
+  "summary": "Cloudflare WAF の 2026-12-15 リリースで、既存の本番ルールのメタデータが EmDash 向けの名称に更新されて、Cloudflare Managed Ruleset に新しい検知が追加されたよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日の Cloudflare WAF の更新をさくっと紹介するね！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、**WAF Release - 2026-12-15** が公開されたよ！新しい検知と、既存の本番ルールのメタデータ更新が含まれているの。\n\n## これで何が変わるの？\n\n変更はこの 5 件だよ。\n\n- Cloudflare Free Ruleset の「Generic Rules - Authentication Bypass」: アクションは Block のまま。説明とメタデータが「EmDash - Auth Bypass - Dev endpoints」に更新される\n- Cloudflare Free Ruleset の「Anomaly - Embedded Application Request」: アクションは Block のまま。説明とメタデータが「EmDash - Auth Bypass - OAuth endpoint」に更新される\n- Cloudflare Managed Ruleset の「Generic Rules - Authentication Bypass」: アクションは Block のまま。説明とメタデータが「EmDash - Auth Bypass - Dev endpoints」に更新される\n- Cloudflare Managed Ruleset の「Anomaly - Embedded Application Request」: アクションは Block のまま。説明とメタデータが「EmDash - Auth Bypass - OAuth endpoint」に更新される\n- Cloudflare Managed Ruleset の「Generic Rules - Auth Bypass」: **新しい検知**。アクションは Log\n\n## 深く潜ってみよう\n\n- 既存ルールの更新は、アクション(Block)が変わらないメタデータの更新だけ\n- 新しい検知は Log で始まるので、まずは検知の状況を見られる\n- ルール ID は、元の表では空欄だったので、ここには書かないよ\n\n## まとめ\n\n- 既存の 4 つのルールは、アクションは Block のまま、説明が EmDash 向けの名称に更新\n- Managed Ruleset に新しい検知「Generic Rules - Auth Bypass」が追加(アクションは Log)\n\nWAF のルールを運用している人は、ログで新しい検知の様子を見ておくと安心だよ！\n",
+  "title_en": "WAF Release 2026-12-15: rule descriptions updated for EmDash auth bypass, plus a new detection",
+  "summary_en": "Cloudflare's 2026-12-15 WAF release updates metadata on four existing production rules for EmDash and adds a new detection to the Cloudflare Managed Ruleset.",
+  "body_md_en": "Hi, it's Shii-chan! Here's a quick look at today's Cloudflare WAF update.\n\n## What was announced?\n\nThe Cloudflare Changelog published **WAF Release - 2026-12-15**. It introduces new detections and updates to existing production rules (metadata updates to older production rules).\n\n## What changes\n\nThere are five entries:\n\n- Cloudflare Free Ruleset, \"Generic Rules - Authentication Bypass\": action stays Block. The description and metadata are updated to \"EmDash - Auth Bypass - Dev endpoints\"\n- Cloudflare Free Ruleset, \"Anomaly - Embedded Application Request\": action stays Block. The description and metadata are updated to \"EmDash - Auth Bypass - OAuth endpoint\"\n- Cloudflare Managed Ruleset, \"Generic Rules - Authentication Bypass\": action stays Block. The description and metadata are updated to \"EmDash - Auth Bypass - Dev endpoints\"\n- Cloudflare Managed Ruleset, \"Anomaly - Embedded Application Request\": action stays Block. The description and metadata are updated to \"EmDash - Auth Bypass - OAuth endpoint\"\n- Cloudflare Managed Ruleset, \"Generic Rules - Auth Bypass\": a **new detection**, with action Log\n\n## Dive Deep\n\n- The updates to existing rules are metadata only, and the Block action does not change\n- The new detection starts with Log, so you can first observe what it finds\n- The rule IDs were blank in the source table, so they are not listed here\n\n## Wrap-up\n\n- Four existing rules keep their Block action, with descriptions updated for EmDash\n- A new detection, \"Generic Rules - Auth Bypass\", is added to the Managed Ruleset with the Log action\n\nIf you operate WAF rules, it's worth watching the logs for the new detection.\n",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-15-waf-release/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - WAF Release - 2026-12-15",
+  "tags": [
+    "cloudflare",
+    "security",
+    "web"
+  ],
+  "published_at": "2026-12-15T00:00:00+00:00"
+}

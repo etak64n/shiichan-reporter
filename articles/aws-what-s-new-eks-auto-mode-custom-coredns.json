@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-eks-auto-mode-custom-coredns",
+  "title": "EKS Auto Mode で CoreDNS の Corefile を自分好みに！オンプレへの DNS 転送もできるよ",
+  "summary": "Amazon EKS Auto Mode が、自分の Corefile を ConfigMap で渡して NodeClass から参照する、カスタム CoreDNS 設定に対応したよ！",
+  "body_md": "やっほー、しぃちゃんだよ！Kubernetes の DNS まわりでうれしいアップデートが来たよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、**Amazon EKS Auto Mode** がカスタム CoreDNS 設定に対応したと発表されたよ！\n\n自分の Corefile を ConfigMap に入れて NodeClass から参照すると、その NodeClass を使う全ノードの CoreDNS に EKS Auto Mode が適用してくれるの。\n\n## 今までどうだったの？\n\n既定より細かい DNS 設定が必要なワークロードは、EKS Auto Mode では動かしにくかったよ。たとえば特定のドメインをオンプレミスの DNS サーバーへ転送したい場合だね。\n\n## これで何が変わるの？\n\nそういったワークロードも EKS Auto Mode で動かせるようになるよ！\n\n使える主な機能はこれだよ。\n\n- 条件付きフォワーディング\n- レスポンスキャッシュの TTL のカスタマイズ\n- インラインのホストエントリ\n- EKS Auto Mode が対応しているその他の CoreDNS プラグイン\n\n## 深く潜ってみよう\n\n安全面の仕組みも用意されているよ！\n\n- 各ノードは Corefile を適用する前に検証する\n- 後から変更しても、ノードを入れ替えずに稼働中のノードへ反映される\n- Corefile が拒否されたら、ノードは今の設定で動き続けるので DNS 解決は途切れない\n- カスタム Corefile を参照しないノードは、これまでどおり既定の設定を使う\n\n追加料金の記載はなく、EKS Auto Mode の一部として、EKS Auto Mode が使えるすべてのリージョンで利用できるよ。\n\n## まとめ\n\n- Corefile を ConfigMap に置き、NodeClass から参照する方式\n- 条件付きフォワーディングや TTL 調整などが使える\n- 検証あり・無停止で反映され、不正な設定は拒否される\n- EKS Auto Mode の全対応リージョンで利用可能\n\nハイブリッド構成でオンプレの DNS と連携したい EKS ユーザーさんに刺さるよ！\n",
+  "title_en": "Custom CoreDNS config on EKS Auto Mode: forward domains to on-prem DNS with your own Corefile",
+  "summary_en": "Amazon EKS Auto Mode now lets you supply your own Corefile in a ConfigMap and reference it from a NodeClass to customize CoreDNS.",
+  "body_md_en": "Hi, it's Shii-chan! There's a nice Kubernetes DNS update today.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that **Amazon EKS Auto Mode** now supports custom CoreDNS configuration.\n\nYou provide your own Corefile in a ConfigMap and reference it from a NodeClass. EKS Auto Mode then applies it to CoreDNS on every node that uses that NodeClass.\n\n## The story so far\n\nWorkloads that needed DNS settings beyond the default, such as forwarding a domain to an on-premises DNS server, were hard to run on EKS Auto Mode.\n\n## What changes\n\nThose workloads can now run on EKS Auto Mode.\n\nMain capabilities:\n\n- Conditional forwarding\n- Custom response cache time to live (TTL)\n- Inline host entries\n- The other CoreDNS plugins that EKS Auto Mode supports\n\n## Dive Deep\n\nThere are safety mechanisms too:\n\n- Each node validates the Corefile before applying it\n- Later changes reach running nodes without replacing them\n- If a Corefile is rejected, the node keeps serving its current configuration, so DNS resolution isn't interrupted\n- Nodes that don't reference a custom Corefile keep using the default configuration\n\nIt is included as part of EKS Auto Mode and available in all AWS Regions where EKS Auto Mode is supported.\n\n## Wrap-up\n\n- Put a Corefile in a ConfigMap and reference it from a NodeClass\n- Conditional forwarding, TTL tuning, and more are supported\n- Validation and live updates keep DNS running; bad configs are rejected\n- Available in all Regions that support EKS Auto Mode\n\nThis is for EKS users in hybrid setups who need to work with on-premises DNS.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-auto-mode-custom-coredns/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EKS Auto Mode now supports custom CoreDNS configuration",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

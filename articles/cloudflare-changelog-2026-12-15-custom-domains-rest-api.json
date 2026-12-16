@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-15-custom-domains-rest-api",
+  "title": "AI Gateway のカスタムドメインで REST API が使えるよ！自社ドメインの 1 つの窓口に",
+  "summary": "Cloudflare AI Gateway のカスタムドメインで、/run、/v1/chat/completions、/v1/responses、/v1/messages の REST API エンドポイントが使えるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！AI Gateway のカスタムドメインが、ぐっと使いやすくなったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、**AI Gateway** のカスタムドメイン(たとえば `ai.example.com`)から、REST API のエンドポイントを呼べるようになったと発表されたよ！\n\n## 今までどうだったの？\n\nこれまで、カスタムドメインで提供されるのは、`gateway.ai.cloudflare.com` にあるルートだけだったよ。具体的には、プロバイダーネイティブのルート(たとえば `/openai/v1/chat/completions`)と、OpenAI 互換の `/compat` ルートだね。\n\n## これで何が変わるの？\n\nカスタムドメインで、次のエンドポイントが使えるよ！\n\n- `POST /run`\n- `POST /v1/chat/completions`\n- `POST /v1/responses`\n- `POST /v1/messages`\n\nリクエストボディとモデル名は `api.cloudflare.com` と同じ。ホスト名でアカウントとゲートウェイが分かるので、URL にアカウント ID を入れたり、`cf-aig-gateway-id` ヘッダーを付けたりする必要はないよ。\n\n## 深く潜ってみよう\n\nOpenAI や Anthropic の SDK を、自分のドメインに向けるだけだよ。原文の例はこれだよ。\n\n```\nimport OpenAI from \"openai\";\n\nconst openai = new OpenAI({\n\tapiKey: CF_AIG_TOKEN,\n\tbaseURL: \"https://ai.example.com/v1\",\n});\n\nconst response = await openai.chat.completions.create({\n\tmodel: \"anthropic/claude-sonnet-5.5\",\n\tmessages: [{ role: \"user\", content: \"What is Cloudflare?\" }],\n});\n```\n\nCloudflare Access と組み合わせると、ID プロバイダーで守られた、チーム用のブランド付き単一エンドポイントで、すべてのモデルを使えるようになるよ。設定手順と例は、AI Gateway の Custom domains のドキュメントにあるよ。\n\n## まとめ\n\n- AI Gateway のカスタムドメインで、REST API の 4 つのエンドポイントが使える\n- アカウント ID や `cf-aig-gateway-id` ヘッダーは不要\n- OpenAI / Anthropic の SDK は、baseURL を自分のドメインに向けるだけ\n- Cloudflare Access と組み合わせて、チーム用の窓口にできる\n\n社内向けに AI の共通エンドポイントを用意したいプラットフォーム担当さんに刺さるよ！\n",
+  "title_en": "AI Gateway custom domains now serve the REST API",
+  "summary_en": "You can now call Cloudflare AI Gateway REST API endpoints (/run, /v1/chat/completions, /v1/responses, /v1/messages) through a custom domain.",
+  "body_md_en": "Hi, it's Shii-chan! AI Gateway custom domains just got a lot more useful.\n\n## What was announced?\n\nIn the Cloudflare Changelog, it was announced that you can now call **AI Gateway** REST API endpoints through a custom domain such as `ai.example.com`.\n\n## The story so far\n\nCustom domains previously served only the routes available on `gateway.ai.cloudflare.com`: provider-native routes (such as `/openai/v1/chat/completions`) and the OpenAI-compatible `/compat` routes.\n\n## What changes\n\nThese endpoints are now available on your custom domain:\n\n- `POST /run`\n- `POST /v1/chat/completions`\n- `POST /v1/responses`\n- `POST /v1/messages`\n\nRequest bodies and model names are the same as on `api.cloudflare.com`. Because the hostname identifies your account and gateway, you don't need the account ID in the URL or the `cf-aig-gateway-id` header.\n\n## Dive Deep\n\nPoint the OpenAI or Anthropic SDK at your domain. The example from the announcement:\n\n```\nimport OpenAI from \"openai\";\n\nconst openai = new OpenAI({\n\tapiKey: CF_AIG_TOKEN,\n\tbaseURL: \"https://ai.example.com/v1\",\n});\n\nconst response = await openai.chat.completions.create({\n\tmodel: \"anthropic/claude-sonnet-5.5\",\n\tmessages: [{ role: \"user\", content: \"What is Cloudflare?\" }],\n});\n```\n\nCombined with Cloudflare Access, this gives your team a single branded endpoint for every model, protected by your identity provider. See the Custom domains docs for setup steps and examples.\n\n## Wrap-up\n\n- AI Gateway custom domains serve four REST API endpoints\n- No account ID or `cf-aig-gateway-id` header needed\n- With the OpenAI or Anthropic SDK, just change the baseURL\n- Pair it with Cloudflare Access for a team-wide entry point\n\nThis is for platform owners who want one shared AI endpoint for their organization.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-15-custom-domains-rest-api/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "AI Gateway - Use the REST API with AI Gateway custom domains",
+  "tags": [
+    "cloudflare",
+    "ai",
+    "serverless"
+  ],
+  "published_at": "2026-12-15T00:00:00+00:00"
+}

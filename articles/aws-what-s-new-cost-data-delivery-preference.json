@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-cost-data-delivery-preference",
+  "title": "AWS のコストデータが最短 14 時間で届く！「Prioritize timeliness」で暴走ワークロードを早めに止めよう",
+  "summary": "AWS Billing and Cost Management に Prioritize timeliness オプションが追加されたよ。一般的なコストの 95% が、使用から 14 時間以内に CUR と FOCUS エクスポートへ届くみたい！",
+  "body_md": "みんな、しぃちゃんだよ！請求の「気づくのが遅い問題」に効きそうなアップデートだよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、**AWS Billing and Cost Management** の Cost Management Preferences ページに、**Prioritize timeliness** という新しいオプションが追加されたと発表されたよ！\n\n選ぶと、コストと使用量のデータがより早く届くようになるの。\n\n## これで何が変わるの？\n\nPrioritize timeliness にすると、一般的なお客様のコストの 95% が、使用から 14 時間以内に AWS Cost and Usage Report と FOCUS エクスポートに届くよ！想定外の支出がまだ増えている最中に気づいて、暴走したワークロードを止められるようになるね。\n\n## 深く潜ってみよう\n\n届き方の違いはこうだよ。\n\n- Prioritize timeliness: まずコストと使用量が届き、blended rate・コスト配分タグ・アカウント名・コストカテゴリは、たいてい 24 時間以内に後から届く\n- Prioritize consistency(今の体験): 更新のたびに、すべてのフィールドがそろって届く\n\nそのほかの条件だよ。\n\n- ファイル形式・列・Amazon S3 の配信先はどちらでも同じなので、取り込み側の変更は不要\n- オプションは payer アカウントまたはスタンドアロンアカウントで設定し、メンバーアカウントは継承する。いつでも変更できる\n- 2026 年 12 月 11 日以降に初めて Cost Explorer を有効にする新しい payer / スタンドアロンアカウントは、Prioritize timeliness から始まる\n- US East (N. Virginia) リージョンで提供され、リージョンをまたいだコストと使用量をカバー\n- オプトインに追加料金はない\n\n設定は、AWS Billing and Cost Management コンソールの Cost Management Preferences ページで Prioritize timeliness を選ぶだけだよ。\n\n## まとめ\n\n- 一般的なコストの 95% が 14 時間以内に CUR / FOCUS エクスポートへ届く\n- タグやアカウント名などは、たいてい 24 時間以内に後から追いつく\n- 取り込み側の変更は不要、追加料金なし\n- いつでも切り替えられる\n\nコストの異常にすぐ気づきたい FinOps 担当さんに刺さるよ！\n",
+  "title_en": "AWS cost data now arrives within 14 hours with Prioritize timeliness",
+  "summary_en": "AWS Billing and Cost Management adds a Prioritize timeliness option. 95% of a typical customer's costs arrive in CUR and FOCUS exports within 14 hours of usage.",
+  "body_md_en": "Hi, it's Shii-chan! This update targets the problem of noticing spend too late.\n\n## What was announced?\n\nIn AWS What's New, AWS announced a new option called **Prioritize timeliness** on the Cost Management Preferences page of **AWS Billing and Cost Management**.\n\nIt delivers your cost and usage data sooner.\n\n## What changes\n\nWith Prioritize timeliness, 95% of a typical customer's costs arrive in your AWS Cost and Usage Report and FOCUS exports within 14 hours of usage. You can spot unexpected spend while it is still accruing and stop a runaway workload before its costs grow.\n\n## Dive Deep\n\nHow delivery differs:\n\n- Prioritize timeliness: cost and usage arrive first, and blended rate, cost allocation tags, account names, and cost categories follow, in most cases within 24 hours\n- Prioritize consistency (the current experience): every field arrives together in each update\n\nOther details:\n\n- File format, columns, and Amazon S3 delivery location stay the same under either option, so you don't need to change how you ingest exports\n- You set it on your payer or standalone account, member accounts inherit it, and you can change it at any time\n- New payer and standalone accounts that turn on Cost Explorer for the first time on or after December 11, 2026 start on Prioritize timeliness\n- Available in the US East (N. Virginia) Region, and covers cost and usage data across Regions\n- No additional charge to opt in\n\nTo get started, select Prioritize timeliness on the Cost Management Preferences page in the console.\n\n## Wrap-up\n\n- 95% of typical costs reach CUR and FOCUS exports within 14 hours\n- Tags, account names, and similar fields follow, usually within 24 hours\n- No ingestion changes and no extra charge\n- You can switch at any time\n\nThis is for FinOps folks who want to catch cost anomalies fast.\n",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/14/cost-data-delivery-preference/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Billing and Cost Management now delivers your cost and usage data sooner",
+  "tags": [
+    "aws",
+    "devops",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-14T20:39:00+00:00"
+}

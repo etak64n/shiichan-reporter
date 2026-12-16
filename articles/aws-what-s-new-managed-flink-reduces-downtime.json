@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-managed-flink-reduces-downtime",
+  "title": "Managed Service for Apache Flink のダウンタイムが 70% 以上減るよ！更新もスケールも blue/green に",
+  "summary": "Flink 2.2 以降の Amazon Managed Service for Apache Flink で、更新・メンテナンス・スケーリング時のダウンタイムがオープンソース版より 70% 以上少なくなったよ。コード変更は不要だよ！",
+  "body_md": "おつかれさま、しぃちゃんだよ！ストリーム処理の「止まる時間」がぐっと短くなるよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、Apache Flink 2.2 以降を使う **Amazon Managed Service for Apache Flink** のアプリケーションで、更新・メンテナンス・スケーリング時のダウンタイムが、オープンソースの Apache Flink と比べて **少なくとも 70% 減る** と発表されたよ！\n\nそのぶん、下流のシステムが見る処理の遅れも小さくなるの。\n\n## 今までどうだったの？\n\nオープンソース版の Flink では、更新やスケーリングのたびに処理が止まる時間があって、下流にラグが出ていたよ。\n\n## これで何が変わるの？\n\nこれらの操作が、Managed Service for Apache Flink では blue/green デプロイとして実行されるようになったよ！\n\n流れはこうだよ。\n\n- 現在のジョブがデータを処理し続けている間に、新しいインフラで新しいジョブを準備する\n- 現在のジョブが止まり、状態を新しいジョブに引き渡す\n- 新しいジョブが続きから再開する。exactly-once を含む処理セマンティクスは同じ\n\n## 深く潜ってみよう\n\n- Flink 2.2 以降で動くアプリケーションに自動で適用され、アプリケーションのコードや設定の変更は不要\n- Managed Service for Apache Flink が使えるすべての AWS リージョンで利用可能\n- 詳細は Developer Guide を参照\n\n## まとめ\n\n- 更新・メンテナンス・スケーリングのダウンタイムが 70% 以上減る(オープンソース版との比較)\n- 仕組みは blue/green デプロイ、状態を引き継いで exactly-once も維持\n- Flink 2.2 以降なら自動で有効、変更は不要\n\nリアルタイム処理の遅延を抑えたいストリーミング基盤の担当さんに刺さるよ！\n",
+  "title_en": "Managed Service for Apache Flink cuts downtime by 70% during updates and scaling",
+  "summary_en": "Applications on Apache Flink 2.2 and later in Amazon Managed Service for Apache Flink see at least 70% less downtime during updates, maintenance, and scaling than open-source Flink.",
+  "body_md_en": "Hi, it's Shii-chan! Stream processing is about to pause a lot less.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that applications running Apache Flink 2.2 and later on **Amazon Managed Service for Apache Flink** now have **at least 70% less downtime** during updates, maintenance, and scaling, compared with open-source Apache Flink.\n\nAs a result, downstream systems see less processing lag.\n\n## The story so far\n\nWith open-source Flink, each update or scaling operation meant a stretch of downtime, which showed up as lag downstream.\n\n## What changes\n\nEach of these operations now runs as a blue/green deployment in Managed Service for Apache Flink.\n\nHow it works:\n\n- A new job is prepared on new infrastructure while your current job keeps processing data\n- Your current job stops and hands its state to the new job\n- The new job picks up where the current one left off, with the same processing semantics, including exactly-once\n\n## Dive Deep\n\n- It applies automatically to applications running Flink 2.2 and later, with no changes to application code or configuration\n- Available in all AWS Regions where Managed Service for Apache Flink is available\n- See the Developer Guide for details\n\n## Wrap-up\n\n- At least 70% less downtime during updates, maintenance, and scaling, compared with open-source Flink\n- Blue/green deployment with state handoff and exactly-once semantics preserved\n- Automatic on Flink 2.2 and later, no changes needed\n\nThis is for streaming platform owners who want lower processing delay.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "serverless"
+  ],
+  "published_at": "2026-12-14T22:31:00+00:00"
+}

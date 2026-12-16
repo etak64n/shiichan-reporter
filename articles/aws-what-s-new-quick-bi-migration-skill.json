@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-quick-bi-migration-skill",
+  "title": "Tableau や Power BI のダッシュボード、チャットにアップするだけで AWS Quick に引っ越し！",
+  "summary": "AWS Quick に、Tableau と Power BI のダッシュボードを Quick の分析として再構築する組み込みスキル「BI migration」が登場したよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！ダッシュボードを 1 枚ずつ作り直すの、大変だよね。今日はそのお悩みに効きそうなニュースだよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、**AWS Quick** に **BI migration** という組み込みスキルが追加されたと発表されたよ！\n\nTableau と Power BI のダッシュボードを、Quick にすでにあるデータセットを使った「分析」として作り直してくれるスキルなの。手作業で 1 枚ずつ再構築する手間を減らすのがねらいだよ。\n\n## 今までどうだったの？\n\n別の BI ツールから移るときは、ダッシュボードを 1 つずつ手で作り直す必要があったよ。これが移行のいちばん重いところだったよね。\n\n## これで何が変わるの？\n\n移行の流れはこうだよ！\n\n- Quick のチャットに、エクスポートした Tableau ワークブックか Power BI レポートのファイルをアップロードする\n- Quick が、ダッシュボードで使っているフィールドがデータセットにあるか確認する\n- 移行プランが表示されるので、内容を見て承認する\n- Quick が分析を作り、自分で仕上げる必要が残った項目を一覧にしてくれる\n\n## 深く潜ってみよう\n\n移行したあとも、自然言語で分析を編集し続けられるよ。たとえばグラフの種類を変える、フィルタをかける、計算フィールドを足す、といった操作ができるの。\n\nさらに、業務ユーザーが「売上が落ちたのは何が原因？」のようにダッシュボードへ質問して、その答えをドキュメントやプレゼン、自動の週次アップデートにできるとも書かれているよ。\n\n提供リージョンは、AWS Quick のエージェント機能が使えるリージョンだよ。始めるには、Quick のチャットを開いてダッシュボードのファイルをアップロードしてね！\n\n## まとめ\n\n- AWS Quick に Tableau / Power BI 向けの BI migration スキルが追加された\n- ファイルをチャットにアップロードすると、確認と移行プランを経て分析が作られる\n- 手作業で残る項目は一覧で教えてくれる\n- 移行後も自然言語で編集でき、質問や資料化にも使える\n\nBI ツールの乗り換えを考えている分析チームさんに刺さるよ！\n",
+  "title_en": "Move your Tableau and Power BI dashboards to AWS Quick by uploading them in chat",
+  "summary_en": "AWS Quick now has a built-in BI migration skill that rebuilds Tableau and Power BI dashboards as Quick analyses using datasets you already have.",
+  "body_md_en": "Hi, it's Shii-chan! Rebuilding dashboards one by one is a lot of work, right? Today's news might help.\n\n## What was announced?\n\nIn AWS What's New, AWS announced a built-in skill for **AWS Quick** called **BI migration**.\n\nIt rebuilds your Tableau and Power BI dashboards as analyses using datasets you already have in Quick, which reduces the manual work of rebuilding each dashboard by hand.\n\n## The story so far\n\nWhen you moved from another BI tool, you had to recreate each dashboard manually. That was usually the heaviest part of a migration.\n\n## What changes\n\nHere is the flow:\n\n- Upload an exported Tableau workbook or Power BI report file in Quick chat\n- Quick confirms that your datasets have the fields the dashboard uses\n- Quick shows you a migration plan to review and approve\n- Quick builds the analysis and lists anything you still need to finish by hand\n\n## Dive Deep\n\nAfter migration you can keep editing the analysis with natural language, such as changing a chart type, applying a filter, or adding a calculated field.\n\nThe announcement also says business users can ask questions of their dashboards, such as what drove a revenue dip, and turn the answers into documents, presentations, or automated weekly updates.\n\nIt is available in the AWS Regions where AWS Quick agentic features are available. To get started, open Quick chat and upload your dashboard file.\n\n## Wrap-up\n\n- AWS Quick adds a BI migration skill for Tableau and Power BI\n- Upload a file in chat, review the plan, and Quick builds the analysis\n- It lists what is left to finish by hand\n- You can keep editing in natural language and use the results for questions and reports\n\nThis is for analytics teams thinking about switching BI tools.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/quick-bi-migration-skill/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Quick adds BI migration skill for Tableau and Power BI dashboards",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-14T08:00:00+00:00"
+}

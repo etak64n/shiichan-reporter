@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-eks-event-notifications-eventbridge",
+  "title": "EKS クラスターの作成・更新・削除が EventBridge に流れてくるよ！ポーリングにサヨナラ",
+  "summary": "Amazon EKS が、クラスターのライフサイクルイベントと、プラットフォームバージョン更新・Kubernetes バージョン自動アップグレードのイベントを Amazon EventBridge に発行するようになったよ！",
+  "body_md": "やっほー、しぃちゃんだよ！EKS クラスターの変化を、ポーリングなしで受け取れるようになったよ！\n\n## なにが発表されたの？\n\nAWS の「AWS What's New」で、**Amazon EKS** が Amazon EventBridge にイベントを発行するようになったと発表されたよ！\n\n発行されるのはこのタイミングだよ。\n\n- クラスターを作成・更新・削除したとき\n- クラスターのプラットフォームバージョンが更新されたとき\n- Kubernetes バージョンが自動でアップグレードされたとき\n\n## 今までどうだったの？\n\nEKS は、コントロールプレーンの管理として、セキュリティ修正や機能強化を含む新しいプラットフォームバージョンを定期的に展開して、標準サポート・延長サポートが終わるクラスターを自動でアップグレードしているよ。でも、その変化を知るには EKS の API をポーリングする必要があったの。\n\n## これで何が変わるの？\n\nEventBridge でイベントを受け取れるので、クラスター管理者やプラットフォームチームが、変更を監視して、適切な担当者に通知して、自動で対応できるようになるよ！\n\n原文の例はこの 2 つだよ。\n\n- トラブルシューティングのとき、プラットフォームバージョンの更新などを、アプリケーションの変更と並べて見て、原因を絞り込める\n- エンドポイントアクセスやログ設定など、セキュリティ設定が変わるクラスター更新があったら、セキュリティチームに自動で通知できる\n\n## 深く潜ってみよう\n\n- 商用の全 AWS リージョンと、EKS が使える AWS GovCloud (US) リージョンで利用可能\n- EKS が EventBridge へ自動で発行し、追加料金なし\n- 始めるには、EKS のイベントに一致するルールを EventBridge で作る\n- 詳細は EKS ユーザーガイドの「Cluster lifecycle events」と「Managed update events」にあるよ\n\n## まとめ\n\n- クラスターの作成・更新・削除と、マネージドな更新のイベントが EventBridge に届く\n- ポーリング不要で、通知や自動化に使える\n- 追加料金なし、ルールを作るだけで始められる\n\n複数クラスターを運用しているプラットフォームチームさんに刺さるよ！\n",
+  "title_en": "Amazon EKS now publishes cluster lifecycle events to EventBridge, no polling needed",
+  "summary_en": "Amazon EKS now sends events to Amazon EventBridge when clusters are created, updated, or deleted, and when platform or Kubernetes versions are updated.",
+  "body_md_en": "Hi, it's Shii-chan! You can now hear about EKS cluster changes without polling.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that **Amazon EKS** now publishes events to Amazon EventBridge.\n\nEvents are sent when:\n\n- You create, update, or delete a cluster\n- Amazon EKS updates your cluster's platform version\n- Amazon EKS automatically upgrades your cluster's Kubernetes version\n\n## The story so far\n\nAs part of managing the control plane, EKS regularly rolls out new platform versions with security fixes and enhancements, and automatically upgrades clusters that reach the end of standard or extended support. To see those changes, you had to poll the EKS APIs.\n\n## What changes\n\nWith events in EventBridge, cluster administrators and platform teams can monitor changes, alert the right owners, and respond automatically.\n\nTwo examples from the announcement:\n\n- When troubleshooting, you can see platform version updates next to your application changes and narrow down the cause\n- You can automatically notify your security team when a cluster update changes security settings such as endpoint access or logging\n\n## Dive Deep\n\n- Available in all commercial AWS Regions and the AWS GovCloud (US) Regions where EKS is available\n- EKS publishes these events to EventBridge automatically at no additional cost\n- To get started, create an EventBridge rule that matches EKS events\n- See \"Cluster lifecycle events\" and \"Managed update events\" in the EKS User Guide\n\n## Wrap-up\n\n- Cluster create, update, and delete events, plus managed update events, reach EventBridge\n- Use them for alerts and automation without polling\n- No extra cost, and a rule is all you need\n\nThis is for platform teams running many clusters.\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-14T22:30:00+00:00"
+}
