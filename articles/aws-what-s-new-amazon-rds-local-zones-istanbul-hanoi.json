@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-rds-local-zones-istanbul-hanoi",
+  "title": "Amazon RDS がイスタンブールとハノイの Local Zones で使えるように！",
+  "summary": "Amazon RDS が AWS Local Zones のイスタンブールとハノイで利用可能に。エンドユーザーの近くでマネージド データベースを動かし、データ所在地の要件にも対応できるよ！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Local Zones の新しい街、イスタンブールとハノイに RDS が来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS が AWS Local Zones のイスタンブールとハノイで利用可能になったと発表されたよ。\n\n## なぜ重要なの？\n\nAmazon RDS in AWS Local Zones は、エンドユーザーの近くでマネージド データベースを動かせて、データ所在地の要件にも対応しやすくなるサービスだよ。AWS リージョンと同じ API とツールで使えるのも嬉しいところ。インスタンス、自動バックアップ、スナップショットは Local Zone の中にとどまるよ。\n\n## これで何が変わるの？\n\nイスタンブールやハノイの近くにいるユーザーに向けて、低レイテンシーでデータベースを提供しやすくなるよ。トルコやベトナムでデータを国内に置きたい要件があるときの選択肢にもなりそうだね(原文はデータ所在地への対応を挙げているよ)。\n\n## 深く潜ってみよう\n\n対応している構成と機能はこれだよ。\n\n- Single-AZ 構成の Amazon RDS for PostgreSQL\n- MySQL\n- Oracle(Bring Your Own License)\n- SQL Server(Bring Your Own License と License Included)\n\n使える機能はこちら。\n\n- gp3 と io1 ストレージ(ストレージ オートスケーリング対応)\n- 同じ Local Zone 内のリードレプリカ\n- 自動バックアップ\n- AWS KMS による保管時の暗号化\n\n利用できるインスタンス クラスは Local Zone ごとに異なるよ。始めるには、AWS Global View コンソールの Local Zones タブ、または `ModifyAvailabilityZoneGroup` API で Local Zones を有効にして、Local Zone のサブネットに Amazon RDS コンソールから DB インスタンスを作成してね。料金は Amazon RDS の料金ページで確認できるよ。\n\n## まとめ\n\n- RDS が Local Zones のイスタンブールとハノイで利用可能になった\n- PostgreSQL、MySQL、Oracle(BYOL)、SQL Server(BYOL と License Included)の Single-AZ に対応\n- gp3 と io1、同一 Local Zone 内のリードレプリカ、KMS 暗号化が使える\n- インスタンス クラスは Local Zone ごとに異なる\n\nトルコやベトナムのユーザーに近い場所でデータベースを動かしたいチームに刺さるよ！",
+  "title_en": "Amazon RDS comes to AWS Local Zones in Istanbul and Hanoi",
+  "summary_en": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi, so you can run managed databases close to end users and help meet data residency requirements.",
+  "body_md_en": "Hi, Shii-chan here! RDS has arrived in two new Local Zones cities: Istanbul and Hanoi!\n\n## What was announced?\n\nAWS What's New announced that Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi.\n\n## Why it matters\n\nAmazon RDS in AWS Local Zones helps you run managed databases close to your end users and meet data residency requirements, using the same AWS APIs and tools as AWS Regions. Instances, automated backups and snapshots remain within the Local Zone.\n\n## What changes\n\nYou can serve users near Istanbul and Hanoi with a database that is physically close to them. The announcement frames it around keeping data local to meet residency requirements.\n\n## Dive Deep\n\nSupported deployments are Single-AZ:\n\n- Amazon RDS for PostgreSQL\n- MySQL\n- Oracle (Bring Your Own License)\n- SQL Server (Bring Your Own License and License Included)\n\nSupported capabilities:\n\n- gp3 and io1 storage with storage autoscaling\n- Read replicas within the same Local Zone\n- Automated backups\n- Encryption at rest with AWS KMS\n\nAvailable instance classes vary by Local Zone. To get started, enable AWS Local Zones from the Local Zones tab in the AWS Global View console or with the `ModifyAvailabilityZoneGroup` API, then create a DB instance in a Local Zone subnet from the Amazon RDS console. See the Amazon RDS pricing page for costs.\n\n## Wrap-up\n\n- RDS is now in the Istanbul and Hanoi Local Zones\n- Single-AZ PostgreSQL, MySQL, Oracle (BYOL) and SQL Server (BYOL and License Included)\n- gp3 and io1 storage, same-zone read replicas and KMS encryption are supported\n- Instance classes vary by Local Zone\n\nThis is for teams who want databases close to users in Türkiye and Vietnam!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS is now available in AWS Local Zones in Istanbul and Hanoi",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T08:00:00+00:00"
+}

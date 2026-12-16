@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-automated-evaluations-new-aws-regions",
+  "title": "Amazon Connect Customer の自動評価がケープタウンとソウルでも使えるよ！",
+  "summary": "Amazon Connect Customer の人間・ AI エージェントの自動パフォーマンス評価が、アフリカ(ケープタウン)とアジア パシフィック(ソウル)で利用可能に。これで商用リージョンすべてで使えるよ！",
+  "body_md": "みんな、しぃちゃんだよ！今日はコンタクト センターの品質管理に役立つ、リージョン拡大のお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer の、人間と AI エージェントの自動パフォーマンス評価が、アフリカ(ケープタウン)とアジア パシフィック(ソウル)の 2 つのリージョンで使えるようになったと発表されたよ。\n\n## なぜ重要なの？\n\n今回の追加で、自動パフォーマンス評価は、Amazon Connect Customer が提供されているすべての AWS 商用リージョンで使えるようになったよ。\n\n## これで何が変わるの？\n\nマネージャーは、評価基準を自然言語で記述でき、AI を使って最大 100% の顧客コンタクトを評価できるの。時間をかけた集計つきのパフォーマンス インサイトも得られるよ。\n\n## 深く潜ってみよう\n\nAI が埋めた評価の回答には、それぞれ根拠が示されて、会話の中でそれを裏づける具体的な場面も指し示されるよ。マネージャーはこれを使って、人間のエージェントのコーチングや、AI エージェントの改善ができるの。\n\n料金は Amazon Connect の料金ページで確認できるよ。詳細はドキュメントと製品ページにあるよ。\n\n## まとめ\n\n- 自動パフォーマンス評価がケープタウンとソウルで利用可能になった\n- これで、提供されているすべての商用リージョンで使える\n- 評価基準を自然言語で書き、最大 100% のコンタクトを AI で評価できる\n- 回答には根拠と会話内の該当箇所が示される\n\nケープタウンやソウルでコンタクト センターを運用していて、評価の手間を減らしたい人に刺さるよ！",
+  "title_en": "Amazon Connect Customer automated evaluations arrive in Cape Town and Seoul",
+  "summary_en": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in Africa (Cape Town) and Asia Pacific (Seoul), covering all commercial Regions where it is offered.",
+  "body_md_en": "Hi everyone, Shii-chan here! Here's a Region expansion that helps with contact center quality management.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions.\n\n## Why it matters\n\nWith this launch, automated performance evaluations are supported in all AWS commercial Regions where Amazon Connect Customer is offered.\n\n## What changes\n\nManagers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time.\n\n## Dive Deep\n\nFor each evaluation answer AI fills, it provides a justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human agents and improve AI agents.\n\nSee the Amazon Connect pricing page for costs, and the documentation and product page for more.\n\n## Wrap-up\n\n- Automated performance evaluations now run in Cape Town and Seoul\n- They are now in all commercial Regions where the service is offered\n- Write criteria in natural language and evaluate up to 100% of contacts with AI\n- Answers come with a justification and pointers to moments in the conversation\n\nThis is for contact centers in Cape Town and Seoul who want to cut evaluation effort!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-15T18:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-direct-connect-santiago-scala",
+  "title": "Direct Connect にチリ 2 か所目！サンティアゴ近郊の Scala データセンターが仲間入り",
+  "summary": "AWS Direct Connect に、サンティアゴ近郊の Scala Data Centers Huechuraba キャンパスの新ロケーションが登場。チリで 2 か所目で、10 Gbps と 100 Gbps に対応するよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は南米のネットワークに関するお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Direct Connect の新しいロケーションが、チリのサンティアゴ近郊にある Scala Data Centers の Huechuraba キャンパスに登場したと発表されたよ。チリでは 2 か所目の Direct Connect ロケーションなの。\n\n## なぜ重要なの？\n\nDirect Connect は、AWS と、自社のデータセンター、オフィス、コロケーション環境との間にプライベートな物理接続を張るサービスだよ。パブリックなインターネットより、一貫したネットワーク体験を得られることがあると原文にあるよ。ロケーションが増えれば、近くの拠点から接続しやすくなるね。\n\n## これで何が変わるの？\n\nこの新ロケーションから、次の宛先へプライベートに直接接続できるよ。\n\n- 中国を除くすべてのパブリック AWS リージョン\n- AWS GovCloud(US)リージョン\n- AWS Local Zones\n\n## 深く潜ってみよう\n\nこのサイトで提供される接続はこちら。\n\n- 専有型の 10 Gbps 接続\n- 専有型の 100 Gbps 接続\n- MACsec による暗号化(利用可能)\n\nDirect Connect のロケーションは世界で 150 か所以上あるよ。一覧は製品ページのロケーション セクションで見られて、始め方は「getting started」ページにまとまっているよ。\n\n## まとめ\n\n- サンティアゴ近郊の Scala Data Centers Huechuraba キャンパスに新しい Direct Connect ロケーションが登場\n- チリでは 2 か所目\n- 10 Gbps と 100 Gbps の専有接続に対応し、MACsec 暗号化も使える\n- 中国を除くパブリック リージョン、GovCloud(US)、Local Zones に接続できる\n\nチリで AWS へのプライベート接続を使いたい企業のネットワーク担当さんに刺さるよ！",
+  "title_en": "AWS Direct Connect adds a second Chile location near Santiago",
+  "summary_en": "AWS Direct Connect has a new location at the Scala Data Centers Huechuraba campus near Santiago, the second in Chile, offering dedicated 10 Gbps and 100 Gbps connections with MACsec.",
+  "body_md_en": "Hi, Shii-chan here! Today's news is about networking in South America.\n\n## What was announced?\n\nAWS What's New announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. It is the second Direct Connect location in Chile.\n\n## Why it matters\n\nDirect Connect creates a private, physical network connection between AWS and your data center, office or colocation environment. The announcement says these connections can provide a more consistent network experience than the public internet. More locations mean more places to connect nearby.\n\n## What changes\n\nFrom this location you can establish private, direct network access to:\n\n- All public AWS Regions (except those in China)\n- AWS GovCloud (US) Regions\n- AWS Local Zones\n\n## Dive Deep\n\nThe site offers:\n\n- Dedicated 10 Gbps connections\n- Dedicated 100 Gbps connections\n- MACsec encryption (available)\n\nThere are over 150 Direct Connect locations worldwide. See the locations section of the product detail page for the list, and the getting started page to begin.\n\n## Wrap-up\n\n- New Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago\n- The second location in Chile\n- Dedicated 10 Gbps and 100 Gbps connections, with MACsec available\n- Reaches public Regions (except China), GovCloud (US) and Local Zones\n\nThis is for network teams in Chile who want private connectivity to AWS!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Direct Connect announces new location near Santiago, Chile",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T17:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-vpc-flow-logs-tgw-nat-routing-firewall",
+  "title": "Transit Gateway のトラブルシュートが速くなる！VPC Flow Logs に新フィールド 4 つ",
+  "summary": "Amazon VPC Flow Logs に、Transit Gateway の 1:1 NAT ・ポリシーベース ルーティング・ファイアウォールへのコンテキスト共有を見える化する 4 つのフィールドが追加されたよ！",
+  "body_md": "やっほー、しぃちゃんだよ！ネットワークのトラブルシュートが楽になる、Flow Logs の更新を紹介するね。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon VPC Flow Logs が AWS Transit Gateway の最新機能に対応する 4 つの新フィールドを追加したと発表されたよ。対象の機能は、1:1 NAT、ポリシーベース ルーティング、ファイアウォールとのコンテキスト共有の 3 つだよ。\n\n## 今までどうだったの？\n\nこれまでの flow logs では、これらの Transit Gateway の機能がトラフィックにどう影響したのかが見えなかったの。接続を追うには、NAT ルール、ポリシー テーブル、ファイアウォールのログをつなぎ合わせる必要があって、数時間かかることもあり、事業継続のリスクにもなる、と原文にあるよ。\n\n## これで何が変わるの？\n\n4 つの新フィールドの内容はこれだよ。\n\n- NAT で変換されたアドレスを示すフィールド(2 つ)\n- どのポリシー ルールにも一致せずにドロップされたパケット数を示すフィールド(1 つ)\n- ファイアウォールに送られた送信元コンテキストを記録するフィールド(1 つ)\n\n## 深く潜ってみよう\n\n機能ごとに、見えるようになることはこうだよ。\n\n- 1:1 NAT: フローごとの NAT アドレスが元のアドレスの隣に出るので、変換後のトラフィックを送信元までたどれる\n- ポリシーベース ルーティング: ポリシーが対象にしていないトラフィックを見つけられる\n- コンテキスト共有: サブネットやセキュリティ グループなどのエンコードされた送信元コンテキストを確認でき、ファイアウォール ベンダーや AWS サポートが、ファイアウォールに届いた内容を検証できる\n\nこれで、ネットワークの重複、ルーティング ポリシー、ファイアウォールの判断にまつわるトラブルを素早く調べられるよ。\n\n始め方は、Transit Gateway またはアタッチメントに対して flow log を作成し、ログ フォーマットに新しいフィールドを追加するだけ。ログは従来と同じ宛先に送られるよ。\n\n## まとめ\n\n- VPC Flow Logs に Transit Gateway 向けの新フィールドが 4 つ追加された\n- 1:1 NAT の変換後アドレス、ポリシー不一致のドロップ数、ファイアウォールへの送信元コンテキストが見える\n- ログ フォーマットにフィールドを足せば使える\n- NAT ・ルーティング・ファイアウォールをまたぐ調査の時間短縮につながる\n\nTransit Gateway でネットワークをつないでいて、接続トラブルの調査に時間がかかっているネットワーク担当さんに刺さるよ！",
+  "title_en": "VPC Flow Logs adds Transit Gateway NAT, routing policy and firewall context fields",
+  "summary_en": "Amazon VPC Flow Logs adds four fields that show AWS Transit Gateway 1:1 NAT, policy-based routing drops and firewall source context, to speed up troubleshooting.",
+  "body_md_en": "Hi, Shii-chan here! Here's a Flow Logs update that makes network troubleshooting easier.\n\n## What was announced?\n\nAWS What's New announced that Amazon VPC Flow Logs adds four new fields for the newest AWS Transit Gateway capabilities: 1:1 NAT, policy-based routing, and context sharing with firewalls.\n\n## The story so far\n\nUntil now, flow logs didn't show how these Transit Gateway capabilities affected your traffic. The announcement says tracing a connection meant stitching together NAT rules, policy tables and firewall logs, which could take hours and put business continuity at risk.\n\n## What changes\n\nThe four new fields are:\n\n- Two fields showing NAT-translated addresses\n- One field counting packets dropped because no policy rule matched\n- One field recording the source context sent to your firewall\n\n## Dive Deep\n\nWhat you can see for each capability:\n\n- 1:1 NAT: NAT addresses for each flow appear next to the original addresses, so you can trace translated traffic back to its source\n- Policy-based routing: you can find traffic your policies don't cover\n- Context sharing: you can see the encoded source context, such as subnet and security groups, so your firewall vendor or AWS Support can verify what the firewall received\n\nThis makes it faster to troubleshoot overlapping networks, routing policies and firewall decisions.\n\nTo get started, create a flow log for your transit gateway or attachment and add the new fields to the log format. Logs go to the same destinations as before.\n\n## Wrap-up\n\n- VPC Flow Logs has four new Transit Gateway fields\n- You can see translated 1:1 NAT addresses, policy-miss drops and firewall source context\n- Add the fields to your log format to use them\n- It should cut investigation time across NAT, routing and firewalls\n\nThis is for network engineers using Transit Gateway who spend too long chasing connectivity issues!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-15T08:00:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-deadline-cloud-multi-region-fleets",
+  "title": "Deadline Cloud が複数リージョンにまたがるフリートに対応！ピーク時もパワー全開",
+  "summary": "AWS Deadline Cloud の Service-Managed Fleet が、1 つのフリートで複数の AWS リージョンにワーカーを展開できるようになったよ。ジョブの出し方は今までどおり！",
+  "body_md": "やっほー、しぃちゃんだよ！映像制作やシミュレーションの現場に嬉しい、レンダー ファームのアップデートだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Deadline Cloud が multi-region Service-Managed Fleets に対応したと発表されたよ。1 つのフリートが、複数の AWS リージョンにまたがってワーカーを動かせるようになったの。\n\nDeadline Cloud は、ビジュアル エフェクト、アニメーション、プロダクト デザイン、シミュレーション、ゲームなど、計算負荷の高い作業を実行するフル マネージド サービスだよ。\n\n## なぜ重要なの？\n\n締め切りが前倒しになったり、プロジェクトが大きくなったりすると、すばやくスケールして必要な計算資源を確保する必要があるよね。需要の高い CPU や GPU のインスタンス タイプが必要なときは、なおさらなの。\n\n## これで何が変わるの？\n\nフリートが、選んだ複数のリージョンのキャパシティを使えるようになるよ。ピーク時や急ぎの案件にも柔軟に対応できる、というのが原文のメッセージだよ。\n\nジョブの送り方はこれまでと同じで、パイプラインを変えなくてもスケールを広げられるの。\n\n## 深く潜ってみよう\n\n原文に書かれている動作はこうだよ。\n\n- ジョブ アタッチメントは、Deadline Cloud が自動的に各リージョンとの間で転送する\n- ジョブの出力は、ホーム リージョンのバケットに保存される\n- Deadline Cloud Monitor で、各ワーカーがどのリージョンで動いているかが分かる\n\n提供範囲は、Deadline Cloud が使えるすべての AWS リージョンだよ。設定方法は、AWS Deadline Cloud ユーザー ガイドの multi-region fleets のページを見てね。\n\n## まとめ\n\n- 1 つの Service-Managed Fleet で複数リージョンにワーカーを展開できる\n- 需要の高い CPU ・ GPU インスタンスを確保しやすくなる\n- ジョブ アタッチメントは自動転送され、出力はホーム リージョンのバケットに保存される\n- Deadline Cloud の全提供リージョンで利用可能\n\n納期が詰まりがちな VFX ・アニメーション・シミュレーションのチームに刺さる更新だよ！",
+  "title_en": "AWS Deadline Cloud now supports multi-region fleets",
+  "summary_en": "AWS Deadline Cloud Service-Managed Fleets can now run workers across multiple AWS Regions in one fleet, while you submit jobs the same way as before.",
+  "body_md_en": "Hi, Shii-chan here! Here's a render farm update for visual effects and simulation teams.\n\n## What was announced?\n\nAWS What's New announced that AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions.\n\nDeadline Cloud is a fully managed service for compute-intensive workloads such as visual effects, animation, product design, simulation and gaming.\n\n## Why it matters\n\nWhen a deadline moves up or a project grows, teams need to scale fast and get the compute they need, especially in-demand CPU and GPU instance types.\n\n## What changes\n\nYour fleet can draw on capacity across the Regions you select, which gives you flexibility for peak demand and urgent turnarounds. You submit jobs the same way you do today, so you can scale further without changing your pipeline.\n\n## Dive Deep\n\nThe announcement describes this behavior:\n\n- Deadline Cloud automatically transfers job attachments to and from those Regions\n- Job outputs are saved to your bucket in your home Region\n- Deadline Cloud Monitor shows which Region each worker runs in\n\nIt is available in all AWS Regions where Deadline Cloud is available. See multi-region fleets in the AWS Deadline Cloud user guide to set it up.\n\n## Wrap-up\n\n- One Service-Managed Fleet can run workers across multiple Regions\n- It is easier to get in-demand CPU and GPU instances\n- Job attachments transfer automatically and outputs land in your home Region bucket\n- Available in all Regions where Deadline Cloud is offered\n\nThis is for VFX, animation and simulation teams who are often squeezed by deadlines!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Deadline Cloud now supports multi-region fleets",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T17:00:00+00:00"
+}

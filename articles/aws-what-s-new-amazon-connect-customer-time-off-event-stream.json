@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-time-off-event-stream",
+  "title": "エージェントの休暇イベントが EventBridge に流れてくる！Amazon Connect Customer",
+  "summary": "Amazon Connect Customer が、エージェントの休暇リクエストの作成・承認・却下・キャンセルを Amazon EventBridge にイベントとして発行するようになったよ。HR システムと自動で同期できるの！",
+  "body_md": "こんにちは、しぃちゃんだよ！コンタクト センターの人事まわりが、ちょっと楽になるアップデートだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer がエージェントの休暇(time-off)イベントのイベント ストリームを提供するようになったと発表されたよ。人事(HR)システムを、Connect Customer 内の休暇リクエストの動きと同期できるの。\n\n## なぜ重要なの？\n\n休暇の承認や却下を、人事システムと Connect Customer の両方に手で入力していると、二重入力や、システム間の照合が手間になるよね。\n\n## これで何が変わるの？\n\n休暇リクエストのイベントが、Amazon EventBridge に発行されるよ。対象は次のとおり。\n\n- 作成\n- 承認\n- 却下\n- キャンセル\n\nこれらのイベントで、HR システムを自動的に更新したり、リクエストが更新されたらすぐにエージェントへ通知したりできるの。二重入力とシステム間の確認作業がなくなり、管理の手間が減るよ。\n\n## 深く潜ってみよう\n\nイベントは EventBridge に流れるので、EventBridge のルールで、通知やワークフローなど必要な宛先につなげられるよ。原文の情報はここまでで、詳細なスキーマなどは書かれていなかったよ。\n\n提供範囲は、Amazon Connect Customer のエージェント スケジューリングが使えるすべての AWS リージョンだよ。詳細は、エージェント スケジューリングのドキュメントを見てね。\n\n## まとめ\n\n- エージェントの休暇リクエストのイベントが EventBridge に発行される\n- 作成、承認、却下、キャンセルのイベントが対象\n- HR システムの自動更新や、エージェントへの即時通知に使える\n- エージェント スケジューリングが使えるすべてのリージョンで利用可能\n\nコンタクト センターのシフト管理と人事システムをつなぎたい管理者さんや開発者さんに刺さるよ！",
+  "title_en": "Amazon Connect Customer publishes agent time-off events to EventBridge",
+  "summary_en": "Amazon Connect Customer now publishes agent time-off request events, including creation, approval, rejection and cancellation, to Amazon EventBridge so HR systems can stay in sync.",
+  "body_md_en": "Hi, Shii-chan here! Here's an update that makes HR work in contact centers a bit easier.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now provides an event stream for agent time-off events. It lets you keep your HR systems in sync with time-off request activity in Connect Customer.\n\n## Why it matters\n\nIf you enter approvals and rejections by hand in both your HR system and Connect Customer, you get duplicate entry and cross-system lookups.\n\n## What changes\n\nTime-off request events are published to Amazon EventBridge for:\n\n- Creation\n- Approval\n- Rejection\n- Cancellation\n\nYou can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. That removes duplicate data entry and cross-system lookups and reduces administrative overhead.\n\n## Dive Deep\n\nBecause the events flow to EventBridge, you can use EventBridge rules to route them to whatever targets you need, such as notifications or workflows. The announcement doesn't go into more detail, such as event schemas.\n\nIt is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. See the agent scheduling documentation for more.\n\n## Wrap-up\n\n- Agent time-off request events are published to EventBridge\n- Creation, approval, rejection and cancellation are covered\n- Use them to update HR systems and notify agents right away\n- Available in all Regions with agent scheduling\n\nThis is for admins and developers who want to connect contact center scheduling with HR systems!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now provides an event stream for agent time-off events",
+  "tags": [
+    "aws",
+    "serverless"
+  ],
+  "published_at": "2026-12-15T19:04:00+00:00"
+}

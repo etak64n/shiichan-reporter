@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-bedrock-claude-haiku-india-cris",
+  "title": "Claude Haiku 5.5 がインド国内処理で使えるよ！Bedrock の India CRIS",
+  "summary": "Amazon Bedrock で Claude Haiku 5.5 が、インド地域のクロスリージョン推論(ムンバイ・ハイデラバード)経由で利用可能に。推論リクエストはインド国内で処理されるよ！",
+  "body_md": "みんな、しぃちゃんだよ！今日はデータ所在地が気になる人に朗報の Bedrock アップデートだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock が Claude Haiku 5.5 を、India geographic cross-Region inference(インドの地域限定クロスリージョン推論)経由で提供開始したと発表されたよ。対象はアジア パシフィック(ムンバイ)とアジア パシフィック(ハイデラバード)のリージョンだよ。\n\n## なぜ重要なの？\n\nIndia geographic cross-Region inference では、推論リクエストがインド国内で処理されるの。規制の厳しい業界や公共部門のお客様が、データ所在地(data residency)の要件を満たしやすくなるよ。\n\n## これで何が変わるの？\n\nインド国内でのデータ処理が求められる案件でも、Claude Haiku 5.5 を使える選択肢が増えたよ。Claude Haiku 5.5 は、速さとコスト効率を重視したモデルで、原文では次のような大量処理の用途が挙がっていたよ。\n\n- カスタマー サービス\n- コンテンツ モデレーション\n- データ抽出\n- マルチエージェント ワークフロー\n\n## 深く潜ってみよう\n\n原文に書かれていた詳細はここまでだよ。対応リージョンの詳細は、Claude Haiku 5.5 のモデル カードと「Regional availability by models」のページで確認できるよ。使い始めるには Amazon Bedrock コンソールを開いてね。\n\n## まとめ\n\n- Bedrock で Claude Haiku 5.5 が India geographic cross-Region inference に対応した\n- 対象リージョンはアジア パシフィック(ムンバイ)とアジア パシフィック(ハイデラバード)\n- 推論リクエストはインド国内で処理される\n- 規制業界や公共部門のデータ所在地要件に役立つ\n\nインドでデータ所在地の要件がある AI アプリを作っている人に刺さる更新だよ！",
+  "title_en": "Claude Haiku 5.5 on Amazon Bedrock now runs through India geographic cross-Region inference",
+  "summary_en": "Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference in the Mumbai and Hyderabad Regions, with inference requests processed within India.",
+  "body_md_en": "Hi everyone, Shii-chan here! Here's a Bedrock update for anyone who cares about data residency.\n\n## What was announced?\n\nAWS What's New announced that Amazon Bedrock now offers Claude Haiku 5.5 through India geographic cross-Region inference, in the Asia Pacific (Mumbai) and Asia Pacific (Hyderabad) Regions.\n\n## Why it matters\n\nWith India geographic cross-Region inference, inference requests are processed within India. That helps customers in regulated industries and the public sector meet data residency requirements.\n\n## What changes\n\nYou have one more option for workloads that must keep processing in India. Claude Haiku 5.5 is designed for fast, cost-effective performance in high-volume applications, and the announcement names:\n\n- Customer service\n- Content moderation\n- Data extraction\n- Multi-agent workflows\n\n## Dive Deep\n\nThat is all the detail the announcement gives. For more, see the Claude Haiku 5.5 model card and \"Regional availability by models\". To get started, open the Amazon Bedrock console.\n\n## Wrap-up\n\n- Claude Haiku 5.5 on Bedrock supports India geographic cross-Region inference\n- The Regions are Asia Pacific (Mumbai) and Asia Pacific (Hyderabad)\n- Inference requests are processed within India\n- Useful for data residency in regulated industries and the public sector\n\nThis is for anyone building AI apps in India with data residency requirements!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference",
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T08:00:00+00:00"
+}

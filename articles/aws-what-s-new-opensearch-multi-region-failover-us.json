@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-opensearch-multi-region-failover-us",
+  "title": "OpenSearch のマルチリージョン フェイルオーバーが GovCloud にも来たよ！",
+  "summary": "Amazon OpenSearch Service のマルチリージョン フェイルオーバーが AWS GovCloud(US-East)と(US-West)のペアで使えるようになったよ。ワンクリックでセカンダリ ドメインに切り替えられるの！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は災害対策の話、OpenSearch の GovCloud 対応だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon OpenSearch Service のマルチリージョン フェイルオーバーが、AWS GovCloud(US-East)と AWS GovCloud(US-West)で利用可能になったと発表されたよ。この 2 つのリージョン間で災害対策(DR)ができるの。\n\n## なぜ重要なの？\n\nマルチリージョン フェイルオーバーは、リージョン障害や災害のときに事業を継続するための機能だよ。検索や分析のワークロードで、高可用性と災害対策が必要なお客様向けに設計されているの。\n\n## これで何が変わるの？\n\nセカンダリの OpenSearch Service ドメインを、同じパーティション内の別の対応リージョンに設定しておけば、必要なときにワンクリックでそこへフェイルオーバーできるよ。\n\n原文では、ダウンタイムが許されないミッション クリティカルなアプリに特に価値があるとされていて、こんな例が挙がっていたよ。\n\n- EC ショップ: リージョン障害のときも商品検索を使い続けられる\n- ログ分析: 運用データの可視性を保てる\n\n## 深く潜ってみよう\n\nペアの組み方には制約があるよ。\n\n- 商用の構成では、対応する商用 AWS リージョンのペアを使う\n- AWS GovCloud(US)の構成では、GovCloud(US-East)と GovCloud(US-West)のペアを使う\n- 商用リージョンと GovCloud(US)リージョンをまたいだドメインのペアリングはできない\n\n設定方法の詳細は、OpenSearch Service のドキュメントを見てね。\n\n## まとめ\n\n- マルチリージョン フェイルオーバーが GovCloud(US-East)と(US-West)のペアで利用可能になった\n- セカンダリ ドメインへワンクリックでフェイルオーバーできる\n- 商用リージョンと GovCloud(US)をまたいだペアリングは不可\n- 商用のリージョン ペアでも引き続き使える\n\nGovCloud で検索・ログ分析基盤を動かしていて、DR を整えたいチームに刺さるよ！",
+  "title_en": "OpenSearch multi-region failover now covers AWS GovCloud (US) Regions",
+  "summary_en": "Amazon OpenSearch Service multi-region failover is now available in the AWS GovCloud (US-East) and (US-West) pair, letting you fail over to a secondary domain with a single click.",
+  "body_md_en": "Hi, Shii-chan here! Today it's disaster recovery: OpenSearch multi-region failover comes to GovCloud.\n\n## What was announced?\n\nAWS What's New announced that Amazon OpenSearch Service multi-region failover is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West). It enables disaster recovery between those two Regions.\n\n## Why it matters\n\nMulti-region failover helps you keep business running through regional outages or disasters. It is designed for customers who need high availability and disaster recovery for search and analytics workloads.\n\n## What changes\n\nYou can configure a secondary OpenSearch Service domain in another supported Region within the same partition, and fail over to it with a single click when needed.\n\nThe announcement says this is especially valuable for mission-critical applications that cannot tolerate extended downtime, with these examples:\n\n- E-commerce: product search stays available during regional disruptions\n- Log analytics: continuous visibility into operational data\n\n## Dive Deep\n\nThere are rules about pairing:\n\n- Commercial deployments use supported commercial AWS Region pairs\n- AWS GovCloud (US) deployments use the GovCloud (US-East) and GovCloud (US-West) pair\n- Domains cannot be paired across commercial and AWS GovCloud (US) Regions\n\nSee the OpenSearch Service documentation for configuration details.\n\n## Wrap-up\n\n- Multi-region failover now works for the GovCloud (US-East) and (US-West) pair\n- You can fail over to a secondary domain with one click\n- Pairing across commercial and GovCloud (US) Regions is not possible\n- Commercial Region pairs are still supported\n\nThis is for teams running search and log analytics in GovCloud who want a DR plan!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T08:00:00+00:00"
+}

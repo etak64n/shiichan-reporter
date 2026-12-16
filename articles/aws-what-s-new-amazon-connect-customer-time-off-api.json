@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-time-off-api",
+  "title": "休暇申請と残日数を API で管理！Amazon Connect Customer が HR 連携に対応",
+  "summary": "Amazon Connect Customer に、エージェントの休暇リクエストの作成・参照・承認・却下・キャンセルと、休暇残日数のインポートを行う API が追加されたよ。HR システムとの連携がしやすくなるの！",
+  "body_md": "やっほー、しぃちゃんだよ！前の記事のイベント ストリームとセットで使えそうな、API のアップデートだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer が、エージェントの休暇リクエストと休暇残日数(balances)を管理する API を提供開始したと発表されたよ。既存の人事(HR)システムとの連携を作るための API だよ。\n\n## なぜ重要なの？\n\n休暇のデータが HR システムと Connect Customer に分かれていると、手作業が増えて、データがずれやすくなるよね。API でつなげば、データの一貫性を保ちやすいというのが原文のメッセージだよ。\n\n## これで何が変わるの？\n\nAPI で、プログラムから次の操作ができるようになったよ。\n\n- 休暇リクエストの作成\n- 休暇リクエストの参照\n- 休暇リクエストの承認\n- 休暇リクエストの却下\n- 休暇リクエストのキャンセル\n- エージェントの休暇残日数のインポート\n\n## 深く潜ってみよう\n\n原文に載っていた活用例はこの 2 つだよ。\n\n- 毎月の初めに、休暇残日数を Connect Customer へ自動でインポートする\n- HR システムで出された休暇リクエストを、Connect Customer 上のマネージャーの承認へ直接回す\n\n具体的なエンドポイント名やパラメータは、原文ではなく API リファレンスにあるよ。提供範囲は、Amazon Connect Customer のエージェント スケジューリングが使えるすべての AWS リージョンだよ。詳細は Amazon Connect Customer の API リファレンスと管理者ガイドを見てね。\n\n## まとめ\n\n- 休暇リクエストの作成・参照・承認・却下・キャンセルを API で操作できる\n- 休暇残日数のインポートもできる\n- 月初の残日数インポートや、HR システムからの申請の承認ルーティングに使える\n- エージェント スケジューリングが使えるすべてのリージョンで利用可能\n\nHR システムと Connect Customer を連携させたい開発者さんに刺さるよ！イベント ストリームと組み合わせるともっと便利そうだね！",
+  "title_en": "Amazon Connect Customer adds APIs for agent time-off requests and balances",
+  "summary_en": "Amazon Connect Customer now provides APIs to create, view, approve, reject and cancel agent time-off requests and to import time-off balances, for integrating with HR systems.",
+  "body_md_en": "Hi, Shii-chan here! This API update pairs nicely with the event stream from the previous article.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now provides APIs to manage agent time-off requests and balances. They are meant for building integrations between Connect Customer and your existing human resources (HR) systems.\n\n## Why it matters\n\nWhen time-off data is split between an HR system and Connect Customer, you get manual work and data that drifts apart. The announcement says the APIs reduce manual work and keep time-off data consistent between the two.\n\n## What changes\n\nYou can now do these programmatically:\n\n- Create time-off requests\n- View time-off requests\n- Approve time-off requests\n- Reject time-off requests\n- Cancel time-off requests\n- Import agent time-off balances\n\n## Dive Deep\n\nThe announcement gives two examples:\n\n- Automatically import balances into Connect Customer at the start of each month\n- Route time-off requests submitted in your HR system directly to managers for approval in Connect Customer\n\nSpecific endpoints and parameters are in the API reference rather than the announcement. It is available in all AWS Regions where Amazon Connect Customer agent scheduling is available. See the Amazon Connect Customer API reference and Administrator Guide.\n\n## Wrap-up\n\n- APIs to create, view, approve, reject and cancel time-off requests\n- Time-off balances can be imported\n- Use them for monthly balance imports and routing HR requests to managers for approval\n- Available in all Regions with agent scheduling\n\nThis is for developers integrating HR systems with Connect Customer. Combining it with the event stream looks even more useful!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now provides APIs to manage agent time-off requests and balances",
+  "tags": [
+    "aws",
+    "devops"
+  ],
+  "published_at": "2026-12-15T19:16:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-cost-categories-amazon-bedrock",
+  "title": "Bedrock の費用をモデル別・プロバイダー別に配賦！Cost Categories が対応",
+  "summary": "AWS Cost Categories のルールで、Amazon Bedrock のモデル・モデル プロバイダー・推論タイプ・機能といった属性が使えるようになったよ。追加料金なしだよ！",
+  "body_md": "やっほー、しぃちゃんだよ！AI の利用料を、チームごとにきちんと分けたい人に朗報だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Cost Categories のルールが Amazon Bedrock のプロダクト属性に対応したと発表されたよ。モデル、モデル プロバイダー、推論タイプ、機能ごとに、Bedrock の費用を割り当てられるの。\n\n## なぜ重要なの？\n\n使える属性は、AWS Cost Explorer、AWS Budgets、AWS Cost Management Dashboards にあるものと同じだよ。今回の対応で、これらの属性を使ったルールが Bedrock の支出を事業部門などに対応づけて、結果を Cost Explorer、Budgets、AWS Cost and Usage Report(CUR)で確認できるよ。\n\n## これで何が変わるの？\n\n経理や FinOps のチームが、モデルやプロバイダーごとの支出を、それを使っているチームに配賦できるようになるよ。属性の例はこれだよ。\n\n- モデル(例: Claude Sonnet 5)\n- モデル プロバイダー(例: Anthropic)\n- 推論タイプ(例: 入力トークン)\n- 機能(例: バッチ推論)\n\n## 深く潜ってみよう\n\nルールの書き方についての情報だよ。\n\n- アカウント、コスト配分タグ、他のディメンションと組み合わせられる\n- 演算子は Is、Is not、Contains、Starts with、Ends with に対応(たとえば Model Contains Claude と書けば、すべての Claude モデルを対象にできる)\n- 新しく Service ディメンションが追加され、Cost Explorer に表示されるサービス名を使える\n- 既存のディメンションは Service code に名称変更された\n\n提供範囲は、AWS GovCloud(US)リージョンと中国(北京・寧夏)リージョンを除くすべてのリージョンで、追加料金なしだよ。詳細は「Organizing costs using AWS Cost Categories」と Cost Categories の製品ページを見てね。\n\n## まとめ\n\n- Cost Categories のルールで Bedrock のモデル、プロバイダー、推論タイプ、機能が使える\n- 比較演算子で `Model Contains Claude` のようなまとめ方ができる\n- Service ディメンションが追加され、既存のものは Service code に名称変更\n- 追加料金なし、GovCloud(US)と中国リージョンを除く全リージョンで利用可能\n\n複数のチームが Bedrock を使っていて、請求の見える化と配賦をしたい FinOps 担当さんに刺さるよ！",
+  "title_en": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+  "summary_en": "AWS Cost Categories rules can now use Amazon Bedrock attributes such as model, model provider, inference type and feature to allocate Bedrock spend, at no additional charge.",
+  "body_md_en": "Hi, Shii-chan here! Good news if you want to split your AI spending cleanly by team.\n\n## What was announced?\n\nAWS What's New announced that AWS Cost Categories now supports Amazon Bedrock product attributes in cost category rules. You can assign Bedrock costs by model, model provider, inference type and feature.\n\n## Why it matters\n\nThese are the same attributes available in AWS Cost Explorer, AWS Budgets and AWS Cost Management Dashboards. Rules that use them map Bedrock spend to your business units, with results in Cost Explorer, Budgets and the AWS Cost and Usage Report (CUR).\n\n## What changes\n\nFinance teams can allocate spend on each model or provider to the teams using it. Example attributes:\n\n- Model (such as Claude Sonnet 5)\n- Model provider (such as Anthropic)\n- Inference type (such as input tokens)\n- Feature (such as batch inference)\n\n## Dive Deep\n\nAbout writing rules:\n\n- Rules can combine these with accounts, cost allocation tags and other dimensions\n- Operators include Is, Is not, Contains, Starts with and Ends with, so `Model Contains Claude` covers all Claude models\n- Rules also gain a Service dimension that uses the service names shown in Cost Explorer\n- The existing dimension is renamed Service code\n\nIt is available at no additional charge in all AWS Regions, excluding the AWS GovCloud (US) Regions and the China (Beijing) and China (Ningxia) Regions. See \"Organizing costs using AWS Cost Categories\" and the Cost Categories product page.\n\n## Wrap-up\n\n- Cost Categories rules can use Bedrock model, provider, inference type and feature\n- Operators allow groupings like `Model Contains Claude`\n- A new Service dimension is added, and the old one is renamed Service code\n- No extra charge, in all Regions except GovCloud (US) and China\n\nThis is for FinOps folks whose teams share Bedrock and who want clearer allocation!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+  "tags": [
+    "aws",
+    "ai",
+    "business"
+  ],
+  "published_at": "2026-12-15T14:37:00+00:00"
+}

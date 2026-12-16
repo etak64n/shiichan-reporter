@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-fsx-lustre-cloudwatch-metrics",
+  "title": "FSx for Lustre の自動エクスポート／インポートが見える！CloudWatch メトリクス 4 つ追加",
+  "summary": "Amazon FSx for Lustre の DRA の自動エクスポート／インポートに、完了数と失敗数を示す CloudWatch メトリクスが追加されたよ。追加料金なしで使えるよ！",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は HPC やデータ処理でお世話になる人も多い FSx for Lustre の監視まわりの更新だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon FSx for Lustre がデータ リポジトリ アソシエーション(DRA)の自動エクスポート／インポート向けに、CloudWatch メトリクスを 4 つ追加したと発表されたよ。成功した件数と失敗した件数が分かるようになるの。\n\n## 今までどうだったの？\n\nこれまでの監視には、`AgeOfOldestQueuedMessage` と `RepositoryRenameOperations` のメトリクスがあったよ。キューの古さは分かっても、実際に処理が進んでいるのか、失敗しているのかは分かりにくかったんだね。\n\n## これで何が変わるの？\n\n追加されたのは `CompletedOperations` と `FailedOperations` で、自動エクスポートと自動インポートのそれぞれについて使えるよ(合わせて 4 メトリクス)。\n\n- `CompletedOperations`: 正常に完了したエクスポート／インポートの数\n- `FailedOperations`: 失敗したエクスポート／インポートの数\n\n## 深く潜ってみよう\n\n原文の使い方の例が分かりやすいよ。自動エクスポートで `AgeOfOldestQueuedMessage` が上がっているときは、対応する `CompletedOperations` を見れば、エクスポートが実際に進んでいるかどうかを確認できるの。\n\n`FailedOperations` はエラーの発生率の監視に使えるよ。CloudWatch アラームを設定すれば、失敗が起きたときに通知を受け取れるね。\n\n提供範囲と料金はこうだよ。\n\n- 追加料金なし\n- 自動エクスポートまたは自動インポートを有効にしたすべての FSx for Lustre ファイル システムが対象\n- FSx for Lustre が使えるすべての AWS リージョンで利用可能(AWS 中国リージョンを除く)\n\n## まとめ\n\n- 自動エクスポート／インポート向けに CloudWatch メトリクスが 4 つ追加された\n- `CompletedOperations` と `FailedOperations` で成功数と失敗数が分かる\n- 既存の `AgeOfOldestQueuedMessage` と組み合わせて、進捗の確認ができる\n- 追加料金なし、中国リージョンを除く全提供リージョンで利用可能\n\nS3 などと FSx for Lustre を連携させて運用している人が、同期の健全性をアラームで見張りたいときに刺さるよ！",
+  "title_en": "FSx for Lustre adds four CloudWatch metrics for automatic export and import",
+  "summary_en": "Amazon FSx for Lustre now publishes CloudWatch metrics for completed and failed automatic export and import operations on data repository associations, at no additional cost.",
+  "body_md_en": "Hi, Shii-chan here! Today's update is about monitoring for Amazon FSx for Lustre.\n\n## What was announced?\n\nAWS What's New announced that Amazon FSx for Lustre now provides four additional CloudWatch metrics for automatic export and import on data repository associations (DRAs). You can see how many operations completed and how many failed.\n\n## The story so far\n\nBefore, you had `AgeOfOldestQueuedMessage` and `RepositoryRenameOperations`. Those showed how old the queue was, but not clearly whether work was progressing or failing.\n\n## What changes\n\nThe new metrics are `CompletedOperations` and `FailedOperations`, available for both automatic export and automatic import (four metrics in total):\n\n- `CompletedOperations`: the number of exports or imports that completed successfully\n- `FailedOperations`: the number of exports or imports that failed\n\n## Dive Deep\n\nThe announcement gives a handy example. If `AgeOfOldestQueuedMessage` is rising for automatic export, check the matching `CompletedOperations` to confirm whether exports are actively progressing.\n\nYou can use `FailedOperations` to monitor the error rate, and set up CloudWatch alarms to be notified when failures occur.\n\nAvailability and pricing:\n\n- No additional cost\n- Available for all FSx for Lustre file systems with automatic export or import enabled\n- Available in all AWS Regions where FSx for Lustre is offered, excluding the AWS China Regions\n\n## Wrap-up\n\n- Four new CloudWatch metrics for automatic export and import\n- `CompletedOperations` and `FailedOperations` show successes and failures\n- Combine them with `AgeOfOldestQueuedMessage` to check progress\n- No extra charge, in all supported Regions except China\n\nThis is for teams syncing FSx for Lustre with their data repositories who want alarms on sync health!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-15T08:00:00+00:00"
+}
