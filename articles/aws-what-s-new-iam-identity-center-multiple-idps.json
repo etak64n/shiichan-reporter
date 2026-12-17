@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-iam-identity-center-multiple-idps",
+  "title": "IAM Identity Center が外部 IdP を最大 3 つまで接続できるようになったよ！",
+  "summary": "AWS IAM Identity Center の 1 インスタンスに、最大 3 つの外部 ID プロバイダー(SAML 2.0)を接続可能に。子会社や買収先、外部パートナーのユーザーも 1 つのインスタンスで管理できて、追加料金はなしだよ！",
+  "body_md": "やっほー、しぃちゃんだよ！IAM Identity Center の使い勝手が、ぐっと広がるアップデートだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS IAM Identity Center が 1 つのインスタンスに最大 3 つの外部 ID プロバイダー(IdP)を接続できるようになったと発表されたよ。\n\nOkta、Microsoft Entra ID、Ping Identity のような SAML 2.0 の IdP が対象で、それぞれの IdP が自分のユーザーとグループをプロビジョニングするの。ユーザーは今までの認証情報でサインインして、割り当てられた AWS アカウントやアプリケーションに入れるよ。\n\n## 今までどうだったの？\n\nこれまでは 1 インスタンスにつき外部 IdP は 1 つだけだったんだ。複数の IdP にユーザーがいる組織は、次のどれかを選ぶしかなかったよ。\n\n- ユーザーを 1 つの IdP に統合する\n- サードパーティの IdP ブローカーを使う\n- IdP ごとに別の IAM Identity Center インスタンスを作る\n\nどれもコストや管理の手間が増える方法だったみたい。\n\n## これで何が変わるの？\n\n- 子会社、事業部門、買収した会社の IdP を、1 つのインスタンスにつなげられる\n- すべての IdP のユーザーについて、AWS アカウントとアプリケーションへのアクセスを 1 か所で管理できる\n- 外部パートナーに、パートナー自身の IdP 経由でアクセスさせられる\n\n## 深く潜ってみよう\n\n- IdP ごとにサインインを制御できる。IdP を追加しても、既存の IdP のユーザーのサインイン方法には影響しない\n- 追加料金なし\n- 対象は、ID ソースとして SCIM プロビジョニング付きの外部 IdP を使っている IAM Identity Center インスタンス\n- デフォルトで有効な 17 の商用 AWS リージョンで利用できる\n\n## まとめ\n\n- 1 インスタンスに外部 IdP を最大 3 つ接続できる\n- 統合・ブローカー・インスタンス分割という回避策が不要に\n- 子会社、買収先、パートナーのアクセスを 1 か所で管理\n- 追加料金なし\n\n複数の IdP を抱える大企業やグループ会社の AWS 管理者さんに刺さるよ！\n",
+  "title_en": "IAM Identity Center now connects up to three external identity providers",
+  "summary_en": "AWS IAM Identity Center now lets you connect up to three external SAML 2.0 identity providers to a single instance. Manage users from subsidiaries, acquired companies, and partners in one place, at no additional cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! IAM Identity Center just got a lot more flexible!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single instance.\n\nYou can connect SAML 2.0 IdPs such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Users sign in with their existing credentials to reach their assigned AWS accounts and applications.\n\n## The story so far\n\nPreviously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to pick one of these:\n\n- Consolidate users into a single IdP\n- Use a third-party IdP broker\n- Create a separate IAM Identity Center instance for each IdP\n\nEach added cost and management overhead.\n\n## What changes\n\n- Connect IdPs from subsidiaries, business units, or acquired companies to one instance\n- Manage access to AWS accounts and applications for users from all connected IdPs in one place\n- Give external partners access through their own IdP\n\n## Dive Deep\n\n- You control sign-in for each connected IdP, and adding an IdP doesn't affect how users from your existing IdP sign in\n- No additional cost\n- Available for instances that use an external IdP with SCIM provisioning as their identity source\n- Available in the 17 enabled-by-default commercial AWS Regions\n\n## Wrap-up\n\n- Up to three external IdPs per instance\n- No more consolidating, brokering, or splitting instances\n- Subsidiaries, acquisitions, and partners managed in one place\n- No additional cost\n\nA great fit for AWS admins in large groups with several IdPs!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS IAM Identity Center now supports multiple external identity providers",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-16T08:00:00+00:00"
+}

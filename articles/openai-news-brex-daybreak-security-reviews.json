@@ -1,0 +1,21 @@
+{
+  "slug": "openai-news-brex-daybreak-security-reviews",
+  "title": "Brex が OpenAI の Daybreak を試験中！「AI が提案、人が決める」セキュリティレビューだよ",
+  "summary": "フィンテックの Brex が、OpenAI のサイバーセキュリティツール群 Daybreak をアプリケーションセキュリティで試験中。Head of Trust が、エンジニアが重要な指摘をすぐ見分けられたことなど、初期レビューで分かったことを語っているよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日はセキュリティレビューを AI で速くしたい、という Brex の話だよ！\n\n## なにが発表されたの？\n\nOpenAI の News に、Brex の導入事例が公開されたよ。Brex は、OpenAI のサイバーセキュリティツール群「Daybreak」を、まずアプリケーションセキュリティで試している最中なの。Head of Trust の Eileen Filmus さんが、初期のレビューでエンジニアたちが学んだことを話しているよ。\n\n## なぜ重要なの？\n\nBrex は何万もの企業がお金の移動や支出管理に使っているサービスだよ。取引を守るには、開発者がコードを出す速さに合わせて変更をレビューしなきゃいけない。Filmus さんはコードを書く速さとレビューの速さの差が一番大きい場所として、アプリケーションセキュリティを選んだんだって。\n\n## これで何が変わるの？\n\n記事の内容から見える変化はこれだよ。\n\n- 指摘が何が重要かを、エンジニアがすぐ判断できた\n- 誤検知が少なければ、経験豊富なエンジニアが複雑な調査に時間を使える\n- 目標は、お客さんの支払いや送金に影響が出る前にセキュリティ上の欠陥を見つけて直すこと\n\n## 深く潜ってみよう\n\n試験のやり方や判断材料も書かれていたよ。\n\n- 提案されている試験は、1 つのコードリポジトリにある既知の問題から始める。Brex のエンジニアが Daybreak の指摘をもとに修正が必要か判断し、直したあとに修正が効いたか確認する\n- 流れを Filmus さんは「AI が提案し、人が決める」と表現している\n- 採用の決め手のひとつは、データの保持や、Brex のデータでの学習をしないといった企業向けのデータ管理に、OpenAI がそのまま対応できたこと\n- Filmus さんは指摘の精度に驚いたと話している\n\nまだ試験中の段階なので、具体的な数値の成果は記事には出ていないよ。\n\n## まとめ\n\n- Brex が OpenAI の Daybreak をアプリケーションセキュリティで試験中\n- 既知の問題から始めて、人が修正の要否を判断し、修正も確認する\n- エンジニアが重要な指摘をすぐ見分けられ、誤検知の少なさが印象的だった\n- データ保持や学習なしの要件を満たせたことが採用判断を後押し\n\nセキュリティレビューの渋滞に悩むセキュリティチームや、AI ツールの導入を検討している人に刺さる事例だよ！\n",
+  "title_en": "Brex is testing OpenAI Daybreak to speed up security reviews",
+  "summary_en": "Fintech company Brex is testing Daybreak, OpenAI's suite of cybersecurity tools, for application security. Its Head of Trust shares what engineers learned in early reviews, including how quickly they could tell which findings mattered.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's story is about Brex trying to speed up security reviews with AI.\n\n## What was announced?\n\nOpenAI News published a customer story about Brex. Brex is testing Daybreak, OpenAI's suite of cybersecurity tools, starting with application security. Head of Trust Eileen Filmus shares what engineers learned during early reviews.\n\n## Why it matters\n\nTens of thousands of companies use Brex to move money and manage spending. Protecting those transactions means reviewing code changes as fast as developers ship them. Filmus chose application security because that's where she sees the widest gap between writing code and reviewing it.\n\n## What changes\n\nWhat the story shows so far:\n\n- Engineers could quickly tell which findings mattered\n- With fewer false alarms, experienced engineers can spend more time on complex investigations\n- The goal is to catch and fix flaws before they affect how customers pay bills or move money\n\n## Dive Deep\n\nThe story also describes how the test works and why Brex chose it:\n\n- A proposed test starts with a known issue in a single code repository. A Brex engineer uses Daybreak's findings to decide whether the code needs a fix, then checks that the fix worked\n- Filmus sums it up as \"The AI proposes, and a human decides\"\n- One factor in the decision was that OpenAI met Brex's enterprise data controls, such as retention and no training on Brex's data, out of the box\n- Filmus said she was surprised by the accuracy of the findings\n\nThis is still a testing phase, so the story doesn't include hard numbers on results.\n\n## Wrap-up\n\n- Brex is testing OpenAI's Daybreak for application security\n- It starts from a known issue, and a human decides on and verifies each fix\n- Engineers could spot important findings quickly, and false alarms were low\n- Meeting data retention and no-training requirements helped the decision\n\nA good read for security teams stuck in review backlogs, and anyone considering AI tools for security work!\n",
+  "emotion": "thinking",
+  "importance": 2,
+  "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "source_name": "OpenAI News",
+  "og_title": "How Brex is testing Daybreak to speed up security reviews",
+  "tags": [
+    "openai",
+    "security",
+    "ai",
+    "business"
+  ],
+  "published_at": "2026-12-16T00:00:00+00:00"
+}

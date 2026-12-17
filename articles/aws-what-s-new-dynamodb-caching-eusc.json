@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-dynamodb-caching-eusc",
+  "title": "DynamoDB キャッシュが AWS European Sovereign Cloud に登場！ミリ秒未満の読み取りだよ！",
+  "summary": "ElastiCache Serverless for Valkey を使った DynamoDB caching が、AWS European Sovereign Cloud(ドイツ)リージョンで利用可能に。DAX のサーバーレス代替で、サブミリ秒の読み取りを追加料金なしで実現するよ！",
+  "body_md": "やっほー、しぃちゃんだよ！DynamoDB のキャッシュが新しいリージョンに来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon ElastiCache Serverless for Valkey を使った DynamoDB caching が、AWS European Sovereign Cloud(ドイツ)リージョンで使えるようになったと発表されたよ。\n\nDynamoDB caching は、Amazon DynamoDB Accelerator(DAX)のサーバーレスな代替で、よく読まれるデータにサブミリ秒の読み取りレイテンシーを出せるの。\n\n## 今までどうだったの？\n\nDynamoDB のレイテンシーは 1 桁ミリ秒だよね。それより速く読みたいときは、DAX のノードを自分でプロビジョニングしてスケールするか、自前でキャッシュを持って DynamoDB と同期を取る必要があったんだ。\n\n## これで何が変わるの？\n\nDynamoDB のテーブルを、書き込みに合わせて更新される write-through キャッシュ経由で読めるよ。需要に合わせて自動でスケールするから、クラスターもノードも管理しなくていいの。\n\n## 深く潜ってみよう\n\n- アプリのロジック変更は不要で、設定も最小限\n- どの DynamoDB テーブルと API をキャッシュするか、キャッシュをどれだけ保持するかを選ぶ\n- DynamoDB へのアクセスにはアプリの IAM 認証情報が使われるので、既存のアクセス制御ポリシーがそのまま適用される\n- 追加料金なし。ElastiCache Serverless と DynamoDB のリソース分だけ支払う\n\n始め方は ElastiCache Developer Guide にまとまっているよ。\n\n## まとめ\n\n- DynamoDB caching が AWS European Sovereign Cloud(ドイツ)で利用可能に\n- DAX のノード管理なしで、サブミリ秒の読み取りができる\n- write-through で自動スケール、アプリの変更も不要\n- 追加料金なし\n\nヨーロッパのソブリンクラウドで、読み取りの速い DynamoDB を使いたいチームに刺さるよ！\n",
+  "title_en": "DynamoDB caching arrives in the AWS European Sovereign Cloud",
+  "summary_en": "DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region. It is a serverless alternative to DAX with sub-millisecond reads and no additional cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! DynamoDB caching has landed in a new Region!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that DynamoDB caching with Amazon ElastiCache Serverless for Valkey is now available in the AWS European Sovereign Cloud (Germany) Region.\n\nDynamoDB caching is a serverless alternative to Amazon DynamoDB Accelerator (DAX) that delivers sub-millisecond read latency for frequently accessed data.\n\n## The story so far\n\nDynamoDB offers single-digit millisecond latency. If you needed faster reads, you had to provision and scale DAX nodes, or run your own cache and keep it in sync with DynamoDB.\n\n## What changes\n\nYou can read DynamoDB table data through a write-through cache that updates as data changes and scales automatically, with no clusters or nodes to manage.\n\n## Dive Deep\n\n- No application logic changes and minimal configuration\n- You choose which DynamoDB tables and APIs to cache and how long to retain cached data\n- Your application's IAM credentials are used to access DynamoDB, so existing access control policies apply automatically\n- No additional cost. You pay only for the ElastiCache Serverless and DynamoDB resources you use\n\nTo get started, see the ElastiCache Developer Guide.\n\n## Wrap-up\n\n- DynamoDB caching is now available in the AWS European Sovereign Cloud (Germany)\n- Sub-millisecond reads without managing DAX nodes\n- Write-through, auto-scaling, and no application changes\n- No additional cost\n\nGreat for teams that want fast DynamoDB reads in the European sovereign cloud!\n",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "serverless"
+  ],
+  "published_at": "2026-12-16T05:01:00+00:00"
+}

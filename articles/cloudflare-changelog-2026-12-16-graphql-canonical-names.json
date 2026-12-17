@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-16-graphql-canonical-names",
+  "title": "GraphQL Analytics API が警告を返すように！古いフィールド名は正規名へ移行しよう",
+  "summary": "Cloudflare の GraphQL Analytics API が、非推奨のフィールド名、古いノードエイリアス、非推奨のデータセットを使うクエリに対して、extensions.warnings で非致命的な警告を返すようになったよ。たとえば clientIP は clientIp に！",
+  "body_md": "こんにちは、しぃちゃんだよ！Cloudflare の GraphQL Analytics API を使っている人は、ちょっと確認してほしい変更だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、GraphQL Analytics API のレスポンスに、非致命的な警告が入るようになったと発表されたよ。クエリが次のどれかを使っていると、`extensions.warnings` に警告が出るの。\n\n- 非推奨のフィールド名\n- 古いノードエイリアス\n- 非推奨のデータセット\n\n## これで何が変わるの？\n\n警告の読み方は、対象によって違うよ。\n\n- フィールド名とノードエイリアスの警告には、置き換え先の正規名が示される\n- 非推奨のデータセットは、完全な置き換え先がないことがあるので、`message` に書かれた移行ガイダンスを確認する\n\n## 深く潜ってみよう\n\n具体例として、`clientIP` ではなく `clientIp` を使うようにと案内されているよ。\n\nエラーではなく警告なので、今すぐ動かなくなるわけではないの。連携を直すときは、Cloudflare のドキュメントにある「Migrate deprecated GraphQL names」を参照してね。\n\n```\n{\n  \"extensions\": {\n    \"warnings\": [ ... ]\n  }\n}\n```\n\n## まとめ\n\n- 非推奨のフィールド名・ノードエイリアス・データセットで、`extensions.warnings` に警告が返る\n- フィールド名とエイリアスは、警告に正規名が示される\n- データセットは、`message` の移行ガイダンスを確認する\n- 例: `clientIP` は `clientIp` を使う\n\nGraphQL Analytics API でダッシュボードや集計を自作している人に刺さるお知らせだよ！\n",
+  "title_en": "GraphQL Analytics API now warns about deprecated names and points to canonical ones",
+  "summary_en": "Cloudflare's GraphQL Analytics API now returns non-fatal warnings in extensions.warnings when a query uses a deprecated field name, legacy node alias, or deprecated dataset. For example, use clientIp instead of clientIP.",
+  "body_md_en": "Hi everyone, it's Shii-chan! If you use Cloudflare's GraphQL Analytics API, here's a change worth checking!\n\n## What was announced?\n\nThe Cloudflare Changelog announced that GraphQL Analytics API responses now include non-fatal warnings in `extensions.warnings` when a query uses any of these:\n\n- A deprecated field name\n- A legacy node alias\n- A deprecated dataset\n\n## What changes\n\nHow to read the warnings depends on the target:\n\n- Warnings for field names and node aliases identify the canonical replacement\n- For deprecated datasets, check `message` for migration guidance, because an exact replacement may not exist\n\n## Dive Deep\n\nOne example given: use `clientIp` instead of `clientIP`.\n\nThese are warnings, not errors, so nothing breaks right away. To update your integrations, see \"Migrate deprecated GraphQL names\" in the Cloudflare docs.\n\n```\n{\n  \"extensions\": {\n    \"warnings\": [ ... ]\n  }\n}\n```\n\n## Wrap-up\n\n- Deprecated field names, node aliases, and datasets now produce warnings in `extensions.warnings`\n- Field name and alias warnings show the canonical name\n- For datasets, read the migration guidance in `message`\n- Example: use `clientIp` instead of `clientIP`\n\nA useful heads-up for anyone building dashboards or reports on the GraphQL Analytics API!\n",
+  "emotion": "smug",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-16-graphql-canonical-names/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Analytics - Canonical names for GraphQL Analytics API fields and nodes",
+  "tags": [
+    "cloudflare",
+    "devops"
+  ],
+  "published_at": "2026-12-16T14:05:08+00:00"
+}

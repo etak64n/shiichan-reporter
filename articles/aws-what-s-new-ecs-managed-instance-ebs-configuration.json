@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-ecs-managed-instance-ebs-configuration",
+  "title": "ECS Managed Instances で EBS データボリュームの種類・IOPS・スループットを選べるように！",
+  "summary": "Amazon ECS Managed Instances が、各インスタンスにつなぐ EBS データボリュームのタイプ、IOPS、スループットの設定に対応。gp2、gp3、io1、io2 から選べて、I/O が重いワークロードに必要な性能を、使わない性能にお金を払わずに用意できるよ！",
+  "body_md": "みんな、しぃちゃんだよ！コンテナのストレージ性能を、キャパシティプロバイダーごとに調整できるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon ECS Managed Instances が、各インスタンスにアタッチされる Amazon EBS データボリュームのボリュームタイプ、IOPS、スループットを設定できるようになったと発表されたよ。\n\n大きなコンテナイメージを pull したり、バインドマウントへ大量に書き込んだりするような I/O の重いワークロードに、必要なストレージ性能を用意できて、使わない性能にお金を払わなくて済むの。\n\n## これで何が変わるの？\n\nキャパシティプロバイダーごとに、インスタンスタイプを変えずにストレージを調整できるよ。設定できる項目はこれだよ。\n\n- ボリュームタイプ: SSD の gp2、gp3、io1、io2 から選ぶ\n- IOPS: gp3、io1、io2 でプロビジョンドな値を設定する\n- スループット: gp3 で設定する\n\nAmazon ECS は、そのキャパシティプロバイダーが起動するすべての Managed Instance に、定義したデータボリュームをプロビジョニングするよ。\n\n## 深く潜ってみよう\n\n- データボリュームには、コンテナイメージ、コンテナの書き込み可能レイヤー、バインドマウントが置かれる。ECS がプラットフォームのコンポーネント用に管理するルートボリュームとは別\n- ECS は、キャパシティプロバイダーの作成・更新時に、インスタンスを起動する前に設定を検証する\n- 設定を指定しないキャパシティプロバイダーは、これまでどおりデフォルトで gp3 ボリュームを使う\n- 設定は、AWS Management Console、AWS CLI、AWS SDK、AWS CloudFormation、AWS CDK で、キャパシティプロバイダーのストレージ設定に書く\n- 料金は標準の Amazon EBS 料金が適用される\n\n## まとめ\n\n- ECS Managed Instances で、EBS データボリュームのタイプ・IOPS・スループットを設定できる\n- gp2、gp3、io1、io2 に対応し、IOPS は gp3・io1・io2、スループットは gp3 で設定\n- 作成・更新時に設定が検証され、未指定なら従来どおり gp3\n- 料金は標準の EBS 料金\n\n大きなイメージを扱うワークロードや、書き込みの多いコンテナを ECS Managed Instances で動かしている人に刺さるよ！\n",
+  "title_en": "ECS Managed Instances now lets you set EBS volume type, IOPS, and throughput",
+  "summary_en": "Amazon ECS Managed Instances now supports configuring the Amazon EBS data volume type, IOPS, and throughput per capacity provider. Choose gp2, gp3, io1, or io2 to match I/O-heavy workloads without paying for unused performance.",
+  "body_md_en": "Hi everyone, it's Shii-chan! You can now tune container storage performance per capacity provider!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon ECS Managed Instances now lets you configure the volume type, IOPS, and throughput of the Amazon EBS data volume attached to each instance.\n\nYou can give I/O-intensive workloads, such as those that pull large container images or write heavily to bind mounts, the storage performance they need, and avoid paying for performance they don't use.\n\n## What changes\n\nYou can tune storage for each capacity provider without changing the instance types you run. The settings:\n\n- Volume type: choose from SSD types gp2, gp3, io1, or io2\n- IOPS: set provisioned IOPS for gp3, io1, and io2\n- Throughput: set for gp3\n\nAmazon ECS then provisions every Managed Instance launched by that capacity provider with the data volume you defined.\n\n## Dive Deep\n\n- The data volume stores your container images, container writable layers, and bind mounts. It is separate from the root volume that ECS manages for platform components\n- ECS validates your configuration when you create or update the capacity provider, before any instance launches\n- Capacity providers that don't specify these settings continue to use a gp3 volume by default\n- Set the values in the capacity provider's storage configuration using the AWS Management Console, AWS CLI, AWS SDKs, AWS CloudFormation, or AWS CDK\n- Standard Amazon EBS pricing applies\n\n## Wrap-up\n\n- ECS Managed Instances can configure EBS data volume type, IOPS, and throughput\n- Supports gp2, gp3, io1, and io2, with IOPS for gp3, io1, io2 and throughput for gp3\n- Validated at create or update time, and gp3 remains the default\n- Standard EBS pricing\n\nA good fit for workloads with large images or heavy writes on ECS Managed Instances!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-16T15:00:00+00:00"
+}

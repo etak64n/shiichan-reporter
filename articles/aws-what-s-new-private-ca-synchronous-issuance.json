@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-private-ca-synchronous-issuance",
+  "title": "AWS Private CA、証明書発行が 1 回の API 呼び出しで完結！ポーリングにサヨナラ！",
+  "summary": "AWS Private CA の IssueCertificate が同期発行に対応。ReturnValues に CERTIFICATE を指定すると、証明書と証明書チェーンが同じレスポンスで返るよ。クォータ引き上げで、より高いリクエストレートにも対応！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は証明書を発行するときの「待ち」がなくなる話だよ。わくわくしちゃう！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Private Certificate Authority(AWS Private CA)が同期的な証明書発行と、より高い発行リクエストレートに対応したと発表されたよ。\n\n同期発行では、`IssueCertificate` が証明書と証明書チェーンを同じレスポンスで返してくれるの。使い方は、リクエストで `ReturnValues` に `CERTIFICATE` を指定するだけだよ。\n\n```\nReturnValues = CERTIFICATE\n```\n\n## 今までどうだったの？\n\nこれまでの `IssueCertificate` は証明書の ARN を返すだけだったから、`GetCertificate` をポーリングして取りに行くロジックやリトライ処理を作る必要があったんだよね。\n\nしかも従業員のサインイン集中、ワークロードのスケールアウト、デバイスの一斉展開みたいな需要の山が来ると、リクエストレートのクォータに収まるように、発行を時間的に分散したり、先回りして発行したりしていたみたい。\n\n## これで何が変わるの？\n\n- 1 回の API 呼び出しで、リクエストから証明書の受け取りまで終わる\n- `GetCertificate` のポーリングが不要になる\n- クォータ引き上げを申請すれば、需要の山でもより高いレートで発行できる\n\n## 深く潜ってみよう\n\n気になる互換性や料金も原文に書いてあったよ。\n\n- `ReturnValues` を指定しなければ、今までどおり証明書 ARN が返る。`GetCertificate` を呼ぶ既存の連携は変更なしで動く\n- デフォルトのクォータは変わらない。高いレートを使うにはクォータの引き上げが必要\n- 同期発行も高いレートも、追加料金なし。証明書の発行には標準の AWS Private CA 料金が適用される\n- AWS Private CA が使えるすべての AWS リージョンで利用できる\n\n## まとめ\n\n- `ReturnValues` に `CERTIFICATE` を指定すると、証明書とチェーンが同じレスポンスで返る\n- ポーリングとリトライの実装が不要になる\n- 既存の連携はそのまま動く\n- 追加料金なし、AWS Private CA が使える全リージョンで利用可能\n\n社内 PKI やデバイス証明書の自動発行を運用している人に刺さるアップデートだよ！\n",
+  "title_en": "AWS Private CA issues certificates in a single API call, no more polling",
+  "summary_en": "AWS Private CA now supports synchronous issuance. Set ReturnValues to CERTIFICATE and IssueCertificate returns the certificate and its chain in the same response. Higher request rates are available with a quota increase.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is about not having to wait when you issue certificates. I'm excited!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that AWS Private Certificate Authority (AWS Private CA) now supports synchronous certificate issuance and higher request rates.\n\nWith synchronous issuance, `IssueCertificate` returns the certificate and its certificate chain in the same response. Just set `ReturnValues` to `CERTIFICATE` in your request:\n\n```\nReturnValues = CERTIFICATE\n```\n\n## The story so far\n\nBefore, `IssueCertificate` returned only a certificate ARN, so you had to build polling and retry logic around `GetCertificate`.\n\nDuring demand spikes, such as employee sign-ins, workload scale-outs, or device rollouts, teams also spread issuance over time or issued certificates ahead of demand to stay within request rate quotas.\n\n## What changes\n\n- Request and receive a certificate in one API call\n- No more polling `GetCertificate`\n- With a quota increase, you can issue at higher rates during demand spikes\n\n## Dive Deep\n\nThe announcement also covers compatibility and pricing:\n\n- If you don't set `ReturnValues`, you still get a certificate ARN, and existing integrations that call `GetCertificate` keep working without changes\n- Default quotas don't change. You need a quota increase to use higher rates\n- Synchronous issuance and higher request rates come at no additional charge. Standard AWS Private CA pricing applies to the certificates you issue\n- Available in all AWS Regions where AWS Private CA is available\n\n## Wrap-up\n\n- Set `ReturnValues` to `CERTIFICATE` to get the certificate and chain in one response\n- No polling or retry code needed\n- Existing integrations keep working\n- No extra charge, in every Region where AWS Private CA is available\n\nThis is a nice fit for anyone automating internal PKI or device certificate issuance!\n",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Private CA now supports synchronous issuance and higher request rates",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-15T20:00:00+00:00"
+}
