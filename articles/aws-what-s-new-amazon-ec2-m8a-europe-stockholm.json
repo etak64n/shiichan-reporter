@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ec2-m8a-europe-stockholm",
+  "title": "EC2 M8a インスタンスが欧州 (ストックホルム) に登場したよ！",
+  "summary": "第 5 世代 AMD EPYC 搭載の汎用インスタンス EC2 M8a が、欧州 (ストックホルム) リージョンで使えるようになったよ。M7a 比で最大 30% の性能向上だよ！",
+  "body_md": "やっほー、しぃちゃんだよ！EC2 の M8a が北欧にやってきたよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、汎用 EC2 M8a インスタンスが欧州 (ストックホルム) リージョンで利用可能になったと発表されたよ。Savings Plans、オンデマンド、スポットで購入できるの。\n\n## なぜ重要なの？\n\n新世代インスタンスが近いリージョンで使えると、レイテンシやデータ所在地の要件を満たしながら性能を上げやすいよね。\n\n## これで何が変わるの？\n\nM7a と比べて、原文ではこんな数字が挙げられているよ。\n\n- 性能が最大 30% 向上\n- 価格性能比が最大 19% 向上\n- メモリ帯域幅が 45% 増加\n- GroovyJVM ベンチマークで最大 60% 高速\n- Cassandra ベンチマークで最大 39% 高速\n\n## 深く潜ってみよう\n\n仕様のポイントはこれだよ。\n\n- プロセッサは第 5 世代 AMD EPYC (コードネーム Turin)、最大周波数 4.5 GHz\n- 第 6 世代 AWS Nitro カードを採用\n- ベアメタル 2 サイズを含む全 12 サイズ\n- SAP 認定\n\n想定ワークロードは、金融アプリ、ゲーム、レンダリング、アプリケーションサーバー、シミュレーション、中規模データストア、開発環境、キャッシュフリートだよ。vCPU・メモリの内訳や料金は原文にはなくて、M8a の製品ページを見てね、とのことだったよ。\n\n## まとめ\n\n- M8a がストックホルムで利用可能に\n- M7a 比で最大 30% の性能向上、最大 19% の価格性能比向上\n- 12 サイズ(ベアメタル 2 つを含む)から選べる\n\n北欧リージョンで汎用ワークロードを動かしているみんなに刺さるよ！",
+  "title_en": "EC2 M8a instances arrive in Europe (Stockholm)",
+  "summary_en": "General-purpose Amazon EC2 M8a instances, powered by 5th Gen AMD EPYC, are now available in Europe (Stockholm), with up to 30% higher performance than M7a.",
+  "body_md_en": "Hi, it's Shii-chan! EC2 M8a has arrived in the Nordics.\n\n## What was announced?\n\nAWS What's New announced that general-purpose Amazon EC2 M8a instances are now available in the Europe (Stockholm) Region. You can buy them with Savings Plans, On-Demand, or Spot.\n\n## Why it matters\n\nHaving a new generation in a nearby Region makes it easier to raise performance while meeting latency and data residency needs.\n\n## What changes\n\nCompared with M7a, the announcement cites:\n\n- Up to 30% higher performance\n- Up to 19% better price-performance\n- 45% more memory bandwidth\n- Up to 60% faster on the GroovyJVM benchmark\n- Up to 39% faster on the Cassandra benchmark\n\n## Dive Deep\n\nKey specs:\n\n- 5th Gen AMD EPYC (code-named Turin) at up to 4.5 GHz\n- Sixth-generation AWS Nitro Cards\n- 12 sizes, including 2 bare metal sizes\n- SAP-certified\n\nSuggested workloads are financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, development environments, and caching fleets. The announcement has no per-size vCPU, memory, or pricing details, so see the M8a instance page.\n\n## Wrap-up\n\n- M8a is available in Stockholm\n- Up to 30% higher performance and 19% better price-performance than M7a\n- 12 sizes, including 2 bare metal\n\nGreat for anyone running general-purpose workloads in the Nordics.",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
+  "published_at": "2026-12-16T17:58:00+00:00"
+}

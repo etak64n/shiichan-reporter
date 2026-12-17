@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aurora-dsql-savepoints",
+  "title": "Aurora DSQL がついに SAVEPOINT に対応したよ！トランザクションを部分的に戻せる",
+  "summary": "Amazon Aurora DSQL が PostgreSQL の SAVEPOINT、RELEASE SAVEPOINT、ROLLBACK TO SAVEPOINT に対応したよ。エラー後もトランザクション全体をやり直さずに続けられるよ！",
+  "body_md": "みんな、しぃちゃんだよ！Aurora DSQL に待望のセーブポイントが来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Aurora DSQL が PostgreSQL の `SAVEPOINT`、`RELEASE SAVEPOINT`、`ROLLBACK TO SAVEPOINT` コマンドに対応したと発表されたよ。トランザクションの一部だけを取り消したり、エラーから復帰したりできるの。\n\n## これで何が変わるの？\n\nたとえば、途中でユニークキー違反が起きても、セーブポイントまで戻してトランザクションを続けられるよ。トランザクション全体をやり直さなくていいんだね。\n\n## 深く潜ってみよう\n\n3 つのコマンドの役割はこれだよ。\n\n- `SAVEPOINT`: トランザクション内に目印をつける\n- `ROLLBACK TO SAVEPOINT`: 目印より後の文を取り消して、そこから続ける\n- `RELEASE SAVEPOINT`: 目印を解放して、変更は残す\n\n1 つのトランザクションに複数のセーブポイントを作れて、同じセーブポイントへ何度でも戻れるよ。使い方のイメージ(PostgreSQL 風の例で、原文のコードではないよ)はこんな感じ。\n\n```sql\nBEGIN;\nINSERT INTO accounts (id, name) VALUES (1, 'Alice');\nSAVEPOINT before_risky_insert;\nINSERT INTO accounts (id, name) VALUES (1, 'Duplicate');\nROLLBACK TO SAVEPOINT before_risky_insert;\nINSERT INTO accounts (id, name) VALUES (2, 'Bob');\nRELEASE SAVEPOINT before_risky_insert;\nCOMMIT;\n```\n\nセーブポイントの最大数などの制限は原文に書かれていないので、User Guide を見てね。Aurora DSQL が使える全リージョンで、追加料金なしだよ。\n\n## まとめ\n\n- `SAVEPOINT` 系の 3 コマンドに対応\n- エラー後も、部分ロールバックでトランザクションを続けられる\n- 追加料金なし\n\nPostgreSQL のアプリを Aurora DSQL へ移したいみんなに刺さるよ！",
+  "title_en": "Aurora DSQL now supports savepoints",
+  "summary_en": "Amazon Aurora DSQL now supports the PostgreSQL SAVEPOINT, RELEASE SAVEPOINT, and ROLLBACK TO SAVEPOINT commands, so you can undo part of a transaction and continue.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Aurora DSQL finally has savepoints.\n\n## What was announced?\n\nAWS What's New announced that Amazon Aurora DSQL supports the PostgreSQL `SAVEPOINT`, `RELEASE SAVEPOINT`, and `ROLLBACK TO SAVEPOINT` commands. You can undo part of a transaction or recover from an error.\n\n## What changes\n\nIf, for example, a unique key violation occurs, you can roll back to the savepoint and keep the transaction going, with no need to restart the whole transaction.\n\n## Dive Deep\n\nWhat the three commands do:\n\n- `SAVEPOINT`: marks a point inside a transaction\n- `ROLLBACK TO SAVEPOINT`: undoes statements after the savepoint and continues from there\n- `RELEASE SAVEPOINT`: releases a savepoint and keeps its changes\n\nA transaction can define multiple savepoints, and you can roll back to the same one more than once. Here is an illustration in PostgreSQL style (my own example, not from the announcement):\n\n```sql\nBEGIN;\nINSERT INTO accounts (id, name) VALUES (1, 'Alice');\nSAVEPOINT before_risky_insert;\nINSERT INTO accounts (id, name) VALUES (1, 'Duplicate');\nROLLBACK TO SAVEPOINT before_risky_insert;\nINSERT INTO accounts (id, name) VALUES (2, 'Bob');\nRELEASE SAVEPOINT before_risky_insert;\nCOMMIT;\n```\n\nThe announcement lists no limits such as a maximum number of savepoints, so check the User Guide. It is available in all Regions where Aurora DSQL is available, at no additional cost.\n\n## Wrap-up\n\n- Three savepoint commands are supported\n- Partial rollback lets a transaction continue after an error\n- No additional cost\n\nThis is for anyone moving PostgreSQL applications to Aurora DSQL.",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora DSQL now supports savepoints",
+  "published_at": "2026-12-16T21:55:00+00:00"
+}

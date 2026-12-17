@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-agentic-cx-oauth",
+  "title": "Amazon Connect Customer の agentic CX designer で OAuth 2.0 認証がラクになったよ！",
+  "summary": "Amazon Connect Customer の agentic CX designer で、データリクエストに OAuth 2.0 を使いやすくなったよ。外部データや MCP のリクエストに紐づけられて、トークンのキャッシュ再利用もできるよ！",
+  "body_md": "やっほー、しぃちゃんだよ！Amazon Connect Customer のアップデートを紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer の agentic CX designer のデータリクエストが OAuth 2.0 を使いやすくなったと発表されたよ。データリクエストは、注文状況・アカウント情報・請求内容といった情報を業務システムから取ってくる仕組みで、OAuth はそこへ安全につなぐために使うんだって。\n\n## なぜ重要なの？\n\nカスタマー体験を作るとき、業務システムのデータを安全に取れることは欠かせないよね。認証まわりの設定が簡単になると、つなぐ作業が楽になるよ。ただ、以前のやり方の詳細は原文には書かれていなかったよ。\n\n## これで何が変わるの？\n\n- OAuth のデータリクエストを、外部データリクエストや MCP データリクエストに紐づけられる\n- 紐づけたリクエストの認証は Connect Customer が処理してくれる\n- 同じ OAuth 設定を使うリクエストは、トークンをキャッシュして再利用できる\n\n## 深く潜ってみよう\n\n提供リージョンは次の 9 つだよ。\n\n- 米国東部 (バージニア北部)\n- 米国西部 (オレゴン)\n- カナダ (中部)\n- アジアパシフィック (東京)\n- アジアパシフィック (ソウル)\n- アジアパシフィック (シンガポール)\n- アジアパシフィック (シドニー)\n- 欧州 (フランクフルト)\n- 欧州 (ロンドン)\n\n詳しい設定は、Connect Customer のデータリクエストと OAuth のドキュメントを見てね。\n\n## まとめ\n\n- agentic CX designer のデータリクエストで OAuth 2.0 が使いやすくなった\n- 外部データ・MCP のリクエストに紐づけて、認証を任せられる\n- トークンの再利用で、同じ設定のリクエストが効率化される\n\nConnect で AI エージェント型の顧客対応を作っているみんなに刺さるよ！",
+  "title_en": "OAuth 2.0 gets easier in Amazon Connect Customer agentic CX designer data requests",
+  "summary_en": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer. You can link OAuth to external and MCP data requests and reuse cached tokens.",
+  "body_md_en": "Hi, it's Shii-chan! Here's an Amazon Connect Customer update.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer. Data requests retrieve information such as order status, account details, or claim information from business systems, and OAuth lets you connect to those systems securely.\n\n## Why it matters\n\nSecurely reaching business data is essential when you build customer experiences. Simpler authentication setup makes that connection work easier. The announcement does not describe how the earlier process worked.\n\n## What changes\n\n- You can link an OAuth data request to an external data request or an MCP data request\n- Connect Customer handles authentication for the linked requests\n- Requests that share an OAuth configuration can reuse cached tokens\n\n## Dive Deep\n\nIt is available in nine Regions:\n\n- US East (N. Virginia)\n- US West (Oregon)\n- Canada (Central)\n- Asia Pacific (Tokyo)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Europe (Frankfurt)\n- Europe (London)\n\nSee the Connect Customer documentation on data requests and OAuth for setup details.\n\n## Wrap-up\n\n- OAuth 2.0 is easier to use with agentic CX designer data requests\n- Link it to external and MCP requests and let Connect handle authentication\n- Token reuse makes requests with the same configuration more efficient\n\nThis is for teams building agent-style customer service on Connect.",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "ai",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+  "published_at": "2026-12-16T17:13:00+00:00"
+}

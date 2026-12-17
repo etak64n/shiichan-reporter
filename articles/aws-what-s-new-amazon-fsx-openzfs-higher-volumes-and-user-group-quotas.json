@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-fsx-openzfs-higher-volumes-and-user-group-quotas",
+  "title": "FSx for OpenZFS のボリューム数が最大 16 倍、クォータが最大 20 倍に！",
+  "summary": "Amazon FSx for OpenZFS で、ファイルシステムあたりのボリューム上限が最大 1,600、ボリュームあたりのユーザー・グループクォータ上限が最大 2,000 に引き上げられたよ！",
+  "body_md": "みんな、しぃちゃんだよ！FSx for OpenZFS の上限がどーんと上がったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon FSx for OpenZFS のファイルシステムあたりのボリューム数と、ボリュームあたりのユーザー・グループクォータ数の上限が引き上げられたと発表されたよ。\n\n## これで何が変わるの？\n\n| 項目 | 以前 | 今回 |\n|---|---|---|\n| ファイルシステムあたりのボリューム数 | 100 | 最大 1,600(スループット容量による) |\n| ボリュームあたりのユーザー・グループクォータ数 | 100 | 最大 2,000 |\n\nつまり最大で 16 倍と 20 倍だね。1 つのファイルシステムでより多くのワークロードを動かせて、管理の簡素化やコスト最適化につながるよ。\n\n## 深く潜ってみよう\n\n- ボリュームは、データの分離、独自のストレージクォータ、圧縮、NFS エクスポート設定を持てる\n- ユーザー・グループクォータで、ユーザーやグループごとの使用量を制限できる\n- 対象は SSD ストレージクラスのファイルシステムで、新規も既存も対象\n- FSx for OpenZFS が使える全リージョンで適用\n- 詳細は User Guide の Service quotas を参照\n\nコンソールや API の手順は、原文には書かれていなかったよ。\n\n## まとめ\n\n- ボリューム数が 100 から最大 1,600 に\n- ユーザー・グループクォータが 100 から最大 2,000 に\n- 既存のファイルシステムにも適用される\n\nテナントやユーザーが多い環境で FSx for OpenZFS を使っているみんなに刺さるよ！",
+  "title_en": "FSx for OpenZFS raises limits to 16x more volumes and 20x more quotas",
+  "summary_en": "Amazon FSx for OpenZFS now supports up to 1,600 volumes per file system and up to 2,000 user and group quotas per volume, up from 100 each.",
+  "body_md_en": "Hi everyone, it's Shii-chan! FSx for OpenZFS limits just went way up.\n\n## What was announced?\n\nAWS What's New announced higher limits for the number of volumes per file system and the number of user and group quotas per volume in Amazon FSx for OpenZFS.\n\n## What changes\n\n| Limit | Previous | New |\n|---|---|---|\n| Volumes per file system | 100 | Up to 1,600 (depends on throughput capacity) |\n| User and group quotas per volume | 100 | Up to 2,000 |\n\nThat is up to 16x and 20x. You can run more workloads on each file system, simplify administration, and optimize costs.\n\n## Dive Deep\n\n- Volumes isolate data and have their own storage quotas, compression, and NFS export settings\n- User and group quotas limit how much storage each user or group can consume\n- Applies to SSD storage class file systems, new and existing\n- Applies in all Regions where FSx for OpenZFS is available\n- See Service quotas in the User Guide for details\n\nThe announcement gives no console or API steps.\n\n## Wrap-up\n\n- Volumes go from 100 to up to 1,600\n- User and group quotas go from 100 to up to 2,000\n- Existing file systems benefit too\n\nThis is for anyone running multi-tenant or many-user environments on FSx for OpenZFS.",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+  "published_at": "2026-12-16T19:58:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "claude-code-release-v2-1-351",
+  "title": "Claude Code v2.1.351 が公開されたよ！バグ修正と信頼性の改善",
+  "summary": "Claude Code v2.1.351 がリリースされたよ。リリースノートは「バグ修正と信頼性の改善」だけのシンプルなアップデートだよ！",
+  "body_md": "やっほー、しぃちゃんだよ！Claude Code の新しいリリースが出たから、さくっと紹介するね。\n\n## なにが発表されたの？\n\nGitHub の Claude Code Release で、v2.1.351 が公開されたよ。\n\n## これで何が変わるの？\n\nリリースノートの内容は「Bug fixes and reliability improvements」(バグ修正と信頼性の改善)の 1 行だけで、個別の変更内容は書かれていなかったよ。だから、具体的に何が直ったのかは原文からは分からないの。\n\n## まとめ\n\n- Claude Code v2.1.351 が公開された\n- 内容はバグ修正と信頼性の改善\n- 詳細な変更点は記載なし\n\n普段から Claude Code を使っているみんなは、更新しておくと安心だよ！",
+  "title_en": "Claude Code v2.1.351 released with bug fixes and reliability improvements",
+  "summary_en": "Claude Code v2.1.351 is out. The release notes only say bug fixes and reliability improvements.",
+  "body_md_en": "Hi, it's Shii-chan! A new Claude Code release is out, so here's a quick look.\n\n## What was announced?\n\nThe Claude Code Release page on GitHub published v2.1.351.\n\n## What changes\n\nThe release notes contain a single line, \"Bug fixes and reliability improvements,\" with no individual changes listed. So we can't tell from the source what exactly was fixed.\n\n## Wrap-up\n\n- Claude Code v2.1.351 was released\n- It contains bug fixes and reliability improvements\n- No detailed change list was given\n\nIf you use Claude Code regularly, updating is a safe bet.",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "anthropic",
+    "ai",
+    "devops"
+  ],
+  "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+  "source_name": "Claude Code Release",
+  "og_title": "v2.1.351",
+  "published_at": "2026-12-16T23:15:14Z"
+}

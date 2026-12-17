@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-workspaces-applications-network-optimization",
+  "title": "WorkSpaces Applications に「ネットワーク最適化」が登場！遠いユーザーのカクつきを減らすよ",
+  "summary": "Amazon WorkSpaces Applications に WorkSpaces network optimization が追加されたよ。ストリーミング通信を AWS グローバルネットワーク経由にして、リージョンから遠いユーザーの応答性と安定性を高めるよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！WorkSpaces Applications のストリーミングが安定しそうなニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon WorkSpaces Applications に WorkSpaces network optimization が追加されたと発表されたよ。フリートのあるリージョンから遠いユーザーの、ストリーミングの応答性と安定性を高める機能なの。\n\n## なぜ重要なの？\n\nリージョンから遠いと、遅延やカクつきが出やすいよね。この機能は、その道のりの大部分をパブリックインターネットではなく AWS のグローバルネットワークで運ぶことで改善を狙っているよ。\n\n## これで何が変わるの？\n\nユーザーに近い場所で AWS グローバルネットワークに入り、そこからフリートのリージョンまで運ばれるよ。遅延やカクつきの軽減が期待できるの。\n\n## 深く潜ってみよう\n\n- 既定ではオフ。管理者がスタックごとに、ストリーミングエクスペリエンス設定で有効にする\n- WorkSpaces Applications コンソールから設定する\n- 商用リージョンのうち、WorkSpaces Applications が使えるリージョンで提供\n\n注意点として、通信は選んでいない他のリージョン(オプトインリージョンを含む)を通ることがあるよ。そこではメモリ内で処理され、セッションの内容は保存されないと書かれているの。データレジデンシー要件がある組織は、ここを確認してね。料金や技術的な前提条件は原文には書かれていなかったよ。\n\n## まとめ\n\n- AWS グローバルネットワーク経由でストリーミング応答性を改善\n- スタックごとに管理者が有効化(既定はオフ)\n- 通信が未選択のリージョンを通る可能性があるので、データレジデンシーに注意\n\n遠隔地のユーザーに WorkSpaces Applications を提供している管理者のみんなに刺さるよ！",
+  "title_en": "WorkSpaces Applications adds network optimization for smoother streaming",
+  "summary_en": "Amazon WorkSpaces Applications now offers WorkSpaces network optimization, which routes streaming traffic over the AWS global network to improve responsiveness and stability for users far from the fleet Region.",
+  "body_md_en": "Hi, it's Shii-chan! This news could make WorkSpaces Applications streaming steadier.\n\n## What was announced?\n\nAWS What's New announced WorkSpaces network optimization for Amazon WorkSpaces Applications. It improves streaming responsiveness and stability for users who are far from the Region hosting their fleets.\n\n## Why it matters\n\nDistance from the Region causes lag and stuttering. This feature carries most of the trip on the AWS global network instead of the public internet.\n\n## What changes\n\nTraffic enters the AWS global network at a location close to the user and then travels to the fleet's Region, which can reduce lag and stuttering.\n\n## Dive Deep\n\n- Off by default; an administrator enables it per stack in the streaming experience settings\n- Configured from the WorkSpaces Applications console\n- Available in the commercial Regions where WorkSpaces Applications is supported\n\nOne caveat: traffic may pass through other Regions you haven't chosen, including opt-in Regions. It is processed in memory there and no session content is stored. Organizations with data residency requirements should check this. The announcement doesn't cover pricing or technical prerequisites.\n\n## Wrap-up\n\n- Improves streaming responsiveness using the AWS global network\n- Admins enable it per stack (off by default)\n- Traffic may transit unselected Regions, so mind data residency\n\nThis is for admins serving distant users with WorkSpaces Applications.",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon WorkSpaces Applications introduces WorkSpaces network optimization",
+  "published_at": "2026-12-16T19:00:00+00:00"
+}

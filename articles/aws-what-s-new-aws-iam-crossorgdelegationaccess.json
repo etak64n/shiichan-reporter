@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-iam-crossorgdelegationaccess",
+  "title": "IAM の新機能 CODA！組織をまたぐ委任とアクセスがぐっと安全で簡単に",
+  "summary": "AWS IAM に Cross Organization Delegation and Access (CODA) が登場したよ。パートナーや MSP が、顧客の複数アカウントへ、承認制で短期認証情報によりアクセスできるよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！IAM に新しい機能が来たよ、今日はこれを紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS IAM の新機能 Cross Organization Delegation and Access (CODA) が発表されたよ。AWS パートナー、MSP、中央 IT チームが、多数の顧客アカウントを安全にまとめて管理するための機能なの。\n\n## 今までどうだったの？\n\n提供側は、顧客アカウントごとに IAM ロールを手作業で用意する必要があったよ。CODA はこれを、1 回のアクセス申請と顧客の承認に置き換えるんだって。\n\n## これで何が変わるの？\n\n- 提供者が、1 アカウント・OU・組織全体へのアクセスを申請できる\n- 顧客は、要求された権限と終了日を 1 ページで確認して承認または拒否できる\n- 承認されたアカウントに、CODA が IAM ロールをデプロイする\n\n## 深く潜ってみよう\n\nアクセスと監査の仕組みはこれだよ。\n\n- 各エンジニアやエージェントには、本人の ID にひもづいた短期認証情報が、CODA のコンソールまたは API から発行される\n- 提供者と顧客の双方が、誰がいつ何にアクセスしたかを確認できる\n- 顧客の AWS CloudTrail には、提供者、委任、個々の人やエージェントがセッションごとに記録される\n- 顧客は自分のコンソールからいつでもアクセスを取り消せる\n\n想定用途は、設定後に続く、監視・セキュリティ・パッチ適用・インシデント対応といった運用作業だよ。\n\n提供はオプトイン方式で、オプトインリージョンを除く全商用リージョンで使えるの。Business Support+、Enterprise Support、Unified Operations、Partner-Led Support の顧客は追加料金なし。使うには AWS サポートに連絡する必要があるよ。\n\n## まとめ\n\n- 組織をまたぐ委任を、申請と承認で実現\n- 個人の ID にひもづく短期認証情報と、CloudTrail での可視化\n- 顧客はいつでも取り消せる\n\n複数の顧客アカウントを運用する MSP やパートナーのみんなに刺さるよ！",
+  "title_en": "IAM launches CODA for cross-organization delegation and access",
+  "summary_en": "AWS IAM now offers Cross Organization Delegation and Access (CODA). Partners, MSPs, and central IT teams request access, customers approve it, and engineers get short-lived credentials tied to their own identity.",
+  "body_md_en": "Hi, it's Shii-chan! IAM has a new feature, and I'll introduce it today.\n\n## What was announced?\n\nAWS What's New announced Cross Organization Delegation and Access (CODA), a new AWS IAM feature. It lets AWS Partners, Managed Service Providers (MSPs), and central IT teams securely manage many customer accounts at once.\n\n## The story so far\n\nProviders had to set up IAM roles by hand in each customer account. CODA replaces that with a single access request and customer approval.\n\n## What changes\n\n- A provider requests access to one account, an organizational unit, or an entire organization\n- The customer reviews each requested permission and the end date on one page, then approves or declines\n- CODA deploys the IAM roles in the approved accounts\n\n## Dive Deep\n\nHow access and auditing work:\n\n- Each engineer or agent gets short-lived credentials tied to their own identity, through the CODA console or API\n- Both provider and customer can see who accessed what and when\n- The customer's AWS CloudTrail logs the provider, the delegation, and the individual person or agent for each session\n- Customers can revoke access from their own console at any time\n\nIt targets ongoing work after setup, such as monitoring, security, patching, and incident response.\n\nCODA is opt-in and available in all commercial Regions except opt-in Regions. There is no additional charge for customers with Business Support+, Enterprise Support, Unified Operations, or Partner-Led Support. To use it, contact AWS Support.\n\n## Wrap-up\n\n- Cross-organization delegation through request and approval\n- Short-lived, identity-bound credentials and CloudTrail visibility\n- Customers can revoke at any time\n\nThis is for MSPs and partners operating many customer accounts.",
+  "emotion": "energetic",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "security",
+    "devops"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+  "published_at": "2026-12-16T23:00:00+00:00"
+}

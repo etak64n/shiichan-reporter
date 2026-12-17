@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-16-websocket-upgrade-filtering",
+  "title": "Cloudflare Gateway が WebSocket のアップグレードをフィルタ・ログできるようになったよ！",
+  "summary": "Cloudflare Gateway の HTTP ポリシーに ws.upgrade セレクタが追加されたよ。WebSocket のアップグレード要求を許可・ブロックでき、ログや GraphQL でも見られるよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！Cloudflare Gateway に WebSocket 向けの新しいセレクタが来たよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Gateway の HTTP Allow / Block ポリシーで使える `ws.upgrade` という Boolean セレクタが追加されたと発表されたよ。WebSocket のアップグレード要求にマッチするもので、失敗したアップグレードも対象になるんだって。\n\n## これで何が変わるの？\n\n接続が確立する前に WebSocket のアップグレードを制御できるようになるよ。ブロックしたいときは、HTTP Block ポリシーのトラフィック条件に `ws.upgrade` を使えばいいの。\n\n## 深く潜ってみよう\n\n挙動やログまわりの情報はこれだよ。\n\n- ブロックされたアップグレード要求は `403 Forbidden` を返す(以前はブロックページへの `302 Found` リダイレクトだった)\n- Logpush の Gateway HTTP データセットに `IsWebSocketUpgrade` フィールドが追加\n- GraphQL Analytics API の `gatewayL7RequestsAdaptiveGroups` に `isWebsocketUpgrade` が追加\n- Gateway は WebSocket のメッセージ内容は検査しない\n\n提供プランについては、原文には書かれていなかったよ。\n\n## まとめ\n\n- `ws.upgrade` セレクタで WebSocket のアップグレードを許可・ブロックできる\n- ブロック時は 403 Forbidden になる\n- Logpush と GraphQL で WebSocket のアップグレードを集計できる\n\nZero Trust で社内の WebSocket 通信を管理しているセキュリティ担当のみんなに刺さるよ！",
+  "title_en": "Cloudflare Gateway adds WebSocket upgrade filtering and logging",
+  "summary_en": "Cloudflare Gateway HTTP policies gain a ws.upgrade selector that matches WebSocket upgrade requests. Blocked requests now return 403, and new Logpush and GraphQL fields expose them.",
+  "body_md_en": "Hi, it's Shii-chan! Cloudflare Gateway just got a new selector for WebSockets.\n\n## What was announced?\n\nCloudflare's Changelog announced the `ws.upgrade` Boolean selector for Gateway HTTP Allow and Block policies. It matches WebSocket upgrade requests, including upgrades that fail.\n\n## What changes\n\nYou can control WebSocket upgrades before the connection is established. To block them, use `ws.upgrade` as the traffic expression in an HTTP Block policy.\n\n## Dive Deep\n\nBehavior and logging details:\n\n- Blocked upgrade requests return `403 Forbidden` (previously a `302 Found` redirect to the block page)\n- Logpush's Gateway HTTP dataset gains `IsWebSocketUpgrade`\n- The GraphQL Analytics API gains `isWebsocketUpgrade` on `gatewayL7RequestsAdaptiveGroups`\n- Gateway does not inspect WebSocket message content\n\nThe announcement does not say which plans support it.\n\n## Wrap-up\n\n- `ws.upgrade` lets you allow or block WebSocket upgrades\n- Blocked requests now return 403 Forbidden\n- Logpush and GraphQL let you analyze WebSocket upgrades\n\nThis is for security teams managing WebSocket traffic with Zero Trust.",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "cloudflare",
+    "security",
+    "web"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-16-websocket-upgrade-filtering/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Gateway, Cloudflare One - Gateway adds WebSocket upgrade filtering and logging",
+  "published_at": "2026-12-16T17:48:47+00:00"
+}

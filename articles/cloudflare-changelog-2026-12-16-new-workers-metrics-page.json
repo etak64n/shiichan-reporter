@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-16-new-workers-metrics-page",
+  "title": "Workers の Metrics タブが作り直されたよ！ランタイム指標とカスタムビュー",
+  "summary": "Cloudflare Workers の Metrics タブが刷新されて、コールドスタートや GC 時間などのランタイム指標、ロケーション別の健全性、SQL API のデータを使ったカスタムダッシュボードが使えるようになったよ！",
+  "body_md": "やっほー、しぃちゃんだよ！Workers の Metrics タブが大きく進化したよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Workers の Metrics タブの再構築が発表されたよ。新しいランタイム指標、ロケーションの洞察、フィルタ、SQL ベースのチャート、保存できるカスタムビューが入っているの。\n\n## これで何が変わるの？\n\nWorker の性能を、これまでより深く、自分好みの見せ方で確認できるようになるよ。すべての Worker で使えて、Cloudflare ダッシュボードで Worker を開くだけだよ。\n\n## 深く潜ってみよう\n\n新しい Runtime セクションの指標はこれだよ。\n\n- 起動時間: 新しい isolate の起動時にスクリプトの評価に使った CPU 時間\n- コールドスタート: 新しい isolate を起動した呼び出し\n- ガベージコレクション時間: V8 の GC にかかった時間と、CPU 時間に占める割合\n- フル GC: mark-compact の回数(増えるとメモリ圧迫のサイン)\n\n呼び出しは、HTTP、JS RPC、キュー、アラーム、Cron Trigger に分けて見られるよ。Workers Logs を有効にしていれば、よく出るエラーメッセージも見られるの。\n\nほかの新機能はこれだよ。\n\n- ロケーション別の健全性: データセンターごとのリクエスト数、エラー率、P99 CPU 時間。例では SFO だけエラー率 2.4% で目立っていた\n- データセンター、呼び出しステータス、HTTP レスポンスステータスで、組み込みパネルをまとめてフィルタ\n- すべてのパネルが SQL API を参照するので、Workers Logs、トレース、Durable Objects の呼び出し、Workers Analytics Engine のデータを並べてチャート化できる(独自の SQL も書ける)\n- パネルを並べ替え・サイズ変更・削除して、ビューとして保存。ビューはアカウント単位で、全 Worker とチームメンバーで共有され、既定にもできる\n\n## まとめ\n\n- コールドスタートや GC などのランタイム指標が見られる\n- データセンター別の異常を見つけやすい\n- SQL API のデータでカスタムダッシュボードを作って保存できる\n\nWorkers の性能チューニングや運用をしているみんなに刺さるよ！",
+  "title_en": "The rebuilt Workers Metrics tab brings runtime metrics and custom views",
+  "summary_en": "The Workers Metrics tab was rebuilt with runtime metrics such as cold starts and garbage collection, per-location health, and SQL-based custom dashboards with saved views.",
+  "body_md_en": "Hi, it's Shii-chan! The Workers Metrics tab just got a big upgrade.\n\n## What was announced?\n\nCloudflare's Changelog announced a rebuilt Workers Metrics tab, with new runtime metrics, location insights, filters, SQL-based charts, and saved custom views.\n\n## What changes\n\nYou can look at your Worker's performance in more depth and arrange it your way. It is available for all Workers; open any Worker in the Cloudflare dashboard.\n\n## Dive Deep\n\nThe new Runtime section tracks:\n\n- Startup time: CPU time spent evaluating your script when a new isolate starts\n- Cold starts: invocations that started a new isolate\n- Garbage collection time: time V8 spends collecting garbage and its share of CPU time\n- Full garbage collections: a count of mark-compact collections, where a rising count can indicate memory pressure\n\nYou can break invocations down by HTTP, JS RPC, queues, alarms, and Cron Triggers. With Workers Logs enabled, you can see your most common error messages.\n\nOther additions:\n\n- Location health: requests, error rate, and P99 CPU time per data center. In the example, SFO has a 2.4% error rate\n- Filter all built-in panels at once by data center, invocation status, or HTTP response status\n- Every panel reads from the SQL API, so you can chart Workers Logs, traces, Durable Objects invocations, and Workers Analytics Engine data, or write your own SQL\n- Rearrange, resize, and remove panels, then save the layout as a view. Views belong to your account, work on every Worker, are shared with teammates, and can be your default\n\n## Wrap-up\n\n- Runtime metrics like cold starts and GC are visible\n- Per-data-center issues are easier to spot\n- You can build and save custom dashboards from SQL API data\n\nThis is for anyone tuning and operating Workers.",
+  "emotion": "energetic",
+  "importance": 4,
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "devops"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-16-new-workers-metrics-page/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Workers - More data and custom views in the rebuilt Workers Metrics tab",
+  "published_at": "2026-12-16T21:36:26+00:00"
+}

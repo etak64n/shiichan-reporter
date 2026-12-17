@@ -1,0 +1,20 @@
+{
+  "slug": "openai-news-perfectted",
+  "title": "PerfectTed が ChatGPT・Codex・API で抹茶ビジネスを加速！OpenAI の導入事例",
+  "summary": "抹茶ブランド PerfectTed が、ChatGPT、Codex、OpenAI API を使って創造性の発揮、業務の自動化、チームの拡大を進めている事例だよ。イベント業務で約 600 時間を創出したんだって！",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は OpenAI の導入事例を紹介するね。\n\n## なにが発表されたの？\n\nOpenAI News で、PerfectTed の導入事例が公開されたよ。PerfectTed は、抹茶をコーヒーのように身近にしたい、欧州と英国の飲料ブランドなの。ChatGPT、Codex、OpenAI API を使っているんだって。\n\n## なぜ重要なの？\n\n食品・飲料の会社が、AI を全社で使って業務を変えている実例だよ。開発者だけでなく、マーケや調達のメンバーまで使っているのがポイントだね。\n\n## これで何が変わるの？\n\n原文で紹介されている使い方はこれだよ。\n\n- 創業者の意思決定の壁打ち相手として ChatGPT を使い、イベント用の 3D プリントステージも 4 日で設計\n- マーケティングで、クリエイティブ案とビジュアルのモックアップを作成\n- 調達担当が、手描きスケッチを供給元向けの技術図面に変換\n- OpenAI API でサンプリング依頼を集めて提案するエージェントを作り、Codex で倉庫・物流ツールにつなげた\n- 米国ローンチ向けの市場調査や、梱包・メディアの提案\n\n## 深く潜ってみよう\n\n全社展開の仕組みとして、新入社員が実際の業務課題を技術で解く支援、毎日の技術オフィスアワー、毎週のオートメーションチャンピオン会を挙げているよ。チャンピオンのネットワークは組織の 10% をカバーしているの。\n\n成果の数字はこれだよ。\n\n- イベント業務の自動化で約 600 時間を創出\n- 2026 年の ChatGPT の利用が 84,000 回超で、1 月から 11 月にかけて 2 倍以上に増加\n- キャンペーンの計画と実行が、数か月ではなく数週間で可能に\n- 撮影計画ごとに最大 100 点のビジュアルモックアップ\n\n会社は約 90 人で、50,000 か所以上、50 か国超で販売しているよ。\n\n## まとめ\n\n- PerfectTed が ChatGPT、Codex、OpenAI API を全社で活用\n- イベント業務で約 600 時間を創出、キャンペーンは数週間で実行\n- チャンピオン制度で社内に定着させている\n\nAI の全社導入の進め方を知りたい、ビジネス側のみんなに刺さるよ！",
+  "title_en": "PerfectTed uses ChatGPT, Codex, and the API to scale its matcha business",
+  "summary_en": "An OpenAI customer story about matcha brand PerfectTed, which uses ChatGPT, Codex, and the OpenAI API to boost creativity, automate workflows, and scale its team, freeing about 600 hours in events work.",
+  "body_md_en": "Hi, it's Shii-chan! Today I'm sharing an OpenAI customer story.\n\n## What was announced?\n\nOpenAI News published a customer story about PerfectTed, a Europe and UK beverage brand that wants to make matcha as accessible as coffee. It uses ChatGPT, Codex, and the OpenAI API.\n\n## Why it matters\n\nIt is a real example of a food and beverage company using AI across the whole business, not only in engineering but also in marketing and procurement.\n\n## What changes\n\nUses described in the story:\n\n- ChatGPT as a thought partner for founder decisions, and for designing a custom 3D-printed event stage on four days' notice\n- Marketing creative ideas and visual mock-ups\n- A procurement manager turning hand-drawn sketches into technical drawings for a supplier\n- An OpenAI API agent that collects sampling requests and recommends actions, with Codex connecting approved requests to warehousing and logistics tools\n- Market research and packaging and media recommendations for the US launch\n\n## Dive Deep\n\nTo spread adoption, the company helps new starters solve a real business problem with technology, runs daily tech office hours, and holds weekly automation champion sessions. The champions network covers 10% of the organisation.\n\nResults:\n\n- About 600 hours returned to events work through automation\n- Over 84,000 ChatGPT interactions in 2026 so far, more than doubling between January and November\n- Campaigns planned and executed in weeks rather than months\n- Up to 100 visual mock-ups per shoot plan\n\nThe company has about 90 staff and sells in more than 50,000 locations across over 50 countries.\n\n## Wrap-up\n\n- PerfectTed uses ChatGPT, Codex, and the OpenAI API company-wide\n- About 600 hours saved in events work, and campaigns run in weeks\n- A champions network helps adoption stick\n\nThis is for business teams curious about rolling out AI across a company.",
+  "emotion": "happy",
+  "importance": 1,
+  "tags": [
+    "openai",
+    "ai",
+    "business"
+  ],
+  "source_url": "https://openai.com/business/customer-stories/perfectted",
+  "source_name": "OpenAI News",
+  "og_title": "PerfectTed is making AI everyone’s advantage",
+  "published_at": "2026-12-17T12:57:02+00:00"
+}
