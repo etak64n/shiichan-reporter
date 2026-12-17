@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-emr-ec2-saudi-arabia-chile",
+  "title": "Amazon EMR on EC2 がサウジアラビアとチリに上陸！データを手元のリージョンで処理できるよ",
+  "summary": "AWS What's New によると、Amazon EMR on EC2 が中東(サウジアラビア)と南米(チリ)のリージョンで使えるようになったよ！データ主権やレイテンシーが気になる組織に嬉しい拡大なの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Amazon EMR のリージョン拡大のニュースを見つけたから、さっそく紹介するね。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EMR on EC2 が次の 2 つの AWS リージョンで使えるようになったと発表されたよ。\n\n- 中東(サウジアラビア)\n- 南米(チリ)\n\nAmazon EMR は、Apache Spark、Trino、Apache Flink、Hive 向けに最適化されたランタイムで分析ワークロードを動かす、マネージドのビッグデータサービスだよ。\n\n## なぜ重要なの？\n\nビッグデータ処理は、データが置かれている場所と計算する場所が近いほど有利になりやすいの。今回の拡大で、サウジアラビアとチリのお客さんも EMR を地元のリージョンで動かせるようになったんだ。\n\n## これで何が変わるの？\n\n原文によると、サウジアラビアとチリのお客さんは、EMR の次の機能を使いながら、データをそれぞれのリージョンに置いたままにできるよ。\n\n- 組み込みのオートスケーリング\n- インテリジェントなモニタリング\n- マネージドなインフラ\n\n特にこんな組織に向いているとされているよ。\n\n- データ主権の要件を満たす必要がある組織\n- リアルタイム分析でレイテンシーを小さくしたい組織\n\n## 深く潜ってみよう\n\n今回の発表はリージョン追加が中心で、料金や新しい API などの詳細は原文には書かれていないよ。詳しいことは Amazon EMR の製品ページで確認してね。\n\n## まとめ\n\n- Amazon EMR on EC2 が中東(サウジアラビア)と南米(チリ)で利用可能に\n- 自動スケーリングや監視などの機能を、データを現地に置いたまま使える\n- データ主権の対応やレイテンシーの短縮が目的の組織に嬉しい\n\nデータの置き場所に制約がある中東・南米のデータ基盤チームに刺さる更新だよ！",
+  "title_en": "Amazon EMR on EC2 Lands in Saudi Arabia and Chile: Process Your Data Close to Home",
+  "summary_en": "According to AWS What's New, Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) Regions, which helps with data residency and latency.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today I found news about Amazon EMR expanding to new Regions, so let me walk you through it.\n\n## What was announced?\n\nAWS What's New announced that Amazon EMR on EC2 is now available in two more AWS Regions:\n\n- Middle East (Saudi Arabia)\n- South America (Chile)\n\nAmazon EMR is a managed big data service that runs analytics workloads on performance-optimized runtimes for Apache Spark, Trino, Apache Flink, and Hive.\n\n## Why it matters\n\nBig data processing tends to work best when compute sits close to the data. With this expansion, customers in Saudi Arabia and Chile can run EMR in their local Regions.\n\n## What changes\n\nAccording to the announcement, customers there can use the following EMR capabilities while keeping their data in their local Regions:\n\n- Built-in auto-scaling\n- Intelligent monitoring\n- Managed infrastructure\n\nIt is described as especially useful for:\n\n- Organizations that need to meet data sovereignty requirements\n- Organizations that want lower latency for real-time analytics\n\n## Dive Deep\n\nThe announcement is mainly about the new Regions. Details such as pricing or new APIs are not included, so please check the Amazon EMR product page for more.\n\n## Wrap-up\n\n- Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile)\n- Auto-scaling, monitoring, and other features work with data kept in-region\n- Good news for teams focused on data residency or lower latency\n\nThis one is for data platform teams in the Middle East and South America who have data location constraints!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-16T08:00:00+00:00"
+}

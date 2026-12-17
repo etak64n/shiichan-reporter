@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-rds-db2-cloudwatch-database-insights",
+  "title": "Amazon RDS for Db2 が CloudWatch Database Insights に対応！負荷の原因をひと目で追えるよ",
+  "summary": "AWS What's New によると、Amazon RDS for Db2 が CloudWatch Database Insights の Standard と Advanced モードに対応したよ。データベース負荷や待機イベント、トップ SQL を 1 つの画面で見られるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Db2 を使っているみんなに嬉しい監視まわりのニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS for Db2 が Amazon CloudWatch Database Insights の Standard モードと Advanced モードをサポートしたと発表されたよ。\n\nRDS for Db2 のインスタンスを 1 つの画面で監視できて、次の項目の専用ダッシュボードが用意されているよ。\n\n- データベースの負荷\n- 待機イベント\n- トップ SQL\n- OS メトリクス\n\n## これで何が変わるの？\n\nパフォーマンス問題を見つけて直すまでが速くなるよ。モードごとの違いはこうだよ。\n\n- Standard: データベースの負荷と、その主な原因を見るための基本的なパフォーマンス監視\n- Advanced: Standard に加えて、設定したしきい値より長く走るクエリを見つける遅い SQL クエリの監視や、インスタンス全体をまたぐフリート監視\n\n## 深く潜ってみよう\n\n- 設定: DB インスタンス単位で、オン・オフとモードの選択ができる\n- 方法: AWS Management Console、AWS CLI、RDS API\n- オンにすると、既定ではインスタンス上のすべてのデータベースを監視する\n- 提供範囲: すべての商用リージョンと GovCloud リージョン\n- 料金: Amazon CloudWatch の料金ページを参照\n\n## まとめ\n\n- RDS for Db2 が CloudWatch Database Insights の Standard / Advanced に対応\n- 負荷・待機イベント・トップ SQL・OS メトリクスを 1 画面で確認できる\n- インスタンス単位でコンソール・CLI・API から切り替えられる\n\nDb2 のパフォーマンスチューニングをしているみんなに刺さる更新だよ！",
+  "title_en": "Amazon RDS for Db2 Now Supports CloudWatch Database Insights",
+  "summary_en": "According to AWS What's New, Amazon RDS for Db2 now supports CloudWatch Database Insights in Standard and Advanced modes, with dashboards for database load, wait events, top SQL, and OS metrics.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's some monitoring news for everyone using Db2.\n\n## What was announced?\n\nAWS What's New announced that Amazon RDS for Db2 now supports Amazon CloudWatch Database Insights in Standard and Advanced modes.\n\nYou can monitor your RDS for Db2 instances in one view, with curated dashboards for:\n\n- Database load\n- Wait events\n- Top SQL\n- Operating system metrics\n\n## What changes\n\nYou can find and fix performance problems faster. The modes differ like this:\n\n- Standard: core performance monitoring to see database load and its main causes\n- Advanced: adds slow SQL query monitoring, which finds queries that run longer than a threshold you set, plus fleet-wide monitoring across your instances\n\n## Dive Deep\n\n- Setup: turn Database Insights on or off, and choose the mode, at the DB instance level\n- Methods: AWS Management Console, AWS CLI, or RDS API\n- When on, it monitors every database on the instance by default\n- Availability: all Commercial and GovCloud Regions\n- Pricing: see the Amazon CloudWatch pricing page\n\n## Wrap-up\n\n- RDS for Db2 supports CloudWatch Database Insights Standard and Advanced\n- Load, wait events, top SQL, and OS metrics are in one view\n- Switch per instance from the console, CLI, or API\n\nThis one is for anyone tuning Db2 performance!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-17T08:09:00+00:00"
+}

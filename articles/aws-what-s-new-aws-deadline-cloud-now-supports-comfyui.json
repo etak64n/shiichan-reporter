@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-deadline-cloud-now-supports-comfyui",
+  "title": "AWS Deadline Cloud が ComfyUI に対応！生成 AI のワークフローをレンダーファームに投げられるよ",
+  "summary": "AWS What's New によると、AWS Deadline Cloud に ComfyUI 用の submitter が登場したよ。ComfyUI のワークフローをレンダージョブとして送って、大量の生成ジョブを並列で回せるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は生成 AI をたくさん回したい人に嬉しいニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Deadline Cloud が ComfyUI に対応したと発表されたよ。ComfyUI のワークフローを、Deadline Cloud にレンダージョブとして送れる新しい submitter が使えるようになったの。\n\nDeadline Cloud は、視覚効果・アニメーション・プロダクトデザイン・シミュレーション・ゲームなど、計算量の多い作業向けのフルマネージドサービスだよ。\n\n## これで何が変わるの？\n\nComfyUI submitter を使うと、アーティストは ComfyUI から直接、生成 AI の画像・動画ワークフローを送信して、Deadline Cloud 上で大規模に実行できるよ。\n\n- モデルファイルと入力アセットを自動で集めて、ジョブアタッチメントとしてアップロードしてくれる\n- 大量の生成ジョブを並列で処理できる\n- ローカルのワークステーションを占有しなくて済む\n- 自前でレンダーファームのインフラを管理しなくていい\n\n## 深く潜ってみよう\n\n- 提供範囲: Deadline Cloud が使えるすべての AWS リージョン\n- 参考: AWS Deadline Cloud の ComfyUI ドキュメントと、Deadline Cloud for ComfyUI の GitHub リポジトリ\n\n料金などの細かい情報は原文には書かれていないよ。\n\n## まとめ\n\n- ComfyUI のワークフローをレンダージョブとして Deadline Cloud に送れる\n- モデルや入力アセットは自動でアップロードされる\n- ローカル環境を塞がずに、大量の生成ジョブを並列実行できる\n\nComfyUI で画像や動画をたくさん作るスタジオやクリエイターに刺さる更新だよ！",
+  "title_en": "AWS Deadline Cloud Now Supports ComfyUI: Send Generative AI Workflows to the Render Farm",
+  "summary_en": "According to AWS What's New, AWS Deadline Cloud has a new ComfyUI submitter that sends ComfyUI workflows as render jobs, so you can run large batches of generative jobs in parallel.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's good news for anyone who wants to run lots of generative AI jobs.\n\n## What was announced?\n\nAWS What's New announced that AWS Deadline Cloud now supports ComfyUI, with a new submitter that sends ComfyUI workflows to Deadline Cloud as render jobs.\n\nDeadline Cloud is a fully managed service for compute-intensive work such as visual effects, animation, product design, simulation, and gaming.\n\n## What changes\n\nWith the ComfyUI submitter, artists can submit generative AI image and video workflows directly from ComfyUI and run them at scale on Deadline Cloud.\n\n- Model files and input assets are collected automatically and uploaded as job attachments\n- Large batches of generative jobs can run in parallel\n- Local workstations are not tied up\n- You do not need to manage your own render farm infrastructure\n\n## Dive Deep\n\n- Availability: all AWS Regions where Deadline Cloud is available\n- References: the AWS Deadline Cloud documentation for ComfyUI and the Deadline Cloud for ComfyUI GitHub repository\n\nPricing and other fine details are not in the announcement.\n\n## Wrap-up\n\n- Send ComfyUI workflows to Deadline Cloud as render jobs\n- Models and input assets are uploaded automatically\n- Run big batches in parallel without blocking local machines\n\nThis one is for studios and creators who make lots of images and videos with ComfyUI!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Deadline Cloud now supports ComfyUI",
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

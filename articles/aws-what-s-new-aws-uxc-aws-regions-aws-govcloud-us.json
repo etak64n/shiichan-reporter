@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-uxc-aws-regions-aws-govcloud-us",
+  "title": "AWS User Experience Customization が GovCloud (US) に対応！アカウントの色やコンソール表示を変えられるよ",
+  "summary": "AWS What's New によると、AWS User Experience Customization(UXC)が GovCloud (US-East / US-West) で使えるようになったよ。アカウントの色や表示するサービス・リージョンを管理者が設定できるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は管理コンソールを使いやすくする機能が GovCloud にも来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS User Experience Customization(UXC)が AWS GovCloud (US-East) と AWS GovCloud (US-West) で使えるようになったと発表されたよ。\n\n## これで何が変わるの？\n\nUXC では、アカウント管理者が次のことをできるよ。\n\n- カスタムのアカウントカラーを設定する\n- AWS Management Console で、権限のあるユーザーに表示するサービスを制御する\n- 同じく、表示するリージョンを制御する\n\n今どのアカウントで作業しているかが分かりやすくなって、使えるリソースも見つけやすくなるんだって。\n\n## 深く潜ってみよう\n\n- 設定場所: コンソールの Unified Settings にある Account settings タブで、アカウントカラー・Visible services・Visible Regions を設定\n- プログラムから: AWS CLI、AWS SDK、AWS CloudFormation でも管理できる\n- 料金: 追加料金なし\n\n詳しくは UXC のドキュメントと API リファレンス、GovCloud (US) ユーザーガイドの AWS Management Console の項目を見てね。\n\n## まとめ\n\n- UXC が GovCloud (US-East / US-West) で利用可能に\n- アカウントの色と、表示するサービス・リージョンを管理できる\n- 追加料金なしで、CLI・SDK・CloudFormation からも設定可能\n\n複数アカウントを運用しているアカウント管理者のみんなに刺さる更新だよ！",
+  "title_en": "AWS User Experience Customization Comes to GovCloud (US): Custom Account Colors and Console Views",
+  "summary_en": "According to AWS What's New, AWS User Experience Customization (UXC) is now available in AWS GovCloud (US-East) and (US-West), letting administrators set an account color and choose visible services and Regions.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A feature that makes the management console friendlier has arrived in GovCloud.\n\n## What was announced?\n\nAWS What's New announced that AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions.\n\n## What changes\n\nWith UXC, account administrators can:\n\n- Set a custom account color\n- Control which services appear in the AWS Management Console for authorized users\n- Control which Regions appear in the console\n\nThis makes it easier for users to identify the account they are working in and find the resources available to them.\n\n## Dive Deep\n\n- Where to configure: the account color, Visible services, and Visible Regions settings are in Unified Settings, on the Account settings tab\n- Programmatic management: AWS CLI, AWS SDKs, or AWS CloudFormation\n- Pricing: no additional charge\n\nSee the UXC documentation, the API Reference, and the AWS Management Console section of the AWS GovCloud (US) User Guide for details.\n\n## Wrap-up\n\n- UXC is available in GovCloud (US-East and US-West)\n- Manage the account color and visible services and Regions\n- No extra charge, and configurable via CLI, SDKs, and CloudFormation\n\nThis one is for administrators who run multiple accounts!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+  "source_name": "AWS What's New",
+  "og_title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-17T17:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-lambda-layers-resource-tags-abac",
+  "title": "AWS Lambda のレイヤーがタグと ABAC に対応！レイヤーごとまとめて権限管理できるよ",
+  "summary": "AWS What's New によると、AWS Lambda でレイヤーが独立した AWS リソースになって、タグと属性ベースのアクセス制御(ABAC)が使えるようになったよ。追加料金なしで全リージョンで使えるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Lambda のレイヤー管理がすっきりするニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Lambda がレイヤーを AWS リソースとしてサポートしたと発表されたよ。レイヤーはレイヤーバージョンの親という位置づけになったの。\n\nプラットフォームチームやセキュリティチームは、次のことができるようになったよ。\n\n- レイヤーの作成・表示・更新・削除\n- レイヤーへのタグ付け\n- 属性ベースのアクセス制御(ABAC)を含む IAM ポリシーによる、レイヤーとレイヤーバージョンの権限管理\n\n## 今までどうだったの？\n\nこれまでレイヤーバージョンは、共有された名前空間にある単独のリソースだったの。だから、レイヤーバージョンを 1 つずつ個別に管理する必要があったし、タグもタグベースのポリシーも使えなかったんだ。\n\n## これで何が変わるの？\n\n- レイヤーの中でレイヤーバージョンを管理できる\n- レイヤーとそのすべてのレイヤーバージョンを、1 回の操作で共有・削除できる\n- レイヤーにタグを付けて、タグベースのポリシーでレイヤーとバージョンへのアクセスを制御できる\n\n## 深く潜ってみよう\n\n- 管理方法: AWS Lambda コンソール、AWS CLI、AWS SDK、AWS CloudFormation\n- 提供範囲: Lambda が使えるすべての AWS リージョン\n- 料金: 追加料金なし\n- 互換性: 既存のレイヤーバージョンや公開ワークフローは変更なしで動き続ける\n\nタグベースのポリシーを使うには、先にレイヤーを作成する必要があるよ。詳しくは Lambda Developer Guide の「Creating and managing a layer」を見てね。\n\n## まとめ\n\n- Lambda のレイヤーが親リソースになり、バージョンをまとめて扱える\n- タグと ABAC でレイヤーのアクセスを制御できる\n- 追加料金なし、既存のワークフローはそのまま\n\n共有レイヤーをたくさん運用しているプラットフォーム担当のみんなに刺さる更新だよ！",
+  "title_en": "AWS Lambda Layers Now Support Tags and ABAC: Manage Permissions Per Layer",
+  "summary_en": "According to AWS What's New, AWS Lambda layers are now a first-class AWS resource with tags and attribute-based access control (ABAC), available in all Lambda Regions at no extra charge.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news makes Lambda layer management much tidier.\n\n## What was announced?\n\nAWS What's New announced that AWS Lambda now supports layers as an AWS resource. A layer is now the parent of its layer versions.\n\nPlatform and security teams can now:\n\n- Create, view, update, and delete a layer\n- Tag a layer\n- Use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions\n\n## The story so far\n\nBefore, layer versions existed as standalone resources in a shared namespace. You had to manage each layer version individually, and they did not support tags or tag-based policies.\n\n## What changes\n\n- You manage layer versions within a layer\n- You can share or delete a layer and all of its versions in one operation\n- You can tag layers and use tag-based policies to control access to a layer and its versions\n\n## Dive Deep\n\n- How to manage: AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation\n- Availability: all AWS Regions where Lambda is available\n- Pricing: no additional charge\n- Compatibility: existing layer versions and publishing workflows keep working with no changes\n\nTo use tag-based policies, create the layer first. See \"Creating and managing a layer\" in the Lambda Developer Guide for details.\n\n## Wrap-up\n\n- Layers are now parent resources that group their versions\n- Tags and ABAC can control layer access\n- No extra charge, and existing workflows are untouched\n\nThis one is for platform folks who run lots of shared layers!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+  "tags": [
+    "aws",
+    "serverless",
+    "security"
+  ],
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

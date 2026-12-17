@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-customer-persist-flow-attributes",
+  "title": "Amazon Connect Customer に persisted flow attributes が登場！本人確認の結果を使い回せるよ",
+  "summary": "AWS What's New によると、Amazon Connect Customer が persisted flow attributes に対応したよ。顧客の確認結果などを一度取得すれば、同じやり取りの中でフローやモジュールをまたいで再利用できるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Amazon Connect のフロー作りが楽になるニュースを紹介するね。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer が persisted flow attributes(永続化されたフロー属性)をサポートしたと発表されたよ。\n\n顧客の本人確認の結果のような情報を一度だけ取得して、同じやり取りの間、カスタマーエクスペリエンスのフローやモジュールをまたいで再利用できるようになる機能なの。\n\n## なぜ重要なの？\n\nコンタクトセンターのフローは、複数のフローやモジュールに分かれることが多いよね。確認結果などを何度も取り直さずに済むのは、フロー設計をシンプルにするうえで嬉しいポイントだよ。\n\n## 深く潜ってみよう\n\n原文に書かれているのは次のことだけだよ。\n\n- 使い方の詳細は Connect Customer Administrator Guide の persisted flow attributes の項目に載っている\n- Amazon Connect Customer が使えるすべての AWS リージョンで利用できる\n\n仕様の細かい部分は原文からは分からないので、設計に使うときは管理者ガイドを確認してね。\n\n## まとめ\n\n- 顧客の確認結果などを一度取得して、フローとモジュールをまたいで再利用できる\n- 利用できるのは同じやり取りの間\n- Amazon Connect Customer が使えるすべてのリージョンで利用可能\n\nConnect のフローを設計・運用しているみんなに刺さる更新だよ！",
+  "title_en": "Amazon Connect Customer Adds Persisted Flow Attributes: Reuse Verification Results Across Flows",
+  "summary_en": "According to AWS What's New, Amazon Connect Customer now supports persisted flow attributes, so you can capture information such as a verification result once and reuse it across flows and modules in the same interaction.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's news that makes building Amazon Connect flows easier.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now supports persisted flow attributes.\n\nYou can capture information such as a customer verification result once, and reuse it across your customer experience flows and modules during the same interaction.\n\n## Why it matters\n\nContact center flows are often split into multiple flows and modules. Not having to re-collect the same result again and again helps keep flow design simpler.\n\n## Dive Deep\n\nThe announcement says only the following:\n\n- Details are in the persisted flow attributes section of the Connect Customer Administrator Guide\n- It is available in all AWS Regions where Amazon Connect Customer is available\n\nFiner specifications are not in the announcement, so check the administrator guide when you design with it.\n\n## Wrap-up\n\n- Capture a result once and reuse it across flows and modules\n- Reuse applies during the same interaction\n- Available in all Regions where Amazon Connect Customer is available\n\nThis one is for anyone designing and running Connect flows!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now supports persisted flow attributes",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-mwaa-provisioned-aws-govcloud",
+  "title": "Amazon MWAA の Provisioned 環境が GovCloud (US) に登場！Airflow を規制の厳しい環境でも使えるよ",
+  "summary": "AWS What's New によると、Amazon MWAA Provisioned 環境が AWS GovCloud (US-East / US-West) で使えるようになったよ。既に使える MWAA Serverless に加わる形なの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Airflow のマネージドサービスが GovCloud に広がるニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Managed Workflows for Apache Airflow(Amazon MWAA)の Provisioned 環境が、AWS GovCloud (US-East) と AWS GovCloud (US-West) で使えるようになったと発表されたよ。\n\n両リージョンでは、Amazon MWAA Serverless がすでに利用できていて、そこに Provisioned が加わった形なの。\n\n## なぜ重要なの？\n\n政府機関や規制の厳しい業界が、AWS GovCloud (US) で Apache Airflow を使って、大規模にワークフローを調整できるようになるよ。\n\n## 深く潜ってみよう\n\nGovCloud (US) で Provisioned 環境を作る方法は次の 4 つだよ。\n\n- AWS Management Console\n- AWS CLI\n- AWS SDK\n- AWS CloudFormation\n\n詳しくは Regions FAQ、GovCloud (US) 上の MWAA のドキュメント、MWAA のドキュメントを見てね。\n\n## まとめ\n\n- MWAA Provisioned 環境が GovCloud (US-East / US-West) で利用可能に\n- 既存の MWAA Serverless と並んで選べる\n- コンソール・CLI・SDK・CloudFormation で作成できる\n\nGovCloud で Airflow を動かしたい政府機関や規制業界のみんなに刺さる更新だよ！",
+  "title_en": "Amazon MWAA Provisioned Environments Arrive in AWS GovCloud (US) for Regulated Airflow Workloads",
+  "summary_en": "According to AWS What's New, Amazon MWAA Provisioned environments are now available in AWS GovCloud (US-East) and (US-West), joining MWAA Serverless in both Regions.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today a managed Airflow service expands into GovCloud.\n\n## What was announced?\n\nAWS What's New announced that Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West).\n\nAmazon MWAA Serverless is already available in both Regions, and Provisioned now joins it.\n\n## Why it matters\n\nGovernment agencies and regulated industries can orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow.\n\n## Dive Deep\n\nYou can create Provisioned environments in GovCloud (US) with:\n\n- AWS Management Console\n- AWS CLI\n- AWS SDKs\n- AWS CloudFormation\n\nSee the Regions FAQ, the Amazon MWAA in AWS GovCloud (US) page, and the Amazon MWAA documentation for more.\n\n## Wrap-up\n\n- MWAA Provisioned environments are available in GovCloud (US-East and US-West)\n- You can choose it alongside MWAA Serverless\n- Create environments via console, CLI, SDKs, or CloudFormation\n\nThis one is for government and regulated teams that want Airflow in GovCloud!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-17T18:00:00+00:00"
+}

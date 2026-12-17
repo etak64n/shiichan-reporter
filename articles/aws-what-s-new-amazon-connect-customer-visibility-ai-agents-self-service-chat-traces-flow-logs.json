@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs",
+  "title": "Amazon Connect Customer の AI エージェント、チャットでも思考の軌跡が見えるよ！",
+  "summary": "AWS What's New によると、Amazon Connect Customer がセルフサービスチャットでも AI エージェントのトレースとフローログを見られるようになったよ。推論やツール呼び出し、エラーまで追えるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は AI エージェントの中身を覗けるニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer が、セルフサービスのチャットでも AI エージェントのトレースとフローログを提供するようになったと発表されたよ。\n\n## 今までどうだったの？\n\nこの体験は音声ではすでに提供されていて、今回それがチャットのコンタクトにも広がった形なの。\n\n## これで何が変わるの？\n\nマネージャーは Connect の UI で、トレースとフローログを、次のものと並べて確認できるよ。\n\n- トランスクリプト\n- 評価\n- 会話インサイト\n\nそれぞれのトレースには、次の情報が表示されるよ。\n\n- どの AI エージェントが会話を担当したか\n- エージェントの推論\n- 呼び出したツール\n- 発生したエラー\n\n## 深く潜ってみよう\n\n原文の例では、AI エージェントが顧客のリクエストを解決できなかったとき、マネージャーがステップごとのトレースを見て、原因を切り分けられると紹介されているよ。\n\n- 問題が AI エージェントに会話が渡る前に始まっていたのか\n- エージェントの推論が誤っていたのか\n- 間違ったパラメーターでツールを呼んだのか\n- タイムアウトしたのか\n\n提供範囲は、Amazon Connect Customer の AI Agents が使えるすべての AWS リージョンだよ。料金は Amazon Connect Customer の料金ページで確認してね。\n\n## まとめ\n\n- チャットのセルフサービスでも AI エージェントのトレースとフローログが見られる\n- 推論・ツール呼び出し・エラーを追える\n- 失敗の原因を、手前のフロー・推論・ツール呼び出し・タイムアウトに切り分けられる\n\nAI エージェントを運用・改善しているコンタクトセンターのみんなに刺さる更新だよ！",
+  "title_en": "Amazon Connect Customer Shows AI Agent Traces and Flow Logs for Self-Service Chat",
+  "summary_en": "According to AWS What's New, Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat, showing reasoning, tool calls, and errors.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news lets you peek inside your AI agents.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now provides AI agent traces and flow logs for self-service chat interactions.\n\n## The story so far\n\nThis experience already existed for voice. Now it extends to chat contacts.\n\n## What changes\n\nManagers can view traces and flow logs in the Connect UI alongside:\n\n- Transcripts\n- Evaluations\n- Conversational insights\n\nEach trace shows:\n\n- Which AI agents handled the conversation\n- Their reasoning\n- The tools they invoked\n- Any errors\n\n## Dive Deep\n\nThe announcement gives an example: if an AI agent fails to resolve a request, a manager can review the step-by-step trace to see whether:\n\n- The issue started before the conversation reached the AI agent\n- The agent reasoned incorrectly\n- It called a tool with bad parameters\n- It timed out\n\nIt is available in all AWS Regions where Amazon Connect Customer AI Agents are supported. Check the Amazon Connect Customer pricing page for costs.\n\n## Wrap-up\n\n- AI agent traces and flow logs now cover self-service chat\n- You can follow reasoning, tool calls, and errors\n- You can narrow down failures to earlier flow, reasoning, tool calls, or timeouts\n\nThis one is for contact center teams running and improving AI agents!",
+  "emotion": "thinking",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-17T18:00:00+00:00"
+}

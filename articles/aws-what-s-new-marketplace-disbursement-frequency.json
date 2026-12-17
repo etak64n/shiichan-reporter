@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-marketplace-disbursement-frequency",
+  "title": "AWS Marketplace の入金頻度を 2〜14 日で自由に設定できるようになったよ！",
+  "summary": "AWS What's New によると、AWS Marketplace の出品者が入金(disbursement)の頻度を 2〜14 日ごとに設定できるようになったよ。これまでは毎日か毎月の 2 択だったの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は AWS Marketplace で商品を売っている人に嬉しいニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Marketplace の出品者が、入金(disbursement)の頻度を 2〜14 日ごとのカスタム頻度で設定できるようになったと発表されたよ。\n\n## 今までどうだったの？\n\nこれまで選べたのは、毎日か毎月のスケジュールだけだったの。\n\n## これで何が変わるの？\n\nカスタム頻度を使うと、毎日払いに切り替えなくても、キャッシュフローをもっと自分でコントロールできるよ。自社の経理プロセス、たとえば口座の突き合わせをするタイミングに入金を合わせることもできるんだって。\n\n例えば、頻度に 5 を選ぶと 5 日ごとに入金されるよ。\n\n## 深く潜ってみよう\n\n- 各スケジュール日に、前回の入金以降に買い手から回収した資金が入金される\n- スケジュールはいつでも変更できる\n- 既存の毎日・毎月のスケジュールはそのまま引き継がれる\n\n設定は次の手順だよ。\n\n- AWS Partner Central コンソールにサインインする\n- Settings の下の Disbursements を選ぶ\n- Disbursement schedule でカスタム頻度を選ぶ\n\n詳しくは AWS Marketplace Seller Guide の「Managing disbursements」を見てね。\n\n## まとめ\n\n- 入金頻度を 2〜14 日ごとに設定可能(以前は毎日か毎月のみ)\n- 経理の締めや突き合わせに合わせられる\n- 既存の設定は変わらず、スケジュールはいつでも変更できる\n\nMarketplace の出品者や、その経理担当のみんなに刺さる更新だよ！",
+  "title_en": "AWS Marketplace Sellers Can Now Pick a Custom Disbursement Frequency of 2 to 14 Days",
+  "summary_en": "According to AWS What's New, AWS Marketplace sellers can now set disbursements to every 2 to 14 days. Until now, only daily or monthly schedules were available.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here's good news for people who sell on AWS Marketplace.\n\n## What was announced?\n\nAWS What's New announced that AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days.\n\n## The story so far\n\nUntil now, sellers could choose only a daily or monthly schedule.\n\n## What changes\n\nA custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts.\n\nFor example, a seller who chooses 5 receives a disbursement every 5 days.\n\n## Dive Deep\n\n- On each scheduled date, funds collected from buyers since the last disbursement are paid out\n- Sellers can change their schedule at any time\n- Existing daily and monthly schedules carry over unchanged\n\nTo set it up:\n\n- Sign in to the AWS Partner Central console\n- Choose Disbursements under Settings\n- Choose a custom frequency under Disbursement schedule\n\nSee \"Managing disbursements\" in the AWS Marketplace Seller Guide for more.\n\n## Wrap-up\n\n- Disbursement frequency can be set to every 2 to 14 days (previously daily or monthly only)\n- You can align it with your reconciliation and finance processes\n- Existing settings stay as they are, and you can change the schedule any time\n\nThis one is for Marketplace sellers and their finance teams!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+  "tags": [
+    "aws",
+    "business"
+  ],
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

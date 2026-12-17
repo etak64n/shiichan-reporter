@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-partner-central-disbursement-settings",
+  "title": "Partner Central に Disbursements ページが登場！Marketplace の銀行口座設定がここでできるよ",
+  "summary": "AWS What's New によると、AWS Partner Central に新しい Disbursements ページができて、Marketplace 出品者が銀行口座や入金方法を管理できるようになったよ。これまでは AMMP でしか設定できなかったの。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は AWS Marketplace 出品者向けの管理画面のニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Partner Central に新しい Disbursements ページができて、AWS Marketplace の出品者が銀行口座と入金方法を管理できるようになったと発表されたよ。\n\n## 今までどうだったの？\n\nこれまで、これらの設定は AWS Marketplace Management Portal(AMMP)でしか管理できなかったの。\n\n## これで何が変わるの？\n\nDisbursements ページでは、次のことができるよ。\n\n- 銀行口座を追加する\n- 各口座が受け取る通貨を選ぶ\n- 通貨を口座の間で移す\n- 入金スケジュールを設定する\n\n既存の設定はそのまま引き継がれるよ。\n\n## 深く潜ってみよう\n\n使い始めるには、AWS Partner Central コンソールにサインインして、Settings の下の Disbursements を選ぶだけだよ。詳しくは AWS Marketplace Seller Guide の「Managing disbursements」を見てね。\n\n## まとめ\n\n- Partner Central に Disbursements ページが追加された\n- 銀行口座・受け取り通貨・入金スケジュールを管理できる\n- 既存の設定は変わらない\n\nMarketplace の出品者や経理担当のみんなに刺さる更新だよ！",
+  "title_en": "AWS Partner Central Adds a Disbursements Page for Marketplace Bank Account Settings",
+  "summary_en": "According to AWS What's New, AWS Partner Central has a new Disbursements page where Marketplace sellers can manage bank accounts and disbursement methods, which used to be possible only in AMMP.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is about a management screen for AWS Marketplace sellers.\n\n## What was announced?\n\nAWS What's New announced that AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central.\n\n## The story so far\n\nUntil now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).\n\n## What changes\n\nOn the Disbursements page, sellers can:\n\n- Add bank accounts\n- Choose the currencies each account receives\n- Move currencies between accounts\n- Set their disbursement schedule\n\nExisting settings carry over unchanged.\n\n## Dive Deep\n\nTo get started, sign in to the AWS Partner Central console and choose Disbursements under Settings. See \"Managing disbursements\" in the AWS Marketplace Seller Guide for details.\n\n## Wrap-up\n\n- Partner Central now has a Disbursements page\n- Manage bank accounts, currencies, and schedules there\n- Existing settings are unchanged\n\nThis one is for Marketplace sellers and their finance teams!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+  "tags": [
+    "aws",
+    "business"
+  ],
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

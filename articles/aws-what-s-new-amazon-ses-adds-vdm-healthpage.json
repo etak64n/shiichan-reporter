@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ses-adds-vdm-healthpage",
+  "title": "Amazon SES の Virtual Deliverability Manager にヘルスページ登場！到達率を 0〜100 点でチェックできるよ",
+  "summary": "AWS What's New によると、Amazon SES の VDM に健全性スコア(0〜100)と改善提案を表示するヘルスページが追加されたよ。修正を自動で適用する設定もできるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日はメール配信の健康診断みたいな機能のニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Simple Email Service(SES)の Virtual Deliverability Manager(VDM)に、新しくヘルスページが追加されたと発表されたよ。\n\nヘルスページでは、アカウントごとに 0 から 100 までの健全性スコアが表示されて、スコアを下げている推奨事項も一緒に見られるよ。\n\n## 今までどうだったの？\n\nヘルスページは、既存の Advisor ページを更新する形で追加されたの。到達率の問題を見つける段階から、実際に対処する段階へ進みやすくするのが狙いだよ。\n\n## これで何が変わるの？\n\n- 健全性スコアはカテゴリごとに内訳が分かる\n- 各推奨事項には、その根拠となる証拠が表示される\n- 提案された修正がある場合は、それも一緒に表示される\n\n## 深く潜ってみよう\n\n修正の適用方法は 2 つから選べるよ。\n\n- SES に修正を自動で適用させる\n- 適用前に 1 件ずつ内容を確認する\n\n修正が適用されると、SES はアカウントを再チェックして、問題が見つからなくなった時点で推奨事項を「修正済み」にしてくれるよ。\n\n利用できるのは、SES が使えるすべての AWS 商用リージョンと AWS GovCloud リージョンだよ。\n\n## まとめ\n\n- VDM にヘルスページが追加され、0〜100 の健全性スコアを確認できる\n- 推奨事項には根拠と、可能なら修正案が付く\n- 自動適用か確認してから適用かを選べる\n\nメールの到達率を守りたい運用担当のみんなに刺さる更新だよ！",
+  "title_en": "Amazon SES Virtual Deliverability Manager Gets a Health Page with a 0 to 100 Score",
+  "summary_en": "According to AWS What's New, Amazon SES Virtual Deliverability Manager now has a health page showing an account health score from 0 to 100 and the recommendations that lower it, with optional automatic fixes.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is like a health checkup for your email sending.\n\n## What was announced?\n\nAWS What's New announced a new health page in Virtual Deliverability Manager (VDM) for Amazon Simple Email Service (SES).\n\nIt gives each account a health score from 0 to 100 and shows the recommendations that lower it.\n\n## The story so far\n\nThe health page updates the existing Advisor page. It aims to help you move from spotting a deliverability issue to acting on it.\n\n## What changes\n\n- The health score is broken into categories\n- Each recommendation shows the evidence behind it\n- Where a fix is available, it is shown as well\n\n## Dive Deep\n\nYou can choose how fixes get applied:\n\n- Let SES apply fixes automatically\n- Review each fix before it is applied\n\nAfter a fix is applied, SES rechecks the account and marks the recommendation as fixed once the issue no longer appears.\n\nIt is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available.\n\n## Wrap-up\n\n- VDM gets a health page with a 0 to 100 health score\n- Recommendations come with evidence and, when possible, a proposed fix\n- You choose between automatic fixes and manual review\n\nThis one is for operations folks who care about email deliverability!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
+  "tags": [
+    "aws",
+    "devops"
+  ],
+  "published_at": "2026-12-17T08:00:00+00:00"
+}
