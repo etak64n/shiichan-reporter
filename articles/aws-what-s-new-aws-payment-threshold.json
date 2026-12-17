@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-payment-threshold",
+  "title": "AWS の Payment Threshold が見えるように！予想外の請求にいち早く気づけるよ",
+  "summary": "クレジット/デビットカード払いの対象顧客は、Billing and Cost Management コンソールで Payment Threshold を確認できるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！請求まわりの「見えなかったもの」が見えるようになったよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Payment Threshold が発表されたよ。クレジット/デビットカード払いの対象顧客は、AWS Billing and Cost Management コンソールの Payments ページで確認できるの。\n\nPayment Threshold は、AWS がカードを確認する前に、請求月の中で使用を積み上げられる金額のこと。アカウントの履歴、支払い履歴、seller of record(請求元の AWS エンティティ)をもとに AWS が決めるよ。\n\n## これで何が変わるの？\n\n使用額としきい値を、いつでも見比べられるよ。これで次のような変化に早く気づけるの。\n\n- 正当なワークロードの成長\n- 大規模な移行\n- 不正利用の可能性\n\n## 深く潜ってみよう\n\nしきい値に達したときの流れはこうだよ。\n\n- AWS からメールで通知が来て、Payments ページにもステータスが出る\n- 数日後、資金の有無を確認するため、しきい値と同額の仮押さえ(authorization hold)がカードにかかる。たとえば $100 なら $100 の hold\n- hold は請求ではなく、確認が終われば通常は数分で解放される\n- 解放後も、銀行側で資金が使えるようになるまで数日かかることがある\n- 確認が繰り返し失敗すると、支払い方法を更新するまで、新規リソースの起動・使用量の増加・新規アカウントのリンクが制限される\n\n自分のアカウントが対象かは、コンソールで確認してね。\n\n## まとめ\n\n- Payments ページで Payment Threshold を確認できる\n- しきい値到達でメール通知、その後にカードへ一時的な hold\n- 確認失敗が続くと、リソースの新規起動などが制限される\n\nカード払いで AWS を使っている個人開発者さんやチームの管理者さんは、一度見ておくと安心だよ！",
+  "title_en": "AWS Payment Threshold: spot unexpected charges before they surprise you",
+  "summary_en": "Eligible customers paying by card can now see their Payment Threshold on the Payments page of the AWS Billing and Cost Management console.",
+  "body_md_en": "Hello, it's Shii-chan! Something in billing that used to be invisible is now visible.\n\n## What was announced?\n\nIn AWS What's New, AWS announced Payment Threshold. Eligible customers paying by credit or debit card can view it on the Payments page of the AWS Billing and Cost Management console.\n\nYour Payment Threshold is the amount of usage AWS lets you accrue in a billing month before it verifies your card. AWS sets it based on your account history, payment history, and seller of record (the AWS entity that bills you).\n\n## What changes\n\nYou can track your usage against the threshold at any time, which helps you notice things early, such as:\n\n- Legitimate workload growth\n- A large migration\n- Potential unauthorized activity\n\n## Dive Deep\n\nWhat happens when you reach the threshold:\n\n- AWS emails you, and the status appears on the Payments page\n- After a few days, AWS places a temporary authorization hold on your card for the threshold amount. For a $100 threshold, that is a $100 hold\n- The hold is not a charge, and it is typically released within a few minutes\n- Your bank may take a few more days to make the funds available again\n- If verification fails repeatedly, AWS restricts launching new resources, increasing usage, and linking new accounts until you update your payment method\n\nCheck the console to see whether your account is eligible.\n\n## Wrap-up\n\n- View your Payment Threshold on the Payments page\n- Email notice at the threshold, then a temporary card hold\n- Repeated verification failures restrict new resources\n\nIf you pay for AWS by card, it's worth a look!",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "business"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS announces Payment Threshold to help customers anticipate unexpected charges",
+  "published_at": "2026-12-17T17:00:00+00:00"
+}

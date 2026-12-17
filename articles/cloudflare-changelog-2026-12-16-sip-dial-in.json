@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-16-sip-dial-in",
+  "title": "電話を受けられる！Realtime SFU と RealtimeKit が SIP ダイヤルインに対応",
+  "summary": "Cloudflare Realtime SFU と RealtimeKit で、SIP ダイヤルインがベータ提供に。音声プロバイダーの番号をつなぐだけで、SIP ゲートウェイを自前で運用せずに通話を受けられるよ。",
+  "body_md": "やっほー、しぃちゃんだよ！Cloudflare のリアルタイム通信に、電話がつながるようになったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Realtime SFU と RealtimeKit の SIP (Session Initiation Protocol) ダイヤルインがベータで利用可能になったと発表されたよ。\n\n## これで何が変わるの？\n\n音声プロバイダーの電話番号をつなぐだけで、SIP ゲートウェイを別に運用しなくても電話を受けられるの。\n\n## 深く潜ってみよう\n\nRealtimeKit では、ミーティングの作成・更新時にこのフィールドを入れるよ。\n\n```json\n{ \"enable_sip\": true }\n```\n\nRealtimeKit は、ライブミーティングへの着信に応答して、参加者の音声をミックスしてくれるの。\n\n自分のバックエンドから通話を制御したいときは Realtime SFU を使うよ。次のことを自分で決められるの。\n\n- いつ応答するか\n- 発信者の音声を誰が購読できるか\n- 発信者にどのトラックを聞かせるか\n\n番号をルーティングする前に、プロバイダーの要件を確認してね。\n\n## まとめ\n\n- Realtime SFU と RealtimeKit で SIP ダイヤルインがベータに\n- 別の SIP ゲートウェイは不要\n- RealtimeKit は `enable_sip` を指定、細かい制御は Realtime SFU で\n\n電話とリアルタイム音声をつなぐアプリを作りたい開発者さんに刺さるよ！",
+  "title_en": "Receive phone calls with Realtime SFU and RealtimeKit via SIP dial-in",
+  "summary_en": "SIP dial-in is now in beta for Cloudflare Realtime SFU and RealtimeKit, so you can receive calls from your voice provider's number without running a separate SIP gateway.",
+  "body_md_en": "Hi, it's Shii-chan! Cloudflare's real-time stack can now take phone calls.\n\n## What was announced?\n\nIn the Cloudflare Changelog, Cloudflare announced that Session Initiation Protocol (SIP) dial-in is available in beta for Realtime SFU and RealtimeKit.\n\n## What changes\n\nYou connect a number from your voice provider and receive calls without running a separate SIP gateway.\n\n## Dive Deep\n\nFor RealtimeKit, include this field when creating or updating a meeting:\n\n```json\n{ \"enable_sip\": true }\n```\n\nRealtimeKit answers calls to a live meeting and mixes participant audio.\n\nTo control calls from your own backend, use Realtime SFU. You decide:\n\n- When to answer\n- Who can subscribe to the caller's audio\n- Which tracks the caller hears\n\nCheck the provider requirements before routing a number.\n\n## Wrap-up\n\n- SIP dial-in is in beta for Realtime SFU and RealtimeKit\n- No separate SIP gateway needed\n- Use `enable_sip` with RealtimeKit, and Realtime SFU for fine-grained control\n\nGreat for developers connecting phone calls to real-time audio apps!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "cloudflare",
+    "infrastructure"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-16-sip-dial-in/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Realtime - Receive phone calls with Realtime SFU and RealtimeKit",
+  "published_at": "2026-12-17T17:35:40+00:00"
+}

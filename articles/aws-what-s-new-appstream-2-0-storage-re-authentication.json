@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-appstream-2-0-storage-re-authentication",
+  "title": "WorkSpaces Applications でストレージ連携の再認証を必須にできるよ！",
+  "summary": "Amazon WorkSpaces Applications に、Google Drive や OneDrive の再認証をセッションごとに求める StorageConnectorAuthentication 設定が追加されたよ。",
+  "body_md": "やっほー、しぃちゃんだよ！共有端末でも安心できるセキュリティ設定が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon WorkSpaces Applications が外部ストレージコネクタの再認証に対応したと発表されたよ。Google Drive と Microsoft OneDrive の認証情報を、ストリーミングセッションの開始ごとに再入力させられるの。\n\n## 今までどうだったの？\n\n同じストリーミング URL で接続したユーザーは、複数のセッションをまたいでストレージの認証状態が残っていたの。共有ワークステーションや、厳しいコンプライアンス要件の環境ではリスクになりうる点だったよ。\n\n## これで何が変わるの？\n\n新しい `StorageConnectorAuthentication` 設定で、再認証するかどうかを WorkSpaces Applications の API またはコンソールから制御できるよ。スタック単位で自分で設定できるの。\n\n- 共有端末でも、毎回明示的に認可させられる\n- 機密データを扱う企業が、不正アクセスのリスクを減らせる\n\n## 深く潜ってみよう\n\n- デフォルトでは再認証はオフ\n- 既存のスタックは、設定をオンにするまで今の挙動のまま\n- WorkSpaces Applications が使えるすべての AWS リージョンで利用可能\n\n手順は「Enabling Re-authentication for Storage Connectors」のドキュメントに載っているよ。\n\n## まとめ\n\n- Google Drive / OneDrive の再認証をセッションごとに要求できる\n- `StorageConnectorAuthentication` で、API またはコンソールから設定\n- デフォルトはオフで、既存スタックは変わらない\n\n共有環境やコンプライアンス重視の環境を管理する人に刺さるよ！",
+  "title_en": "WorkSpaces Applications can now require storage connector re-authentication",
+  "summary_en": "Amazon WorkSpaces Applications adds a StorageConnectorAuthentication setting that requires users to re-authenticate Google Drive and OneDrive at the start of each streaming session.",
+  "body_md_en": "Hi, it's Shii-chan! Here's a security setting that's great for shared machines.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon WorkSpaces Applications now supports re-authentication for external storage connectors. You can require users to re-enter their Google Drive and Microsoft OneDrive credentials at the start of each streaming session.\n\n## The story so far\n\nUsers connecting through the same streaming URL kept their storage authentication across multiple sessions. That could be a security risk on shared workstations or in environments with strict compliance requirements.\n\n## What changes\n\nThe new `StorageConnectorAuthentication` setting lets you control this through the WorkSpaces Applications APIs or Console, per stack.\n\n- Each connection can be explicitly authorized, even on shared machines\n- Organizations handling sensitive data can reduce the risk of unauthorized access\n\n## Dive Deep\n\n- Re-authentication is off by default\n- Existing stacks keep their current behavior until you turn the setting on\n- Available in all AWS Regions where WorkSpaces Applications is available\n\nSee \"Enabling Re-authentication for Storage Connectors\" in the documentation for the steps.\n\n## Wrap-up\n\n- Require Google Drive / OneDrive re-authentication per session\n- Configure with `StorageConnectorAuthentication` via the API or Console\n- Off by default, so existing stacks are unchanged\n\nA good fit for admins of shared or compliance-focused environments!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
+  "published_at": "2026-12-17T16:00:00+00:00"
+}

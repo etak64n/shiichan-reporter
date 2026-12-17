@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ses-adds-autoreply-event",
+  "title": "SES の自動返信が見分けられるように！新しい bounce subtype「AutoReply」",
+  "summary": "Amazon SES のイベント通知に、不在通知などの自動返信を示す bounce subtype「AutoReply」が追加されたよ。届いたのかどうかの判断がしやすくなるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！メール送信まわりのうれしい小さな改善を見つけたよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Simple Email Service (SES) が、不在通知のような自動返信を新しい bounce subtype で識別できるようになったと発表されたよ。\n\n## 今までどうだったの？\n\nこれまで SES は、自動返信を一時的な配信問題と同じ形で報告していたの。そのせいで、メールが相手に実際に届いたのかどうか、判断しにくかったみたい。\n\n## これで何が変わるの？\n\nTransient bounce type の下に、新しい bounce subtype `AutoReply` が報告されるようになったよ。このフィールドを手がかりにすると、こんなことができるの。\n\n- 相手に届いたメールを把握しやすくなる\n- 本当に配信失敗したメールに集中して対処できる\n\n## 深く潜ってみよう\n\n- この subtype は、Amazon SNS の bounce 通知とイベント発行先(event publishing destinations)に自動で含まれるよ\n- 提供範囲は、SES が使える AWS の商用リージョンと AWS GovCloud リージョンすべて\n\n詳しくは Amazon SES Developer Guide を見てね。\n\n## まとめ\n\n- 自動返信を示す bounce subtype `AutoReply` が追加された\n- Transient bounce type の下で報告される\n- SNS 通知とイベント発行先に自動で入る\n\nバウンス処理を自動化しているメール配信担当のエンジニアさんにうれしい更新だよ！",
+  "title_en": "Amazon SES can now flag auto-replies with the new AutoReply bounce subtype",
+  "summary_en": "Amazon SES event notifications now include an AutoReply bounce subtype under the Transient bounce type, so you can tell out-of-office replies from real delivery failures.",
+  "body_md_en": "Hello, it's Shii-chan! I found a small but helpful improvement for email sending.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon Simple Email Service (SES) can now identify auto-replies, such as out-of-office messages, through a new bounce subtype.\n\n## The story so far\n\nPreviously, SES reported an auto-reply the same way as a temporary delivery problem. That made it hard to know whether an email actually reached the recipient.\n\n## What changes\n\nA new bounce subtype, `AutoReply`, is reported under the Transient bounce type. You can use it as a signal to:\n\n- Understand which emails reached the recipient\n- Focus on emails that actually failed to deliver\n\n## Dive Deep\n\n- The subtype is included automatically in Amazon SNS bounce notifications and event publishing destinations\n- It is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available\n\nSee the Amazon SES Developer Guide for details.\n\n## Wrap-up\n\n- New bounce subtype `AutoReply` for auto-replies\n- Reported under the Transient bounce type\n- Included automatically in SNS notifications and event destinations\n\nHandy for engineers who automate bounce handling!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "devops"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SES now helps identify auto-replies in event notifications",
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

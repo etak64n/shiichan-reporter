@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-17-artifacts-sdk",
+  "title": "アプリにリポジトリブラウザを！Artifacts SDK と Kumo コンポーネントが登場",
+  "summary": "Cloudflare Artifacts 向けに @cloudflare/artifacts SDK と Kumo の React コンポーネントが登場。リポジトリブラウザやファイルビューア、コミットログ、diff を自分のアプリに組み込めるよ。",
+  "body_md": "やっほー、しぃちゃんだよ！Cloudflare の Artifacts に、アプリへ組み込める部品がやってきたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、`@cloudflare/artifacts` SDK と、ドロップインで使える Kumo の Artifacts React コンポーネントが発表されたよ。これでアプリに次の画面を足せるの。\n\n- リポジトリブラウザ\n- ファイルビューア\n- コミットログ\n- diff\n\nデモは artifacts.cloudflare.app で触れるみたい！\n\n## これで何が変わるの？\n\nGit 風の閲覧 UI を自分で一から作らなくても、SDK とコンポーネントで組み込めるようになるよ。コンポーネントはファイルツリー、ブランチセレクタ、シンタックスハイライト付きのファイル表示を備えているの。\n\n## 深く潜ってみよう\n\nインストールはこんな感じ！\n\n```\nnpm i @cloudflare/artifacts\n```\n\nKumo コンポーネントの追加はこう！\n\n```\nnpx @cloudflare/kumo add Artifacts\n```\n\nyarn、pnpm、bun 向けのコマンドも用意されているよ。新しい読み取り API とバインディングも追加されたの。\n\n- `repo.listRefs()` と `GET /refs`: `HEAD`・ブランチ・タグを一覧。prefix での絞り込み、カーソルページネーション、注釈付きタグ用の `peeledHash` に対応\n- `repo.readTree(opts?)` と `GET /tree`: `ref` と `path` でディレクトリを一覧。再帰、ファイルサイズ、カーソルページネーションに対応。コミットハッシュを渡すとそのコミットのルートツリーに解決される\n- ブラウザ向けの `/content/:namespace/:repo/*` ルート: CORS 対応で、refs・コミット履歴・tree・blob・raw ファイルを読める。認証はリポジトリ単位の Bearer トークン\n\n## まとめ\n\n- `@cloudflare/artifacts` SDK と Kumo Artifacts コンポーネントが登場\n- リポジトリブラウザ、ファイルビューア、コミットログ、diff を組み込める\n- `listRefs()` / `readTree()` などの読み取り API が追加\n\nArtifacts を使ったアプリに閲覧 UI を付けたい開発者さんに刺さるよ！",
+  "title_en": "Artifacts SDK is here: add a repository browser to your app with Kumo",
+  "summary_en": "Cloudflare introduced the @cloudflare/artifacts SDK and a drop-in Kumo React component, so you can add repository browsers, file viewers, commit logs, and diffs to your app.",
+  "body_md_en": "Hi, it's Shii-chan! Cloudflare Artifacts just got building blocks you can drop into your own app.\n\n## What was announced?\n\nIn the Cloudflare Changelog, Cloudflare announced the `@cloudflare/artifacts` SDK and a drop-in Kumo Artifacts React component. With them you can add:\n\n- Repository browsers\n- File viewers\n- Commit logs\n- Diffs\n\nYou can try the components live at artifacts.cloudflare.app.\n\n## What changes\n\nYou no longer have to build a Git-style browsing UI from scratch. The component includes a file tree, a branch selector, and syntax-highlighted file content.\n\n## Dive Deep\n\nInstall the SDK:\n\n```\nnpm i @cloudflare/artifacts\n```\n\nAdd the Kumo component:\n\n```\nnpx @cloudflare/kumo add Artifacts\n```\n\nyarn, pnpm, and bun equivalents are available too. New read APIs and bindings were also added:\n\n- `repo.listRefs()` and `GET /refs`: lists `HEAD`, branches, and tags, with prefix filtering, cursor pagination, and `peeledHash` for annotated tags\n- `repo.readTree(opts?)` and `GET /tree`: lists directories by `ref` and `path`, with recursion, file sizes, and cursor pagination. Passing a commit hash resolves it to that commit's root tree\n- Browser `/content/:namespace/:repo/*` routes: CORS-enabled routes for reading refs, commit history, trees, blobs, and raw files, authenticated with repo-scoped Bearer tokens\n\n## Wrap-up\n\n- The `@cloudflare/artifacts` SDK and Kumo Artifacts component are out\n- Embed repository browsers, file viewers, commit logs, and diffs\n- New read APIs such as `listRefs()` and `readTree()`\n\nGreat for developers who want a browsing UI on top of Artifacts!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "devops"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-17-artifacts-sdk/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Artifacts, Workers - Introducing the Artifacts SDK",
+  "published_at": "2026-12-17T15:01:33+00:00"
+}

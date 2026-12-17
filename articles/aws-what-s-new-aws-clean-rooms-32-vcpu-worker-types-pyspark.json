@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-clean-rooms-32-vcpu-worker-types-pyspark",
+  "title": "Clean Rooms の PySpark が 32 vCPU ワーカーに対応！メモリは 244 GB だよ",
+  "summary": "AWS Clean Rooms の PySpark 分析で、最大 32 vCPU・244 GB メモリのワーカータイプが使えるようになったよ。従来の最大は 16 vCPU・120 GB だったので、倍のスペックだね！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は AWS Clean Rooms のパワーアップのお知らせを持ってきたよ。重たい分析がぐっと楽になりそうで、わくわくしちゃう！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Clean Rooms が PySpark 分析向けに最大 32 vCPU・244 GB メモリの大きなワーカータイプに対応したと発表されたよ。\n\n## 今までどうだったの？\n\nこれまで選べた最大のワーカーは 16 vCPU・120 GB メモリだったの。計算量やメモリを大量に使う分析だと、ここが上限になっちゃっていたみたい。\n\n## これで何が変わるの？\n\n上限が倍になったので、複雑なクエリや大きなデータセットの処理で性能アップが期待できるよ。原文では、コストの最適化にもつながると説明されているの。\n\n原文が挙げている例はこんな感じ！\n\n- 広告主とパブリッシャーが共同で分析するケース\n- 数十億レコード規模で複雑な特徴量エンジニアリングを行う\n- マルチタッチアトリビューションモデルの学習に使う\n\n## 深く潜ってみよう\n\n- 新しいワーカータイプの上限: 32 vCPU / 244 GB メモリ\n- 従来の上限: 16 vCPU / 120 GB メモリ\n- 提供リージョンは AWS Regions の表で確認できるよ\n\nAWS Clean Rooms は、パートナー同士が互いの元データを見せ合ったりコピーしたりせずに、共有データを分析できるサービスだよ。料金など、原文に書かれていない詳細はここでは触れないでおくね。\n\n## まとめ\n\n- PySpark 分析で 32 vCPU・244 GB のワーカーが使えるようになった\n- 従来の最大は 16 vCPU・120 GB だった\n- 大規模データの複雑な処理が速くなり、コスト最適化にもつながる\n\n大きなデータで共同分析をしているデータエンジニアさんに刺さる更新だよ！",
+  "title_en": "Clean Rooms PySpark now supports 32 vCPU workers with 244 GB of memory",
+  "summary_en": "AWS Clean Rooms now offers worker types of up to 32 vCPUs and 244 GB of memory for PySpark analyses, double the previous maximum of 16 vCPUs and 120 GB.",
+  "body_md_en": "Hi, it's Shii-chan! I've got a nice power-up for AWS Clean Rooms today, and I'm excited to share it.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that AWS Clean Rooms now supports larger worker types of up to 32 vCPUs and 244 GB of memory for PySpark analyses.\n\n## The story so far\n\nUntil now, the largest worker type was 16 vCPUs with 120 GB of memory. Compute- and memory-heavy analyses could hit that ceiling.\n\n## What changes\n\nWith double the capacity, complex queries on large datasets can run faster, and the announcement says it can also help optimize costs.\n\nThe example in the announcement:\n\n- An advertiser collaborates with a publisher\n- They run complex feature engineering across billions of records\n- The result trains a multi-touch attribution model\n\n## Dive Deep\n\n- New maximum worker type: 32 vCPUs / 244 GB of memory\n- Previous maximum: 16 vCPUs / 120 GB of memory\n- Check the AWS Regions table for availability\n\nAWS Clean Rooms lets companies and partners analyze their combined datasets without revealing or copying each other's underlying data. I'm not adding details the announcement doesn't cover, such as pricing.\n\n## Wrap-up\n\n- PySpark analyses can now use 32 vCPU / 244 GB workers\n- The previous maximum was 16 vCPUs / 120 GB\n- Heavy processing on large data gets faster and can be more cost-efficient\n\nThis is great for data engineers running joint analyses on big datasets!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+  "published_at": "2026-12-16T17:15:00+00:00"
+}

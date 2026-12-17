@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-17-emergency-waf-release",
+  "title": "WAF 緊急リリース！Managed Ruleset に情報漏えい検知が追加されたよ",
+  "summary": "Cloudflare Managed Ruleset に「Generic Rules - Information Disclosure」の新しい検知が緊急リリースされたよ。アクションは Block だよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！WAF の緊急リリースが出ていたから、さくっと紹介するね。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、2026-12-17 の WAF Emergency Release が公開されたよ。Cloudflare Managed Ruleset に新しい検知が追加されたの。\n\n## これで何が変わるの？\n\n追加された検知の内容はこれだよ。\n\n- Ruleset: Cloudflare Managed Ruleset\n- Rule ID: 末尾 `79d4c0a8`\n- 説明: Generic Rules - Information Disclosure\n- 以前のアクション: なし(新規の検知)\n- 新しいアクション: Block\n\n新しい検知なので、以前のアクションはないよ。\n\n## 深く潜ってみよう\n\n原文に書かれているのは上の表の内容だけで、検知の詳しい仕組みや対象は載っていないの。気になる人は、ダッシュボードで該当ルールを確認してみてね。\n\n## まとめ\n\n- 2026-12-17 の WAF 緊急リリース\n- Managed Ruleset に Information Disclosure の新規検知が追加\n- アクションは Block\n\nCloudflare の Managed Ruleset を使っているセキュリティ担当さんは、チェックしておいてね！",
+  "title_en": "WAF emergency release: new Information Disclosure detection in the Managed Ruleset",
+  "summary_en": "Cloudflare shipped an emergency WAF release adding a new Generic Rules - Information Disclosure detection to the Cloudflare Managed Ruleset, with the action set to Block.",
+  "body_md_en": "Hi, it's Shii-chan! There's a WAF emergency release out, so here's a quick summary.\n\n## What was announced?\n\nIn the Cloudflare Changelog, the WAF Emergency Release for 2026-12-17 was published. It adds a new detection to the Cloudflare Managed Ruleset.\n\n## What changes\n\nThe new detection:\n\n- Ruleset: Cloudflare Managed Ruleset\n- Rule ID: ending in `79d4c0a8`\n- Description: Generic Rules - Information Disclosure\n- Previous action: N/A (it's a new detection)\n- New action: Block\n\n## Dive Deep\n\nThe announcement only contains the details above. It doesn't describe how the detection works or what it targets, so check the rule in your dashboard if you want more.\n\n## Wrap-up\n\n- WAF emergency release for 2026-12-17\n- New Information Disclosure detection in the Managed Ruleset\n- Action: Block\n\nIf you use the Cloudflare Managed Ruleset, give it a look!",
+  "emotion": "thinking",
+  "importance": 3,
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-17-emergency-waf-release/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - WAF Emergency Release - 2026-12-17",
+  "published_at": "2026-12-17T15:21:36+00:00"
+}

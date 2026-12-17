@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-17-edge-log-delivery-more-datasets",
+  "title": "Edge Log Delivery が 27 データセット対応！Zero Trust ログも直送できるよ",
+  "summary": "Cloudflare の Edge Log Delivery が 27 の Logpush データセットに対応し、Gateway や Access などの Zero Trust ログも扱えるようになったよ。",
+  "body_md": "みんな、しぃちゃんだよ！ログ配信の対応範囲がぐんと広がったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Edge Log Delivery が 27 の Logpush データセットに対応したと発表されたよ。Edge Log Delivery は、Cloudflare のエッジから送信先へ直接ログを送る仕組みなの。\n\n## これで何が変わるの？\n\nLogpush と比べると、バッチが小さく、遅延が低いのが特徴だよ。その低遅延配信が、より多くのログで使えるようになったの。\n\n## 深く潜ってみよう\n\n対応した Zero Trust データセットはこれ！\n\n- Gateway の DNS・HTTP・Network ログ\n- Access requests\n- Browser Isolation の user actions\n- Digital Experience Monitoring (DEX) tests\n\nそのほかの対応データセットはこちら。\n\n- DNS logs\n- Spectrum events\n- Page Shield events\n- Workers Trace Events\n\n使い方はこうだよ。\n\n- ダッシュボード: Logpush ジョブの作成時に Advanced Options を開き、Log delivery method が表示されたら Edge を選ぶ\n- API: ジョブ作成時に `\"kind\": \"edge\"` を指定する\n\n全リストは Supported datasets のページで確認できるよ。\n\n## まとめ\n\n- Edge Log Delivery が 27 データセットに対応\n- Zero Trust ログ(Gateway、Access、Browser Isolation、DEX)も対象\n- API では `\"kind\": \"edge\"` で指定\n\nログを低遅延で SIEM などに流したいセキュリティ・運用担当さんに刺さる更新だよ！",
+  "title_en": "Edge Log Delivery now supports 27 datasets, including Zero Trust logs",
+  "summary_en": "Cloudflare's Edge Log Delivery now supports 27 Logpush datasets, including Zero Trust logs such as Gateway and Access.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Log delivery just got a lot broader.\n\n## What was announced?\n\nIn the Cloudflare Changelog, Cloudflare announced that Edge Log Delivery now supports 27 Logpush datasets. Edge Log Delivery sends logs directly from Cloudflare's edge to your destination.\n\n## What changes\n\nCompared to Logpush, it delivers smaller batches with lower latency, and now more of your logs can use it.\n\n## Dive Deep\n\nNewly supported Zero Trust datasets:\n\n- Gateway DNS, HTTP, and Network logs\n- Access requests\n- Browser Isolation user actions\n- Digital Experience Monitoring (DEX) tests\n\nOther supported datasets:\n\n- DNS logs\n- Spectrum events\n- Page Shield events\n- Workers Trace Events\n\nHow to use it:\n\n- Dashboard: expand Advanced Options when you create a Logpush job, and if Log delivery method appears, select Edge\n- API: set `\"kind\": \"edge\"` when you create the job\n\nSee the Supported datasets page for the full list.\n\n## Wrap-up\n\n- Edge Log Delivery supports 27 datasets\n- Zero Trust logs (Gateway, Access, Browser Isolation, DEX) are included\n- Use `\"kind\": \"edge\"` in the API\n\nGreat for security and ops folks who want low-latency logs!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-17-edge-log-delivery-more-datasets/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "logpush, Logs - Edge Log Delivery supports 27 datasets, including Zero Trust logs",
+  "published_at": "2026-12-17T15:37:58+00:00"
+}

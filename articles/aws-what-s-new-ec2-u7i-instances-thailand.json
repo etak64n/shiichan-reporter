@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-u7i-instances-thailand",
+  "title": "EC2 U7i-8TB がタイ・リージョンに上陸！メモリ 8 TiB の巨大インスタンスだよ",
+  "summary": "Amazon EC2 High Memory U7i-8TB(u7i-8tb.112xlarge)が Asia Pacific (Thailand) リージョンで使えるようになったよ。8 TiB の DDR5 メモリと 448 vCPU を搭載しているの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は超ビッグなメモリのインスタンスが、新しいリージョンに来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 High Memory U7i-8TB インスタンス(u7i-8tb.112xlarge)が AWS Asia Pacific (Thailand) リージョンで利用可能になったと発表されたよ。\n\n## これで何が変わるの？\n\nタイ・リージョンで、インメモリ DB のような大容量メモリが必要なワークロードを動かせるようになったの。原文では、SAP HANA、Oracle、SQL Server のようなミッションクリティカルなインメモリデータベースに向いていると紹介されているよ。\n\n## 深く潜ってみよう\n\nU7i は AWS 第 7 世代のインスタンスで、カスタムの第 4 世代 Intel Xeon Scalable プロセッサー(Sapphire Rapids)を搭載しているよ。U7i-8TB のスペックはこれ！\n\n- メモリ: 8 TiB の DDR5\n- vCPU: 448\n- Amazon EBS 帯域: 最大 100 Gbps(データのロードやバックアップが速くなる)\n- ネットワーク帯域: 100 Gbps(ENA Express に対応)\n\n## まとめ\n\n- u7i-8tb.112xlarge がタイ・リージョンで使えるようになった\n- 8 TiB メモリ・448 vCPU・100 Gbps ネットワーク\n- SAP HANA などのインメモリ DB 向け\n\nタイ・リージョンで大規模なインメモリ DB を動かしたい人に刺さる発表だよ！",
+  "title_en": "EC2 High Memory U7i-8TB lands in the Thailand Region with 8 TiB of memory",
+  "summary_en": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) Region, with 8 TiB of DDR5 memory and 448 vCPUs.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Some very big-memory instances just arrived in a new Region.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) Region.\n\n## What changes\n\nYou can now run memory-hungry workloads in the Thailand Region. The announcement says these instances suit mission-critical in-memory databases such as SAP HANA, Oracle, and SQL Server.\n\n## Dive Deep\n\nU7i is part of the AWS 7th generation, powered by custom fourth generation Intel Xeon Scalable processors (Sapphire Rapids). The U7i-8TB specs:\n\n- Memory: 8 TiB of DDR5\n- vCPUs: 448\n- Amazon EBS bandwidth: up to 100 Gbps, for faster data loading and backups\n- Network bandwidth: 100 Gbps, with ENA Express support\n\n## Wrap-up\n\n- u7i-8tb.112xlarge is now available in the Thailand Region\n- 8 TiB memory, 448 vCPUs, 100 Gbps networking\n- Aimed at in-memory databases such as SAP HANA\n\nIf you need to run large in-memory databases in Thailand, this one's for you!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+  "published_at": "2026-12-16T22:00:00+00:00"
+}
