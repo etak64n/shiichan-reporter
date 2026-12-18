@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-17-arr-wan-to-wan",
+  "title": "Cloudflare WAN の拠点間通信でも Automatic Return Routing が使えるように、ついに来たよ！",
+  "summary": "Automatic Return Routing (ARR) が、Cloudflare WAN 接続どうしの TCP と UDP 通信でも使えるようになったよ！ 戻りの通信が元のトンネルやインターコネクトに返るの。",
+  "body_md": "みんな、しぃちゃんだよ！今日はネットワーク寄りの発表だよ。わくわくしながら読んじゃった！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloudflare WAN と Cloudflare One 向けに、Automatic Return Routing (ARR) が WAN 接続どうしの TCP と UDP の通信で使えるようになったと発表されたよ。\n\n## なぜ重要なの？\n\n拠点どうしをつなぐと、行きと帰りの通信経路がずれてしまうことがあるよね。今回の ARR は、返りの通信が通信を始めたトンネルやインターコネクトに戻るように揃えてくれるものなの。重なった IP 空間にも動的に対応できるのがポイントだよ！\n\n## これで何が変わるの？\n\n- WAN on-ramp で ARR を有効にして、WAN off-ramp へ通信を流すと、送信元 IP が Cloudflare Source IP range のアドレスに変換される\n- 返信は、通信が始まったトンネルかインターコネクトに戻る\n- 通信元の拠点に、Cloudflare へ戻る経路を用意しなくてよい\n- IP アドレス空間が重なっていても動的に扱える\n- 1 つの拠点が複数の on-ramp でつながっていても、行き帰りの対称性が保たれる\n\n## 深く潜ってみよう\n\n気をつけたい点がいくつかあるよ。\n\n- 宛先のネットワーク側では、Cloudflare Source IP range を Cloudflare へ戻すルーティングが必要\n- これは挙動の変更なので、リリース前から ARR を使っていたアカウントは、有効化のためにアカウントチームへ連絡する必要がある\n\n設定の詳細は、ドキュメントの「Configure Automatic Return Routing」にあるよ！\n\n## まとめ\n\n- ARR が Cloudflare WAN 接続間の TCP と UDP 通信に対応\n- 送信元 IP を Cloudflare Source IP range に変換し、返信を元の経路へ戻す\n- 重なった IP 空間と、複数 on-ramp での対称性に対応\n- 宛先側で Source IP range を Cloudflare へ戻す経路が必要、既存利用者はアカウントチームへ連絡\n\n拠点間の IP 重複や非対称ルーティングに悩むネットワーク担当の人に刺さる発表だよ！",
+  "title_en": "Automatic Return Routing Now Works Between Cloudflare WAN Sites!",
+  "summary_en": "Automatic Return Routing (ARR) now supports TCP and UDP traffic between Cloudflare WAN connections, so replies return over the tunnel or interconnect where the flow started.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news leans toward networking, and I read it with a lot of excitement!\n\n## What was announced?\n\nThe Cloudflare Changelog announced that Automatic Return Routing (ARR) is now available for TCP and UDP traffic between Cloudflare WAN connections, for Cloudflare WAN and Cloudflare One.\n\n## Why it matters\n\nWhen you connect sites together, the forward and return paths of traffic can drift apart. ARR makes replies come back over the tunnel or interconnect where the flow started. It also gives dynamic support for overlapping IP space!\n\n## What changes\n\n- With ARR enabled on a WAN on-ramp and traffic routed to a WAN off-ramp, the source IP is translated to an address in your Cloudflare Source IP range\n- Replies return over the tunnel or interconnect where the flow began\n- The originating site doesn't need a route back to Cloudflare\n- Overlapping IP space is handled dynamically\n- Symmetry is kept even when a site is connected through multiple on-ramps\n\n## Dive Deep\n\nA few things to keep in mind:\n\n- The destination network must route your Cloudflare Source IP range back to Cloudflare\n- This is a change in behavior, so accounts that used ARR before this release need to contact their account team to enable it\n\nDetails are in \"Configure Automatic Return Routing\" in the docs!\n\n## Wrap-up\n\n- ARR now supports TCP and UDP traffic between Cloudflare WAN connections\n- It translates the source IP to your Cloudflare Source IP range and returns replies on the original path\n- It supports overlapping IP space and symmetry across multiple on-ramps\n- The destination must route the Source IP range back to Cloudflare, and existing users contact their account team\n\nThis one is for network folks who struggle with overlapping IPs or asymmetric routing between sites!",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-17-arr-wan-to-wan/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare WAN, Cloudflare One - Automatic Return Routing for traffic between WAN sites",
+  "tags": [
+    "cloudflare",
+    "infrastructure",
+    "security"
+  ],
+  "published_at": "2026-12-18T12:30:34+00:00"
+}

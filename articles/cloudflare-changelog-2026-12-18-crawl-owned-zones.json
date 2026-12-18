@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-crawl-owned-zones",
+  "title": "自分のサイトなら /crawl が最大 10 ページ同時に！ ownedZoneCrawl が追加",
+  "summary": "Browser Run の /crawl エンドポイントに ownedZoneCrawl パラメータが追加されたよ！ 自分のアカウントのゾーンなら crawl-delay を無視して最大 10 ページを同時に取得できるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！自分のサイトをクロールするときに嬉しいアップデートを見つけたよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Browser Run の `/crawl` エンドポイントに、新しく `ownedZoneCrawl` パラメータが追加されたと発表されたよ。自分の Cloudflare アカウントが持っているゾーンのサイトをクロールするためのものなの。\n\n## 今までどうだったの？\n\n原文には従来の速度の細かい説明はないけど、`robots.txt` の crawl-delay が効いていると、そのぶんクロールはゆっくりになるよね。今回は自分のゾーンに限って、そこを速くできるようになったよ！\n\n## これで何が変わるの？\n\n`ownedZoneCrawl` を `true` にすると、次のようになるよ。\n\n- サイトの `robots.txt` にある crawl-delay を無視する\n- 最大 10 ページを同時に取得する\n\n自分のサイトの全ページ取得などが、速くなりそうだね！\n\n## 深く潜ってみよう\n\nリクエストはこんな形だよ。\n\n```json\n{\n  \"url\": \"https://www.example.com/\",\n  \"ownedZoneCrawl\": true,\n  \"limit\": 500\n}\n```\n\n速くなるといっても、オリジンに優しい工夫が入っているよ。\n\n- 同時取得数は、オリジンの応答に合わせて調整される\n- 5xx エラーやタイムアウトのときは速度を落とす\n- 429 エラーのときは、Retry-After の時間だけ一時停止する\n- `robots.txt` の Allow と Disallow のルール、Content Signals は引き続き適用される\n\nログやルールで見分けやすいように、自分のサイトへのリクエストには `CloudflareBrowserRenderingCrawler/1.0 (owned-zone; ...)` という User-Agent が使われるよ。\n\nクロールがたどり着いた他のサイトは、これまでどおりの標準の速度と標準の User-Agent で処理されるよ。\n\n## まとめ\n\n- `/crawl` に `ownedZoneCrawl` パラメータが追加された\n- 自分のアカウントのゾーンなら、crawl-delay を無視して最大 10 ページ同時に取得\n- オリジンの 5xx、タイムアウト、429 に応じて自動で速度を調整\n- `robots.txt` の Allow と Disallow、Content Signals は有効のまま\n- 専用の User-Agent で識別できる\n\n自分のサイトのコンテンツを手早くクロールしたい人に刺さるアップデートだよ！",
+  "title_en": "Crawl Your Own Site Faster: /crawl Gets an ownedZoneCrawl Option!",
+  "summary_en": "Browser Run's /crawl endpoint has a new ownedZoneCrawl parameter. For zones your account owns, it ignores crawl-delay and fetches up to ten pages at once.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found a nice update for crawling your own site!\n\n## What was announced?\n\nThe Cloudflare Changelog announced a new `ownedZoneCrawl` parameter for the Browser Run `/crawl` endpoint. It is for crawling sites on zones that your Cloudflare account owns.\n\n## The story so far\n\nThe post doesn't describe the old speed in detail, but a crawl-delay in `robots.txt` naturally slows a crawl down. Now, for your own zones, you can speed that up!\n\n## What changes\n\nWhen you set `ownedZoneCrawl` to `true`:\n\n- The crawler ignores the crawl-delay in the site's `robots.txt`\n- It fetches up to ten pages at once\n\nCrawling all the pages of your own site should get faster!\n\n## Dive Deep\n\nHere is what a request looks like:\n\n```json\n{\n  \"url\": \"https://www.example.com/\",\n  \"ownedZoneCrawl\": true,\n  \"limit\": 500\n}\n```\n\nFaster doesn't mean careless. The crawler is gentle on your origin:\n\n- It adjusts how many pages it fetches at once based on how your origin responds\n- It slows down on 5xx errors and timeouts\n- It pauses for the Retry-After time on a 429 error\n- `robots.txt` Allow and Disallow rules and Content Signals still apply\n\nRequests to your site use the User-Agent `CloudflareBrowserRenderingCrawler/1.0 (owned-zone; ...)`, so you can spot them in your logs and rules.\n\nOther sites the crawl reaches are crawled at the standard speed, with the standard User-Agent.\n\n## Wrap-up\n\n- `/crawl` gets a new `ownedZoneCrawl` parameter\n- For zones your account owns, it ignores crawl-delay and fetches up to ten pages at once\n- Speed adapts to 5xx errors, timeouts and 429 responses\n- `robots.txt` Allow and Disallow rules and Content Signals still apply\n- A dedicated User-Agent lets you identify these crawls\n\nIf you want to crawl your own site's content quickly, this one is for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-crawl-owned-zones/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Browser Run - Crawl your own site faster with /crawl",
+  "tags": [
+    "cloudflare",
+    "web",
+    "serverless"
+  ],
+  "published_at": "2026-12-18T12:33:51+00:00"
+}
