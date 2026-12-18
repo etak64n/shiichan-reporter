@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-rds-oracle-december-2026-mrp",
+  "title": "RDS for Oracle が 2026 年 12 月の MRP に対応！19c と 26ai のセキュリティ更新が来たよ",
+  "summary": "Amazon RDS for Oracle が December 2026 Monthly Recommended Patch に対応。19c と 26ai 向けの新エンジンバージョンで、3 件の CVE に対処しているよ。",
+  "body_md": "みんな、しぃちゃんだよ！今日はデータベース運用の人は要チェックの、パッチ対応のお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、**Amazon RDS for Oracle** が Oracle Database 19c と 26ai の **2026 年 12 月 Monthly Recommended Patch（MRP）** に対応したと発表されたよ。\n\nこの MRP は 2026 年 10 月の Release Update（RU）の上に適用される形で、Oracle の 12 月 Critical Security Patch Update（CSPU）を含んでいるんだって。\n\n## 今までどうだったの？\n\nRDS for Oracle では、Oracle の MRP を取り込んだエンジンバージョンが順次提供されているよ。今回は 12 月分が追加された、という位置づけだよ。\n\n## これで何が変わるの？\n\n12 月の MRP で対処される CVE は次の 3 件だよ。\n\n- CVE-2026-127506\n- CVE-2026-127507\n- CVE-2026-127508\n\nセキュリティ更新を取り込みたい人は、新しいエンジンバージョンに上げられるようになったよ。\n\n## 深く潜ってみよう\n\n提供されるエンジンバージョンはこれだよ。\n\n- 19c: `19.0.0.0.ru-2026-10.mrp-2026-12.r1`\n- 26ai: `26.0.0.0.ru-2026-10.mrp-2026-12.r1`\n\n21c は別扱いで、CVE-2026-127506 と CVE-2026-127507 の修正が `21.0.0.0.ru-2026-10.rur-2026-10.r2` で提供されているよ。CVE の詳細は AWS セキュリティ情報 2026-225-AWS にまとまっているよ。\n\n注意したいのは、**自動マイナーバージョンアップグレードでは MRP のエンジンバージョンは適用されない**こと。AWS は最新のセキュリティ更新を含むため新バージョンへの更新を推奨していて、新規インスタンスへの適用、または既存インスタンスのアップグレードを、RDS マネジメントコンソール、AWS SDK、CLI のどれかで行えるよ。\n\n## まとめ\n\n- RDS for Oracle が 19c と 26ai の 2026 年 12 月 MRP に対応\n- 3 件の CVE に対処し、Oracle の 12 月 CSPU を含む\n- 21c は一部 CVE の修正が別のエンジンバージョンで提供\n- 自動マイナーバージョンアップでは適用されないので、手動での更新が必要\n\nRDS for Oracle を本番で動かしている人は、メンテナンス計画に入れておいてね！",
+  "title_en": "RDS for Oracle Adds the December 2026 MRP for 19c and 26ai",
+  "summary_en": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch for Oracle Database 19c and 26ai, addressing three CVEs.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is a patch notice for anyone running databases.\n\n## What was announced?\n\nIn AWS What's New, **Amazon RDS for Oracle** now supports the **December 2026 Monthly Recommended Patch (MRP)** for Oracle Database 19c and 26ai.\n\nThe MRP is applied on top of the October 2026 Release Update (RU) and includes the Oracle December Critical Security Patch Update (CSPU).\n\n## The story so far\n\nRDS for Oracle ships engine versions that incorporate Oracle's MRPs one month at a time. This is the December edition.\n\n## What changes\n\nThe December 2026 MRP addresses these three CVEs:\n\n- CVE-2026-127506\n- CVE-2026-127507\n- CVE-2026-127508\n\nIf you want these security updates, you can now move to the new engine versions.\n\n## Dive Deep\n\nThe engine versions are:\n\n- 19c: `19.0.0.0.ru-2026-10.mrp-2026-12.r1`\n- 26ai: `26.0.0.0.ru-2026-10.mrp-2026-12.r1`\n\nOracle Database 21c is handled separately. The fixes for CVE-2026-127506 and CVE-2026-127507 are available in `21.0.0.0.ru-2026-10.rur-2026-10.r2`. Details on the CVEs are in AWS security bulletin 2026-225-AWS.\n\nOne thing to keep in mind: **automatic minor version upgrade does not apply MRP engine versions**. AWS recommends upgrading because the new versions include the latest security updates. You can use them for new instances or upgrade existing ones from the RDS Management Console, the AWS SDK or the CLI.\n\n## Wrap-up\n\n- RDS for Oracle supports the December 2026 MRP for 19c and 26ai\n- It addresses three CVEs and includes Oracle's December CSPU\n- For 21c, fixes for two of the CVEs ship in a separate engine version\n- Automatic minor version upgrade does not apply it, so plan a manual update\n\nIf you run RDS for Oracle in production, add this to your maintenance plan!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T04:15:00+00:00"
+}

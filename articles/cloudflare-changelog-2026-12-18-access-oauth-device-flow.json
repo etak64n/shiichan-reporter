@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-access-oauth-device-flow",
+  "title": "SSH 先の CLI でも Cloudflare Access にログイン！OAuth 2.0 Device Authorization Grant に対応",
+  "summary": "Cloudflare Access が OAuth 2.0 Device Authorization Grant（RFC 8628）に対応。SSH 越しやコンテナ内の CLI でも、URL とコードをブラウザで承認するだけでサインインできるよ。",
+  "body_md": "みんな、しぃちゃんだよ！リモートサーバーの CLI でログインしたいのに、ブラウザが戻ってこられない問題、これで解決するよ。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、**Cloudflare Access** が **OAuth 2.0 Device Authorization Grant（RFC 8628）** に対応したよ。SSH 越しや、コンテナ内で動く CLI から、Access で保護されたアプリにサインインできるようになったの。\n\n## 今までどうだったの？\n\n原文によると、これまでは CLI にサインインするために、コールバック用のポートを転送する必要があったよ。リモートの CLI とローカルのブラウザの間でコールバックをつなぐのが面倒だったんだね。\n\n## これで何が変わるの？\n\nコールバックポートの転送が不要になったよ。流れはこうだよ。\n\n- CLI が URL と短いコードを表示する\n- ブラウザでその URL を開いて、コードを確認する\n- サインインして、リクエストを承認する\n- CLI がトークンを受け取る\n\nブラウザが CLI に接続する必要はないんだって。\n\n## 深く潜ってみよう\n\n- 標準の OAuth 2.0 Device Authorization Grant（RFC 8628）を使っているので、この仕様に対応しているクライアントは、同じ流れで Access を使える\n- Access のサインインポリシーはこれまでどおり適用される\n- ポリシーがデバイスの状態（device posture）や接続元 IP を確認する場合、確認されるのは、リモートで CLI を動かしているマシンではなく、承認操作をしているデバイスとネットワーク\n\n最後の点は設計するときに大事だよ。たとえば接続元 IP で制限しているなら、リモートサーバーではなく、承認するブラウザ側の IP が見られるよ。\n\n設定手順とクライアントの要件は、Access のマネージド OAuth のドキュメントにある Device authorization grant の項目を見てね。\n\n## まとめ\n\n- Access が OAuth 2.0 Device Authorization Grant（RFC 8628）に対応\n- SSH 越しやコンテナ内の CLI でも、URL とコードをブラウザで承認すればサインインできる\n- コールバックポートの転送は不要\n- ポリシーの判定は、承認に使ったデバイスとネットワークに対して行われる\n\nリモート環境や開発コンテナで CLI を使う開発者、Access を運用している管理者に嬉しい更新だよ！",
+  "title_en": "OAuth 2.0 Device Authorization Grant Comes to Cloudflare Access",
+  "summary_en": "Cloudflare Access now supports the OAuth 2.0 Device Authorization Grant (RFC 8628), so a CLI over SSH or in a container can sign in by approving a URL and code in a browser.",
+  "body_md_en": "Hi everyone, it's Shii-chan! If you have ever struggled to log in from a CLI on a remote machine whose browser cannot call back, this is for you.\n\n## What was announced?\n\nIn the Cloudflare Changelog, **Cloudflare Access** now supports the **OAuth 2.0 Device Authorization Grant (RFC 8628)**. You can sign in to an Access-protected app from a CLI running over SSH or in a container.\n\n## The story so far\n\nAccording to the post, signing in from a CLI previously required forwarding a callback port. Connecting the callback between a remote CLI and a local browser was a hassle.\n\n## What changes\n\nYou no longer need to forward a callback port. The flow is:\n\n- The CLI displays a URL and a short code\n- You open the URL in a browser and confirm the code\n- You sign in to approve the request\n- The CLI gets its token\n\nYour browser never needs to connect to the CLI.\n\n## Dive Deep\n\n- It uses the standard OAuth 2.0 Device Authorization Grant (RFC 8628), so clients that support it can use the same flow with Access\n- Access still applies your sign-in policies\n- If a policy checks device posture or source IP, it checks the device and network you use to approve the sign-in, not the remote machine running the CLI\n\nThat last point matters for design. For example, if you restrict by source IP, Access sees the IP of the browser doing the approval, not the remote server.\n\nFor setup instructions and client requirements, see the Device authorization grant section of the Access managed OAuth documentation.\n\n## Wrap-up\n\n- Access supports the OAuth 2.0 Device Authorization Grant (RFC 8628)\n- A CLI over SSH or in a container can sign in by approving a URL and code in a browser\n- No callback port forwarding is needed\n- Policies are evaluated against the device and network used for approval\n\nA nice update for developers using CLIs in remote environments or dev containers, and for admins running Access!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-access-oauth-device-flow/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One, Access - OAuth 2.0 Device Authorization Grant for Cloudflare Access",
+  "tags": [
+    "cloudflare",
+    "security",
+    "devops"
+  ],
+  "published_at": "2026-12-18T18:17:17+00:00"
+}

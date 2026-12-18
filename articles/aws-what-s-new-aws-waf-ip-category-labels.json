@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-waf-ip-category-labels",
+  "title": "AWS WAF が匿名化ソースを自動ラベル付け！住宅プロキシも VPN も Tor も見分けられるよ",
+  "summary": "AWS WAF が、住宅プロキシ・オープンプロキシ・VPN・Tor などの匿名化ソースからのリクエストに、細かい IP カテゴリのラベルを自動で付けるようになったよ。追加料金なし。",
+  "body_md": "やっほー、しぃちゃんだよ！ボット対策やログイン保護をしている人に朗報だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、**AWS WAF** が匿名化ソースからのリクエストに、**細かい IP カテゴリのラベル**を自動で付けるようになったと発表されたよ。\n\nラベルの対象は、住宅プロキシ（residential proxy）、オープンプロキシ、VPN、Tor ネットワークのノードなどだよ。匿名化ソースの提供元が特定できるときは、そのプロバイダー名のラベルも付くんだって。\n\n## 今までどうだったの？\n\nこれまでも Anonymous IP list マネージドルールグループがあったよ。今回の IP カテゴリラベルは、それと比べてより細かく、より幅広い IP アドレスをカバーするんだって。しかもマネージドルールグループを使わなくても、ラベルは付くよ。\n\n## これで何が変わるの？\n\nラベルをカスタムルールで使えば、アプリに合わせた保護ができるよ。原文の例はこんな感じ。\n\n- サインインやチェックアウトのパスで、住宅プロキシ経由のトラフィックをレート制限する\n- VPN 経由のトラフィックにチャレンジを出す\n- 重要なエンドポイントでは、匿名化ネットワークのトラフィックをブロックする\n\n「匿名化ソースだから全部ブロック」ではなく、種類ごとに対応を変えられるのがポイントだよ。\n\n## 深く潜ってみよう\n\n- ラベルは Anonymous IP マネージドルールグループとは独立して使える\n- ラベルを付けるだけで、リクエストの扱い自体は変わらない\n- 利用できるのは AWS WAF が使える全リージョン。ただし中東（バーレーン）リージョンは除く\n- ラベルの生成に追加料金はない\n\n詳しくは AWS WAF Developer Guide の「IP category labels in AWS WAF」を見てね。\n\n## まとめ\n\n- 匿名化ソースに、住宅プロキシ・オープンプロキシ・VPN・Tor などの細かいラベルが自動付与\n- 提供元が分かるときはプロバイダー名のラベルも付く\n- ラベルはカスタムルールで、レート制限・チャレンジ・ブロックに使える\n- 追加料金なし。中東（バーレーン）を除く WAF 提供リージョンで利用可能\n\nアカウント乗っ取りやボット対策をきめ細かくしたい Web アプリ運用者に刺さるよ！",
+  "title_en": "AWS WAF Now Labels Anonymization Sources: Residential Proxies, VPNs, Tor and More",
+  "summary_en": "AWS WAF now automatically labels requests from anonymizing sources with granular IP categories such as residential proxies, open proxies, VPNs and Tor, at no additional charge.",
+  "body_md_en": "Hi, it's Shii-chan! Good news for anyone protecting sign-in pages or fighting bots.\n\n## What was announced?\n\nIn AWS What's New, **AWS WAF** now automatically labels requests from anonymizing sources with **granular IP categories**.\n\nThe categories include residential proxies, open proxies, VPNs and Tor network nodes. When the provider of the anonymizing source can be identified, WAF also adds a label with the provider name.\n\n## The story so far\n\nThere was already the Anonymous IP list managed rule group. The new IP category labels are more granular and cover a broader set of IP addresses than that group. You also get them without using the managed rule group at all.\n\n## What changes\n\nYou can use the labels in custom rules to tailor protection to your application. The examples in the post:\n\n- Rate limit residential proxy traffic on sign-in or checkout paths\n- Challenge VPN traffic\n- Block anonymization network traffic from sensitive endpoints\n\nThe point is that you can treat each type differently instead of blocking everything anonymous.\n\n## Dive Deep\n\n- The labels work independently of the Anonymous IP managed rule group\n- Labels do not change how requests are handled by themselves\n- Available in all AWS Regions where AWS WAF is available, except Middle East (Bahrain)\n- There is no additional charge for label generation\n\nSee \"IP category labels in AWS WAF\" in the AWS WAF Developer Guide for details.\n\n## Wrap-up\n\n- Granular labels for residential proxies, open proxies, VPNs, Tor and more are added automatically\n- Provider-name labels are added when the provider can be identified\n- Use them in custom rules for rate limiting, challenges or blocking\n- No extra charge, and available in WAF Regions except Middle East (Bahrain)\n\nThis is a good fit for web app operators who want finer control against account takeover and bots!",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS WAF introduces granular IP category labels for anonymization sources",
+  "tags": [
+    "aws",
+    "security",
+    "web"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}

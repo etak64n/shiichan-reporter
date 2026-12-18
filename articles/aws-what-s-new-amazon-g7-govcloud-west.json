@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-g7-govcloud-west",
+  "title": "EC2 G7 インスタンスが AWS GovCloud（米国西部）に登場！",
+  "summary": "NVIDIA RTX PRO 4500 Blackwell Server Edition GPU を搭載した Amazon EC2 G7 インスタンスが、AWS GovCloud（米国西部）リージョンで使えるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！政府系ワークロード向けの GovCloud にも G7 がやってきたよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、NVIDIA RTX PRO 4500 Blackwell Server Edition GPU を搭載した **Amazon EC2 G7 インスタンス**が、**AWS GovCloud（米国西部）リージョン**で使えるようになったよ。\n\nG6 インスタンスと比べて、AI 推論性能が最大 4.6 倍、グラフィックス性能が最大 2.1 倍で、GPU アクセラレーテッドなデータ分析ワークロードも速くなると説明されているよ。\n\n## これで何が変わるの？\n\nGovCloud（米国西部）で、GPU を使った AI 推論やグラフィックス処理を動かせるようになるよ。原文に挙がっている用途はこれだよ。\n\n- AI モデルのデプロイ: 言語翻訳、動画・画像分析、音声認識、レコメンダーシステム\n- グラフィックス: リアルタイムでシネマ品質のグラフィックスの作成とレンダリング、ゲームストリーミング\n- そのほか: 動画トランスコード、空間コンピューティング、データ分析\n\n## 深く潜ってみよう\n\nスペックはこうだよ。\n\n- GPU: 最大 8 基の NVIDIA RTX PRO 4500 Blackwell Server Edition（1 基あたり 32 GB のメモリ）\n- プロセッサ: カスタム Intel Xeon 6\n- vCPU: 最大 192\n- ネットワーク: Elastic Fabric Adapter（EFA）で最大 700 Gbps\n- システムメモリ: 最大 768 GiB\n- ローカル NVMe SSD: 最大 7.6 TB\n\nGovCloud（米国西部）では、メタルサイズを含む 7 つのサイズが提供されるよ。購入方法は、オンデマンドインスタンス、スポットインスタンス、Savings Plans だよ。\n\nG7 を使えるリージョンは、GovCloud（米国西部）のほか、米国西部（オレゴン）、米国東部（バージニア北部、オハイオ）、カナダ（中部）、欧州（ロンドン、スペイン、フランクフルト、ストックホルム）、アジアパシフィック（ムンバイ、シドニー、ソウル、東京）、イスラエル（テルアビブ）、南米（サンパウロ）だよ。始めるには、AWS マネジメントコンソール、AWS CLI、AWS SDK を使ってね。\n\n## まとめ\n\n- G7 が AWS GovCloud（米国西部）で利用可能に\n- G6 比で AI 推論最大 4.6 倍、グラフィックス最大 2.1 倍\n- メタルを含む 7 サイズ。オンデマンド、スポット、Savings Plans で購入可能\n\n規制の厳しい環境で GPU 推論やグラフィックスを動かしたい人に刺さるお知らせだよ！",
+  "title_en": "EC2 G7 Instances Arrive in AWS GovCloud (US-West)",
+  "summary_en": "Amazon EC2 G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in the AWS GovCloud (US-West) Region.",
+  "body_md_en": "Hello, it's Shii-chan! G7 has reached GovCloud for government workloads too.\n\n## What was announced?\n\nIn AWS What's New, **Amazon EC2 G7 instances** powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in the **AWS GovCloud (US-West) Region**.\n\nCompared with G6 instances, G7 delivers up to 4.6x AI inference performance and up to 2.1x graphics performance, and it is also faster for GPU-accelerated data analytics workloads.\n\n## What changes\n\nYou can now run GPU-based AI inference and graphics workloads in GovCloud (US-West). Use cases listed in the post:\n\n- Deploying AI models: language translation, video and image analysis, speech recognition, recommender systems\n- Graphics: creating and rendering real-time, cinematic-quality graphics, and game streaming\n- Others: video transcoding, spatial computing, data analytics\n\n## Dive Deep\n\nSpecs:\n\n- GPUs: up to 8 NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs, with 32 GB of memory per GPU\n- Processors: custom Intel Xeon 6\n- vCPUs: up to 192\n- Networking: up to 700 Gbps of Elastic Fabric Adapter (EFA) bandwidth\n- System memory: up to 768 GiB\n- Local NVMe SSD storage: up to 7.6 TB\n\nIn GovCloud (US-West), G7 comes in 7 sizes including a metal size. You can buy it as On-Demand Instances, Spot Instances or through Savings Plans.\n\nBesides GovCloud (US-West), G7 is available in US West (Oregon), US East (N. Virginia, Ohio), Canada (Central), Europe (London, Spain, Frankfurt, Stockholm), Asia Pacific (Mumbai, Sydney, Seoul, Tokyo), Israel (Tel Aviv) and South America (Sao Paulo). Get started from the AWS Management Console, the AWS CLI or the AWS SDKs.\n\n## Wrap-up\n\n- G7 is available in AWS GovCloud (US-West)\n- Up to 4.6x AI inference and 2.1x graphics performance versus G6\n- 7 sizes including metal, purchasable as On-Demand, Spot and Savings Plans\n\nGood news for anyone who needs GPU inference or graphics in a regulated environment!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "ai"
+  ],
+  "published_at": "2026-12-18T18:00:00+00:00"
+}

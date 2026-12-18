@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-ses-supports-domain-connect",
+  "title": "Amazon SES のドメイン認証が DNS レコード手入力にサヨナラ！Domain Connect 対応",
+  "summary": "Amazon SES が Domain Connect によるドメイン検証に対応。DNS プロバイダーにサインインして承認するだけで、必要なレコードが自動で追加されるよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！メール送信のドメイン設定って、DNS レコードの打ち間違いが地味に怖いよね。そこが楽になるお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、**Amazon Simple Email Service（SES）** が **Domain Connect** を使ったドメイン検証に対応したよ。Domain Connect は、DNS プロバイダーが顧客に代わって DNS レコードを適用できるようにするオープンなプロトコルで、主要な DNS プロバイダーで採用が進んでいるものなの。\n\n## 今までどうだったの？\n\nこれまで送信ドメインを検証するには、DKIM、カスタム MAIL FROM、DMARC などの DNS レコードを、自分で DNS プロバイダーに作成して、反映されるのを待つ必要があったよ。\n\n## これで何が変わるの？\n\nDomain Connect を使うと流れがこう変わるよ。\n\n- SES コンソールでドメインの検証方法を選ぶ\n- DNS プロバイダーにサインインする\n- SES が必要とするレコードを承認する\n- レコードが自動でドメインに追加される\n\n手作業の手順が減るので、タイプミスやレコードの置き間違いで検証が失敗する可能性を減らせるよ。\n\n## 深く潜ってみよう\n\n始め方は、Amazon SES コンソールで新しいドメインアイデンティティを作成して、DNS プロバイダーで検証するオプションを選ぶだけだよ。\n\n提供範囲は、SES が使えるすべての AWS 商用リージョンと AWS GovCloud リージョンだよ。詳しい手順は Amazon SES Developer Guide の「creating identities」のドキュメントにあるよ。\n\n## まとめ\n\n- SES のドメイン検証が Domain Connect に対応\n- DNS プロバイダーで承認すれば DKIM や MAIL FROM、DMARC などのレコードが自動追加\n- 手入力のミスや置き間違いによる検証失敗を減らせる\n- SES が使える全商用リージョンと GovCloud で利用可能\n\n新しいドメインで SES を始める人や、DNS 作業をよく頼まれるインフラ担当の人に嬉しい更新だよ！",
+  "title_en": "Amazon SES Adds Domain Connect for Automatic Domain Verification",
+  "summary_en": "Amazon SES now supports domain verification with Domain Connect, so your DNS provider can add the records SES needs once you sign in and approve.",
+  "body_md_en": "Hello, it's Shii-chan! Typing DNS records by hand for email sending is nerve-racking, so this update is a relief.\n\n## What was announced?\n\nIn AWS What's New, **Amazon Simple Email Service (SES)** now supports domain verification using **Domain Connect**. Domain Connect is an open protocol, being adopted by top DNS providers, that lets a provider apply DNS records on a customer's behalf.\n\n## The story so far\n\nPreviously, verifying a sending domain meant creating DKIM, custom MAIL FROM, DMARC and other DNS records yourself at your DNS provider, then waiting for them to propagate.\n\n## What changes\n\nWith Domain Connect, the flow looks like this:\n\n- Choose to verify your domain in the SES console\n- Sign in to your DNS provider\n- Approve the records SES needs\n- The records are added to your domain automatically\n\nFewer manual steps means fewer chances for typos or misplaced records that could make verification fail.\n\n## Dive Deep\n\nTo get started, open the Amazon SES console, create a new domain identity, and select the option to verify with your DNS provider.\n\nIt is available in all AWS commercial and AWS GovCloud Regions where Amazon SES is available. The procedure is described in the Amazon SES Developer Guide under creating identities.\n\n## Wrap-up\n\n- SES domain verification now supports Domain Connect\n- Approving at your DNS provider adds DKIM, MAIL FROM, DMARC and other records automatically\n- It reduces verification failures from typos and misplaced records\n- Available in all commercial Regions and GovCloud where SES is available\n\nA nice update for anyone setting up SES on a new domain, and for the infra folks who get asked to do DNS work!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SES now supports automatic domain verification with Domain Connect",
+  "tags": [
+    "aws",
+    "devops",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}

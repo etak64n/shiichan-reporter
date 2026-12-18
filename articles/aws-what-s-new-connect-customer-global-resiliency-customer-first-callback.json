@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-customer-global-resiliency-customer-first-callback",
+  "title": "Amazon Connect のリージョン切り替えで、折り返し予約も一緒に引っ越し！",
+  "summary": "Amazon Connect Customer Global Resiliency で、キューに入っていた customer first callback がリージョン切り替え時にリンク先のリージョンへ移り、そこから発信されるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！コールセンターの障害対策で、地味だけど大事な改善が来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、**Amazon Connect Customer Global Resiliency** が、キューに入っている **customer first callback**（顧客優先の折り返し）を、リージョン切り替え時にリンクされた AWS リージョンへ移すようになったよ。\n\n## 今までどうだったの？\n\n折り返しを選んだお客さんの予約が、リージョンを切り替えたときにどうなるか、という点が課題だったよ。今回の発表で、そこがカバーされた形なの。\n\n## これで何が変わるの？\n\n保留で待つ代わりに折り返しを選んだお客さんは、トラフィックをどのリージョンが受けているかに関係なく、折り返しの電話を受け取れるよ。\n\n## 深く潜ってみよう\n\n原文の例を見てみるね。\n\n- お客さんが米国東部（バージニア北部）で折り返しをリクエストする\n- 折り返しが発信される前に、リンクされた米国西部（オレゴン）へトラフィックを切り替える\n- 折り返しは米国西部（オレゴン）に移り、そこから発信される\n\n使うには、**グローバルルーティングへのオンボード**が必要だよ。Amazon Connect Customer Global Resiliency がサポートされているすべての AWS リージョンで利用できて、詳しくは Amazon Connect Customer Admin Guide のキュー済み折り返しのドキュメントにあるよ。\n\n## まとめ\n\n- リージョン切り替え時に、キュー済みの customer first callback がリンク先リージョンへ移る\n- 折り返しはリンク先のリージョンから発信される\n- 利用にはグローバルルーティングへのオンボードが必要\n- Global Resiliency 対応のすべてのリージョンで使える\n\nコンタクトセンターの可用性を設計している人や、災害対策の切り替え訓練をしている人に嬉しい更新だよ！",
+  "title_en": "Amazon Connect Global Resiliency Now Moves Queued Callbacks During a Region Switch",
+  "summary_en": "Amazon Connect Customer Global Resiliency now moves queued customer first callbacks to the linked AWS Region during a region switch, and dials them from there.",
+  "body_md_en": "Hello, it's Shii-chan! Here is a quiet but important improvement for contact center resilience.\n\n## What was announced?\n\nIn AWS What's New, **Amazon Connect Customer Global Resiliency** now moves queued **customer first callbacks** to your linked AWS Region during a region switch.\n\n## The story so far\n\nThe open question was what happens to a customer's callback request when you switch Regions. This announcement covers that case.\n\n## What changes\n\nCustomers who chose a callback instead of waiting on hold get their callback, regardless of which Region is serving your traffic.\n\n## Dive Deep\n\nThe example from the post:\n\n- A customer requests a callback in US East (N. Virginia)\n- Before the callback is dialed, you switch traffic to the linked US West (Oregon) Region\n- The callback moves to US West (Oregon) and is dialed from there\n\nTo adopt this capability, you need to **onboard to global routing**. It is available in all AWS Regions where Amazon Connect Customer Global Resiliency is supported. See the queued callbacks page in the Amazon Connect Customer Admin Guide for details.\n\n## Wrap-up\n\n- Queued customer first callbacks move to the linked Region during a region switch\n- Callbacks are dialed from the linked Region\n- Onboarding to global routing is required\n- Available in all Regions that support Global Resiliency\n\nA nice update for anyone designing contact center availability or running failover drills!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T16:00:00+00:00"
+}
