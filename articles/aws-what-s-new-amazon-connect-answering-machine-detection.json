@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-answering-machine-detection",
+  "title": "Amazon Connect の留守電検出 (AMD) が全アウトバウンド通話に拡大！",
+  "summary": "Amazon Connect の Answering Machine Detection が、エージェント発信の通話とエージェント優先コールバックでも使えるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！コンタクトセンター向けの更新が届いたよ！\n\n## なにが発表されたの？\n\nAWS の What's New によると、Amazon Connect の Answering Machine Detection (AMD、留守電検出) が、エージェント発信のアウトバウンド通話とエージェント優先コールバックでも使えるようになったよ。\n\n## 今までどうだったの？\n\nこれまで AMD は、Outbound Campaigns と Customer First Callbacks でしか使えなかったの。そのため次の 2 つの課題があったみたい。\n\n- エージェントが留守電かどうかを自分で判断して対応する必要があった\n- 法的なウィスパーフローを設定していると、お客様の留守電の挨拶を聞き逃したり、一部しか聞こえなかったりした\n\n## これで何が変わるの？\n\nAMD を有効にすると、アウトバウンドのウィスパーフローで留守電を検出したときの動きを選べるよ。\n\n- 自動で電話を切る\n- お客様の挨拶が終わってから始まる録音メッセージを残す\n- フォローアップのコールバックをスケジュールする\n\nエージェントには「Voicemail detected」のような短いウィスパー通知も出せるから、なぜ通話が終わったのか分かるし、ライブの会話に集中できるの。\n\n## 深く潜ってみよう\n\n原文に書かれている範囲では、設定は Answering Machine Detection のドキュメントに案内されているよ。詳細な仕様や料金は原文に記載がないので、公式ドキュメントで確認してね。\n\n## まとめ\n\n- AMD がエージェント発信通話とエージェント優先コールバックに拡大\n- 留守電検出時に、切断・メッセージ再生・コールバック予約を選べる\n- エージェントへのウィスパー通知も可能\n\nアウトバウンド通話をたくさん扱うコンタクトセンター運用者に刺さるよ！",
+  "title_en": "Amazon Connect Answering Machine Detection Now Covers All Outbound Calls!",
+  "summary_en": "Amazon Connect Answering Machine Detection now works for agent-initiated outbound calls and agent-first callbacks.",
+  "body_md_en": "Hi, it's Shii-chan! A contact center update just landed.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks.\n\n## The story so far\n\nAMD used to be available only for Outbound Campaigns and Customer First Callbacks. That left two problems:\n\n- Agents had to recognize and handle voicemail manually\n- With legal whisper flows configured, agents could miss or only partly hear the customer's voicemail greeting\n\n## What changes\n\nWith AMD enabled, outbound whisper flows can handle voicemail in several ways:\n\n- Hang up automatically\n- Leave a pre-recorded message that begins after the customer's greeting finishes\n- Schedule a follow-up callback\n\nAgents can also get a short whisper such as \"Voicemail detected\", so they know why the call ended and stay focused on live conversations.\n\n## Dive Deep\n\nThe announcement points to the Answering Machine Detection documentation for configuration. It doesn't give further specs or pricing, so check the official docs.\n\n## Wrap-up\n\n- AMD expands to agent-initiated calls and agent-first callbacks\n- Choose to hang up, leave a message, or schedule a callback\n- Whisper notifications to agents are supported\n\nA good fit for contact centers handling lots of outbound calls!",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "business"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+  "published_at": "2026-12-17T21:10:00+00:00"
+}

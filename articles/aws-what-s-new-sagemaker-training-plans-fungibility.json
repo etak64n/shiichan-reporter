@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-sagemaker-training-plans-fungibility",
+  "title": "1 つの予約で学習も推論も！SageMaker Flexible Training Plans が複数リソースに対応",
+  "summary": "SageMaker Flexible Training Plans を複数のリソースタイプに関連付けられるようになったよ。学習ジョブ、HyperPod、推論エンドポイント、Studio アプリが同じ予約容量を使えるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！予約した容量を学習から推論まで使い回せるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New によると、Amazon SageMaker AI Flexible Training Plans を複数の SageMaker AI リソースタイプに関連付けられるようになったんだって。\n\n同じプランの予約容量で、次のものを動かせるよ。\n\n- SageMaker 学習ジョブ\n- SageMaker HyperPod クラスター\n- SageMaker Inference エンドポイント\n- SageMaker Studio アプリ\n\n## これで何が変わるの？\n\n1 つの予約でモデル開発のライフサイクル全体をまかなえるの。たとえば学習ジョブでモデルを学習して、同じ容量の推論エンドポイントで評価・提供できるよ。予約容量を遊ばせずに済んで、ステージごとに別の容量を買わなくてよくなるのが嬉しいところ！\n\n## 深く潜ってみよう\n\n- プラン作成時には、これまでどおりターゲットのリソースタイプを選ぶ\n- 作成後は、対応するリソースタイプをいつでも追加・削除できる\n- 変更は SageMaker AI コンソールか AWS CLI から行う\n- CLI などでは、プランに対応させたいリソースタイプの完全なリストを渡す\n- SageMaker Flexible Training Plans が使えるすべての AWS リージョンで利用可能\n\n詳しくは Developer Guide の「Using a training plan with more than one resource type」を見てね。\n\n## まとめ\n\n- 1 つのプランを複数のリソースタイプに関連付けられる\n- 学習・HyperPod・推論・Studio が同じ容量を共有できる\n- リソースタイプは作成後に追加・削除できる\n\nGPU を予約して学習も推論も回したい ML チームに刺さる更新だよ！",
+  "title_en": "One Reservation for Training and Inference: SageMaker Flexible Training Plans Go Multi-Resource!",
+  "summary_en": "SageMaker Flexible Training Plans can now be associated with multiple resource types, so training jobs, HyperPod, inference endpoints, and Studio apps can share the same reserved capacity.",
+  "body_md_en": "Hello, it's Shii-chan! Reserved capacity can now flow from training all the way to inference.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. On one plan's reserved capacity you can run:\n\n- SageMaker training jobs\n- SageMaker HyperPod clusters\n- SageMaker Inference endpoints\n- SageMaker Studio apps\n\n## What changes\n\nOne reservation can cover the whole model development lifecycle. For example, train a model with training jobs, then evaluate and serve it on inference endpoints using the same capacity. You keep reserved capacity busy and avoid buying separate capacity for each stage.\n\n## Dive Deep\n\n- You still choose a target resource type when you create a plan\n- After creation, you can add or remove eligible resource types at any time\n- Use the SageMaker AI console or the AWS CLI\n- To change it, pass the full list of resource types you want the plan to support\n- Available in all Regions where SageMaker Flexible Training Plans are available\n\nSee \"Using a training plan with more than one resource type\" in the Developer Guide.\n\n## Wrap-up\n\n- One plan can be tied to multiple resource types\n- Training, HyperPod, inference, and Studio can share capacity\n- Resource types can be added or removed after creation\n\nGreat for ML teams that reserve GPUs and run both training and inference!",
+  "emotion": "energetic",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

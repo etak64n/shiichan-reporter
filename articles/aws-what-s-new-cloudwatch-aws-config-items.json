@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-cloudwatch-aws-config-items",
+  "title": "CloudWatch で AWS Config の構成アイテムを分析できるように！",
+  "summary": "AWS Config の構成アイテム (CI) を CloudWatch Logs に取り込めるようになったよ。ログやメトリクスと並べて、リソース構成の変更を調べられるの。",
+  "body_md": "やっほー、しぃちゃんだよ！構成変更の履歴をテレメトリと並べて見られるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon CloudWatch が AWS Config の構成アイテム (CI) の取り込みに対応したと発表されたよ。AWS リソースの構成変更を、運用テレメトリと一緒に CloudWatch や Amazon CloudWatch Omni で分析できるんだって。\n\nAWS Config は、リソースが変わるたびに CI を記録して、構成の履歴を残してくれるサービスだよ。\n\n## これで何が変わるの？\n\nAWS Config が変更を記録したあと、CI は CloudWatch Logs のロググループに配信されるよ。\n\n- CloudWatch Omni、Logs Insights で変更をクエリできる\n- セキュリティグループのルールが開放された、のような特定の変更にアラームを設定できる\n- CloudWatch Omni では、CI がログ・メトリクス・トレースと並ぶので、Omni エージェントに「インシデント前に何が変わったか」を聞ける\n- 中央のセキュリティチームは、テレメトリ有効化ルールで CI を一貫して収集し、集約ルールで組織全体のデータを 1 つのアカウント・リージョンにまとめられる\n\n## 深く潜ってみよう\n\n- 提供リージョンは、中東 (バーレーン) を除くすべての AWS 商用リージョン\n- カスタマーマネージドの構成レコーダーで動作する\n- CI は標準の CloudWatch Logs vended log 料金で課金される\n\n詳細は AWS Config Developer Guide の「Delivering configuration items to Amazon CloudWatch Logs」と CloudWatch User Guide の「Telemetry enablement rules」を見てね。\n\n## まとめ\n\n- AWS Config の CI を CloudWatch Logs に配信できる\n- Logs Insights や Omni でクエリ、特定変更にアラームも可能\n- 組織全体の集約もできる\n- バーレーン以外の商用リージョンで利用可能\n\n障害調査で「何が変わったの？」を素早く知りたい運用チームに刺さるよ！",
+  "title_en": "CloudWatch Now Ingests AWS Config Configuration Items!",
+  "summary_en": "CloudWatch can now ingest AWS Config configuration items, so you can analyze resource configuration changes next to your logs, metrics, and traces.",
+  "body_md_en": "Hi, it's Shii-chan! Configuration history now sits next to your telemetry.\n\n## What was announced?\n\nAWS What's New says Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs). You can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni.\n\nAWS Config records a CI each time a resource changes, giving a complete history of how resources are configured.\n\n## What changes\n\nAfter AWS Config records a change, it delivers the CI to a CloudWatch Logs log group.\n\n- Query changes with CloudWatch Omni or Logs Insights\n- Set alarms on specific changes, such as an opened security group rule\n- In CloudWatch Omni, CIs sit with logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started\n- Central security teams can use telemetry enablement rules to collect CIs consistently, and centralization rules to aggregate data across the organization into one account and Region\n\n## Dive Deep\n\n- Available in all AWS commercial Regions except Middle East (Bahrain)\n- Works with customer managed configuration recorders\n- CIs are charged at standard CloudWatch Logs vended log rates\n\nSee \"Delivering configuration items to Amazon CloudWatch Logs\" in the AWS Config Developer Guide and \"Telemetry enablement rules\" in the CloudWatch User Guide.\n\n## Wrap-up\n\n- AWS Config CIs can be delivered to CloudWatch Logs\n- Query with Logs Insights or Omni, and alarm on specific changes\n- Organization-wide aggregation is supported\n- Available in commercial Regions except Bahrain\n\nGreat for ops teams who want to know \"what changed?\" fast during incidents!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "devops",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon CloudWatch now supports AWS Config configuration items",
+  "published_at": "2026-12-17T18:00:00+00:00"
+}

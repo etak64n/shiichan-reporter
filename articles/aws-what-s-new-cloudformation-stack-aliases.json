@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-cloudformation-stack-aliases",
+  "title": "CloudFormation にスタックエイリアス登場！リソースを触らずにスタック名を変更",
+  "summary": "AWS CloudFormation の stack alias で、リソースに触れずにスタックの名前を変えられるようになったよ。追加料金なしで全リージョンで使えるの。",
+  "body_md": "やっほー、しぃちゃんだよ！スタック名の付け替え、ついに楽になるよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS CloudFormation が stack alias に対応したと発表されたよ。管理しているリソースに触れずにスタックの名前を変えられる機能なの。\n\n## 今までどうだったの？\n\nこれまでスタック名を変えたいときは、スタックを作り直す必要があったの。そうするとデータベースのようなステートフルなリソースが置き換えられてしまう可能性があって、気軽には変えられなかったんだよね。\n\n## これで何が変わるの？\n\n- 既存のスタックに新しい名前を 1 ステップで付けられる\n- 名前は何度でも更新できる\n- リソース、テンプレート、デプロイ履歴はそのまま\n- エイリアスは「呼び方」を変えるだけ\n\nエイリアスは、スタック作成を除くあらゆる CloudFormation 操作でスタック名の代わりに使えるよ。元の名前とエイリアスの両方が使えるので、スクリプト、パイプライン、ツールを少しずつ移行できるのも嬉しいところ！\n\n## 深く潜ってみよう\n\n- 想定ユースケースは、新しい命名規則への移行や、会社の合併・組織再編後のスタック名の整理\n- 追加料金なし\n- CloudFormation が使えるすべての AWS リージョンで利用可能\n\nCloudFormation User Guide の「Stack alias」と、AWS DevOps Blog に詳しい解説記事があるみたいだよ。\n\n## まとめ\n\n- stack alias でスタックを作り直さずに名前を変えられる\n- 元の名前とエイリアスが併用できるので、段階的に移行できる\n- 追加料金なし、全リージョンで利用可能\n\n命名規則の整理を後回しにしてきた IaC 運用者に刺さるよ！",
+  "title_en": "CloudFormation Stack Aliases: Rename Stacks Without Touching Resources!",
+  "summary_en": "AWS CloudFormation now supports stack alias, a way to rename stacks without recreating them or touching their resources.",
+  "body_md_en": "Hi, it's Shii-chan! Renaming stacks just got a lot easier.\n\n## What was announced?\n\nAWS What's New says AWS CloudFormation now supports stack alias, a way to rename your stacks without touching the resources they manage.\n\n## The story so far\n\nRenaming a stack used to mean recreating it, which can trigger replacement of stateful resources such as databases. That made renames risky.\n\n## What changes\n\n- Give any existing stack a new name in a single step\n- Update the name as many times as you need\n- Resources, templates, and deployment history stay unchanged\n- An alias only changes how you refer to a stack\n\nYou can use an alias in place of the stack name in any CloudFormation operation except stack creation. Both names keep working, so you can move scripts, pipelines, and tools over gradually.\n\n## Dive Deep\n\n- Use cases: adopting new naming conventions and aligning stack names after mergers and reorganizations\n- No additional cost\n- Available in all AWS Regions where CloudFormation is available\n\nSee \"Stack alias\" in the CloudFormation User Guide, and the AWS DevOps Blog for a detailed walkthrough.\n\n## Wrap-up\n\n- Stack alias renames stacks without recreating them\n- Old name and alias both work, enabling gradual migration\n- No extra cost, all Regions\n\nGreat for IaC teams who kept postponing naming cleanups!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "devops"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+  "published_at": "2026-12-17T22:00:00+00:00"
+}

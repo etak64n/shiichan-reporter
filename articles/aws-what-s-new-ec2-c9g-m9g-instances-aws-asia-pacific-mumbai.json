@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-ec2-c9g-m9g-instances-aws-asia-pacific-mumbai",
+  "title": "Graviton5 の C9g・M9g がムンバイにも！Nitro Isolation Engine 搭載だよ",
+  "summary": "AWS Graviton5 搭載の EC2 C9g / C9gd / M9g / M9gd インスタンスが Asia Pacific (Mumbai) リージョンで使えるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！Graviton5 インスタンスがムンバイに来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 の C9g、C9gd、M9g、M9gd インスタンスが AWS Asia Pacific (Mumbai) リージョンで利用可能になったと発表されたよ。AWS Graviton5 プロセッサ (カスタム設計 CPU の第 5 世代) を搭載しているの。\n\n## 今までどうだったの？\n\n前世代は Graviton4 の C8g、C8gd、M8g、M8gd だったよね。今回はそのムンバイ版の後継世代が使えるようになった、というお知らせだよ。\n\n## これで何が変わるの？\n\nGraviton4 世代と比べた性能は、原文によると次のとおりだよ。\n\n- 計算性能が最大 25% 向上\n- データベースが最大 30% 高速\n- Web アプリケーションが最大 35% 高速\n- 機械学習が最大 35% 高速\n\n## 深く潜ってみよう\n\n- 第 6 世代の AWS Nitro System 上に構築されている\n- Nitro Isolation Engine を初めて搭載。形式検証により、ワークロード同士や AWS オペレーターからの分離を数学的に保証するとされている\n- C9g / C9gd は HPC、バッチ処理、ゲーム、動画エンコード、科学モデリング、分散分析、CPU ベースの ML 推論、リアルタイム分析、広告配信など計算集約型向け\n- M9g / M9gd はアプリケーションサーバー、マイクロサービス、ゲーム、キャッシュ、コンテナなど汎用向けで、リアルタイム推論やコード生成、マルチステップ連携といったエージェント AI にも\n- C9gd / M9gd はローカル NVMe SSD を搭載し、スクラッチ領域・一時ファイル・キャッシュに使える\n- 購入オプションは Savings Plans、On-Demand、Spot、Dedicated Instances、Dedicated Hosts\n\n## まとめ\n\n- C9g / C9gd / M9g / M9gd がムンバイで利用可能\n- Graviton4 比で最大 25% の計算性能向上\n- Nitro Isolation Engine による分離の形式検証\n- 購入オプションも豊富\n\nインド近辺で Graviton を使いたい人に刺さるよ！",
+  "title_en": "Graviton5 C9g and M9g Arrive in Mumbai with the Nitro Isolation Engine!",
+  "summary_en": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances powered by AWS Graviton5 are now available in the Asia Pacific (Mumbai) Region.",
+  "body_md_en": "Hi, it's Shii-chan! Graviton5 instances have arrived in Mumbai.\n\n## What was announced?\n\nAWS What's New says Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in the AWS Asia Pacific (Mumbai) Region. They run on AWS Graviton5, the fifth generation of AWS custom-designed CPUs.\n\n## The story so far\n\nThe previous generation was Graviton4-based C8g, C8gd, M8g, and M8gd. This announcement brings the successor generation to Mumbai.\n\n## What changes\n\nCompared with the Graviton4 generation, the announcement cites:\n\n- Up to 25% better compute performance\n- Up to 30% faster for databases\n- Up to 35% faster for web applications\n- Up to 35% faster for machine learning\n\n## Dive Deep\n\n- Built on the sixth-generation AWS Nitro System\n- First to feature the Nitro Isolation Engine, which uses formal verification to provide mathematical assurance of isolation between workloads and from AWS operators\n- C9g and C9gd target compute-intensive work: HPC, batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based ML inference, real-time analytics, and ad serving\n- M9g and M9gd target general-purpose work: application servers, microservices, gaming, caching, and containers, plus agentic AI use cases like real-time reasoning, code generation, and multi-step orchestration\n- C9gd and M9gd add local NVMe-based SSD storage for scratch space, temporary files, and caches\n- Purchase options: Savings Plans, On-Demand, Spot Instances, Dedicated Instances, and Dedicated Hosts\n\n## Wrap-up\n\n- C9g, C9gd, M9g, and M9gd are available in Mumbai\n- Up to 25% better compute than Graviton4\n- Formally verified isolation via the Nitro Isolation Engine\n- Plenty of purchase options\n\nIf you want Graviton5 close to your users in India, this one is for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "infrastructure",
+    "security"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+  "published_at": "2026-12-17T16:00:00+00:00"
+}

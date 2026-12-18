@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-sagemaker-training-plans-ram-sharing",
+  "title": "SageMaker のトレーニングプランを AWS RAM で他アカウントに共有できるように！",
+  "summary": "Amazon SageMaker AI Flexible Training Plans が AWS RAM に対応したよ！予約した GPU 容量を組織内の他アカウントと共有できるの。",
+  "body_md": "みんな、しぃちゃんだよ！GPU の予約容量をみんなで分け合えるようになったニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon SageMaker AI Flexible Training Plans が AWS Resource Access Manager (AWS RAM) と統合されたと発表されたよ。自分が持っているトレーニングプランを、組織内の他の AWS アカウントと共有できるんだって。\n\n## 今までどうだったの？\n\n機械学習は、チーム・プロジェクト・環境ごとにアカウントを分けて動かす組織が多いよね。そうなると、予約した GPU 容量を持つアカウントしかそれを使えなくて、他のチームは自分で容量を買う必要があったの。\n\n## これで何が変わるの？\n\n共有された側のアカウントのチームは、自前で容量を買わなくてもプランの予約済み GPU 容量でワークロードを動かせるよ。\n\n- 中央のチームがプランを一度買って、必要なチームに配れる\n- 予約容量の稼働率を上げやすくなる\n- 各チームのワークロードは、それぞれのアカウントの中に置いたままにできる\n\n## 深く潜ってみよう\n\n共有の手順と条件は次のとおりだよ。\n\n- トレーニングプランを AWS RAM のリソース共有に追加する\n- 共有先は、特定の AWS アカウント、組織単位 (OU)、または AWS Organizations の組織全体から選ぶ\n- 操作は AWS RAM コンソールか AWS CLI から行う\n- 利用できるのは SageMaker Flexible Training Plans が使えるすべての AWS リージョン\n- プランは作成されたリージョンで共有される\n\n詳しい設定は SageMaker AI Developer Guide の「Setting up cross-account sharing for SageMaker training plans」に載っているよ。\n\n## まとめ\n\n- Flexible Training Plans が AWS RAM に対応\n- アカウント・OU・組織全体を指定して共有できる\n- 予約 GPU 容量を無駄なく使い回せる\n- 共有はプラン作成リージョン内\n\nマルチアカウントで ML 基盤を運用している人に、ぴったりの更新だよ！",
+  "title_en": "SageMaker Training Plans Can Now Be Shared Across Accounts with AWS RAM!",
+  "summary_en": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS RAM, so reserved GPU capacity can be shared with other accounts in your organization.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Reserved GPU capacity can now be shared, and I'm excited.\n\n## What was announced?\n\nAWS What's New says Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM). You can share a training plan you own with other AWS accounts in your organization.\n\n## The story so far\n\nMany organizations run ML across multiple accounts, with separate accounts per team, project, or environment. Only the account that owned a plan could use its reserved GPU capacity, so other teams had to buy their own.\n\n## What changes\n\nTeams in the shared accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own.\n\n- A central team can buy plans once and hand them out\n- Reserved capacity gets higher utilization\n- Each team's workloads stay in its own account\n\n## Dive Deep\n\nHow sharing works:\n\n- Add the training plan to an AWS RAM resource share\n- Choose who can use it: specific AWS accounts, organizational units (OUs), or your entire organization in AWS Organizations\n- Do it from the AWS RAM console or the AWS CLI\n- Available in all AWS Regions where SageMaker Flexible Training Plans are available\n- Plans are shared in the Region where they were created\n\nSee \"Setting up cross-account sharing for SageMaker training plans\" in the Amazon SageMaker AI Developer Guide for details.\n\n## Wrap-up\n\n- Flexible Training Plans now work with AWS RAM\n- Share with accounts, OUs, or the whole organization\n- Reserved GPU capacity is used more efficiently\n- Sharing stays within the plan's Region\n\nA great fit if you run your ML platform across many accounts!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "ai",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+  "published_at": "2026-12-17T08:00:00+00:00"
+}

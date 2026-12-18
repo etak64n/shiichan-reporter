@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-server-access-logs-field-selection-cloudwatch",
+  "title": "S3 サーバーアクセスログ、必要な項目だけ選べるように！CloudWatch 経由でログ削減",
+  "summary": "CloudWatch Logs 経由の S3 サーバーアクセスログで、出力するフィールドを選べるようになったよ。不要な項目を省いて保存・取り込みコストを減らせるの。",
+  "body_md": "みんな、しぃちゃんだよ！ログのダイエットができるようになったよ！\n\n## なにが発表されたの？\n\nAWS の What's New によると、Amazon CloudWatch Logs 経由で配信される Amazon S3 サーバーアクセスログで、含めるログフィールドを選べるようになったよ。\n\n## これで何が変わるの？\n\n- いらないフィールドを外して、ログのサイズを小さくできる\n- 保存と取り込みのコストを減らせる\n- セキュリティ、監査、コスト分析に必要な項目だけを残せる\n\n## 深く潜ってみよう\n\n- 対象は CloudWatch 経由で配信する S3 サーバーアクセスログ\n- すべての AWS リージョンに、今後数週間かけて順次展開される\n- 設定の詳細は Amazon S3 User Guide のサーバーアクセスログの章に載っている\n\n選べるフィールドの一覧など、原文にない細かい仕様はここでは触れないでおくね。\n\n## まとめ\n\n- S3 サーバーアクセスログ (CloudWatch 経由) でフィールド選択が可能に\n- ログサイズとコストを抑えられる\n- 全リージョンへ数週間かけて展開中\n\nS3 のアクセスログ費用が気になっている人に刺さるよ！",
+  "title_en": "S3 Server Access Logs Now Let You Pick Fields via CloudWatch!",
+  "summary_en": "S3 server access logs delivered through CloudWatch Logs now let you choose which fields to include, cutting log size and cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Your logs can go on a diet now.\n\n## What was announced?\n\nAccording to AWS What's New, Amazon S3 server access logs delivered through Amazon CloudWatch Logs now let you choose which logging fields to include.\n\n## What changes\n\n- Leave out fields you don't need to reduce log size\n- Lower the cost of storing and ingesting logs\n- Keep only the details that matter for security, auditing, or cost analysis\n\n## Dive Deep\n\n- Applies to S3 server access logs delivered through CloudWatch\n- Rolling out to all AWS Regions over the next few weeks\n- Details are in the server access logging section of the Amazon S3 User Guide\n\nThe announcement doesn't list the selectable fields, so I won't guess at them.\n\n## Wrap-up\n\n- Field selection for S3 server access logs via CloudWatch\n- Smaller logs and lower costs\n- Rolling out to all Regions over a few weeks\n\nIf S3 access log costs are on your mind, this one is for you!",
+  "emotion": "smug",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "devops",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+  "published_at": "2026-12-17T17:00:00+00:00"
+}
