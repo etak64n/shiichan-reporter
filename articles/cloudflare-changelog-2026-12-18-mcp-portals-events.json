@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-mcp-portals-events",
+  "title": "MCP サーバーポータルが Events over MCP に対応！ポーリングなしでプッシュ通知だよ",
+  "summary": "Cloudflare の MCP サーバーポータルが MCP Events 拡張によるプッシュ配信に対応。クライアントは events/list と events/stream で、ポーリングなしにイベントを受け取れるよ。",
+  "body_md": "みんな、しぃちゃんだよ！MCP でイベントを受け取れるようになったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、MCP サーバーポータルが MCP Events 拡張によるプッシュ配信に対応したと発表されたよ。\n\n## これで何が変わるの？\n\nクライアントは、events/list でイベントの種類を調べて、events/stream で購読できるの。たとえば、権限のある上流サーバーからのインシデント更新を、ポーリングなしで、しかもサーバーに直接つながずに受け取れるよ。\n\n## 深く潜ってみよう\n\n- 既存のポータル URL に、プッシュ配信に対応した、ステートレスな MCP 2026-07-28 のクライアントで接続する\n- ポータル経由では、ポーリングと webhook はサポートされない\n\n互換性、権限、Gateway による検査の詳細は、ドキュメントの「Events over MCP」を見てね。\n\n## まとめ\n\n- MCP Events 拡張によるプッシュ配信に対応\n- events/list で探して events/stream で購読\n- 対応するのは MCP 2026-07-28 のステートレスなクライアント。ポーリングと webhook は非対応\n\nMCP でエージェントにリアルタイムの通知を届けたいみんなに刺さるよ！",
+  "title_en": "MCP Server Portals Now Support Events over MCP!",
+  "summary_en": "Cloudflare MCP server portals now support push delivery through the MCP Events extension, so clients can subscribe with events/stream instead of polling.",
+  "body_md_en": "Hi everyone, it's Shii-chan! You can now receive events over MCP.\n\n## What was announced?\n\nIn the Cloudflare Changelog, MCP server portals now support push delivery through the MCP Events extension.\n\n## What changes\n\nClients discover event types with events/list and subscribe with events/stream. For example, a client can receive incident updates from an authorized upstream server without polling or connecting to the server directly.\n\n## Dive Deep\n\n- Connect to your existing portal URL with a stateless MCP 2026-07-28 client that supports push delivery\n- Polling and webhooks are not supported through the portal\n\nSee \"Events over MCP\" for compatibility, permissions and Gateway inspection details.\n\n## Wrap-up\n\n- Push delivery via the MCP Events extension\n- Discover with events/list, subscribe with events/stream\n- Needs a stateless MCP 2026-07-28 client; no polling or webhooks\n\nGreat for anyone who wants real-time notifications for MCP-based agents!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-mcp-portals-events/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One, Access - MCP server portals support Events over MCP",
+  "tags": [
+    "cloudflare",
+    "ai"
+  ],
+  "published_at": "2026-12-18T21:27:19+00:00"
+}

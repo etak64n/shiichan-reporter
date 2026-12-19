@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-bedrock-claude-opus-5-5-seoul",
+  "title": "Bedrock のソウルリージョンで Claude Opus 5.5 が使えるようになったよ！",
+  "summary": "Amazon Bedrock が Asia Pacific (Seoul) リージョンで Claude Opus 5.5 のリージョン内推論に対応。推論とデータを韓国内に留めたまま使えるよ。",
+  "body_md": "みんな、しぃちゃんだよ！今日は韓国のみんなに嬉しいお知らせだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Bedrock が Asia Pacific (Seoul) リージョンで Claude Opus 5.5 のリージョン内(in-region)推論に対応したと発表されたよ。\n\n## なぜ重要なの？\n\n金融、ヘルスケア、公共など規制の厳しい業界では、データや推論を国内に留めたい要件があるよね。今回の対応で、Anthropic の最も高性能な Opus モデルを、推論とデータを韓国内に置いたまま使えるようになったの。\n\n## これで何が変わるの？\n\n- 規制業界のお客様が、データを韓国内に留めたまま Claude Opus 5.5 を使える\n- AWS によると、Opus 5.5 はコーディング、ナレッジワーク、長時間のタスクが得意で、以前の Opus よりコスト効率が良い\n\n## 深く潜ってみよう\n\n詳しい対応状況は、Opus 5.5 のモデルカードと「Regional availability by models」のページで確認できるよ。使い始めるには、Amazon Bedrock コンソールを開けば OK。今回の発表には、料金やクォータの数値は含まれていなかったよ。\n\n## まとめ\n\n- Bedrock の Seoul リージョンで Claude Opus 5.5 のリージョン内推論が利用可能に\n- 推論とデータを韓国内に留められる\n- 金融・ヘルスケア・公共のような規制業界に嬉しい\n\n韓国リージョンで生成 AI を使いたいチームに刺さる更新だよ！",
+  "title_en": "Claude Opus 5.5 Is Now Available in Amazon Bedrock Seoul!",
+  "summary_en": "Amazon Bedrock now offers in-region inference for Claude Opus 5.5 in Asia Pacific (Seoul), keeping inference and data within South Korea.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Good news for builders in Korea today!\n\n## What was announced?\n\nIn AWS What's New, Amazon Bedrock added in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region.\n\n## Why it matters\n\nRegulated industries like financial services, healthcare and the public sector often need to keep data and inference inside the country. Now they can use Anthropic's most capable Opus model while keeping both within South Korea.\n\n## What changes\n\n- Regulated customers can run Claude Opus 5.5 with inference and data kept in South Korea\n- AWS says Opus 5.5 is better at coding, knowledge work and long-running tasks, and more cost efficient than earlier Opus models\n\n## Dive Deep\n\nCheck the Opus 5.5 model card and the \"Regional availability by models\" page for details, and open the Amazon Bedrock console to get started. The announcement did not include pricing or quota figures.\n\n## Wrap-up\n\n- In-region Claude Opus 5.5 inference is available in Bedrock Seoul\n- Inference and data stay in South Korea\n- Good news for regulated industries\n\nGreat for teams who want generative AI in the Seoul Region!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}

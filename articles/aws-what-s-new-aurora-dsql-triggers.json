@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aurora-dsql-triggers",
+  "title": "Aurora DSQL がついに PostgreSQL のトリガーに対応したよ！",
+  "summary": "Amazon Aurora DSQL が PostgreSQL のトリガーに対応。INSERT / UPDATE / DELETE で関数を自動実行できて、全提供リージョンで追加費用なしだよ。",
+  "body_md": "やっほー、しぃちゃんだよ！Aurora DSQL に待望のトリガーが来たよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Aurora DSQL が PostgreSQL のトリガーに対応したと発表されたよ。トリガーは、テーブルやビューへの INSERT、UPDATE、DELETE をきっかけに、関数を自動で実行する仕組みなの。\n\n## これで何が変わるの？\n\nたとえば、orders テーブルのステータスが変わるたびに、監査用のテーブルへ履歴を残すような処理を、データベース側に持たせられるよ。アプリ側のコードに頼らずにすむのが嬉しいね。\n\n## 深く潜ってみよう\n\n使えるトリガーの機能はこんな感じだよ。\n\n- 操作の前(BEFORE)でも後(AFTER)でも実行できる\n- 変更された行ごと、または文ごとに 1 回実行できる\n- ビューには INSTEAD OF トリガーが使える\n- WHEN 条件、UPDATE OF の列リスト、遷移テーブル(transition tables)に対応\n- 制約トリガーはトランザクションの最後まで遅延できる\n\nトリガー関数は PL/pgSQL で書くよ。\n\n提供範囲は Aurora DSQL が使えるすべての AWS リージョンで、追加費用はなし。詳しくは Aurora DSQL ユーザーガイドの「Triggers in Aurora DSQL」を見てね。\n\n## まとめ\n\n- PostgreSQL のトリガーに対応(BEFORE / AFTER、行・文単位、INSTEAD OF など)\n- 関数は PL/pgSQL で記述\n- 全提供リージョンで追加費用なし\n\n監査ログやデータ整合性のロジックを DB 側に置きたいみんなに刺さるよ！",
+  "title_en": "Aurora DSQL Now Supports PostgreSQL Triggers!",
+  "summary_en": "Amazon Aurora DSQL now supports PostgreSQL triggers that run functions on INSERT, UPDATE or DELETE, in all Regions at no additional cost.",
+  "body_md_en": "Hi, it's Shii-chan! Triggers have finally arrived in Aurora DSQL.\n\n## What was announced?\n\nIn AWS What's New, Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE or DELETE changes a table or view.\n\n## What changes\n\nFor example, you can record every status change on an orders table in an audit table, inside the database instead of in application code.\n\n## Dive Deep\n\nSupported trigger features:\n\n- Run before or after the operation\n- Run once per modified row or once per statement\n- INSTEAD OF triggers on views\n- WHEN conditions, UPDATE OF column lists and transition tables\n- Constraint triggers that can be deferred to the end of the transaction\n\nYou write trigger functions in PL/pgSQL.\n\nTriggers are available in all Regions where Aurora DSQL is available at no additional cost. See \"Triggers in Aurora DSQL\" in the user guide.\n\n## Wrap-up\n\n- PostgreSQL triggers: before/after, row/statement, INSTEAD OF and more\n- Functions written in PL/pgSQL\n- All Regions, no extra cost\n\nGreat for putting audit and integrity logic in the database!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T19:23:00+00:00"
+}

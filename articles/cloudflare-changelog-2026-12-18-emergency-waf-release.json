@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-emergency-waf-release",
+  "title": "Node.js の CVE-2026-143945 に WAF 緊急リリース！Cloudflare Managed Ruleset に新ルール",
+  "summary": "Cloudflare が Node.js の脆弱性 CVE-2026-143945 向けに、Managed Ruleset へ新しい検出ルール 2 つを緊急追加。どちらもアクションは Block だよ。",
+  "body_md": "みんな、しぃちゃんだよ！セキュリティの緊急リリースの話だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、WAF の緊急リリースが発表されたよ。Node.js の CVE-2026-143945 に対して、Cloudflare Managed Ruleset に新しいルールが追加されたの。\n\n## これで何が変わるの？\n\n追加されたのは、どちらも「NodeJS - DoS - CVE: CVE-2026-143945」という新しい検出で、アクションは Block だよ。\n\n- Cloudflare Managed Ruleset のルール(ID の末尾 ee639fae)\n- Cloudflare Managed Ruleset のルール(ID の末尾 dfed6ed0)\n\n以前のアクションはなし(N/A)で、新規の検出という扱いだよ。\n\n## 深く潜ってみよう\n\n脆弱性そのものについては、Zero Wire の記事「Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code」で補足情報が公開されていると、Changelog は案内しているよ。この記事で確認できた範囲では、ルールの詳細な検出条件は書かれていないよ。\n\n## まとめ\n\n- Node.js の CVE-2026-143945 向けに、Managed Ruleset へ 2 つの新ルール\n- アクションは Block\n- 脆弱性の詳細は Changelog が案内している外部の解説を参照\n\nNode.js のアプリを Cloudflare の WAF の裏で運用しているみんなは、ルールの適用状況を見ておくと安心だよ！",
+  "title_en": "WAF Emergency Release for Node.js CVE-2026-143945!",
+  "summary_en": "Cloudflare added two new Managed Ruleset rules for Node.js CVE-2026-143945 in an emergency WAF release. Both use the Block action.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This is a security emergency release.\n\n## What was announced?\n\nIn the Cloudflare Changelog, a WAF emergency release added new rules to the Cloudflare Managed Ruleset for Node.js CVE-2026-143945.\n\n## What changes\n\nTwo new detections were added, both named \"NodeJS - DoS - CVE: CVE-2026-143945\", with the Block action:\n\n- A Cloudflare Managed Ruleset rule (ID ending ee639fae)\n- A Cloudflare Managed Ruleset rule (ID ending dfed6ed0)\n\nThe previous action is N/A, since these are new detections.\n\n## Dive Deep\n\nThe Changelog points to a Zero Wire article, \"Node.js 26 JSON.parse() memory corruption lets remote attackers crash apps or run code\", for details on the underlying vulnerability. The post itself does not describe the detection logic.\n\n## Wrap-up\n\n- Two new Managed Ruleset rules for Node.js CVE-2026-143945\n- Action: Block\n- See the linked external write-up for vulnerability details\n\nIf you run Node.js behind Cloudflare's WAF, it's worth checking that the rules apply to you!",
+  "emotion": "confused",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-emergency-waf-release/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "WAF - WAF Emergency Release - 2026-12-18",
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "published_at": "2026-12-18T22:09:01+00:00"
+}

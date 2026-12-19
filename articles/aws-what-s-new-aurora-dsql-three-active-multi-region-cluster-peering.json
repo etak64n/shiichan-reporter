@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aurora-dsql-three-active-multi-region-cluster-peering",
+  "title": "Aurora DSQL が 3 リージョン全部で読み書きできる three-active 構成に対応！",
+  "summary": "Aurora DSQL のマルチリージョンクラスターで、3 つのピアリージョンすべてにエンドポイントと完全なデータのコピーを持たせ、強い整合性のまま読み書きできる構成が選べるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！マルチリージョン構成がぐっと使いやすくなる発表だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Aurora DSQL が three-active のマルチリージョンクラスターピアリングに対応したと発表されたよ。3 つのリージョンそれぞれがエンドポイントとデータの完全なコピーを持ち、全リージョンのアプリが 1 つの強整合なデータベースに読み書きできるの。\n\n## 今までどうだったの？\n\nこれまでのマルチリージョンクラスターは、2 つのピアリージョンと 1 つの witness リージョンで構成されていたよ。witness リージョンは暗号化されたトランザクションログを保存するけど、エンドポイントもデータアクセスもなかったの。\n\n## これで何が変わるの？\n\n- 3 つのリージョナルエンドポイントができて、全リージョンが読み書きに使える\n- witness に頼らず、3 リージョンすべてを実際のアクセスに使える\n\n## 深く潜ってみよう\n\nトポロジーは、マルチリージョンクラスターを作成するときに選ぶよ。three-active のクラスターは、Aurora DSQL がマルチリージョンクラスターに対応しているすべてのリージョンで使えるよ。詳しくはユーザーガイドの「Multi-Region cluster topologies」を見てね。料金の記載は今回の発表にはなかったよ。\n\n## まとめ\n\n- 3 リージョンすべてがエンドポイントと完全なデータを持つ\n- 全リージョンで読み書きでき、整合性は強いまま\n- 作成時にトポロジーを選ぶ\n\n3 つの拠点でアプリを動かすグローバルなサービスに刺さるよ！",
+  "title_en": "Aurora DSQL Adds Three-Active Multi-Region Cluster Peering!",
+  "summary_en": "Aurora DSQL multi-Region clusters can now have three active peered Regions, each with its own endpoint and a full copy of the data, all strongly consistent.",
+  "body_md_en": "Hi, it's Shii-chan! Multi-Region setups just got more flexible.\n\n## What was announced?\n\nIn AWS What's New, Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three Regions has its own endpoint and a full copy of your data, and apps in all three read and write one strongly consistent database.\n\n## The story so far\n\nUntil now, a multi-Region cluster had two peer Regions and a witness Region. The witness stores encrypted transaction logs but has no endpoint and no data access.\n\n## What changes\n\n- Three Regional endpoints, so every Region serves reads and writes\n- All three Regions are used for real traffic\n\n## Dive Deep\n\nYou choose the topology when you create a multi-Region cluster. Three-active clusters are available in all Regions where Aurora DSQL supports multi-Region clusters. See \"Multi-Region cluster topologies\" in the user guide. Pricing was not mentioned.\n\n## Wrap-up\n\n- Three Regions each with an endpoint and full data\n- Reads and writes everywhere, strongly consistent\n- Pick the topology at creation time\n\nGreat for global services running in three locations!",
+  "emotion": "energetic",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T19:32:00+00:00"
+}

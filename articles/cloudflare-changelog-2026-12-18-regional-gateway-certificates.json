@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-regional-gateway-certificates",
+  "title": "Cloudflare One の処理リージョンを自分で切り替えられるように！Gateway 証明書もリージョン対応",
+  "summary": "Data Localization Suite の Regional Services で、Cloudflare One の処理リージョンをダッシュボードや API から自分で切り替えられるようになり、Gateway の TLS 検査もリージョンごとの証明書に対応したよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！データ主権の要件に応える大事な更新だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Data Localization Suite (DLS) の Regional Services に 2 つの機能が加わったと発表されたよ。\n\n- Cloudflare One の処理リージョンを、契約済みのリージョンの間、または Earth(デフォルト)へ、自分で切り替えられる\n- Gateway の TLS 検査が、リージョンごとの Cloudflare 管理・顧客管理の証明書に対応\n\n## 今までどうだったの？\n\n処理リージョンを切り替えるには、Cloudflare に連絡する必要があったよ。\n\n## これで何が変わるの？\n\n切り替えがダッシュボードまたは API からできるので、要件が変わったときや、災害から復旧するときに使えるよ。データ主権の要件を満たすには、トラフィックをどこで復号するか、暗号鍵をどこで使えるかを制御することが大事、と原文でも説明されているよ。\n\n## 深く潜ってみよう\n\n- TLS 検査をオンにする処理リージョンごとに、別々の証明書を作る\n- Cloudflare は Geo Key Manager を使って、各証明書の秘密鍵の使用を割り当てたリージョンに制限する\n- これで、Gateway がどこでサポート対象の HTTPS トラフィックを復号・検査するかと、証明書の秘密鍵をどこで使えるかを制御できる\n\nリージョンの準備、証明書の管理、アクティブな処理リージョンの切り替えは、ドキュメントの「Configure regional Gateway TLS inspection」に手順があるよ。\n\n## まとめ\n\n- 処理リージョンをセルフサービスで切り替えられる(以前は Cloudflare への連絡が必要)\n- Gateway TLS 検査がリージョンごとの証明書に対応\n- Geo Key Manager で秘密鍵の使用をリージョンに限定\n\nデータの所在地に厳しい要件のある企業のセキュリティ担当に刺さるよ！",
+  "title_en": "Cloudflare One Regional Gateway Certificates and Self-Service Region Switching!",
+  "summary_en": "Regional Services in the Data Localization Suite lets you switch your Cloudflare One processing region yourself, and Gateway TLS inspection now supports regional certificates.",
+  "body_md_en": "Hi, it's Shii-chan! An important update for data sovereignty.\n\n## What was announced?\n\nIn the Cloudflare Changelog, Regional Services in the Data Localization Suite (DLS) gained two things:\n\n- Self-service switching of your Cloudflare One processing region, between the regions entitled to your account or back to Earth (default)\n- Gateway TLS inspection with regional Cloudflare-managed and customer-managed certificates\n\n## The story so far\n\nYou had to contact Cloudflare to switch regions.\n\n## What changes\n\nYou can switch from the dashboard or API, to meet changing requirements or recover from disasters. The post notes that data sovereignty depends on controlling where traffic is decrypted and where encryption keys can be used.\n\n## Dive Deep\n\n- Create a separate certificate for each processing region where you turn on TLS inspection\n- Cloudflare uses Geo Key Manager to restrict each certificate's private-key use to its assigned region\n- This controls where Gateway decrypts and inspects supported HTTPS traffic, and where private keys can be used\n\nSee \"Configure regional Gateway TLS inspection\" for preparing regions, managing certificates and switching the active region.\n\n## Wrap-up\n\n- Self-service region switching, no support contact needed\n- Regional certificates for Gateway TLS inspection\n- Geo Key Manager limits private-key use to a region\n\nGreat for security teams with strict data-location requirements!",
+  "emotion": "thinking",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-regional-gateway-certificates/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One, Data Localization Suite - Regional Gateway certificates and self-service region switching",
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T20:22:29+00:00"
+}

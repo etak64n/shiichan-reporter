@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-hostname-targets",
+  "title": "Access for Infrastructure がホスト名で接続できるように(beta)！IP アドレスにサヨナラ",
+  "summary": "Cloudflare Access for Infrastructure のターゲットを、IP アドレスではなくホスト名で作成・接続できるようになったよ(beta)。IP が変わってもターゲットはそのまま使えるよ。",
+  "body_md": "やっほー、しぃちゃんだよ！SSH の接続先をホスト名で書けるようになったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Access for Infrastructure のターゲットを、IP アドレスではなく ssh.internal.local のようなホスト名で作成し、ホスト名で接続できるようになったと発表されたよ(beta)。\n\n## 今までどうだったの？\n\nこれまでターゲットのホスト名は、アプリケーションでターゲットを選ぶためのラベルでしかなくて、ユーザーは常に IP アドレスで接続していたの。\n\n## これで何が変わるの？\n\nオートスケールするグループや、定期的に入れ替え・再構築されるサーバーのように、変化の多いインフラに向いているよ。サーバーの IP が変わってもターゲットはそのまま動くので、ターゲットを更新し直す必要がないの。\n\n## 深く潜ってみよう\n\n- ホスト名ターゲットは、Cloudflare Tunnel か Mesh ノードへのホスト名ルートと組み合わせて使う\n- ターゲットが適用する Access ポリシーを決め、ルートがトラフィックをネットワークまで運ぶ\n- ホスト名を含む既存のルートを使うか、そのホスト名だけの exact ルートを作れる\n- 既存のインフラアプリケーションは、ホスト名やタグでターゲットを選ぶので、変更なしでホスト名ターゲットを選べる\n- ユーザーは Cloudflare One Client から接続する\n\n```\nssh alice@ssh.internal.local\n```\n\n- ブラウザベースの RDP とも互換性がある\n- Access がホスト名ターゲットを適用するのは、そのホスト名での接続だけ。サーバーの IP に CIDR ルートなどで届く場合は、ドキュメントの「Other paths to the server」を確認してね\n\n## まとめ\n\n- Access for Infrastructure のターゲットをホスト名で作れて、ホスト名で接続できる(beta)\n- IP が変わってもターゲットの更新が不要\n- ホスト名ルートと組み合わせる。既存アプリは変更不要\n\nサーバーの入れ替えが多い環境で SSH や RDP を管理しているみんなに刺さるよ！",
+  "title_en": "Access for Infrastructure Now Connects by Hostname (Beta)!",
+  "summary_en": "Cloudflare Access for Infrastructure targets can now be created and connected to by hostname instead of IP address (beta), so IP changes no longer break targets.",
+  "body_md_en": "Hi, it's Shii-chan! You can now point SSH at a hostname.\n\n## What was announced?\n\nIn the Cloudflare Changelog, you can now create Access for Infrastructure targets that users connect to by hostname, such as ssh.internal.local, instead of by IP address (beta).\n\n## The story so far\n\nA target's hostname was only a label for selecting targets in applications, and users always connected by IP address.\n\n## What changes\n\nHostname targets fit infrastructure that changes often, like autoscaling groups and servers that are regularly replaced or re-provisioned. When a server's IP changes, its target keeps working.\n\n## Dive Deep\n\n- A hostname target works with a hostname route to a Cloudflare Tunnel or Mesh node\n- The target decides which Access policies apply; the route carries the traffic\n- Use an existing route that covers the hostname, or create an exact route for that hostname only\n- Existing infrastructure applications match targets by hostname or tag, so they select hostname targets without changes\n- Users connect with the Cloudflare One Client:\n\n```\nssh alice@ssh.internal.local\n```\n\n- Compatible with browser-based RDP\n- Access applies a hostname target only to connections made by its hostname. If the IP is also reachable, for example through a CIDR route, see \"Other paths to the server\" in the docs\n\n## Wrap-up\n\n- Create and connect to targets by hostname (beta)\n- No target updates when IPs change\n- Works with hostname routes; existing apps need no changes\n\nGreat for teams managing SSH and RDP on frequently replaced servers!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-hostname-targets/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Access, Cloudflare One - Connect to Access for Infrastructure targets by hostname instead of IP address (beta)",
+  "tags": [
+    "cloudflare",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T19:35:39+00:00"
+}

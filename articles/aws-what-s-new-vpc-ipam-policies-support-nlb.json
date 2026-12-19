@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-vpc-ipam-policies-support-nlb",
+  "title": "VPC IPAM ポリシーが NLB に対応！パブリック IPv4 を一括で管理できるよ",
+  "summary": "Amazon VPC IPAM のポリシーで、インターネット向け Network Load Balancer が使うパブリック IPv4 アドレスを、アカウントやリージョンをまたいで一元的に制御できるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日はネットワーク管理がぐっと楽になる更新だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon VPC IP Address Manager (IPAM) のポリシーが、インターネット向け Network Load Balancer (NLB) に対応したと発表されたよ。NLB が使うパブリック IPv4 アドレスを、複数のアカウントとリージョンをまたいで一元的に設定・強制できるの。\n\n## 今までどうだったの？\n\nNLB を承認済みのアドレスで運用するには、アプリケーションチームがサブネットごとに Elastic IP アドレスを確保して、マッピングする必要があったよ。チームが多いほど手間も抜け漏れも増えちゃうよね。\n\n## これで何が変わるの？\n\nネットワーク管理者が、IPAM ポリシーで IP 割り当てのルールを中央で決められるよ。NLB のパブリック IPv4 が特定の IPAM プール由来だと分かるので、次のような場所で IP ベースのフィルタを安心して書けるの。\n\n- アクセスコントロールリスト\n- ルートテーブル\n- セキュリティグループ\n- ファイアウォール\n\n## 深く潜ってみよう\n\n- プールには、Bring Your Own IP (BYOIP) のアドレスや、Amazon 提供の連続した IPv4 ブロックを使える\n- プールのアドレスが尽きたら、NLB は Amazon 提供のアドレスにフォールバックする\n- IPAM のポリシーは、ロードバランサー、データベース、NAT ゲートウェイ、Elastic IP アドレスなど、パブリック IPv4 を使う AWS リソース向けのルールを定義するもの\n- 提供範囲は、すべての商用 AWS リージョンと AWS GovCloud (US) リージョン。Free Tier と Advanced Tier のどちらでも使える\n\n料金は Amazon VPC の料金ページの IPAM タブで確認してね。\n\n## まとめ\n\n- IPAM ポリシーが NLB のパブリック IPv4 の割り当てに対応\n- アカウント・リージョンをまたいだ一元管理ができる\n- プールが枯渇しても Amazon 提供アドレスにフォールバック\n- Free Tier / Advanced Tier の両方で利用可能\n\n複数アカウントで NLB を運用して、許可リストの管理に困っているネットワーク担当のみんなに刺さるよ！",
+  "title_en": "VPC IPAM Policies Now Support Network Load Balancers!",
+  "summary_en": "Amazon VPC IPAM policies can now centrally control which public IPv4 addresses internet-facing Network Load Balancers use, across accounts and Regions.",
+  "body_md_en": "Hi, it's Shii-chan! This update makes network management much easier.\n\n## What was announced?\n\nIn AWS What's New, Amazon VPC IP Address Manager (IPAM) policies now support internet-facing Network Load Balancers (NLBs). You can centrally configure and enforce which public IPv4 addresses NLBs use across accounts and Regions.\n\n## The story so far\n\nTo keep internet-facing NLBs on approved addresses, each application team had to allocate and map an Elastic IP address for every subnet. More teams meant more work and more chances to miss something.\n\n## What changes\n\nNetwork administrators can define IP allocation rules centrally. Because NLB public IPv4 addresses come from specific IPAM pools, you can write IP-based filters with confidence in:\n\n- Access control lists\n- Route tables\n- Security groups\n- Firewalls\n\n## Dive Deep\n\n- Pools can be Bring Your Own IP (BYOIP) addresses or Amazon-provided contiguous IPv4 blocks\n- If a pool runs out of addresses, NLBs fall back to Amazon-provided addresses\n- IPAM policies define public IPv4 rules for resources such as load balancers, databases, NAT gateways and Elastic IP addresses\n- Available in all commercial AWS Regions and AWS GovCloud (US) Regions, in both the Free Tier and the Advanced Tier\n\nSee the IPAM tab on the Amazon VPC Pricing page for pricing.\n\n## Wrap-up\n\n- IPAM policies now cover NLB public IPv4 allocation\n- Central control across accounts and Regions\n- Fallback to Amazon-provided addresses when a pool is exhausted\n- Works in Free and Advanced Tiers\n\nGreat for network teams who manage allow lists across many accounts!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon VPC IPAM policies now support Network Load Balancers",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}

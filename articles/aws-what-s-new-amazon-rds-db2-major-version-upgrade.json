@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-rds-db2-major-version-upgrade",
+  "title": "RDS for Db2 が Db2 12.1 へのインプレースのメジャーバージョンアップグレードに対応！",
+  "summary": "Amazon RDS for Db2 で、Db2 11.5 から Db2 12.1.5 以降へのインプレースのメジャーバージョンアップグレードができるようになったよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Db2 を使っているみんなに嬉しい更新だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS for Db2 が Db2 11.5 から Db2 12.1.5 以降へのインプレースのメジャーバージョンアップグレードに対応したと発表されたよ。\n\n## これで何が変わるの？\n\n既存の DB インスタンスを、そのままの場所でアップグレードできるようになるの。方法は次の 3 つだよ。\n\n- AWS マネジメントコンソールで DB インスタンスを変更\n- AWS CLI\n- Amazon RDS API\n\n## 深く潜ってみよう\n\n- メジャーバージョンアップグレードは、アプリケーションの挙動が変わる可能性がある。AWS は本番に適用する前にテストすることを推奨している\n- Db2 12.1 へのメジャーバージョンアップグレードは、RDS for Db2 が提供されているすべての AWS リージョンで使える\n- 詳しい手順は Amazon RDS ユーザーガイドを参照してね\n\n## まとめ\n\n- Db2 11.5 から 12.1.5 以降へのインプレースのアップグレードに対応\n- コンソール、CLI、API のどれからでも実行できる\n- 本番の前にテストするのがおすすめ\n\nDb2 11.5 で動かしているチームに刺さる更新だよ！",
+  "title_en": "RDS for Db2 Now Supports In-Place Major Upgrades to Db2 12.1!",
+  "summary_en": "Amazon RDS for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.",
+  "body_md_en": "Hi, it's Shii-chan! Good news for everyone running Db2.\n\n## What was announced?\n\nIn AWS What's New, Amazon RDS for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.\n\n## What changes\n\nYou can upgrade existing DB instances in place by modifying them with:\n\n- The AWS Management Console\n- The AWS CLI\n- The Amazon RDS API\n\n## Dive Deep\n\n- A major version upgrade can change how applications behave, so AWS recommends testing before applying it to production\n- Upgrades to Db2 12.1 are supported in all AWS Regions where RDS for Db2 is offered\n- See the Amazon RDS User Guide for details\n\n## Wrap-up\n\n- In-place upgrade from Db2 11.5 to 12.1.5 and later\n- Available via console, CLI and API\n- Test before production\n\nGreat for teams still on Db2 11.5!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T08:08:00+00:00"
+}

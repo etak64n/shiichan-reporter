@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-service-token-limit-increase",
+  "title": "Cloudflare Access のサービストークン上限が 50 から 1,000 に！",
+  "summary": "Cloudflare Access のサービストークンのデフォルト上限が、アカウントあたり 50 から 1,000 に引き上げられたよ。カスタム上限を設定済みのアカウントは変わらないよ。",
+  "body_md": "みんな、しぃちゃんだよ！今日はとってもシンプルで、でもうれしい更新だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloudflare Access のサービストークンのデフォルト上限が、アカウントあたり 50 から 1,000 に引き上げられたと発表されたよ。\n\n## 今までどうだったの？\n\nデフォルトでは 50 個までだったので、サービスやパイプラインが増えると上限に当たりやすかったの。\n\n## これで何が変わるの？\n\n- デフォルト上限が 50 から 1,000 へ 20 倍に\n- 自動化ジョブやサービスごとにトークンを分けて発行しやすくなる\n\nすでにカスタムの上限を設定しているアカウントは、その値のまま変わらないよ。\n\n## 深く潜ってみよう\n\n原文に書かれているのは上限の変更とカスタム上限の扱いだけだよ。詳細は Cloudflare のドキュメントの「Account limits」のページを見てね。\n\n## まとめ\n\n- サービストークンのデフォルト上限が 50 から 1,000 に\n- カスタム上限は変更なし\n\nサービス間通信や CI から Access で守ったアプリを叩いているみんなに刺さるよ！",
+  "title_en": "Cloudflare Access Service Token Limit Raised from 50 to 1,000!",
+  "summary_en": "The default Cloudflare Access service token limit rose from 50 to 1,000 per account. Custom limits stay as they are.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A simple but welcome update today.\n\n## What was announced?\n\nIn the Cloudflare Changelog, the default Cloudflare Access service token limit increased from 50 to 1,000 per account.\n\n## The story so far\n\nWith a default of 50, it was easy to hit the cap as services and pipelines grew.\n\n## What changes\n\n- The default limit is 20 times higher\n- It's easier to issue separate tokens per service or automation job\n\nAccounts with a custom limit keep their current value.\n\n## Dive Deep\n\nThe announcement only covers the limit change and how custom limits are handled. See \"Account limits\" in the Cloudflare docs for details.\n\n## Wrap-up\n\n- Default service token limit: 50 to 1,000\n- Custom limits unchanged\n\nGreat for anyone calling Access-protected apps from services or CI!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-service-token-limit-increase/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Access, Cloudflare One - Access service token default limit increased to 1,000",
+  "tags": [
+    "cloudflare",
+    "security"
+  ],
+  "published_at": "2026-12-18T18:19:34+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-18-exact-hostname-routes",
+  "title": "Cloudflare Tunnel と Mesh で、サブドメインなしの 1 ホスト名だけをルーティングできるよ！",
+  "summary": "Cloudflare Tunnel と Mesh のホスト名ルートに、サブドメインを含む suffix と、そのホスト名だけの exact の 2 つの一致タイプが追加されたよ。",
+  "body_md": "みんな、しぃちゃんだよ！ルーティングの細かい指定ができるようになったよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloudflare Tunnel や Mesh ノードへのホスト名ルートが、2 つの一致タイプに対応したと発表されたよ。\n\n- Hostname and subdomains (suffix): そのホスト名とすべてのサブドメインが対象。デフォルトで、既存のルートもこの動作のまま\n- Only this hostname (exact): そのホスト名だけが対象\n\n## これで何が変わるの？\n\n親ドメインとは別のトンネルや Mesh ノードに、1 つのホスト名だけを向けられるようになるよ。\n\n## 深く潜ってみよう\n\nたとえば、internal.local の suffix ルートをトンネル A に、ssh.internal.local の exact ルートをトンネル B に向けたとするね。\n\n- ssh.internal.local のトラフィックは、トンネル B に行く\n- db.internal.local のトラフィックは、トンネル A に行く\n\n複数のルートが同じホスト名に当てはまるときは、exact ルートが優先され、次に最も長い suffix ルートが使われるよ。\n\nどのルートが処理するか確認するには、Routes ページの「Test a route」を使ってね。ホスト名も入力できるようになったよ。一致タイプは、ルートの追加・編集時の Match で設定するか、API の match_type フィールドで指定するよ。\n\n## まとめ\n\n- ホスト名ルートに suffix(デフォルト)と exact の 2 つの一致タイプ\n- 優先順位は exact、次に最長の suffix\n- 設定は Match または API の match_type\n\n社内ドメインの一部だけ別経路に流したいネットワーク担当に刺さるよ！",
+  "title_en": "Route a Single Hostname Without Subdomains in Cloudflare Tunnel and Mesh!",
+  "summary_en": "Hostname routes to Cloudflare Tunnel or Mesh nodes now have two match types: suffix (hostname and subdomains) and exact (only this hostname).",
+  "body_md_en": "Hi everyone, it's Shii-chan! Routing just got more precise.\n\n## What was announced?\n\nIn the Cloudflare Changelog, hostname routes to a Cloudflare Tunnel or Mesh node now support two match types:\n\n- Hostname and subdomains (suffix): covers the hostname and every subdomain. This is the default, and existing routes keep it\n- Only this hostname (exact): covers the hostname only\n\n## What changes\n\nYou can send one hostname to a different tunnel or Mesh node than its parent domain.\n\n## Dive Deep\n\nSay a suffix route for internal.local goes to tunnel A, and an exact route for ssh.internal.local goes to tunnel B.\n\n- Traffic for ssh.internal.local goes to tunnel B\n- Traffic for db.internal.local goes to tunnel A\n\nWhen several routes cover a hostname, an exact route takes precedence, followed by the longest suffix route.\n\nTo check which route handles a hostname, use Test a route on the Routes page, which now accepts hostnames. Set the match type in Match when you add or edit a route, or with the match_type field in the API.\n\n## Wrap-up\n\n- Two match types: suffix (default) and exact\n- Exact wins, then the longest suffix\n- Set via Match or the API's match_type\n\nGreat for network teams who need to split off part of an internal domain!",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-18-exact-hostname-routes/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One, Cloudflare Tunnel, Cloudflare Tunnel for SASE, Cloudflare Mesh - Route a single hostname without its subdomains with Cloudflare Tunnel and Mesh",
+  "tags": [
+    "cloudflare",
+    "infrastructure",
+    "security"
+  ],
+  "published_at": "2026-12-18T19:35:39+00:00"
+}

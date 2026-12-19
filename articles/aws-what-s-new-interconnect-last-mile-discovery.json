@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-interconnect-last-mile-discovery",
+  "title": "AWS Interconnect - last mile に事業者を探せる discovery サービスが登場！",
+  "summary": "AWS Interconnect - last mile で、住所と帯域を入れるだけで接続可能なラストマイル事業者を比較できる discovery サービスが始まったよ。ローンチ時は Megaport が対象だよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は専用線をつなぐ前の「探す手間」がなくなるお知らせだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Interconnect - last mile 向けの discovery サービスが発表されたよ。自分の拠点を AWS につなげられるラストマイル事業者を、1 社ずつ問い合わせなくても確認できるの。\n\n## 今までどうだったの？\n\n事業者ごとに、対応できるかや条件を個別に問い合わせる必要があったよ。\n\n## これで何が変わるの？\n\n- 設置までの期間、SLA、対応帯域を比較できる\n- 見つけた事業者の「Start order」から、そのまま注文に進める\n\n使い方は、住所と必要な帯域、接続先の AWS リージョンを入力するだけ。結果には、その住所に事業者がすでに回線を持っているか、新しく回線を引けるかが表示されるよ。\n\n## 深く潜ってみよう\n\n- 注文は事業者のポータルで行い、回線が用意できたら、コンソールに戻って Interconnect - last mile の接続を作成する\n- ローンチ時に結果を返すのは Megaport のみ。接続先は US East (N. Virginia) と US West (N. California) リージョンに限られる\n- 結果に出ない事業者でも対応できる場合があるので、その事業者へ直接確認してね\n- 開き方: コンソールで Direct Connect を開き、ナビゲーションペインの AWS Interconnect - last mile から「Find a last mile provider」を選ぶ\n\n## まとめ\n\n- 住所・帯域・リージョンを入れて、ラストマイル事業者を比較できる\n- 現時点の対象は Megaport と、米国の 2 リージョンのみ\n- 発注は事業者のポータル、接続の作成は AWS コンソール\n\n専用線の調達に時間がかかって困っているインフラ担当に刺さるよ！",
+  "title_en": "AWS Interconnect - last mile Gets a Provider Discovery Service!",
+  "summary_en": "AWS Interconnect - last mile now has a discovery service: enter your address and bandwidth to compare last mile providers. Megaport is the only partner at launch.",
+  "body_md_en": "Hi, it's Shii-chan! This one saves you the hassle of hunting for providers.\n\n## What was announced?\n\nAWS announced a discovery service for AWS Interconnect - last mile in What's New. You can see which last mile providers can connect your location to AWS without contacting them one by one.\n\n## The story so far\n\nYou had to ask each provider individually whether and how they could serve your site.\n\n## What changes\n\n- Compare installation times, SLAs and supported bandwidth\n- Choose Start order to go straight to the partner's portal\n\nEnter your street address, the bandwidth you need and the AWS Region where the connection should land. Results show whether each provider is already on-net at your address or can build a new circuit.\n\n## Dive Deep\n\n- You order in the partner's portal, then return to the console to create the Interconnect - last mile connection\n- At launch only Megaport appears, for connections landing in US East (N. Virginia) and US West (N. California)\n- If a partner doesn't appear, it may still serve you, so check with them directly\n- To start: open Direct Connect in the console, choose AWS Interconnect - last mile, then \"Find a last mile provider\"\n\n## Wrap-up\n\n- Compare last mile providers by address, bandwidth and Region\n- Currently Megaport and two US Regions only\n- Order in the partner portal, create the connection in the AWS console\n\nGreat for infrastructure teams who struggle with circuit procurement!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Interconnect - last mile launches partner discovery service",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}
