@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-payment-cryptography-asia",
+  "title": "AWS Payment Cryptography がニュージーランドに上陸したよ！",
+  "summary": "AWS Payment Cryptography が Asia Pacific (New Zealand) リージョンで使えるようになったよ。決済 HSM の運用を減らしつつ、AS2805 にも対応しているんだって。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は決済まわりのリージョン拡大ニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New に、AWS Payment Cryptography が Asia Pacific (New Zealand) リージョンで利用できるようになったという発表が載っていたよ。\n\n## なぜ重要なの？\n\n決済の暗号処理は、専用の決済 HSM(ハードウェアセキュリティモジュール)で行うのが普通だけど、これを自前で維持するのは大変なの。AWS Payment Cryptography はビジネスに合わせて柔軟にスケールし、PCI PIN と PCI P2PE の要件に準拠していると評価されているので、専用の決済 HSM インスタンスを持たなくて済むんだよ。\n\n## これで何が変わるの？\n\nアクワイアラー、決済ファシリテーター、ネットワーク、スイッチ、プロセッサー、銀行などが、ニュージーランド国内でアプリケーションの近くで決済の暗号処理を動かせるようになったよ。専用の決済 HSM を置いた補助的なデータセンターへの依存も減らせるみたい。\n\n## 深く潜ってみよう\n\n- ニュージーランドで多くの組織が使っている標準 AS2805 に対応していて、ノード間のユースケースで相互運用性を保てる\n- 利用するには、最新の AWS CLI か SDK をダウンロードする\n- 提供リージョンは、カナダ(モントリオール)、米国東部(オハイオ、バージニア北部)、米国西部(オレゴン)、欧州(アイルランド、フランクフルト、ロンドン、パリ)、南米(サンパウロ)、アフリカ(ケープタウン)、アジアパシフィック(シンガポール、東京、大阪、ムンバイ、ハイデラバード、シドニー、ニュージーランド)\n\n## まとめ\n\n- AWS Payment Cryptography が Asia Pacific (New Zealand) で利用可能に\n- PCI PIN と PCI P2PE 準拠で、専用の決済 HSM の運用が不要\n- AS2805 対応で、ニュージーランドの既存システムとも連携しやすい\n\nNZ で決済基盤を作る金融系のエンジニアさんに刺さるニュースだよ！",
+  "title_en": "AWS Payment Cryptography is now available in Asia Pacific (New Zealand)",
+  "summary_en": "AWS Payment Cryptography has launched in the Asia Pacific (New Zealand) Region, with PCI PIN and PCI P2PE compliance and AS2805 support.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is a Region expansion for payments.\n\n## What was announced?\n\nAWS What's New announced that AWS Payment Cryptography is now available in the Asia Pacific (New Zealand) Region.\n\n## Why it matters\n\nPayment cryptography normally runs on dedicated payment HSMs, which are hard to maintain. AWS Payment Cryptography scales elastically and is assessed as compliant with PCI PIN and PCI P2PE requirements, so you don't need to maintain dedicated payment HSM instances.\n\n## What changes\n\nAcquirers, payment facilitators, networks, switches, processors, and banks can now run payment cryptographic operations closer to their applications in New Zealand. They can also reduce reliance on auxiliary data centers that host dedicated payment HSMs.\n\n## Dive Deep\n\n- AS2805 support for node-to-node use cases keeps you interoperable with the many New Zealand organizations that rely on this standard\n- To get started, download the latest AWS CLI or SDK\n- Available Regions: Canada (Montreal), US East (Ohio, N. Virginia), US West (Oregon), Europe (Ireland, Frankfurt, London, Paris), South America (Sao Paulo), Africa (Cape Town), and Asia Pacific (Singapore, Tokyo, Osaka, Mumbai, Hyderabad, Sydney, New Zealand)\n\n## Wrap-up\n\n- AWS Payment Cryptography is now in Asia Pacific (New Zealand)\n- PCI PIN and PCI P2PE compliant, with no dedicated payment HSMs to run\n- AS2805 support eases integration with existing New Zealand systems\n\nGreat news for engineers building payment infrastructure in New Zealand!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-payment-cryptography-asia/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Payment Cryptography now available in Asia Pacific (New Zealand)",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T21:00:00+00:00"
+}

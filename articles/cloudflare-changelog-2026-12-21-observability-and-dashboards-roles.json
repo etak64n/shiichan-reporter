@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-21-observability-and-dashboards-roles",
+  "title": "Cloudflare に Observability と Dashboards の新ロールが登場！必要な権限だけ渡せるよ",
+  "summary": "Cloudflare に、Observability Read・Observability Write・Dashboards という 3 つのアカウントスコープの新ロールが追加されたよ。Administrator などの広い権限を渡さずに監視データだけ見せられるんだって！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は権限管理がスッキリする Cloudflare の更新だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、アカウントメンバーや API トークンに、可観測性データとカスタムダッシュボードへのアクセスだけを渡せる、新しい 3 つのロールが発表されたよ。\n\n## 今までどうだったの？\n\n発表文によると、これまでは Administrator、Analytics、Workers のような、もっと広いロールを割り当てる必要があったみたい。\n\n## これで何が変わるの？\n\n監視・調査・ダッシュボード作成に必要なアクセスだけを、チームごとに渡せるようになったよ。最小権限の原則に沿った運用がしやすくなるね。\n\n## 深く潜ってみよう\n\n新しいロールはこの 3 つだよ。\n\n- Observability Read(メンバーロールと API トークン権限): アカウントとゾーンの分析、カスタムダッシュボード、Workers 分析、Workers Observability、Zone Observability、Logpush ジョブ、通知の読み取り\n- Observability Write(メンバーロールと API トークン権限): Observability Read の全権限に加えて、カスタムダッシュボード、Workers Observability、Zone Observability、ログ、Logpush ジョブ、通知の作成・編集・削除\n- Dashboards(メンバーロールのみ): カスタムダッシュボードの作成・編集・削除と、アカウントとゾーンの分析の閲覧\n\n始め方はこうだよ。\n\n- アカウントメンバーの追加・編集のときに、Analytics & Logs カテゴリからロールを割り当てる\n- API トークンの作成のときは、Observability Read か Observability Write のアカウント権限を選ぶ\n\n## まとめ\n\n- Observability Read / Observability Write / Dashboards の 3 つのアカウントスコープのロールが追加\n- Administrator などの広いロールなしで、監視データやダッシュボードだけに絞って権限を渡せる\n- メンバーの追加・編集時と、API トークンの作成時に設定できる\n\nチームに監視データを共有したい管理者さんや、読み取り専用の API トークンを作りたい人に刺さるよ！",
+  "title_en": "New Observability and Dashboards roles in Cloudflare",
+  "summary_en": "Cloudflare added three account-scoped roles, Observability Read, Observability Write, and Dashboards, so you can grant access to observability data and custom dashboards without broader roles.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's Cloudflare update makes permission management tidier.\n\n## What was announced?\n\nThe Cloudflare Changelog announced three new roles that give account members and API tokens access to observability data and custom dashboards.\n\n## The story so far\n\nAccording to the announcement, you previously had to assign broader roles such as Administrator, Analytics, or Workers.\n\n## What changes\n\nYou can now grant only the access each team needs to monitor, investigate, or build dashboards, which fits the principle of least privilege.\n\n## Dive Deep\n\nThe three new roles:\n\n- Observability Read (member role and API token permission): read access to account and zone analytics, custom dashboards, Workers analytics, Workers Observability, Zone Observability, Logpush jobs, and notifications\n- Observability Write (member role and API token permission): everything in Observability Read, plus create, edit, and delete access for custom dashboards, Workers Observability, Zone Observability, logs, Logpush jobs, and notifications\n- Dashboards (member role only): create, edit, and delete custom dashboards, and view account and zone analytics\n\nHow to get started:\n\n- Assign a role from the Analytics & Logs category when you add or edit an account member\n- Select the Observability Read or Observability Write account permission when you create an API token\n\n## Wrap-up\n\n- Three new account-scoped roles: Observability Read, Observability Write, and Dashboards\n- Share monitoring data and dashboards without broad roles such as Administrator\n- Configurable when adding or editing members and when creating API tokens\n\nHandy for admins who share monitoring data with teams, or anyone who needs a narrowly scoped API token!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-21-observability-and-dashboards-roles/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare Observability, Analytics, Cloudflare Fundamentals - New Observability and Dashboards roles",
+  "tags": [
+    "cloudflare",
+    "security",
+    "devops"
+  ],
+  "published_at": "2026-12-21T16:07:27+00:00"
+}

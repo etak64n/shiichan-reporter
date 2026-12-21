@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-amazon-sqs-100-message-attributes",
+  "title": "SQS のメッセージ属性が 10 個から 100 個に！もう詰め込まなくていいよ！",
+  "summary": "Amazon SQS で、1 メッセージにつけられる属性が最大 100 個になったよ。既存の SendMessage / SendMessageBatch API のまま使えて、全商用リージョンで利用できるみたい！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は SQS を使っている人に朗報だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon SQS が 1 メッセージあたり最大 100 個のメッセージ属性に対応したと発表されたよ。\n\n## 今までどうだったの？\n\nメッセージ属性は、識別子・ルーティング情報・トレース情報といった構造化メタデータを本文と一緒に運ぶ仕組みで、コンシューマーは本文をパースしなくても処理を決められるの。でも、複数のアプリやチームで共有するメッセージング基盤を運用するプラットフォームチームや、マルチテナントのアプリでは、10 個では足りないことがあったんだって。\n\nそのため、複数の値を 1 つの属性にまとめて詰め込んだり、メタデータを本文に移したりする必要があったよ。\n\n## これで何が変わるの？\n\n属性を 1 メッセージあたり最大 100 個まで付けられるので、そんな工夫をしなくてよくなったよ。\n\n- 値を 1 属性にエンコードして詰め込まなくていい\n- メタデータを本文に移さなくていい\n\n## 深く潜ってみよう\n\n- 使うのは既存の `SendMessage` と `SendMessageBatch` API で、新しい API は不要\n- 属性数の上限は 100 個で、メッセージ全体の最大サイズ 1 MiB の範囲内\n- すべての商用 AWS リージョンと AWS GovCloud (US) リージョンで今日から利用できる\n- 詳細は SQS 開発者ガイドのメッセージ属性のページと、SNS 開発者ガイドの raw message delivery のページを案内しているよ\n\n## まとめ\n\n- SQS のメッセージ属性が 1 メッセージあたり最大 100 個に\n- 既存の SendMessage / SendMessageBatch でそのまま使える\n- 商用リージョンと GovCloud (US) で利用可能\n\n共有キューやマルチテナント基盤を運用している人に、特に刺さるよ！",
+  "title_en": "Amazon SQS now supports up to 100 message attributes",
+  "summary_en": "Amazon SQS now allows up to 100 message attributes per message through the existing SendMessage and SendMessageBatch APIs, in all commercial Regions and AWS GovCloud (US).",
+  "body_md_en": "Hi everyone, it's Shii-chan! Good news for anyone who uses SQS.\n\n## What was announced?\n\nAWS What's New announced that Amazon SQS now supports up to 100 message attributes per message.\n\n## The story so far\n\nMessage attributes carry structured metadata, such as identifiers, routing information, and tracing data, next to the message body, so consumers can act without parsing the payload. But platform teams running shared messaging for many teams, and teams building multi-tenant applications, often needed more than 10 attributes per message.\n\nThose customers had to encode multiple values into a single attribute or move metadata into the message body.\n\n## What changes\n\nWith up to 100 attributes per message, those workarounds are no longer needed.\n\n- No more encoding several values into one attribute\n- No more moving metadata into the message body\n\n## Dive Deep\n\n- It works with the existing `SendMessage` and `SendMessageBatch` APIs, so no new API is needed\n- The limit is 100 attributes, within the 1 MiB maximum message size\n- It is available today in all commercial AWS Regions and the AWS GovCloud (US) Regions\n- The announcement points to the Amazon SQS message attributes page and the Amazon SNS raw message delivery page for details\n\n## Wrap-up\n\n- SQS now allows up to 100 message attributes per message\n- Works with the existing SendMessage and SendMessageBatch APIs\n- Available in commercial Regions and GovCloud (US)\n\nEspecially useful if you run shared queues or multi-tenant platforms!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon SQS now supports up to 100 message attributes",
+  "tags": [
+    "aws",
+    "serverless",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-21T08:00:00+00:00"
+}

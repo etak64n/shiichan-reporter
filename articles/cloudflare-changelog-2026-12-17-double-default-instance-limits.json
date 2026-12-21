@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-17-double-default-instance-limits",
+  "title": "Cloudflare Containers の上限が 2 倍に！1 インスタンス 8 vCPU・24 GiB・40 GB だよ",
+  "summary": "Cloudflare Containers の 1 インスタンスあたりのデフォルト上限が全アカウントで 2 倍になったよ。vCPU は 8、メモリは 24 GiB、ディスクは 40 GB まで、上限緩和の申請なしで設定できるんだって！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Cloudflare Containers がぐんと大きくなったニュースだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog に、Containers の 1 インスタンスあたりのリソース上限が、すべてのアカウントで 2 倍になったという更新が載っていたよ。\n\n## 今までどうだったの？\n\nこれまでの上限と新しいデフォルト上限は、この表のとおりだよ。\n\n- vCPU: 4 から 8\n- メモリ: 12 GiB から 24 GiB\n- ディスク: 20 GB から 40 GB\n\n## これで何が変わるの？\n\nカスタムインスタンスタイプを、最大 8 vCPU・24 GiB のメモリ・40 GB のディスクまで、上限緩和をリクエストせずに設定できるようになったよ。\n\n## 深く潜ってみよう\n\nコンテナイメージの最大サイズはインスタンスのディスク容量と同じなので、ディスク上限が増えた分、より大きなイメージも使えるようになるの。\n\nプリセットのインスタンスタイプとカスタムサイズの詳細は、Containers の Limits and Instance Types のドキュメントにまとまっているよ。\n\n## まとめ\n\n- 1 インスタンスの上限が 4 vCPU / 12 GiB / 20 GB から 8 vCPU / 24 GiB / 40 GB に\n- 上限緩和の申請なしでカスタムインスタンスタイプに設定できる\n- ディスクが増えたので、より大きなコンテナイメージも使える\n\n重めの処理を Containers に載せたい人に刺さるよ！",
+  "title_en": "Cloudflare Containers default single-instance limits doubled to 8 vCPU, 24 GiB memory, and 40 GB disk",
+  "summary_en": "Default per-instance limits for Cloudflare Containers doubled for all accounts to 8 vCPU, 24 GiB of memory, and 40 GB of disk, with no limit increase request needed.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Cloudflare Containers just got a lot bigger.\n\n## What was announced?\n\nThe Cloudflare Changelog says the default per-instance resource limits for Containers have doubled for all accounts.\n\n## The story so far\n\nHere are the previous limits and the new defaults:\n\n- vCPU per instance: 4 to 8\n- Memory per instance: 12 GiB to 24 GiB\n- Disk per instance: 20 GB to 40 GB\n\n## What changes\n\nYou can now configure custom instance types up to 8 vCPU, 24 GiB of memory, and 40 GB of disk without requesting a limit increase.\n\n## Dive Deep\n\nThe maximum container image size matches instance disk space, so the larger disk limit also allows larger images.\n\nFor full details on predefined and custom instance sizes, see Limits and Instance Types in the Containers documentation.\n\n## Wrap-up\n\n- Per-instance limits go from 4 vCPU / 12 GiB / 20 GB to 8 vCPU / 24 GiB / 40 GB\n- Custom instance types can use them without a limit increase request\n- More disk means larger container images are possible\n\nGood news if you want to run heavier workloads on Containers!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-17-double-default-instance-limits/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Containers - Default single-instance Container limits doubled to 8 vCPU, 24 GiB memory, and 40 GB disk",
+  "tags": [
+    "cloudflare",
+    "serverless",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-21T18:29:41+00:00"
+}

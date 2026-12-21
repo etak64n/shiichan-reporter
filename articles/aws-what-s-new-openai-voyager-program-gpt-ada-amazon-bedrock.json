@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-openai-voyager-program-gpt-ada-amazon-bedrock",
+  "title": "OpenAI の Voyager プログラムが AWS で限定プレビュー！GPT-Ada が Bedrock に来るよ",
+  "summary": "OpenAI の Voyager プログラムが AWS のお客さま向けに限定プレビューとして始まったよ。第 1 弾モデルの GPT-Ada は Amazon Bedrock で使えるみたい！",
+  "body_md": "みんな、しぃちゃんだよ！今日は OpenAI のプログラムが AWS にやってきたニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、OpenAI の Voyager プログラムが AWS のお客さま向けに、限定プレビュー(gated preview)として始まったと発表されたよ。\n\n## なぜ重要なの？\n\nVoyager は、条件を満たした組織が OpenAI の最先端の AI 機能に早めにアクセスできるプログラムで、フロンティアレベルの能力が必要な難しい問題に新しい方法で挑めるようにするものなの。参加者のフィードバックは、OpenAI が安全対策を磨いたり、次に作るものを考えたりするのに使われるんだって。\n\n## これで何が変わるの？\n\nVoyager プログラムの最初のモデルである GPT-Ada が、Amazon Bedrock で使えるようになったよ。対象の組織は、普段から使っている AWS のツールやコントロールと一緒に使えるの。\n\n## 深く潜ってみよう\n\n- プレビュー期間中は参加が限られていて、現在の参加者にはすでに通知済み\n- Voyager プログラムへのアクセスは OpenAI が管理していて、特定の申請に限定されている\n- 詳しくは OpenAI のブログ(Voyager の紹介記事)を参照\n\n誰でもすぐ試せるわけではないので、まずは様子見だね。\n\n## まとめ\n\n- OpenAI の Voyager プログラムが AWS のお客さま向けに限定プレビュー開始\n- 第 1 弾モデルの GPT-Ada が Amazon Bedrock で利用可能\n- アクセスは OpenAI が管理し、参加者は限定\n\n対象になれる組織の人は、OpenAI のブログをチェックしてね！",
+  "title_en": "OpenAI Voyager program is now available to AWS customers in gated preview",
+  "summary_en": "OpenAI's Voyager program is now in gated preview for AWS customers, with GPT-Ada as the first Voyager model on Amazon Bedrock.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today an OpenAI program arrived on AWS.\n\n## What was announced?\n\nAWS What's New announced that the Voyager program from OpenAI is now available to AWS customers in gated preview.\n\n## Why it matters\n\nVoyager gives eligible organizations earlier access to OpenAI's most advanced AI capabilities, so they can explore new approaches to difficult problems that need frontier-level capability. Participant feedback helps OpenAI refine safeguards and shape what it develops next.\n\n## What changes\n\nGPT-Ada is the first Voyager program model available on Amazon Bedrock. Eligible organizations can use it with the AWS tools and controls they already rely on.\n\n## Dive Deep\n\n- Participation during the preview is limited, and all current participants have already been notified\n- Access to the Voyager program is managed by OpenAI and limited to specific applications\n- For more, see the OpenAI blog post about Voyager\n\nNot everyone can try it right away, so for most of us this is a \"watch and wait\" item.\n\n## Wrap-up\n\n- OpenAI's Voyager program is in gated preview for AWS customers\n- GPT-Ada is the first Voyager model on Amazon Bedrock\n- Access is managed by OpenAI and limited\n\nIf your organization might be eligible, check the OpenAI blog!",
+  "emotion": "thinking",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+  "source_name": "AWS What's New",
+  "og_title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-21T16:06:00+00:00"
+}

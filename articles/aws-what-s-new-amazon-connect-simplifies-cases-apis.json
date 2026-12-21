@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-simplifies-cases-apis",
+  "title": "Amazon Connect の Cases API 20 個以上がシンプルに！ID の事前検索が不要になったよ",
+  "summary": "Amazon Connect Customer の Cases API が 20 個以上シンプルになったよ。フィールドやテンプレートを名前で、ケースを参照 ID で指定できて、GetCase は全フィールドを返すんだって！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Amazon Connect を API で連携している開発者さんへの朗報だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer の 20 個以上の Cases API がシンプルになったと発表されたよ。カスタムのエージェントワークスペースや業務アプリに Cases を組み込むとき、API 呼び出しもコードも少なくて済むようになるの。\n\n## 今までどうだったの？\n\n発表文によると、システムが生成した ID を先に調べる手間があったみたい。\n\n## これで何が変わるの？\n\n- フィールド、テンプレート、レイアウト、ケースルールを名前で指定できる\n- ケースを参照 ID で指定できる\n- GetCase API が、名前と値を含めて、ケースのすべてのフィールドをデフォルトで返す\n\n例として、発表では 2 つのケースが紹介されているよ。\n\n- カスタムのエージェントワークスペースで、開発・テスト・本番のどの環境でも「Billing Dispute」という同じテンプレート名でケースを作れる。環境ごとにテンプレート ID を管理しなくていい\n- 「Transaction Date」や「Disputed Amount」といったフィールドを GetCase のレスポンスからそのまま表示できる。フィールド ID と名前の対応表を持たなくていい\n\n## 深く潜ってみよう\n\n- 既存の連携は変更なしでそのまま動く\n- Cases が使えるリージョン: 米国東部(バージニア北部)、米国西部(オレゴン)、カナダ(中部)、欧州(フランクフルト)、欧州(ロンドン)、アジアパシフィック(ソウル)、アジアパシフィック(シンガポール)、アジアパシフィック(シドニー)、アジアパシフィック(東京)、アフリカ(ケープタウン)\n\n## まとめ\n\n- 20 個以上の Cases API が簡素化された\n- 名前と参照 ID で指定でき、GetCase は全フィールドを返す\n- 既存の連携はそのまま動く\n\nConnect のケース管理をカスタム画面に組み込んでいる開発チームに刺さるよ！",
+  "title_en": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+  "summary_en": "More than 20 Amazon Connect Customer Cases APIs now accept names and reference IDs instead of system-generated IDs, and GetCase returns all fields by default.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Good news for developers who integrate with Amazon Connect through APIs.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer simplifies more than 20 Cases APIs. Developers who integrate Cases into custom agent workspaces and business applications need fewer API calls and less code.\n\n## The story so far\n\nAccording to the announcement, developers first had to look up system-generated IDs.\n\n## What changes\n\n- You can refer to fields, templates, layouts, and case rules by name\n- You can refer to cases by reference ID\n- The GetCase API returns all fields on a case by default, including their names and values\n\nThe announcement gives two examples.\n\n- In a custom agent workspace, you can use the same template name, \"Billing Dispute\", to create cases across development, testing, and production without managing separate template IDs\n- Custom applications can display fields such as \"Transaction Date\" and \"Disputed Amount\" directly from the GetCase response, with no field-ID-to-name mapping to maintain\n\n## Dive Deep\n\n- Existing integrations continue to work without changes\n- Cases is available in: US East (N. Virginia), US West (Oregon), Canada (Central), Europe (Frankfurt), Europe (London), Asia Pacific (Seoul), Asia Pacific (Singapore), Asia Pacific (Sydney), Asia Pacific (Tokyo), and Africa (Cape Town)\n\n## Wrap-up\n\n- More than 20 Cases APIs are simplified\n- Names and reference IDs work, and GetCase returns all fields\n- Existing integrations keep working\n\nA good fit for teams embedding Connect case management in custom UIs!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+  "tags": [
+    "aws",
+    "devops"
+  ],
+  "published_at": "2026-12-21T16:00:00+00:00"
+}

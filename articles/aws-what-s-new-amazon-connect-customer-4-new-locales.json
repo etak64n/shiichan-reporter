@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-4-new-locales",
+  "title": "Amazon Connect の音声 AI が 4 つの新ロケールに対応！18 種類の新しい声も追加だよ",
+  "summary": "Amazon Connect Customer の agentic voice が、カタルーニャ語・バスク語・ガリシア語・広東語に対応したよ。新しい自然な声は 18 種類！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は音声 AI の対応言語が広がったニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer の agentic voice(エージェント型の音声体験)が 4 つの新しいロケールに対応したと発表されたよ。新しく加わった自然な声は 18 種類なの。\n\n対応したロケールはこれだよ。\n\n- カタルーニャ語(ca-ES)\n- バスク語(eu-ES)\n- ガリシア語(gl-ES)\n- 広東語(zh-HK)\n\n## なぜ重要なの？\n\nこの対応で、人間らしい自然な音声 AI 体験を、より多くの地域と言語のお客さまに届けられるようになるよ。\n\n## 深く潜ってみよう\n\n発表に載っている詳細は多くないので、確認先を紹介するね。\n\n- agentic self-service の機能と、より多くの言語での音声 AI の提供方法: Conversational AI ページ\n- 対応言語とリージョンの提供状況: Connect Customer 管理者ガイドの Supported languages と、機能のリージョン別提供状況のページ\n\n## まとめ\n\n- agentic voice が 4 つの新ロケールに対応(カタルーニャ語・バスク語・ガリシア語・広東語)\n- 新しい自然な声が 18 種類追加\n- 対応言語とリージョンは管理者ガイドで確認\n\n多言語のコンタクトセンターを運営している人に刺さるよ！",
+  "title_en": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+  "summary_en": "Amazon Connect Customer agentic voice adds Catalan, Basque, Galician, and Cantonese, with 18 new natural-sounding voices.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today voice AI got support for more languages.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer now supports four new locales for agentic voice experiences, with 18 new natural-sounding voices.\n\nThe new locales are:\n\n- Catalan (ca-ES)\n- Basque (eu-ES)\n- Galician (gl-ES)\n- Cantonese (zh-HK)\n\n## Why it matters\n\nYou can now deliver natural, human-like voice AI experiences to a broader range of customers across more regions and languages.\n\n## Dive Deep\n\nThe announcement is short on details, so here is where to look.\n\n- Agentic self-service capabilities and how to deliver voice AI in more languages: the Conversational AI page\n- Supported languages and Region availability: the Supported languages page and the feature availability by Region page in the Connect Customer Administrator Guide\n\n## Wrap-up\n\n- Agentic voice supports four new locales: Catalan, Basque, Galician, and Cantonese\n- 18 new natural-sounding voices\n- Check the Administrator Guide for supported languages and Regions\n\nUseful for multilingual contact centers!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-21T18:30:00+00:00"
+}

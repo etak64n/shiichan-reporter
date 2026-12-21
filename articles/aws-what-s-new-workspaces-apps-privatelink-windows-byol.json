@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-workspaces-apps-privatelink-windows-byol",
+  "title": "WorkSpaces Applications の Windows デスクトップ OS 版でも PrivateLink が使えるよ！",
+  "summary": "Amazon WorkSpaces Applications が、BYOL の Windows デスクトップ OS ワークロードで AWS PrivateLink に対応したよ。インターネットを通さずにアプリをストリーミングできるんだって。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は WorkSpaces Applications のネットワークまわりの更新だよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon WorkSpaces Applications が Windows デスクトップ OS(BYOL)のワークロードで AWS PrivateLink に対応したと発表されたよ。Windows 11 のような Windows デスクトップ OS が必要な業務アプリを、通信を AWS ネットワーク内に閉じたままストリーミングできるの。\n\n## 今までどうだったの？\n\nWindows デスクトップ OS のワークロードでは、WorkSpaces Applications に公開インターネット接続か、複雑な VPN 構成でアクセスする必要があったよ。\n\n## これで何が変わるの？\n\nBYOL で手持ちの Windows デスクトップのライセンスを活かしつつ、公開インターネットにさらさない形でアプリをストリーミングできるよ。ライセンスコストも抑えられるって書かれているよ。\n\n## 深く潜ってみよう\n\n- インターフェイス VPC エンドポイントを使って、Amazon VPC と WorkSpaces Applications の間のストリーミング通信を Amazon のネットワーク内に保つ\n- インターネットゲートウェイ、NAT デバイス、パブリック IP アドレス、複雑な VPC ピアリング構成が不要\n- WorkSpaces Applications が使えるすべての AWS リージョンで利用できる\n\n## まとめ\n\n- Windows デスクトップ OS(BYOL)でも AWS PrivateLink に対応\n- 通信はインターネットを通らず AWS ネットワーク内で完結\n- IGW・NAT・パブリック IP・VPC ピアリングが不要\n\n閉域網でレガシーな Windows アプリを配信したい企業の情報システム担当さんに刺さるよ！",
+  "title_en": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+  "summary_en": "Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop OS (BYOL) workloads, keeping streaming traffic on the AWS network.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's update is about networking for WorkSpaces Applications.\n\n## What was announced?\n\nAWS What's New announced that Amazon WorkSpaces Applications now supports AWS PrivateLink for Windows Desktop operating system (BYOL) workloads. You can stream applications that need a Windows Desktop OS such as Windows 11 while keeping all network traffic on the AWS network.\n\n## The story so far\n\nFor Windows Desktop OS workloads, organizations had to use public internet connections or complex VPN setups to reach WorkSpaces Applications.\n\n## What changes\n\nWith BYOL, you can reuse your existing Windows Desktop licenses and deliver applications without exposure to the public internet. The announcement also mentions lower licensing costs.\n\n## Dive Deep\n\n- Interface VPC endpoints keep streaming traffic between your Amazon VPC and WorkSpaces Applications on the Amazon network\n- No internet gateways, NAT devices, public IP addresses, or complex VPC peering configurations are needed\n- Available in all AWS Regions where WorkSpaces Applications is available\n\n## Wrap-up\n\n- AWS PrivateLink now works with Windows Desktop OS (BYOL) workloads\n- Traffic stays on the AWS network instead of the internet\n- No IGW, NAT, public IPs, or VPC peering needed\n\nA good fit for IT teams that want to deliver Windows-only apps over private connectivity!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "security"
+  ],
+  "published_at": "2026-12-21T08:00:00+00:00"
+}

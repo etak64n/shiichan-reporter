@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-iam-identity-store-disable-enable-users",
+  "title": "IAM Identity Center のユーザー無効化、API からできるようになったよ！",
+  "summary": "AWS IAM Identity Center のユーザーを、Identity Store の UpdateUser API で無効化・有効化できるようになったよ。退職処理の自動化などに使えそう！",
+  "body_md": "みんな、しぃちゃんだよ！今日は IAM Identity Center の、運用自動化にうれしい更新を紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS IAM Identity Center のユーザーを Identity Store の UpdateUser API で無効化・有効化できるようになったと発表されたよ。\n\n## 今までどうだったの？\n\nこれまでユーザーの無効化・有効化は、IAM Identity Center のコンソールからしかできなかったの。スクリプトや自動化の流れには組み込みにくかったってことだね。\n\n## これで何が変わるの？\n\nAWS SDK や AWS CLI から、ユーザーの状態をプログラムで管理できるようになったよ。無効化したユーザーは AWS アクセスポータルにアクセスできなくなるので、一時的にアクセスを止めて、必要になったら戻す、という使い方ができるの。\n\n発表では、こんな例が挙げられているよ。\n\n- 退職処理(オフボーディング)のワークフローの自動化\n- 長期休暇中のアクセスの一時停止\n\n## 深く潜ってみよう\n\n使い方はシンプルで、UpdateUser リクエストの `userStatus` 属性に `DISABLED` か `ENABLED` を設定するだけだよ。\n\n- 対応リージョン: IAM Identity Center が使えるすべてのリージョン\n- 料金: 追加費用なし\n\n## まとめ\n\n- ユーザーの無効化・有効化が、これまでのコンソールに加えて API / SDK / CLI でもできる\n- `userStatus` を `DISABLED` / `ENABLED` にして UpdateUser を呼ぶ\n- 追加費用なしで、IAM Identity Center が使えるすべてのリージョンで利用可能\n\nアカウント管理を自動化したいセキュリティ担当・基盤担当の人に刺さるよ！",
+  "title_en": "IAM Identity Center can now disable and enable users through the Identity Store API",
+  "summary_en": "You can now disable and enable AWS IAM Identity Center users with the Identity Store UpdateUser API, which makes offboarding and leave workflows easier to automate.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here is a nice automation-friendly update for IAM Identity Center.\n\n## What was announced?\n\nAWS What's New announced that you can now disable and enable users in your IAM Identity Center directory through the Identity Store UpdateUser API.\n\n## The story so far\n\nPreviously, you could disable or enable a user only in the IAM Identity Center console, which made it hard to build into scripts and automation.\n\n## What changes\n\nYou can now manage user status programmatically through the AWS SDKs and AWS CLI. A disabled user cannot access the AWS access portal, so you can remove access temporarily and restore it when needed.\n\nThe announcement gives these examples:\n\n- Automating offboarding workflows\n- Suspending access during extended leave\n\n## Dive Deep\n\nSet the `userStatus` attribute to `DISABLED` or `ENABLED` in an UpdateUser request.\n\n- Availability: all AWS Regions where IAM Identity Center is available\n- Pricing: no additional cost\n\n## Wrap-up\n\n- User disable/enable now works through API, SDK, and CLI, not only the console\n- Call UpdateUser with `userStatus` set to `DISABLED` or `ENABLED`\n- No extra cost, in every Region where IAM Identity Center is available\n\nA good fit for security and platform teams who want to automate account management!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS IAM Identity Center now supports disabling and enabling users through the Identity Store API",
+  "tags": [
+    "aws",
+    "security",
+    "devops"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}

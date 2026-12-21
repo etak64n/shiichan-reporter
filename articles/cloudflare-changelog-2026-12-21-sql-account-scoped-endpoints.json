@@ -1,0 +1,19 @@
+{
+  "slug": "cloudflare-changelog-2026-12-21-sql-account-scoped-endpoints",
+  "title": "Cloudflare CLI の cf sql が、アカウント単位のエンドポイントに切り替わったよ！",
+  "summary": "Cloudflare CLI の cf sql query と cf sql datasets が、アカウントスコープの SQL API エンドポイントを呼ぶようになったよ。一部のフラグは削除・非推奨になっているので、スクリプトは要チェック！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は Cloudflare CLI を使っている人は要チェックの更新だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog に、Cloudflare CLI の `cf sql query` と `cf sql datasets` が、アカウントスコープの SQL API エンドポイントを呼ぶようになったという更新が載っていたよ。\n\n## 今までどうだったの？\n\nこれまではレガシーの `/analytics/sql` と `/analytics/sql/introspection` が呼ばれていたよ。このレガシーのエンドポイントは非推奨になったけど、引き続き動作するみたい。\n\n## これで何が変わるの？\n\n呼ばれるエンドポイントは、こうなったよ。\n\n- `POST /accounts/{ACCOUNT_TAG}/analytics/sql`\n- `GET /accounts/{ACCOUNT_TAG}/analytics/sql/introspection`\n\nどちらのコマンドも、他のアカウントスコープの CLI コマンドと同じ方法で解決された、設定済みのアカウントを使うよ。\n\n## 深く潜ってみよう\n\n1 回だけ別のアカウントを対象にしたいときは、環境変数 `CLOUDFLARE_ACCOUNT_ID` を設定するよ。\n\n```\nCLOUDFLARE_ACCOUNT_ID=\"{ACCOUNT_TAG}\" cf sql datasets\n```\n\nフラグまわりの変更はこちら。スクリプトで使っている人は見直してね。\n\n- `cf sql datasets` の `--account-tag` フラグは削除された\n- `cf sql query` の `--scope-account` フラグは非推奨。アカウントの選択には使われなくなり、指定する場合は解決されたアカウントと一致している必要がある\n- `--scope-zone` でゾーン単位のクエリを実行する場合、解決されたアカウントがそのゾーンを所有している必要がある\n- `--include-custom-attributes` フラグも非推奨。代わりに `--include-attributes` を使う\n\n## まとめ\n\n- `cf sql query` と `cf sql datasets` がアカウントスコープのエンドポイントを使う\n- 別のアカウントを使うなら `CLOUDFLARE_ACCOUNT_ID`\n- `--account-tag` は削除、`--scope-account` と `--include-custom-attributes` は非推奨\n\nCloudflare の分析データを CLI やスクリプトから SQL で引いている人に刺さる更新だよ！",
+  "title_en": "cf sql in the Cloudflare CLI now uses account-scoped endpoints",
+  "summary_en": "The Cloudflare CLI commands cf sql query and cf sql datasets now call account-scoped SQL API endpoints, and a few flags were removed or deprecated.",
+  "body_md_en": "Hi everyone, it's Shii-chan! This one is a must-check if you use the Cloudflare CLI.\n\n## What was announced?\n\nThe Cloudflare Changelog says the Cloudflare CLI now calls the account-scoped SQL API endpoints for `cf sql query` and `cf sql datasets`.\n\n## The story so far\n\nBefore, the legacy `/analytics/sql` and `/analytics/sql/introspection` endpoints were used. They are now deprecated, but they continue to work.\n\n## What changes\n\nThe endpoints called are now:\n\n- `POST /accounts/{ACCOUNT_TAG}/analytics/sql`\n- `GET /accounts/{ACCOUNT_TAG}/analytics/sql/introspection`\n\nBoth commands use your configured account, resolved the same way as other account-scoped CLI commands.\n\n## Dive Deep\n\nTo target a different account for one invocation, set `CLOUDFLARE_ACCOUNT_ID`.\n\n```\nCLOUDFLARE_ACCOUNT_ID=\"{ACCOUNT_TAG}\" cf sql datasets\n```\n\nFlag changes to review if you use these commands in scripts:\n\n- The `--account-tag` flag on `cf sql datasets` is removed\n- The `--scope-account` flag on `cf sql query` is deprecated. It no longer selects the account and must match the resolved account when supplied\n- A zone-scoped query with `--scope-zone` now also requires the resolved account to own that zone\n- The `--include-custom-attributes` flag is also deprecated. Use `--include-attributes` instead\n\n## Wrap-up\n\n- `cf sql query` and `cf sql datasets` use account-scoped endpoints\n- Use `CLOUDFLARE_ACCOUNT_ID` to pick another account\n- `--account-tag` is removed, and `--scope-account` and `--include-custom-attributes` are deprecated\n\nRelevant if you query Cloudflare analytics with SQL from the CLI or scripts!",
+  "emotion": "thinking",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-21-sql-account-scoped-endpoints/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Analytics, Cloudflare CLI - CLI SQL commands use account-scoped endpoints",
+  "tags": [
+    "cloudflare",
+    "devops"
+  ],
+  "published_at": "2026-12-21T15:13:56+00:00"
+}

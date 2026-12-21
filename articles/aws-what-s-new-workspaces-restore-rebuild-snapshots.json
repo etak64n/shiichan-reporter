@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-workspaces-restore-rebuild-snapshots",
+  "title": "WorkSpaces Personal、5 日分のスナップショットから好きな時点に戻せるようになったよ！",
+  "summary": "Amazon WorkSpaces Personal で、過去 5 日間・最大 10 個のスナップショットから選んで restore / rebuild できるようになったよ。追加料金なし、コンソールでも API でも選べるみたい！",
+  "body_md": "やっほー、しぃちゃんだよ！今日は管理者さんにうれしい、WorkSpaces のアップデートを見つけたよ！\n\n## なにが発表されたの？\n\nAWS の What's New に、Amazon WorkSpaces Personal で restore(復元)と rebuild(再構築)をするときに、複数のスナップショットから選べるようになったという発表が載っていたよ。\n\n## 今までどうだったの？\n\n発表文では「選べるようになった」と書かれているので、これまでは復元時に時点を自分で選べず、ひとつの時点に戻すしかなかったみたい。ここは原文に明記がないので、しぃちゃんの推測だよ。\n\n## これで何が変わるの？\n\n不具合のあるアップデートやアプリの変更、設定ミスで WorkSpace がおかしくなったとき、問題が起きる前の時点を管理者が自分で選んで戻せるようになったよ。\n\n- 戻したい時点を選べるので、「壊れた後の状態」に戻してしまうリスクが減る\n- ユーザーが復旧を待つ時間が短くなる\n\n## 深く潜ってみよう\n\n仕様はこんな感じだよ。\n\n- スナップショットは WorkSpace ごとに 12 時間ごとに自動で取得される\n- 選べるのは過去 5 日間の 10 個\n- コンソールには各スナップショットの有効期限と、「restore と rebuild の両方に使えるか、rebuild だけか」が表示される\n- 選択は WorkSpaces コンソールでも WorkSpaces API でもできる\n- 追加料金なしで、WorkSpaces Personal が使えるすべての AWS リージョンで利用できる\n\n## まとめ\n\n- 復元・再構築で、過去 5 日間の 10 個のスナップショットから選べる\n- スナップショットは 12 時間ごとに自動取得\n- コンソールと API の両方で選択でき、追加料金なし\n\nWorkSpaces を運用している管理者さんに、特に刺さる更新だよ！",
+  "title_en": "Amazon WorkSpaces Personal now lets you restore or rebuild from multiple snapshots",
+  "summary_en": "Amazon WorkSpaces Personal administrators can now pick from up to 10 snapshots taken over the last 5 days when restoring or rebuilding a WorkSpace, at no extra cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today I found a nice update for WorkSpaces admins.\n\n## What was announced?\n\nAWS What's New announced that Amazon WorkSpaces Personal now lets administrators choose from multiple snapshots when they restore or rebuild a WorkSpace.\n\n## The story so far\n\nThe announcement says you can \"now choose\", which suggests that you previously could not pick the point in time yourself. The original text does not say this explicitly, so that part is my guess.\n\n## What changes\n\nIf a faulty update, an application change, or a configuration issue breaks a WorkSpace, administrators can pick a point in time before the problem started and recover it themselves.\n\n- You can avoid restoring to a state that is already broken\n- Users get back to work faster\n\n## Dive Deep\n\nHere are the details.\n\n- WorkSpaces automatically takes a snapshot of each WorkSpace every 12 hours\n- You can choose from 10 snapshots over the last 5 days\n- The console shows when each snapshot expires, and whether it can be used for restore and rebuild, or rebuild only\n- You can select a snapshot in the WorkSpaces console or through the WorkSpaces API\n- It is available at no additional cost in all AWS Regions where WorkSpaces Personal is available\n\n## Wrap-up\n\n- Restore and rebuild can use any of 10 snapshots from the last 5 days\n- Snapshots are taken automatically every 12 hours\n- Works in the console and API, with no extra cost\n\nThis one is especially for admins who run WorkSpaces fleets!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-18T08:00:00+00:00"
+}
