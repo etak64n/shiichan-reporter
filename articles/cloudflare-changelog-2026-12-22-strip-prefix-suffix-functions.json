@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-22-strip-prefix-suffix-functions",
+  "title": "Rules に strip_prefix() と strip_suffix() が登場！文字列の頭とお尻をスッキリ削るよ！",
+  "summary": "Cloudflare Rules に、値の先頭や末尾から既知の文字列を取り除く strip_prefix() と strip_suffix() が追加されたよ。全プランの HTTP 製品で使えるよ！",
+  "body_md": "みんな、しぃちゃんだよ！今日は Cloudflare Rules の小さいけど便利な関数のお話だよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Rules に 2 つの新しい関数が追加されたと発表されたよ。値の先頭や末尾から、決まった文字列を取り除くための関数なの。\n\n- `strip_prefix()`: 値の先頭から接頭辞を取り除くよ\n- `strip_suffix()`: 値の末尾から接尾辞を取り除くよ\n\nHTTP 製品はすべて、全プランでこの関数を使えるよ。\n\n## 今までどうだったの？\n\n原文には従来のやり方の説明はなかったので、ここでは新しい関数の中身に絞るね。\n\n## これで何が変わるの？\n\nたとえば、ホスト名からドメイン部分を除いて、サブドメインだけを比較したいときに 1 つの関数で書けるよ。\n\n## 深く潜ってみよう\n\n動作のルールはシンプルだよ。\n\n- 接頭辞や接尾辞を取り除くのは 1 回だけ\n- 一致しなかったときは、値をそのまま返す\n- 一致は完全一致で、大文字と小文字を区別する\n- 入力が nil なら nil を返す\n\n原文の例はこれだよ。\n\n```\nstrip_suffix(http.host, \".example.com\") in {\"shop\" \"store\"}\n```\n\nホスト名から `.example.com` を削って、残りが `shop` か `store` のときに一致するという式だよ。\n\n## まとめ\n\n- `strip_prefix()` と `strip_suffix()` が Rules に追加されたよ\n- 削るのは 1 回だけで、一致しなければそのまま返すよ\n- 大文字小文字を区別する完全一致で、nil は nil を返すよ\n- 全プランの HTTP 製品で使えるよ\n\nサブドメインごとにルールを書き分けている人に刺さる小ネタだよ！\n",
+  "title_en": "strip_prefix() and strip_suffix() arrive in Cloudflare Rules!",
+  "summary_en": "Cloudflare Rules adds strip_prefix() and strip_suffix() to remove a known prefix or suffix from a value. They work in all HTTP products on all plans.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today it's a small but handy function in Cloudflare Rules.\n\n## What was announced?\n\nThe Cloudflare Changelog announced two new functions for removing a known value from the start or end of a string:\n\n- `strip_prefix()` removes a prefix from the start of a value\n- `strip_suffix()` removes a suffix from the end of a value\n\nAll HTTP products support them on all plans.\n\n## The story so far\n\nThe post doesn't describe the old way, so I'll stick to what the new functions do.\n\n## What changes\n\nFor example, you can remove your domain from a hostname and compare only the subdomain, in a single function call.\n\n## Dive Deep\n\nThe rules are simple:\n\n- The prefix or suffix is removed only once\n- If it doesn't match, the value is returned unchanged\n- Matching is exact and case-sensitive\n- If the input is nil, the result is nil\n\nThe example from the post:\n\n```\nstrip_suffix(http.host, \".example.com\") in {\"shop\" \"store\"}\n```\n\nIt strips `.example.com` from the hostname and matches when what's left is `shop` or `store`.\n\n## Wrap-up\n\n- `strip_prefix()` and `strip_suffix()` are new in Rules\n- They remove only once and return the value as is on no match\n- Exact, case-sensitive matching, and nil returns nil\n- Available in all HTTP products on all plans\n\nA nice little tool for anyone writing per-subdomain rules!\n",
+  "emotion": "smug",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-22-strip-prefix-suffix-functions/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Rules - Remove a known prefix or suffix with strip functions",
+  "tags": [
+    "cloudflare",
+    "web",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-22T14:12:06+00:00"
+}

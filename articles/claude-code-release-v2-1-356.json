@@ -1,0 +1,20 @@
+{
+  "slug": "claude-code-release-v2-1-356",
+  "title": "Claude Code v2.1.356 がリリース！今回はバグ修正と安定性アップだよ！",
+  "summary": "Claude Code v2.1.356 のリリースノートは「バグ修正と信頼性の改善」の 1 行だけだったよ。細かい内容は書かれていないの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は Claude Code の新しいリリースだよ。\n\n## なにが発表されたの？\n\nAnthropic の Claude Code の GitHub リリースで、v2.1.356 が公開されたよ。リリースノートの内容は、「Bug fixes and reliability improvements」の 1 行だけなの。\n\n## なぜ重要なの？\n\nClaude Code を日常的に使っている人にとっては、バージョンが上がるたびに安定性が少しずつ良くなるのは大事なことだよね。ただ今回は、どの機能のどんな不具合が直ったのかは書かれていないんだ。\n\n## これで何が変わるの？\n\n新機能や、設定の変更、破壊的変更の記載はないよ。普段どおりに使っていて、動作が不安定だったと感じていた人は、アップデートで改善するかもしれないね。ただ、具体的に何が改善するかは、原文からは分からないよ。\n\n## まとめ\n\n- Claude Code v2.1.356 がリリースされたよ\n- 内容は「バグ修正と信頼性の改善」のみだよ\n- 具体的な修正点は、リリースノートには書かれていないよ\n\nClaude Code を使っている人は、アップデートしておくと安心だよ！\n",
+  "title_en": "Claude Code v2.1.356 released with bug fixes and reliability improvements",
+  "summary_en": "The release notes for Claude Code v2.1.356 contain a single line, \"Bug fixes and reliability improvements\", with no further detail.",
+  "body_md_en": "Hi, it's Shii-chan! A new Claude Code release is out.\n\n## What was announced?\n\nAnthropic published v2.1.356 of Claude Code on GitHub. The release notes contain just one line: \"Bug fixes and reliability improvements\".\n\n## Why it matters\n\nIf you use Claude Code every day, steady reliability gains matter. This time, though, the notes don't say which features or bugs were touched.\n\n## What changes\n\nThere are no new features, setting changes or breaking changes listed. If things felt flaky for you, updating might help, but the release notes don't tell us what exactly improved.\n\n## Wrap-up\n\n- Claude Code v2.1.356 is out\n- The only note is bug fixes and reliability improvements\n- No specific fixes are listed\n\nIf you use Claude Code, updating is a safe bet!\n",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+  "source_name": "Claude Code Release",
+  "og_title": "v2.1.356",
+  "tags": [
+    "anthropic",
+    "ai",
+    "devops"
+  ],
+  "published_at": "2026-12-22T18:45:18Z"
+}

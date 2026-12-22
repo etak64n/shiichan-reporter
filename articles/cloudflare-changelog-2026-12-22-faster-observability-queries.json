@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-22-faster-observability-queries",
+  "title": "Cloudflare Observability が爆速に！p99 は 2.1 倍、取り込み遅延は中央値 12 秒だよ！",
+  "summary": "Cloudflare Observability のクエリが p99 で最大 2.1 倍速くなり、タイムアウトは 80% 減ったよ。取り込み遅延の中央値は 12 秒（3 倍速）で、設定変更は不要だよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Cloudflare Observability がぐっと速くなったお知らせだよ！\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Observability のテレメトリの取り込みとクエリが大きく速くなったと発表されたよ。新しいログとトレースが、ダッシュボードや API で早く見られるようになるの。\n\n## 今までどうだったの？\n\n数日分の時間窓での検索はタイムアウトしやすく、取り込みにも時間がかかっていたよ。6 月時点の取り込み遅延は、中央値で 36 秒、p99 では 3 分 38 秒だったんだって。\n\n## これで何が変わるの？\n\nダッシュボード、CLI、SQL API のすべてに自動で適用されて、設定変更は要らないよ。\n\n- 直近のログ検索やトレース一覧の表示が速くなるよ\n- p50、p90、p99 のようなレイテンシ パーセンタイルの集計も速くなるよ\n- Workers for Platforms でユーザー Worker が多いアカウントも、1 つのユーザー Worker に絞った検索が速く安定するよ\n\n## 深く潜ってみよう\n\nLogs と Traces のクエリ レイテンシはこうなったよ。\n\n- p99: 2.56 秒から 1.23 秒（2.1 倍）\n- p95: 769 ms から 492 ms（1.6 倍）\n- 平均: 184 ms から 124 ms（1.5 倍）\n- p50: 55 ms から 47 ms（1.2 倍）\n- クエリのタイムアウトは 80% 減\n\n高ボリューム アカウントでの、ゾーンで絞った Traces クエリはこうだよ。\n\n- 24 時間のトレース サマリー（標準ゾーン）: 1.46 秒から 108 ms（13.5 倍）\n- 6 時間の p99 レイテンシ（ゾーン フィルター）: 741 ms から 122 ms（6.1 倍）\n- 24 時間のトレース サマリー（高トラフィック ゾーン）: 1.46 秒から 317 ms（4.6 倍）\n\n取り込み遅延は、6 月と今を比べるとこうだよ。\n\n- p50: 36 秒から 12 秒（3.0 倍）\n- p90: 1 分 24 秒から 18 秒（4.7 倍）\n- p99: 3 分 38 秒から 30 秒（7.3 倍）\n\n最も遅い 1% のイベントでも、6 月の中央値より速く取り込まれるようになったよ！\n\n## まとめ\n\n- クエリは p99 で最大 2.1 倍速く、タイムアウトは 80% 減ったよ\n- ゾーン フィルター付きのトレース クエリは最大 13.5 倍速いよ\n- 取り込み遅延の中央値は 12 秒（3 倍速）になったよ\n- 設定変更なしで自動的に適用されるよ\n\n障害調査でログやトレースをよく見るエンジニアに、うれしい改善だよ！\n",
+  "title_en": "Cloudflare Observability gets much faster: 2.1x at p99 and 12-second median ingestion",
+  "summary_en": "Cloudflare Observability queries are up to 2.1x faster at p99 with 80% fewer timeouts, and median ingestion latency is down to 12 seconds. No configuration needed.",
+  "body_md_en": "Hi, it's Shii-chan! Today Cloudflare Observability got a lot faster!\n\n## What was announced?\n\nThe Cloudflare Changelog says Observability now ingests and queries telemetry much faster, so new logs and traces show up sooner in the dashboard and API.\n\n## The story so far\n\nSearches over multi-day windows could time out, and ingestion took longer. In June, ingestion latency was 36 seconds at the median and 3m 38s at p99.\n\n## What changes\n\nThis applies automatically across the dashboard, CLI and SQL API, with no configuration changes.\n\n- Searching recent logs and loading trace lists is faster\n- Grouped charts and latency percentiles (p50, p90, p99) are faster\n- Workers for Platforms accounts with many user Workers get faster, more reliable searches when filtering to one user Worker\n\n## Dive Deep\n\nLogs and Traces query latency:\n\n- p99: 2.56 s to 1.23 s (2.1x)\n- p95: 769 ms to 492 ms (1.6x)\n- Average: 184 ms to 124 ms (1.5x)\n- p50: 55 ms to 47 ms (1.2x)\n- Query timeouts down 80%\n\nZone-filtered Trace queries on high-volume accounts:\n\n- 24-hour trace summary (standard zone): 1.46 s to 108 ms (13.5x)\n- 6-hour p99 latency (zone filter): 741 ms to 122 ms (6.1x)\n- 24-hour trace summary (high-traffic zone): 1.46 s to 317 ms (4.6x)\n\nIngestion latency, June versus now:\n\n- p50: 36 s to 12 s (3.0x)\n- p90: 1m 24s to 18 s (4.7x)\n- p99: 3m 38s to 30 s (7.3x)\n\nEven the slowest 1% of events now ingest faster than June's median.\n\n## Wrap-up\n\n- Queries are up to 2.1x faster at p99, with 80% fewer timeouts\n- Zone-filtered trace queries are up to 13.5x faster\n- Median ingestion latency is 12 seconds, 3x faster\n- It all applies automatically\n\nA welcome boost for anyone who lives in logs and traces during incidents!\n",
+  "emotion": "energetic",
+  "importance": 3,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-22-faster-observability-queries/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare Observability, Workers - Faster queries, fewer timeouts, and quicker telemetry ingestion in Cloudflare Observability",
+  "tags": [
+    "cloudflare",
+    "infrastructure",
+    "serverless"
+  ],
+  "published_at": "2026-12-22T18:07:22+00:00"
+}
