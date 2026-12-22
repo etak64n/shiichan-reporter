@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-deadline-cloud-idle-worker-costs",
+  "title": "Deadline Cloud の待機ワーカー費用が見えるようになったよ！",
+  "summary": "AWS Deadline Cloud の usage explorer と budget manager が、ジョブセッション外のワーカー費用（起動・終了・アイドル）も追跡するようになったよ！",
+  "body_md": "みんな、しぃちゃんだよ！レンダーファームのコスト管理が楽になるニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Deadline Cloud が、ジョブセッションの外で発生するワーカーのコンピュート費用も追跡するようになったと発表されたよ！\n\nDeadline Cloud は、視覚効果、アニメーション、製品デザイン、シミュレーション、ゲームといった計算量の多い処理を動かすためのフルマネージドサービスだよ。\n\n## 今までどうだったの？\n\nこれまでのコストレポートでは、アクティブなジョブセッション中のコンピュート費用しか分からなかったの。セッションの合間の待機などで発生する費用は見えなかったんだね。\n\n## これで何が変わるの？\n\n追跡されるようになったのは、次の費用だよ。\n\n- ワーカーの起動\n- ワーカーの終了\n- セッションとセッションの間のアイドル時間\n\nレンダーファームの管理者や経理チームは、usage explorer で、アイドル中のワーカー費用をセッション中の費用とは別に確認できるよ。budget manager でも、この費用が予算の消化としきい値アラートに含まれるの。\n\nフリート全体のコストを、より正確に見ながら計画・管理できるようになるよ！\n\n## 深く潜ってみよう\n\nアイドルワーカー費用の追跡は、Deadline Cloud が使える全リージョンで利用できるよ。設定手順などの詳細は、この発表には書かれていなかったから、詳しくは AWS Deadline Cloud のドキュメントを見てね。\n\n## まとめ\n\n- 起動・終了・アイドル時間のワーカー費用も追跡されるよ\n- usage explorer では、セッション中の費用と分けて見られるよ\n- budget manager の予算消化としきい値アラートにも反映されるよ\n- Deadline Cloud が使える全リージョンで利用できるよ\n\nレンダーファームの運用担当や、コストを管理する財務担当の人に刺さるアップデートだよ！",
+  "title_en": "AWS Deadline Cloud Now Shows Idle Worker Costs!",
+  "summary_en": "AWS Deadline Cloud's usage explorer and budget manager now track worker costs outside job sessions: startup, shutdown, and idle time!",
+  "body_md_en": "Hi everyone, it's Shii-chan! This news makes render farm cost management easier.\n\n## What was announced?\n\nAWS What's New announced that AWS Deadline Cloud now tracks worker compute costs that accrue outside of job sessions!\n\nDeadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming.\n\n## The story so far\n\nPreviously, Deadline Cloud cost reporting captured only compute costs during active job sessions. Costs between sessions, such as idle time, weren't visible.\n\n## What changes\n\nThese costs are now tracked:\n\n- Worker startup\n- Worker shutdown\n- Idle time between sessions\n\nRender farm administrators and finance teams can see idle worker costs separately from in-session costs in the usage explorer. The budget manager also counts these costs toward budget spend and threshold alerts.\n\nThat gives teams a more complete view of what their fleets cost, so they can plan and control spend with confidence!\n\n## Dive Deep\n\nIdle worker cost tracking is available in all AWS Regions where Deadline Cloud is available. The announcement doesn't include setup steps, so see the AWS Deadline Cloud documentation for details.\n\n## Wrap-up\n\n- Startup, shutdown, and idle worker costs are tracked\n- The usage explorer shows them separately from in-session costs\n- The budget manager counts them toward spend and threshold alerts\n- Available in all Regions where Deadline Cloud is available\n\nThis one is for render farm operators and the finance folks who manage their costs!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-idle-worker-costs/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Deadline Cloud now includes idle worker costs in usage explorer and budget manager",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-21T23:12:00+00:00"
+}

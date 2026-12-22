@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-custom-rule-limits",
+  "title": "セキュリティグループごとにルール上限を決められるように！",
+  "summary": "Amazon VPC で、セキュリティグループごとにインバウンド・アウトバウンドのルール数の上限を設定できるようになったよ！ネットワークインターフェイスあたり最大 16 個のセキュリティグループを付けられるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！VPC のセキュリティグループが使いやすくなるよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon VPC が、セキュリティグループごとにインバウンドまたはアウトバウンドのルール数の上限を設定できるようになったと発表されたよ！セキュリティグループごとに違う上限を持てるの。\n\nセキュリティグループは、VPC 内の EC2 インスタンスなどのリソースに対する、仮想ファイアウォールだよ。インバウンドルールは入ってくる通信、アウトバウンドルールは出ていく通信を制御するの。\n\n## 今までどうだったの？\n\nこれまでは、ルール数の上限をアカウントレベルで設定する必要があったよ。この上限は全てのセキュリティグループに適用されて、ネットワークインターフェイスあたりのセキュリティグループルール数のクォータにも数えられたの。\n\nだから、ルールを多く持たせたいセキュリティグループが 1 つでもあると、アカウント全体の上限を上げるしかなかったんだね。その結果、ネットワークインターフェイスに付けられるセキュリティグループの数が減ってしまっていたよ。\n\n## これで何が変わるの？\n\n今回から、各セキュリティグループに必要なルール数に合わせてサイズを決められるようになったよ！ネットワークインターフェイスごとに、最大 16 個のセキュリティグループを付けられるの。\n\n- 前: アカウント全体で上限を引き上げるので、付けられるセキュリティグループ数が減る\n- 今: 必要なグループだけ上限を上げられるので、他のグループの数を減らさずに済む\n\n## 深く潜ってみよう\n\n上限は、セキュリティグループを作るときに設定できて、あとから変更もできるよ。操作は AWS CLI か AWS SDK から行うの。具体的なパラメータ名やクォータの数値は、この発表には書かれていなかったよ。\n\n## まとめ\n\n- セキュリティグループごとに、インバウンド・アウトバウンドのルール上限を設定できるよ\n- 作成時にも、あとからの変更にも対応しているよ\n- ネットワークインターフェイスあたり最大 16 個のセキュリティグループを付けられるよ\n- AWS CLI と AWS SDK から設定できるよ\n\nセキュリティグループを細かく分けて運用しているネットワーク担当の人に刺さるアップデートだよ！",
+  "title_en": "Set Custom Rule Limits for Each Security Group in Amazon VPC!",
+  "summary_en": "Amazon VPC now lets you configure the maximum number of inbound or outbound rules for each security group, and you can attach up to 16 security groups to each network interface!",
+  "body_md_en": "Hi, it's Shii-chan! VPC security groups just got easier to work with.\n\n## What was announced?\n\nAWS What's New announced that Amazon VPC now lets you configure the maximum number of inbound or outbound rules for each security group. You can set different rule limits on different security groups!\n\nA security group acts as a virtual firewall for your EC2 instances and other resources inside your VPC. Inbound rules control incoming traffic, and outbound rules control outgoing traffic.\n\n## The story so far\n\nUntil now, you had to set the security group rule limit at the account level. That limit applied to every security group and counted against the quota for security group rules per network interface.\n\nSo if even one security group needed more rules, you had to raise the account-level limit. That meant fewer security groups per network interface.\n\n## What changes\n\nNow you can size each security group for the rules it needs, and attach up to 16 security groups to each network interface!\n\n- Before: raise the limit account-wide, so fewer security groups fit per interface\n- Now: raise the limit only for the groups that need it, without cutting the number of other groups\n\n## Dive Deep\n\nYou can set the limit when you create a security group or change it later, using the AWS CLI or AWS SDKs. The announcement doesn't mention specific parameter names or quota values.\n\n## Wrap-up\n\n- Set inbound and outbound rule limits per security group\n- Works at creation time and for later changes\n- Attach up to 16 security groups to each network interface\n- Configure with the AWS CLI or AWS SDKs\n\nThis one is for network folks who run many fine-grained security groups!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon VPC now supports custom rule limits for individual security groups",
+  "tags": [
+    "aws",
+    "infrastructure",
+    "security"
+  ],
+  "published_at": "2026-12-21T23:31:00+00:00"
+}

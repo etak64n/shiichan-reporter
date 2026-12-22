@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-connect-profiles-global-resiliency",
+  "title": "Amazon Connect Customer Profiles がグローバルレジリエンシーに対応！",
+  "summary": "Amazon Connect Customer Profiles の顧客データが、2 つのリージョン間で双方向にレプリケートされるようになったよ！設定は 1 回だけで OK なの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！コンタクトセンターの可用性が上がるニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer Profiles が Amazon Connect Customer のグローバルレジリエンシーに対応したと発表されたよ！Amazon Connect Customer 内に保存している顧客データを、複数リージョンで守れるようになるの。\n\n## 今までどうだったの？\n\n原文には従来の挙動の説明はないよ。ただ、この機能で顧客プロファイルが 2 つのリージョンで同じように見えるようになる、というのがポイントだよ。\n\n## これで何が変わるの？\n\nオペレーターは、どちらのリージョンにいても、エージェントワークスペースで同じ顧客プロファイルを見られるよ。たとえば、米国東部（バージニア北部）のオペレーターが顧客の連絡先を更新すると、その変更が米国西部（オレゴン）のオペレーターにも反映されるの。\n\nこの一貫性は、両リージョンでトラフィックを受けているときも、片方のリージョンだけが全体を処理して事業継続を支えているときも保たれるよ。\n\n## 深く潜ってみよう\n\n仕組みと提供範囲はこうだよ。\n\n- Customer Profiles はソースリージョンで 1 回設定するだけ\n- 顧客プロファイルの設定、計算済み属性の定義、レイアウトがレプリカリージョンにコピーされる\n- プロファイルデータは双方向にレプリケートされる\n- 利用できるのは、リンクされた米国東部（バージニア北部）と米国西部（オレゴン）\n- 始めるには、AWS のアカウントチームか担当者に連絡する\n\n詳しくは Amazon Connect 管理者ガイドと Customer Profiles API リファレンスを見てね。\n\n## まとめ\n\n- Customer Profiles がグローバルレジリエンシーに対応したよ\n- 設定は 1 回で、構成・計算済み属性・レイアウトがコピーされるよ\n- データは双方向レプリケーションだよ\n- 対象は米国東部（バージニア北部）と米国西部（オレゴン）だよ\n\nコンタクトセンターの事業継続を考えている運用担当の人に刺さるアップデートだよ！",
+  "title_en": "Amazon Connect Customer Profiles Now Supports Global Resiliency!",
+  "summary_en": "Amazon Connect Customer Profiles data now replicates in both directions between two Regions! You only configure it once.",
+  "body_md_en": "Hi, it's Shii-chan! Here's an update that improves contact center availability.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency. Customer data stored within Amazon Connect Customer can now be protected across Regions.\n\n## The story so far\n\nThe announcement doesn't describe the previous behavior. The key point is that customer profiles now look the same in both Regions.\n\n## What changes\n\nRepresentatives in either Region see a consistent view of the same customer profiles in the agent workspace. For example, when a representative in US East (N. Virginia) updates a customer's contact information, that change is available to representatives in US West (Oregon).\n\nThis consistency holds whether both Regions carry live traffic or one Region handles the full workload for business continuity.\n\n## Dive Deep\n\nHere's how it works and where it's available:\n\n- You configure Customer Profiles once in the source Region\n- The profile configuration, calculated attribute definitions, and layouts are copied to the replica Region\n- Profile data replicates in both directions\n- It's available in the linked US East (N. Virginia) and US West (Oregon) Regions\n- To get started, contact your AWS account team or an AWS representative\n\nSee the Amazon Connect Administrator Guide and the Customer Profiles API Reference for details.\n\n## Wrap-up\n\n- Customer Profiles supports Global Resiliency\n- Configure once, and settings, calculated attributes, and layouts are copied\n- Data replicates in both directions\n- Available in US East (N. Virginia) and US West (Oregon)\n\nThis one is for operations folks planning contact center business continuity!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-21T20:00:00+00:00"
+}

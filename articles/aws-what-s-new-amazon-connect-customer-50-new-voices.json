@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-customer-50-new-voices",
+  "title": "Amazon Connect Customer に新ボイス 50 個！合計 200 超えに！",
+  "summary": "Amazon Connect Customer のエージェント型セルフサービスに、36 の既存ロケールで 50 個の新しい音声が追加されて、合計 200 種類を超えたよ！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は音声がぐっと増えるニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer のエージェント型セルフサービスに新しい音声が 50 個追加されたと発表されたよ！36 の既存ロケールにまたがっていて、音声の選択肢は合計 200 種類を超えたの。\n\n## なぜ重要なの？\n\n音声 AI の体験では、お客さんが使う言語で、ブランドに合った声で話せることが大事だよね。選べる声が増えると、その分ブランドの雰囲気に合わせやすくなるよ。\n\n## これで何が変わるの？\n\nお客さんが好む言語で自然な会話を提供できて、ブランドを表現できる人間らしい声の幅も広がるよ。\n\n## 深く潜ってみよう\n\n追加された音声が対応する言語とロケールは次のとおりだよ。\n\n- 英語: アイルランド、ニュージーランド、シンガポール、南アフリカ、米国\n- スペイン語: スペイン\n- フランス語: カナダ\n- ドイツ語: スイス\n- ポルトガル語: ブラジル、ポルトガル\n- オランダ語: ベルギー\n- アラビア語: サウジアラビア、アラブ首長国連邦\n- 日本語\n- そのほか: インドネシア語、マレー語、タイ語、ベトナム語、カンナダ語、マラーティー語、タミル語、テルグ語、ブルガリア語、クロアチア語、チェコ語、デンマーク語、フィンランド語、ギリシャ語、ヘブライ語、ハンガリー語、ノルウェー語、ポーランド語、ルーマニア語、スウェーデン語、トルコ語、ウクライナ語\n\n日本語も入っているよ！音声 AI の作り方は Conversational AI のページに、対応言語とリージョンの提供状況は Connect Customer 管理者ガイドにあるから見てね。\n\n## まとめ\n\n- エージェント型セルフサービスに新ボイスが 50 個追加されたよ\n- 36 の既存ロケールが対象で、合計 200 種類超になったよ\n- 日本語を含む多くの言語に対応しているよ\n\n多言語のコンタクトセンターで音声 AI を作っている人に刺さるアップデートだよ！",
+  "title_en": "Amazon Connect Customer Adds 50 New Voices, Topping 200 in Total!",
+  "summary_en": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options!",
+  "body_md_en": "Hi, it's Shii-chan! Today's news is about a big jump in voices.\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer added 50 new voices for agentic self-service. They span 36 existing locales, bringing the total to more than 200 voice options.\n\n## Why it matters\n\nIn voice AI, speaking the customer's language in a voice that fits your brand matters. More voices make it easier to match your brand's feel.\n\n## What changes\n\nYou can deliver natural conversations in the languages your customers prefer, with a wider range of human-sounding voices to reflect your brand.\n\n## Dive Deep\n\nThe new voices cover these languages and locales:\n\n- English: Ireland, New Zealand, Singapore, South Africa, United States\n- Spanish: Spain\n- French: Canada\n- German: Switzerland\n- Portuguese: Brazil, Portugal\n- Dutch: Belgium\n- Arabic: Saudi Arabia, United Arab Emirates\n- Japanese\n- Others: Indonesian, Malay, Thai, Vietnamese, Kannada, Marathi, Tamil, Telugu, Bulgarian, Croatian, Czech, Danish, Finnish, Greek, Hebrew, Hungarian, Norwegian, Polish, Romanian, Swedish, Turkish, Ukrainian\n\nJapanese is included! To learn how to build voice AI experiences, see the Conversational AI page. For supported languages and Region availability, see the Connect Customer Administrator Guide.\n\n## Wrap-up\n\n- 50 new voices for agentic self-service\n- Across 36 existing locales, for more than 200 voices in total\n- Many languages are covered, including Japanese\n\nThis one is for anyone building voice AI for multilingual contact centers!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+  "tags": [
+    "aws",
+    "ai"
+  ],
+  "published_at": "2026-12-21T20:13:00+00:00"
+}
