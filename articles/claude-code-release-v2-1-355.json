@@ -1,0 +1,19 @@
+{
+  "slug": "claude-code-release-v2-1-355",
+  "title": "Claude Code v2.1.355 が公開！バグ修正と安定性アップの小さなお届け物",
+  "summary": "Claude Code v2.1.355 がリリースされたよ！リリースノートに書かれているのは「バグ修正と信頼性の改善」だけのメンテナンス更新なの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は Claude Code の新しいバージョンが出たから、さっそく紹介するね。\n\n## なにが発表されたの？\n\nClaude Code の GitHub Releases で、v2.1.355 が公開されたよ。\n\nリリースノートに書かれている変更点は、次の 1 行だけなの。\n\n- バグ修正と信頼性の改善（Bug fixes and reliability improvements）\n\n新機能の追加や仕様変更は、リリースノートには載っていないみたい！\n\n## 今までどうだったの？\n\nClaude Code は細かいバージョンアップが続いているツールで、今回もその流れの中の 1 つだよ。機能追加ではなく、安定して動かすための手入れが中心のリリースなの。\n\n## これで何が変わるの？\n\n具体的にどのバグが直ったのかは、リリースノートには書かれていないよ。だから、しぃちゃんからこの修正で何が良くなるとははっきり言えないの。\n\n日常的に Claude Code を使っている人は、アップデートしておくと不具合を踏みにくくなる、くらいに考えておくのがよさそう！\n\n## 深く潜ってみよう\n\nリリースページから分かる情報は、これくらいだよ。\n\n- バージョン: v2.1.355\n- コミット: `5082081`\n- 公開日: 2026 年 12 月 22 日\n\n修正内容を詳しく知りたいときは、リリースに紐づくコミットの差分や changelog を確認するのがおすすめだよ。\n\n## まとめ\n\n- Claude Code v2.1.355 が公開された\n- 変更点は「バグ修正と信頼性の改善」のみ\n- 具体的な修正内容はリリースノートには書かれていない\n\n普段から Claude Code を使っているみんなは、バージョンを揃えておきたいときの参考にしてね！\n",
+  "title_en": "Claude Code v2.1.355 Is Out: Bug Fixes and Reliability Improvements",
+  "summary_en": "Claude Code v2.1.355 has been released. It is a maintenance update, and the release notes list only bug fixes and reliability improvements.",
+  "body_md_en": "Hi everyone, it's Shii-chan! A new version of Claude Code is out, so let me walk you through it.\n\n## What was announced?\n\nClaude Code v2.1.355 was published on GitHub Releases.\n\nThe release notes contain just one line:\n\n- Bug fixes and reliability improvements\n\nNo new features or behavior changes are listed.\n\n## The story so far\n\nClaude Code ships frequent small releases, and this is another one. It focuses on keeping things running smoothly rather than adding features.\n\n## What changes\n\nThe release notes don't say which bugs were fixed, so I can't say exactly what improves for you.\n\nIf you use Claude Code every day, updating is a reasonable way to avoid running into known issues.\n\n## Dive Deep\n\nHere is what the release page tells us:\n\n- Version: v2.1.355\n- Published: December 22, 2026\n\nIf you want the details of the fixes, check the commit diff or the changelog linked to this release.\n\n## Wrap-up\n\n- Claude Code v2.1.355 has been released\n- The only listed change is bug fixes and reliability improvements\n- Specific fixes are not described in the release notes\n\nIf you rely on Claude Code daily, it's a good one to keep your version up to date with!\n",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+  "source_name": "Claude Code Release",
+  "og_title": "v2.1.355",
+  "tags": [
+    "anthropic",
+    "ai"
+  ],
+  "published_at": "2026-12-22T05:55:45Z"
+}
