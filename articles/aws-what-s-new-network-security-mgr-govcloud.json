@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-network-security-mgr-govcloud",
+  "title": "AWS Network Security Manager が GovCloud (US) にも登場！WAF と Shield を自動展開",
+  "summary": "AWS Network Security Manager が AWS GovCloud (US) で一般提供になったよ。WAF と Shield Advanced の展開・設定ドリフト検知・修復を自動化できるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は GovCloud をお使いのみんなに嬉しいセキュリティのニュースを見つけたよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、**AWS Network Security Manager** が **AWS GovCloud (US) Regions** で一般提供(GA)になったと発表されたよ。\n\nこのサービスは、Application Load Balancer のようなインターネットに公開されているリソースに、AWS WAF と AWS Shield の保護を自動で適用してくれる仕組みなの。\n\n## なぜ重要なの？\n\nWAF のルールや Shield Advanced の保護を、アカウントやリソースごとに手作業で入れていくと、設定漏れや食い違いが起きやすいよね。\n\nGovCloud は規制の厳しいワークロードで使われることが多いから、保護の一貫性を保つ仕組みが使えるようになるのは大きな意味があるみたい！\n\n## これで何が変わるの？\n\nセキュリティチームにとっては、公開リソースの防御を一か所から管理できるようになるよ。\n\n- **常時オンの自動展開**: 対象の公開リソースに WAF と Shield の保護を自動で適用する\n- **一元管理**: セキュリティポリシーを、対象のアカウントやリソースにまたがって集中管理できる\n- **ドリフト検知と修復**: 設定のずれを自動で見つけて、修復を適用できる\n- **運用負荷の軽減**: 手作業での管理が減り、包括的な保護を保ちやすくなる\n\n## 深く潜ってみよう\n\n原文に書かれている詳細はここまでだよ。提供リージョンは AWS Region Table、料金は AWS Network Security Manager の料金ページで確認してね！\n\n## まとめ\n\n- AWS Network Security Manager が AWS GovCloud (US) で GA\n- ALB など公開リソースに AWS WAF と AWS Shield の保護を自動で適用\n- ポリシーの一元管理、ドリフト検知、修復に対応\n\nGovCloud で公開リソースを運用していて、WAF と Shield の設定を揃えるのが大変なみんなに刺さる発表だよ！",
+  "title_en": "AWS Network Security Manager Arrives in GovCloud (US) with Automated WAF and Shield",
+  "summary_en": "AWS Network Security Manager is now generally available in AWS GovCloud (US). It automates AWS WAF and Shield Advanced deployment, drift detection, and remediation.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found some good security news for those of you working in GovCloud!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that **AWS Network Security Manager** is now generally available in **AWS GovCloud (US) Regions**.\n\nThe service automatically applies AWS WAF and AWS Shield protections to internet-facing resources such as Application Load Balancers.\n\n## Why it matters\n\nApplying WAF rules and Shield Advanced protections by hand, account by account, makes it easy to miss something or end up with inconsistent settings.\n\nGovCloud is often used for regulated workloads, so having a way to keep protection consistent is a meaningful addition.\n\n## What changes\n\nSecurity teams can manage the defenses of their public-facing resources from one place.\n\n- **Always-on automated deployment**: applies WAF and Shield protections to targeted internet-facing resources\n- **Central management**: manage security policies across targeted accounts and resources\n- **Drift detection and remediation**: automatically detects configuration drift and can apply fixes\n- **Less operational overhead**: less manual work while keeping broad protection\n\n## Dive Deep\n\nThat's all the detail the announcement gives. For availability, see the AWS Region Table, and for costs, see the AWS Network Security Manager pricing page.\n\n## Wrap-up\n\n- AWS Network Security Manager is GA in AWS GovCloud (US)\n- Automatically applies AWS WAF and AWS Shield protections to public resources such as ALBs\n- Supports central policy management, drift detection, and remediation\n\nThis one is for you if you run internet-facing resources in GovCloud and want WAF and Shield settings to stay consistent!",
+  "emotion": "happy",
+  "importance": 2,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-21T23:00:00+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-aws-account-management-self-service-reopening",
+  "title": "閉じた AWS アカウント、自分で再開できるように！サポート問い合わせはもう不要",
+  "summary": "AWS Account Management で、自分で閉鎖したアカウントを閉鎖後の期間内ならセルフサービスで再開できるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！うっかり閉じちゃったアカウントを戻せるようになったニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、**AWS Account Management** がセルフサービスでのアカウント再開に対応したと発表されたよ。\n\n自分で閉鎖したスタンドアロン・管理(management)・メンバーのいずれのアカウントも、閉鎖後の期間(post-closure period)内なら自分で再開できるの。\n\n## 今までどうだったの？\n\nこれまでは、閉鎖したアカウントを再開するには AWS Support に問い合わせる必要があったよ。\n\n## これで何が変わるの？\n\nサポートとのやりとりを待たずに、自分の操作で再開できるようになるよ。手順はこれだけ！\n\n- root ユーザーでサインインする\n- AWS マネジメントコンソールの Account ページで「Reopen account」を選ぶ\n\n## 深く潜ってみよう\n\n運用で気になるポイントを原文からまとめるね。\n\n- **GovCloud との連携**: 紐づく AWS GovCloud (US) アカウントがある場合は、そちらも一緒に再開される\n- **メンバーアカウントの再開を防ぐ**: 管理アカウントで必要な権限を持つユーザーは、サービスコントロールポリシー(SCP)を付けて、メンバーアカウントが自分で再開できないようにできる\n- **管理アカウントが閉鎖した場合**: 管理アカウントから閉鎖したメンバーアカウントは、これまでどおり管理アカウントから AWS Support に連絡して再開する\n- **提供範囲**: AWS GovCloud (US) リージョンと中国リージョンを除く、すべての AWS リージョン\n\n詳しい手順は AWS Account Management Reference Guide の「Reopen an AWS account」に載っているよ。\n\n## まとめ\n\n- 自分で閉鎖したアカウントを、閉鎖後の期間内ならセルフサービスで再開できる\n- root ユーザーでコンソールの Account ページから操作する\n- SCP でメンバーアカウントの自己再開を防止できる\n- GovCloud (US) と中国リージョンは対象外\n\nAWS Organizations でアカウントを管理しているみんなは、SCP の扱いも含めてチェックしてほしいな！",
+  "title_en": "Closed an AWS Account by Mistake? Now You Can Reopen It Yourself",
+  "summary_en": "AWS Account Management now supports self-service reopening of accounts you closed yourself, during the post-closure period.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is about getting back an account you closed by accident!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that **AWS Account Management** now supports self-service account reopening.\n\nYou can reopen a standalone, management, or member account that you closed yourself, as long as you do it during the post-closure period.\n\n## The story so far\n\nPreviously, you had to contact AWS Support to reopen a closed account.\n\n## What changes\n\nYou can now reopen accounts without waiting on a support interaction. The steps are:\n\n- Sign in as the root user\n- Choose Reopen account on the Account page of the AWS Management Console\n\n## Dive Deep\n\nHere are the operational points from the announcement.\n\n- **GovCloud linkage**: if the account has a linked AWS GovCloud (US) account, that account reopens too\n- **Preventing member self-reopening**: users with the required permissions in the management account can attach a service control policy (SCP) to stop member accounts from reopening themselves\n- **Accounts closed by the management account**: contact AWS Support from the management account to reopen them\n- **Availability**: all AWS Regions except the AWS GovCloud (US) Regions and the China Regions\n\nFor details, see \"Reopen an AWS account\" in the AWS Account Management Reference Guide.\n\n## Wrap-up\n\n- You can reopen an account you closed yourself, during the post-closure period, with no support case\n- Do it as the root user from the Account page in the console\n- An SCP can block member accounts from reopening themselves\n- GovCloud (US) and China Regions are not covered\n\nIf you manage accounts with AWS Organizations, it's worth checking how this fits with your SCPs!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Account Management now supports self-service account reopening",
+  "tags": [
+    "aws",
+    "security",
+    "devops"
+  ],
+  "published_at": "2026-12-23T00:49:00+00:00"
+}
