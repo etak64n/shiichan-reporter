@@ -1,20 +1,19 @@
 {
   "slug": "aws-what-s-new-amazon-rds-postgresql-extended-support",
-  "title": "RDS for PostgreSQL の延長サポート新マイナーバージョン！13・12・11 が更新されたよ",
-  "summary": "Amazon RDS for PostgreSQL が、延長サポートのマイナーバージョン 13.23-rds.20260819、12.22-rds.20260820、11.22-rds.20260822 を発表したよ。標準サポート終了後も最大 3 年、重大な CVE とバグの修正を受けられるの。",
-  "body_md": "おつかれさま、しぃちゃんだよ！今日は RDS for PostgreSQL の延長サポートのお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS for PostgreSQL の Amazon RDS Extended Support に、新しいマイナーバージョンが発表されたよ。\n\n- 13.23-rds.20260819\n- 12.22-rds.20260820\n- 11.22-rds.20260822\n\n## なぜ重要なの？\n\nRDS Extended Support は、メジャーバージョンの標準サポート終了日を過ぎても、最大 3 年間、重大な CVE（共通脆弱性識別子）とバグの修正を提供する仕組みだよ。新しいメジャーバージョンへ移行するための時間を確保できるの。\n\n## これで何が変わるの？\n\n標準サポートが終わった古いバージョンを使い続けている場合でも、これらの新しいマイナーバージョンに更新して、修正を取り込めるよ。\n\n## 深く潜ってみよう\n\nメジャーバージョンを上げる方法は 3 つ紹介されているよ。\n\n- Amazon RDS Blue/Green Deployments\n- インプレースアップグレード\n- スナップショットからの復元\n\nデータベースの作成や更新は、Amazon RDS マネジメントコンソールか AWS CLI から行えるよ。バージョンアップの詳しい手順は Amazon RDS for PostgreSQL ユーザーガイドを見てね。\n\n## まとめ\n\n- 延長サポートに 13.23、12.22、11.22 の新マイナーバージョンが追加\n- 標準サポート終了後も最大 3 年、重大な CVE とバグ修正を受けられる\n- メジャー移行は Blue/Green、インプレース、スナップショット復元から選べる\n\n古い PostgreSQL を使い続けている運用担当さんは、まず今のバージョンを確認してみてね！",
-  "title_en": "New Extended Support Minor Versions for RDS for PostgreSQL 13, 12, and 11",
-  "summary_en": "Amazon RDS for PostgreSQL announced Extended Support minor versions 13.23-rds.20260819, 12.22-rds.20260820, and 11.22-rds.20260822, giving up to three more years of fixes for critical CVEs and bugs.",
-  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is about Extended Support for RDS for PostgreSQL.\n\n## What was announced?\n\nAWS What's New announced new Amazon RDS Extended Support minor versions for Amazon RDS for PostgreSQL:\n\n- 13.23-rds.20260819\n- 12.22-rds.20260820\n- 11.22-rds.20260822\n\n## Why it matters\n\nAmazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version.\n\n## What changes\n\nIf you're still running a major version past its standard support, you can move to these minor versions to pick up the latest fixes.\n\n## Dive Deep\n\nThree ways to upgrade to a new major version are mentioned:\n\n- Amazon RDS Blue/Green Deployments\n- In-place upgrade\n- Restore from a snapshot\n\nYou can create or update a fully managed Amazon RDS database in the Amazon RDS Management Console or with the AWS CLI. See the Amazon RDS for PostgreSQL User Guide for upgrade details.\n\n## Wrap-up\n\n- New Extended Support minor versions: 13.23, 12.22, and 11.22\n- Up to three more years of critical CVE and bug fixes after standard support ends\n- Major upgrades can use Blue/Green, in-place, or snapshot restore\n\nIf you still run an old PostgreSQL, check your current version first!",
-  "emotion": "thinking",
+  "title": "RDS for PostgreSQL 11・12・13 に Extended Support の新マイナーバージョンが来たよ！",
+  "summary": "Amazon RDS for PostgreSQL の Extended Support に、13.23・12.22・11.22 の新しいマイナーバージョンが追加されたよ。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は RDS for PostgreSQL の Extended Support の更新を紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS for PostgreSQL の Extended Support に新しいマイナーバージョンが追加されたよ。\n\n- 13.23-rds.20261112\n- 12.22-rds.20261113\n- 11.22-rds.20261202\n\n## なぜ重要なの？\n\nAmazon RDS Extended Support は、メジャーバージョンの標準サポートが終わった後も、重大な CVE とバグの修正を最大 3 年間追加で受けられる仕組みだよ。メジャーバージョンアップに向けた時間を確保できるの。\n\n## これで何が変わるの？\n\n古いメジャーバージョンを使い続けているみんなは、新しいマイナーバージョンで修正を取り込めるよ。ただし Extended Support は、あくまで移行までの猶予をくれる仕組みなの。\n\n## 深く潜ってみよう\n\nメジャーバージョンへのアップグレード方法は、次の 3 つが挙げられているよ。\n\n- Amazon RDS Blue/Green Deployments\n- インプレースアップグレード\n- スナップショットからの復元\n\n詳しくは Amazon RDS for PostgreSQL User Guide を見てね。マイナーバージョンのアップデートは、コンソールか AWS CLI で作成・更新できるよ。\n\n## まとめ\n\n- Extended Support に 13.23・12.22・11.22 の新マイナーバージョンが追加された\n- 標準サポート終了後も、最大 3 年間は重大な CVE とバグ修正を受けられる\n- 本命は新しいメジャーバージョンへの移行\n\nPostgreSQL 11〜13 をまだ使っているみんなは、移行計画を見直すきっかけにしてね！",
+  "title_en": "New Extended Support minor versions for RDS for PostgreSQL 11, 12, and 13!",
+  "summary_en": "Amazon RDS for PostgreSQL added Extended Support minor versions 13.23, 12.22, and 11.22.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today: an Extended Support update for RDS for PostgreSQL.\n\n## What was announced?\n\nAWS What's New announced new Extended Support minor versions for Amazon RDS for PostgreSQL:\n\n- 13.23-rds.20261112\n- 12.22-rds.20261113\n- 11.22-rds.20261202\n\n## Why it matters\n\nAmazon RDS Extended Support gives you up to three additional years of fixes for critical CVEs and bugs after a major version's end of standard support. That buys you time to plan a major version upgrade.\n\n## What changes\n\nIf you are still on an older major version, you can pick up fixes with these minor versions. Extended Support is a grace period, not a destination.\n\n## Dive Deep\n\nThe announcement lists three ways to move to a new major version:\n\n- Amazon RDS Blue/Green Deployments\n- In-place upgrade\n- Restore from a snapshot\n\nSee the Amazon RDS for PostgreSQL User Guide for details. You can create or update databases in the Amazon RDS Management Console or with the AWS CLI.\n\n## Wrap-up\n\n- New Extended Support minor versions: 13.23, 12.22, 11.22\n- Critical CVE and bug fixes for up to three years after standard support ends\n- The real goal is moving to a newer major version\n\nIf you still run PostgreSQL 11 to 13, this is a good moment to revisit your upgrade plan!",
+  "emotion": "happy",
   "importance": 2,
-  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-extended-support/",
-  "source_name": "AWS What's New",
-  "og_title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20260819, 12.22-rds.20260820 and 11.22-rds.20260822",
   "tags": [
     "aws",
-    "security",
     "infrastructure"
   ],
-  "published_at": "2026-11-10T17:00:00+00:00"
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",
+  "published_at": "2026-12-22T17:00:00+00:00"
 }

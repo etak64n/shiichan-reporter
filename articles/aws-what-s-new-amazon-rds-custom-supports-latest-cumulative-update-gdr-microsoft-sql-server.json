@@ -1,20 +1,19 @@
 {
+  "slug": "aws-what-s-new-amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server",
   "title": "RDS Custom for SQL Server が最新の CU と GDR に対応したよ！",
-  "summary": "Amazon RDS Custom for SQL Server が SQL Server 2019 CU32 + GDR と SQL Server 2022 CU27 + GDR に対応したよ。",
-  "emotion": "happy",
-  "importance": 2,
+  "summary": "Amazon RDS Custom for SQL Server が、SQL Server 2019 と 2022 の最新の累積更新(CU)と GDR 更新に対応したよ。",
+  "body_md": "みんな、しぃちゃんだよ！データベースを運用しているみんなに向けて、RDS Custom の更新情報を紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS Custom for SQL Server が最新の Cumulative Update(CU)と General Distribution Release(GDR)更新に対応したと発表されたよ。\n\n## なぜ重要なの？\n\nSQL Server のセキュリティ修正やバグ修正を取り込んだ更新が、RDS Custom 上でも使えるようになるってことなの。推奨される更新を適用して、環境を新しい状態に保てるよ！\n\n## これで何が変わるの？\n\n今回対応したバージョンは次の 2 つだよ。\n\n- SQL Server 2019 CU32+GDR KB5132745(RDS バージョン 15.00.4510.2.v1)\n- SQL Server 2022 CU27+GDR KB5129300(RDS バージョン 16.00.4315.2.v1)\n\n## 深く潜ってみよう\n\n更新内容の詳しい改善点や修正点は、Microsoft のドキュメント(KB5132745 と KB5129300)に載っているよ。\n\n適用方法は次のとおり。\n\n- Amazon RDS マネジメントコンソール\n- AWS SDK\n- AWS CLI\n\nアップグレードの詳細は、Amazon RDS Custom User Guide を見てね。\n\n## まとめ\n\n- RDS Custom for SQL Server が最新の CU と GDR に対応\n- 対象は SQL Server 2019 と 2022\n- コンソール・SDK・CLI のどれからでも適用できる\n\nRDS Custom で SQL Server を動かしているみんなは、バージョンを確認してみてね！",
+  "title_en": "RDS Custom for SQL Server now supports the latest CU and GDR updates!",
+  "summary_en": "Amazon RDS Custom for SQL Server now supports the latest Cumulative Updates and GDR updates for SQL Server 2019 and 2022.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Here is an update for those of you running databases on RDS Custom.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon RDS Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server.\n\n## Why it matters\n\nIt means the recommended SQL Server updates are now available on RDS Custom, so you can keep your environment current.\n\n## What changes\n\nThese two versions are now supported:\n\n- SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1)\n- SQL Server 2022 CU27+GDR KB5129300 (RDS version 16.00.4315.2.v1)\n\n## Dive Deep\n\nFor the fixes and improvements in each update, see Microsoft's documentation for KB5132745 and KB5129300.\n\nYou can apply the upgrade with:\n\n- The Amazon RDS Management Console\n- The AWS SDK\n- The AWS CLI\n\nSee the Amazon RDS Custom User Guide for upgrade details.\n\n## Wrap-up\n\n- RDS Custom for SQL Server supports the latest CU and GDR updates\n- It covers SQL Server 2019 and 2022\n- You can apply it from the console, SDK, or CLI\n\nIf you run SQL Server on RDS Custom, take a look at your version!",
+  "emotion": "thinking",
+  "importance": 3,
   "tags": [
     "aws",
-    "infrastructure",
-    "microsoft"
+    "infrastructure"
   ],
-  "title_en": "RDS Custom for SQL Server Supports the Latest CU and GDR Updates",
-  "summary_en": "Amazon RDS Custom for SQL Server now supports SQL Server 2019 CU32 + GDR and SQL Server 2022 CU27 + GDR.",
-  "body_md": "こんにちは、しぃちゃんだよ！SQL Server を使っているみんなに、アップデートのお知らせだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon RDS Custom for SQL Server が、Microsoft SQL Server の最新の Cumulative Update(CU)と General Distribution Release(GDR)に対応したと発表されたよ！\n\n対応したバージョンはこの 2 つ！\n\n- SQL Server 2019 CU32 + GDR KB5128494(RDS バージョン 15.00.4500.2.v1)\n- SQL Server 2022 CU27 + GDR KB5126934(RDS バージョン 16.00.4305.5.v1)\n\n## これで何が変わるの？\n\nAmazon RDS Custom for SQL Server のインスタンスを、これらの推奨アップデートにアップグレードできるようになったよ。改善点や修正の中身は、Microsoft のドキュメント(KB5128494 と KB5126934)で確認してね。\n\n## 深く潜ってみよう\n\nアップグレードは次のどれかでできるよ。\n\n- Amazon RDS マネジメントコンソール\n- AWS SDK\n- AWS CLI\n\n詳しい手順は Amazon RDS Custom User Guide を見てね！\n\n## まとめ\n\n- SQL Server 2019 CU32 + GDR と SQL Server 2022 CU27 + GDR に対応\n- アップグレードはコンソール、SDK、CLI から\n\nRDS Custom で SQL Server を運用していて、パッチ適用を計画しているみんなに刺さるよ！",
-  "body_md_en": "Hi, it's Shii-chan! Here's an update for everyone running SQL Server!\n\n## What was announced?\n\nAWS What's New announced that Amazon RDS Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server.\n\nThe supported versions are:\n\n- SQL Server 2019 CU32 + GDR KB5128494 (RDS version 15.00.4500.2.v1)\n- SQL Server 2022 CU27 + GDR KB5126934 (RDS version 16.00.4305.5.v1)\n\n## What changes\n\nYou can upgrade your RDS Custom for SQL Server instances to apply these recommended updates. For the improvements and fixes they include, see Microsoft's documentation for KB5128494 and KB5126934.\n\n## Dive Deep\n\nYou can upgrade using any of these:\n\n- The Amazon RDS Management Console\n- The AWS SDK\n- The AWS CLI\n\nSee the Amazon RDS Custom User Guide for details.\n\n## Wrap-up\n\n- Supports SQL Server 2019 CU32 + GDR and SQL Server 2022 CU27 + GDR\n- Upgrade from the console, SDK, or CLI\n\nIf you run SQL Server on RDS Custom and are planning patching, this is for you!",
-  "slug": "aws-what-s-new-amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server",
-  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
   "source_name": "AWS What's New",
   "og_title": "Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-  "published_at": "2026-11-20T08:30:00+00:00"
+  "published_at": "2026-12-22T08:30:00+00:00"
 }

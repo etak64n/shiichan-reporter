@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-multi-party-approval-primary-email",
+  "title": "管理アカウントのプライマリメールが、承認チームなしでは変えられなくなったよ！",
+  "summary": "AWS Organizations で、管理アカウントのプライマリメールアドレスの変更に Multi-party approval が使えるようになったよ。承認チームが 24 時間以内に承認しないと変更は反映されないの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は AWS Organizations のセキュリティが一段しっかりするニュースを見つけたから、さっそく紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、AWS Organizations の管理アカウントのプライマリメールアドレスの変更に Multi-party approval(複数人承認)が使えるようになったと発表されたよ。\n\n## 今までどうだったの？\n\n今までは、このメールアドレスを変更できるのは root ユーザーだけだったの。つまり root ユーザーの認証情報を持っている人なら、たった 1 人で変更できちゃう状態だったんだよ。\n\n## これで何が変わるの？\n\n変更の流れはこうなるよ！\n\n- root ユーザー、または適切な権限を持つ IAM ロールから、メールアドレスの変更を開始できる\n- AWS IAM Identity Center のユーザーで承認チームを作っておく\n- 変更を求める人がメールを確認すると、承認セッションが自動で始まり、承認チームに通知が届く\n- 承認チームが承認すれば、変更が自動で反映される\n\n承認チームが 24 時間以内に承認しなかったら、プライマリメールアドレスはそのまま変わらないよ。認証情報が 1 つ漏れても、乗っ取りに使われにくくなるのが嬉しいところだね！\n\n## 深く潜ってみよう\n\n原文から分かるポイントをまとめるね。\n\n- 承認リクエストと操作の監査証跡が残る\n- 外部のセキュリティツールに頼らずに済む、AWS ネイティブの仕組み\n- 最小権限という AWS のベストプラクティスに沿った作り\n- すべての AWS 商用リージョンで使えて、追加料金はなし\n\n詳しい設定方法は AWS Multi-party approval のドキュメントにまとまっているみたいだよ。\n\n## まとめ\n\n- 管理アカウントのプライマリメール変更を、複数人の承認で守れるようになった\n- 承認期限は 24 時間で、承認されなければ変更されない\n- 監査証跡つき・全商用リージョン対応・追加料金なし\n\nAWS Organizations で複数アカウントを管理している、セキュリティ担当のみんなに刺さる更新だよ！",
+  "title_en": "Primary email on your management account now needs multi-party approval!",
+  "summary_en": "AWS Organizations now supports multi-party approval for changing the management account's primary email address. If the approval team does not approve within 24 hours, nothing changes.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today I found an AWS Organizations update that makes account security a bit stronger, so let me walk you through it!\n\n## What was announced?\n\nIn AWS What's New, AWS announced that AWS Organizations now supports multi-party approval for changes to the primary email address of your organization's management account.\n\n## The story so far\n\nUntil now, only the root user could change this email address. That means anyone holding the root user credentials could change it alone.\n\n## What changes\n\nHere is how the new flow works:\n\n- You can start the change from the root user or from an IAM role with the right permissions\n- You set up an approval team made of AWS IAM Identity Center users\n- The requester verifies the email, and an approval session starts automatically and notifies the team\n- If the team approves, the change takes effect automatically\n\nIf the team does not approve within 24 hours, the primary email address stays the same. Even if one credential leaks, it becomes harder to use for a takeover!\n\n## Dive Deep\n\nHere are the key points from the announcement:\n\n- Approval requests and actions leave an audit trail\n- It is a native AWS solution, so you rely less on external security tools\n- It follows the AWS best practice of least privilege\n- It is available in all AWS commercial regions at no additional cost\n\nThe AWS Multi-party approval documentation has the setup details.\n\n## Wrap-up\n\n- The primary email of your management account can now be protected by multi-party approval\n- The approval window is 24 hours, and unapproved requests do not change anything\n- Audit trails, all commercial regions, no additional cost\n\nThis one is for security folks managing many accounts with AWS Organizations!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "security",
+    "devops"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+  "source_name": "AWS What's New",
+  "og_title": "AWS Organizations now protects primary email with multi-party approval",
+  "published_at": "2026-12-22T08:00:00+00:00"
+}

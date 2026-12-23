@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-s3-files-european-sovereign-cloud",
+  "title": "S3 Files が AWS European Sovereign Cloud でも使えるようになったよ！",
+  "summary": "S3 のデータをファイルシステムとして扱える Amazon S3 Files が、AWS European Sovereign Cloud で利用できるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は S3 Files のリージョン拡大のニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon S3 Files が AWS European Sovereign Cloud で利用可能になったと発表されたよ。\n\n## なぜ重要なの？\n\nS3 Files は、あらゆる AWS コンピュートリソースと S3 上のデータを直接つなぐ共有ファイルシステムなの。European Sovereign Cloud でも同じ使い方ができるようになったよ。\n\n## これで何が変わるの？\n\nファイルベースのアプリケーション、エージェント、チームが、使い慣れたツールのまま S3 のデータをファイルシステムとして扱えるよ。\n\n## 深く潜ってみよう\n\n- Amazon EFS を使って作られている\n- ファイルシステムの性能とシンプルさに、S3 のスケーラビリティ・耐久性・コスト効率を組み合わせている\n- 対応リージョンの一覧は AWS Capabilities ツールで確認できる\n\n## まとめ\n\n- S3 Files が AWS European Sovereign Cloud で利用可能に\n- S3 のデータをファイルシステムとして扱える\n- 対応リージョンは AWS Capabilities ツールで確認\n\n欧州のデータ主権の要件がありつつ、S3 のデータをファイルとして扱いたいみんなに刺さる更新だよ！",
+  "title_en": "S3 Files has landed in the AWS European Sovereign Cloud!",
+  "summary_en": "Amazon S3 Files, which lets you work with S3 data as a file system, is now available in the AWS European Sovereign Cloud.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today: a region expansion for S3 Files!\n\n## What was announced?\n\nAWS What's New announced that Amazon S3 Files is now available in the AWS European Sovereign Cloud.\n\n## Why it matters\n\nS3 Files is a shared file system that connects any AWS compute resource directly with your data in Amazon S3. Now you can use it in the European Sovereign Cloud too.\n\n## What changes\n\nFile-based applications, agents, and teams can work with S3 data as a file system, using the tools they already depend on.\n\n## Dive Deep\n\n- It is built using Amazon EFS\n- It combines the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3\n- You can check the full list of supported regions in the AWS Capabilities tool\n\n## Wrap-up\n\n- S3 Files is now available in the AWS European Sovereign Cloud\n- You can use S3 data as a file system\n- Check the AWS Capabilities tool for supported regions\n\nThis is for you if you have European sovereignty requirements and want file access to S3 data!",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon S3 Files is now available in the AWS European Sovereign Cloud",
+  "published_at": "2026-12-22T18:24:00+00:00"
+}

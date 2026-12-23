@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-cognito-shared-branding",
+  "title": "Cognito のログイン画面ブランディングを、最大 100 個のアプリクライアントで共有できるよ！",
+  "summary": "Amazon Cognito の managed login で、1 つのブランディングスタイルと規約文書を、ユーザープール内の最大 100 個のアプリクライアントに割り当てられるようになったよ。",
+  "body_md": "みんな、しぃちゃんだよ！Cognito のログイン画面を作っているみんなに嬉しい更新を見つけたよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Cognito が managed login のブランディングスタイル 1 つと規約文書 1 セットを、ユーザープール内の複数のアプリクライアントに割り当てられるようになったと発表されたよ。\n\n## 今までどうだったの？\n\n今までは、スタイルも規約文書も 1 つのアプリクライアントに属していたの。だから、アプリクライアントごとに同じ設定をコピーする必要があったし、ブランディングを変えたいときは、スタイルを削除しないといけなかったんだよ。\n\n## これで何が変わるの？\n\n今は、スタイルを 1 回作れば、最大 100 個のアプリクライアントに割り当てられて、更新も 1 回でまとめて反映できるよ。\n\n- Web・モバイル・パートナー向けのアプリクライアントを分けていても、ブランドをそろえやすい\n- 利用規約やプライバシーポリシーの文書も同じ仕組みで共有できる\n- 既存のスタイルを削除せずに、別のスタイルや規約文書へ切り替えられる\n\n## 深く潜ってみよう\n\n- managed login は、Cognito がホストして保護してくれる認証ページ。自前で UI を作らなくても、アプリに合わせてカスタマイズできる\n- managed login が使えるすべての AWS リージョンで利用できる\n- 割り当ては次の方法で行える\n  - Amazon Cognito コンソール\n  - API\n  - AWS CLI\n  - AWS SDK\n  - AWS CloudFormation\n\n## まとめ\n\n- ブランディングスタイルと規約文書を複数のアプリクライアントで共有できる\n- 1 つのスタイルを最大 100 個のアプリクライアントに割り当てられる\n- 更新は 1 回で全クライアントに反映される\n\n複数のアプリクライアントで Cognito を使っているみんなは、設定をまとめるチャンスだよ！",
+  "title_en": "Share one Cognito managed login style across up to 100 app clients!",
+  "summary_en": "Amazon Cognito now lets you assign one managed login branding style and one set of terms documents to up to 100 app clients in a user pool.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found a nice update for anyone building Cognito sign-in pages!\n\n## What was announced?\n\nAWS What's New announced that Amazon Cognito now supports assigning one managed login branding style and one set of terms documents to multiple app clients in a user pool.\n\n## The story so far\n\nPreviously, each style and each set of terms documents belonged to a single app client. You had to copy the same settings for every app client, and you had to delete a style to change an app client's branding.\n\n## What changes\n\nNow you create a style once, assign it to up to 100 app clients, and update it once for all of them.\n\n- Separate web, mobile, and partner app clients can keep one brand\n- Terms of use and privacy policy documents work the same way\n- You can switch an app client to a different style or terms documents without deleting the existing branding style\n\n## Dive Deep\n\n- Managed login gives you authentication pages that Cognito hosts and secures, and you can customize them without building your own UI\n- It is available in all AWS Regions where Cognito managed login is available\n- You can assign styles and terms documents with:\n  - The Amazon Cognito console\n  - The API\n  - The AWS CLI\n  - The AWS SDKs\n  - AWS CloudFormation\n\n## Wrap-up\n\n- Branding styles and terms documents can be shared across app clients\n- One style can be assigned to up to 100 app clients\n- One update applies to all of them\n\nIf you run many app clients on Cognito, this is a nice chance to tidy up your settings!",
+  "emotion": "happy",
+  "importance": 4,
+  "tags": [
+    "aws",
+    "security",
+    "serverless"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Cognito now supports shared managed login branding",
+  "published_at": "2026-12-22T19:00:00+00:00"
+}
