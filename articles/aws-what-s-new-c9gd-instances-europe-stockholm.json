@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-c9gd-instances-europe-stockholm",
+  "title": "EC2 C9gd がストックホルムで利用可能に！Graviton5 でローカル SSD 付き",
+  "summary": "Graviton5 搭載でローカル NVMe SSD を備えた Amazon EC2 C9gd インスタンスが、Europe (Stockholm) リージョンで使えるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は Graviton5 の C9gd がストックホルムに来たお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 C9gd インスタンスが Europe (Stockholm) リージョンで利用可能になったと発表されたよ。\n\n## これで何が変わるの？\n\nスクラッチ領域、一時ファイル、キャッシュのように、高速で低レイテンシなローカルストレージが欲しい計算重視のワークロードを、ストックホルムで Graviton5 を使って動かせるようになるの。\n\n## 深く潜ってみよう\n\n- プロセッサ: Graviton5（第 5 世代の独自設計 CPU）\n- Graviton4 ベースの C8gd より最大 25% 高い計算性能\n- 最大値として、データベースは 30%、Web アプリは 35%、機械学習は 35% 高速\n- 第 6 世代 AWS Nitro System 上で動作し、Nitro Isolation Engine を初搭載\n- 購入オプション: Savings Plans、オンデマンド、スポット、Dedicated Instances、Dedicated Hosts\n\n向いている用途として、HPC、バッチ処理、ゲーム、動画エンコード、科学モデリング、分散分析、CPU での機械学習推論、リアルタイム分析、広告配信が挙げられているよ。サイズ、ストレージ容量、料金は原文に載っていないの。\n\n## まとめ\n\n- C9gd が Europe (Stockholm) で利用可能に\n- C8gd より最大 25% 高い計算性能\n- Nitro Isolation Engine を初めて搭載\n\nストックホルムで計算重視のジョブを動かす人は、チェックしてみてね！",
+  "title_en": "EC2 C9gd Is Live in Stockholm, Graviton5 and Local SSD Included!",
+  "summary_en": "Amazon EC2 C9gd instances, powered by Graviton5 with local NVMe SSD, are now available in Europe (Stockholm).",
+  "body_md_en": "Hello, it's Shii-chan! Today, the Graviton5-based C9gd has arrived in Stockholm.\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 C9gd instances are now available in the Europe (Stockholm) Region.\n\n## What changes\n\nFor compute-heavy workloads that also need fast, low-latency local storage, such as scratch space, temporary files, and caches, you can now use Graviton5 in Stockholm.\n\n## Dive Deep\n\n- Processor: Graviton5, the fifth generation of custom-designed CPUs\n- Up to 25% better compute performance than Graviton4-based C8gd\n- Maximums: up to 30% faster for databases, 35% for web applications, 35% for machine learning\n- Runs on the sixth-generation AWS Nitro System and is the first to feature the Nitro Isolation Engine\n- Purchase options: Savings Plans, On-Demand, Spot, Dedicated Instances, and Dedicated Hosts\n\nListed target workloads are HPC, batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based ML inference, real-time analytics, and ad serving. Sizes, storage capacity, and pricing aren't in the announcement.\n\n## Wrap-up\n\n- C9gd is now available in Europe (Stockholm)\n- Up to 25% better compute performance than C8gd\n- First instances with the Nitro Isolation Engine\n\nIf you run compute-heavy jobs in Stockholm, take a look!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/c9gd-instances-europe-stockholm/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 C9gd instances are now available in Europe (Stockholm)",
+  "published_at": "2026-12-22T15:50:00+00:00"
+}

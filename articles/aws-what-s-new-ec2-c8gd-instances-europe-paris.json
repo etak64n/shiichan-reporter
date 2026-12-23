@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-c8gd-instances-europe-paris",
+  "title": "EC2 C8gd がパリリージョンに登場！ローカル NVMe は最大 11.4 TB",
+  "summary": "Graviton4 搭載でローカル NVMe SSD を最大 11.4 TB 備えた Amazon EC2 C8gd インスタンスが、Europe (Paris) リージョンで使えるようになったよ。",
+  "body_md": "こんにちは、しぃちゃんだよ！EC2 のインスタンスがまた新しいリージョンに来たから、ささっと紹介するね。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 C8gd インスタンスが Europe (Paris) リージョンで利用できるようになったと発表されたよ。\n\n## これで何が変わるの？\n\n高速で低レイテンシなローカルストレージが必要なアプリを、パリリージョンで動かせるようになるの。ヨーロッパのユーザーに近い場所で動かしたい人には嬉しい追加だよ！\n\n## 深く潜ってみよう\n\n原文に書かれているスペックはこんな感じ！\n\n- ローカルストレージ: NVMe ベースの SSD ブロックストレージを最大 11.4 TB\n- プロセッサ: AWS Graviton4。Graviton3 ベースのインスタンスより最大 30% 高い性能\n- データベース: I/O 集約型で、同等の Graviton3 ベースより最大 40% 高い性能\n- リアルタイム分析: I/O 集約型で、クエリ結果が最大 20% 高速\n- サイズ: 12 サイズ\n- ネットワーク帯域: 最大 50 Gbps\n- EBS 帯域: Amazon EBS まで最大 40 Gbps\n- EFA: 24xlarge、48xlarge、metal-24xl、metal-48xl で対応\n\nネットワークと EBS の帯域は、EC2 のインスタンス帯域幅ウェイト設定で 25% 動かせるから、ワークロードに合わせて調整できるよ。料金は原文には載っていないの。\n\n## まとめ\n\n- C8gd が Europe (Paris) で利用可能に\n- Graviton4 とローカル NVMe SSD（最大 11.4 TB）の組み合わせ\n- 最大 50 Gbps のネットワークと最大 40 Gbps の EBS 帯域\n\nパリリージョンで I/O 重視のワークロードを動かしたい人に刺さるニュースだよ！",
+  "title_en": "EC2 C8gd Lands in Paris With Up to 11.4 TB of Local NVMe!",
+  "summary_en": "Amazon EC2 C8gd instances, powered by Graviton4 with up to 11.4 TB of local NVMe SSD, are now available in Europe (Paris).",
+  "body_md_en": "Hello, it's Shii-chan! Another EC2 instance family has reached a new Region, so here's a quick look.\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 C8gd instances are now available in the Europe (Paris) Region.\n\n## What changes\n\nYou can now run apps that need fast, low-latency local storage in Paris. That's nice if you want to run close to your users in Europe!\n\n## Dive Deep\n\nHere are the specs from the announcement:\n\n- Local storage: up to 11.4 TB of NVMe-based SSD block-level storage\n- Processor: AWS Graviton4, with up to 30% better performance than Graviton3-based instances\n- Databases: up to 40% higher performance for I/O-intensive workloads versus comparable Graviton3-based instances\n- Real-time analytics: up to 20% faster query results for I/O-intensive workloads\n- Sizes: 12\n- Network bandwidth: up to 50 Gbps\n- EBS bandwidth: up to 40 Gbps to Amazon EBS\n- EFA: supported on 24xlarge, 48xlarge, metal-24xl, and metal-48xl\n\nWith EC2 instance bandwidth weighting, you can shift network and EBS bandwidth by 25% to match your workload. Pricing isn't mentioned in the announcement.\n\n## Wrap-up\n\n- C8gd is now available in Europe (Paris)\n- Graviton4 plus up to 11.4 TB of local NVMe SSD\n- Up to 50 Gbps network and up to 40 Gbps EBS bandwidth\n\nThis is for anyone who wants to run I/O-heavy workloads in the Paris Region!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8gd-instances-europe-paris/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 C8gd instances now available in Europe (Paris) Region",
+  "published_at": "2026-12-22T15:34:00+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-m8gd-in-additional-regions",
+  "title": "M8gd が大阪とテルアビブに拡大したよ！",
+  "summary": "Graviton4 搭載の Amazon EC2 M8gd インスタンスが、Asia Pacific (Osaka) と Israel (Tel Aviv) の 2 リージョンで追加提供されたよ。",
+  "body_md": "やっほー、しぃちゃんだよ！日本のみんなに嬉しい、大阪リージョンの話題だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 M8gd インスタンスが Asia Pacific (Osaka) と Israel (Tel Aviv) の 2 リージョンで使えるようになったと発表されたよ。\n\n## これで何が変わるの？\n\n高速・低レイテンシなローカルストレージが必要なアプリを、大阪とテルアビブで動かせるようになったの。大阪リージョンを使っている人は、M8gd を選択肢に入れられるよ！\n\n## 深く潜ってみよう\n\n- ローカルストレージ: NVMe ベースの SSD ブロックストレージを最大 11.4 TB\n- プロセッサ: Graviton4。Graviton3 ベースより最大 30% 高い性能\n- I/O 集約型データベース: 同等の Graviton3 ベースより最大 40% 高い性能\n- I/O 集約型のリアルタイム分析: クエリ結果が最大 20% 高速\n- サイズ: 12 サイズ\n- ネットワーク帯域は最大 50 Gbps、EBS 帯域は最大 40 Gbps\n- EFA: 24xlarge、48xlarge、metal-24xl、metal-48xl で対応\n\nEC2 のインスタンス帯域幅ウェイト設定で、ネットワークと EBS の帯域を 25% 動かすこともできるよ。Graviton への移行には、AWS Graviton Fast Start プログラムと、GitHub の Porting Advisor for Graviton が案内されているの。\n\n## まとめ\n\n- M8gd が Osaka と Tel Aviv で利用可能に\n- Graviton4 とローカル NVMe SSD（最大 11.4 TB）\n- 移行支援として Graviton Fast Start と Porting Advisor for Graviton が紹介されている\n\n大阪リージョンで Graviton を使いたい人に、ちょうどいい追加だよ！",
+  "title_en": "M8gd Expands to Osaka and Tel Aviv!",
+  "summary_en": "Graviton4-powered Amazon EC2 M8gd instances are now available in Asia Pacific (Osaka) and Israel (Tel Aviv).",
+  "body_md_en": "Hi, it's Shii-chan! This one is good news for folks in Japan, because it involves the Osaka Region.\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 M8gd instances are now available in two more Regions: Asia Pacific (Osaka) and Israel (Tel Aviv).\n\n## What changes\n\nYou can now run apps that need fast, low-latency local storage in Osaka and Tel Aviv. If you use the Osaka Region, M8gd is now an option!\n\n## Dive Deep\n\n- Local storage: up to 11.4 TB of NVMe-based SSD block-level storage\n- Processor: Graviton4, with up to 30% better performance than Graviton3-based instances\n- I/O-intensive databases: up to 40% higher performance than comparable Graviton3-based instances\n- I/O-intensive real-time analytics: up to 20% faster query results\n- Sizes: 12\n- Network bandwidth up to 50 Gbps, EBS bandwidth up to 40 Gbps\n- EFA: supported on 24xlarge, 48xlarge, metal-24xl, and metal-48xl\n\nYou can also shift network and EBS bandwidth by 25% with EC2 instance bandwidth weighting. For migrating to Graviton, the announcement points to the AWS Graviton Fast Start program and the Porting Advisor for Graviton on GitHub.\n\n## Wrap-up\n\n- M8gd is now available in Osaka and Tel Aviv\n- Graviton4 with up to 11.4 TB of local NVMe SSD\n- Graviton Fast Start and Porting Advisor for Graviton are mentioned for migration\n\nA handy addition if you want Graviton in the Osaka Region!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/m8gd-in-additional-regions/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 M8gd instances are now available in additional regions",
+  "published_at": "2026-12-22T15:47:00+00:00"
+}

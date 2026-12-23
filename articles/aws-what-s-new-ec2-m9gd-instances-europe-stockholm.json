@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-m9gd-instances-europe-stockholm",
+  "title": "Graviton5 の M9gd がストックホルムに登場！",
+  "summary": "Graviton5 搭載でローカル NVMe SSD を備えた Amazon EC2 M9gd インスタンスが、Europe (Stockholm) リージョンで使えるようになったよ。",
+  "body_md": "みんな、しぃちゃんだよ！Graviton5 世代の M9gd が新しいリージョンに来たよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Graviton5 プロセッサ搭載の Amazon EC2 M9gd インスタンスが Europe (Stockholm) リージョンで利用可能になったと発表されたよ。汎用ワークロード向けのインスタンスなの。\n\n## これで何が変わるの？\n\nメディア処理、バッチ・ログ処理、キャッシュ、スクラッチファイルのような、高速で低レイテンシなローカルストレージが欲しい用途を、ストックホルムで Graviton5 で動かせるようになるよ。\n\n## 深く潜ってみよう\n\n- プロセッサ: Graviton5（AWS 独自設計 CPU の第 5 世代）\n- Graviton4 ベースの M8gd より最大 25% 高い計算性能\n- AWS 公表の最大値として、データベースは最大 30%、Web アプリは最大 35%、機械学習は最大 35% 高速\n- 第 6 世代 AWS Nitro System 上で動作し、Nitro Isolation Engine を初めて搭載\n- 購入オプション: Savings Plans、オンデマンド、スポット、Dedicated Instances、Dedicated Hosts\n\nNitro Isolation Engine は、形式検証を使って、ワークロード同士や AWS オペレーターからの分離を数学的に保証するものと説明されているよ。サイズや料金は原文に載っていないの。\n\n## まとめ\n\n- M9gd が Europe (Stockholm) で利用可能に\n- M8gd より最大 25% 高い計算性能\n- Nitro Isolation Engine を初搭載\n\nストックホルムで最新世代の Graviton を使いたい人にどうぞ！",
+  "title_en": "M9gd With Graviton5 Is Now in Stockholm!",
+  "summary_en": "Amazon EC2 M9gd instances, powered by Graviton5 with local NVMe SSD, are now available in Europe (Stockholm).",
+  "body_md_en": "Hi everyone, it's Shii-chan! The Graviton5-based M9gd has reached a new Region.\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 M9gd instances, powered by AWS Graviton5 processors, are now available in the Europe (Stockholm) Region. They are aimed at general-purpose workloads.\n\n## What changes\n\nIf you need fast, low-latency local storage for things like media processing, batch and log processing, caches, and scratch files, you can now get it on Graviton5 in Stockholm.\n\n## Dive Deep\n\n- Processor: Graviton5, the fifth generation of AWS custom-designed CPUs\n- Up to 25% better compute performance than Graviton4-based M8gd\n- Vendor-stated maximums: up to 30% faster for databases, up to 35% faster for web applications, up to 35% faster for machine learning\n- Runs on the sixth-generation AWS Nitro System and is the first to feature the Nitro Isolation Engine\n- Purchase options: Savings Plans, On-Demand, Spot, Dedicated Instances, and Dedicated Hosts\n\nAWS describes the Nitro Isolation Engine as using formal verification to give mathematical assurance that workloads are isolated from each other and from AWS operators. Sizes and pricing aren't in the announcement.\n\n## Wrap-up\n\n- M9gd is now available in Europe (Stockholm)\n- Up to 25% better compute performance than M8gd\n- First instances with the Nitro Isolation Engine\n\nGive it a look if you want the latest Graviton in Stockholm!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m9gd-instances-europe-stockholm/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 M9gd instances are now available in Europe (Stockholm)",
+  "published_at": "2026-12-22T15:40:00+00:00"
+}

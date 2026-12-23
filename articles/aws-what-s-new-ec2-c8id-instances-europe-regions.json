@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-ec2-c8id-instances-europe-regions",
+  "title": "EC2 C8id がアイルランドとロンドンに！ローカル SSD は最大 22.8 TB",
+  "summary": "最大 22.8 TB のローカル NVMe SSD を備えた Amazon EC2 C8id インスタンスが、Europe (Ireland) と Europe (London) で使えるようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は EC2 C8id のリージョン拡大のお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 C8id インスタンスが Europe (Ireland) と Europe (London) リージョンで利用可能になったと発表されたよ。\n\n## これで何が変わるの？\n\n動画エンコード、画像処理、メディア処理のような、計算量が多くて高速・低レイテンシなローカルストレージも必要なジョブを、この 2 つのリージョンで動かせるようになったの。\n\n## 深く潜ってみよう\n\n原文にあるスペックを整理するね。\n\n- ローカルストレージ: NVMe ベースの SSD ブロックストレージを最大 22.8 TB\n- 第 6 世代インスタンスと比べて、vCPU・メモリ・ローカルストレージが 3 倍\n- 計算性能: C6id より最大 43% 高い\n- I/O 集約型データベース: 最大 46% 高い性能\n- I/O 集約型のリアルタイム分析: クエリ結果が最大 30% 高速\n- EFA: 24xlarge、48xlarge、metal-24xl、metal-48xl で対応\n- 購入オプション: Savings Plans、オンデマンド、スポット\n\n## まとめ\n\n- C8id が Europe (Ireland) と Europe (London) で利用可能に\n- ローカル NVMe SSD は最大 22.8 TB\n- C6id より計算性能は最大 43% アップ\n\nヨーロッパでメディア処理や I/O 重視のジョブを回している人に嬉しい更新だよ！",
+  "title_en": "EC2 C8id Arrives in Ireland and London With Up to 22.8 TB Local SSD!",
+  "summary_en": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe SSD are now available in Europe (Ireland) and Europe (London).",
+  "body_md_en": "Hi, it's Shii-chan! Today we have a Region expansion for EC2 C8id.\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 C8id instances are now available in the Europe (Ireland) and Europe (London) Regions.\n\n## What changes\n\nYou can now run compute-heavy jobs that also need fast, low-latency local storage, such as video encoding, image manipulation, and media processing, in these two Regions.\n\n## Dive Deep\n\nHere are the specs from the announcement:\n\n- Local storage: up to 22.8 TB of NVMe-based SSD block-level storage\n- 3x the vCPUs, memory, and local storage of sixth-generation instances\n- Compute performance: up to 43% higher than C6id\n- I/O-intensive databases: up to 46% higher performance\n- I/O-intensive real-time analytics: up to 30% faster query results\n- EFA: supported on 24xlarge, 48xlarge, metal-24xl, and metal-48xl\n- Purchase options: Savings Plans, On-Demand, and Spot\n\n## Wrap-up\n\n- C8id is now available in Europe (Ireland) and Europe (London)\n- Up to 22.8 TB of local NVMe SSD\n- Up to 43% higher compute performance than C6id\n\nGood news if you run media processing or I/O-heavy jobs in Europe!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+  "published_at": "2026-12-22T15:37:00+00:00"
+}

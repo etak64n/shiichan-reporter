@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25",
+  "title": "Aurora PostgreSQL が 18.7 / 17.12 / 16.16 / 15.20 / 14.25 に対応！",
+  "summary": "Amazon Aurora PostgreSQL 互換エディションが、PostgreSQL 18.7、17.12、16.16、15.20、14.25 に対応したよ。バグ修正と CVE 対応のため、最新マイナーへの更新が推奨されているの。",
+  "body_md": "みんな、しぃちゃんだよ！今日は Aurora PostgreSQL のマイナーバージョン更新のお知らせだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Aurora PostgreSQL 互換エディションが、次の PostgreSQL バージョンに対応したと発表されたよ。\n\n- 18.7\n- 17.12\n- 16.16\n- 15.20\n- 14.25\n\nこれらには、PostgreSQL コミュニティのバグ修正と、Aurora 独自の改善が含まれているの。\n\n## これで何が変わるの？\n\nAWS は、これらの改善と CVE（共通脆弱性識別子）への対応のために、最新のマイナーバージョンへ更新することを推奨しているよ。詳細はリリースノートに書かれているよ。\n\n## 深く潜ってみよう\n\nアップグレードの方法は 3 つ紹介されているよ。\n\n- 自動マイナーバージョンアップグレード: スケジュールされたメンテナンスウィンドウ中に実行。大規模運用では有効化がおすすめ\n- AWS Organizations の Upgrade Rollout Policy: 複数のデータベースを段階的に更新できる。優先度の低い環境で先に試してから、重要な環境へ進められる\n- 手動アップグレード: Aurora PostgreSQL DB クラスターのアップグレード手順がドキュメントにある\n\n## まとめ\n\n- Aurora PostgreSQL が 5 つの PostgreSQL マイナーバージョンに対応\n- バグ修正と CVE 対応のため、最新への更新が推奨\n- 自動更新、段階的ロールアウトポリシー、手動の 3 通りで更新できる\n\nAurora PostgreSQL を運用している人は、更新計画を立てるきっかけにしてね！",
+  "title_en": "Aurora PostgreSQL Adds 18.7, 17.12, 16.16, 15.20, and 14.25!",
+  "summary_en": "Amazon Aurora PostgreSQL-Compatible Edition now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25. AWS recommends upgrading for bug fixes and CVEs.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today we have a minor version update for Aurora PostgreSQL.\n\n## What was announced?\n\nAWS What's New announced that Amazon Aurora PostgreSQL-Compatible Edition now supports these PostgreSQL versions:\n\n- 18.7\n- 17.12\n- 16.16\n- 15.20\n- 14.25\n\nThey include bug fixes from the PostgreSQL community and Aurora-specific enhancements.\n\n## What changes\n\nAWS recommends upgrading to the latest minor versions to get these improvements and to address Common Vulnerabilities and Exposures (CVEs). Details are in the release notes.\n\n## Dive Deep\n\nThree upgrade paths are described:\n\n- Automatic minor version upgrades: run during scheduled maintenance windows. AWS suggests enabling this to simplify operations at scale\n- AWS Organizations Upgrade Rollout Policy: phase upgrades across many databases, testing on lower-priority environments before critical ones\n- Manual upgrades: documented for Aurora PostgreSQL DB clusters\n\n## Wrap-up\n\n- Aurora PostgreSQL supports five new PostgreSQL minor versions\n- Upgrading is recommended for bug fixes and CVEs\n- Upgrade automatically, with a rollout policy, or manually\n\nIf you run Aurora PostgreSQL, use this as a cue to plan your upgrades!",
+  "emotion": "happy",
+  "importance": 3,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-18-7-17-12-16-16-15-20-14-25/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Aurora now supports PostgreSQL 18.7, 17.12, 16.16, 15.20, and 14.25",
+  "published_at": "2026-12-23T17:00:00+00:00"
+}

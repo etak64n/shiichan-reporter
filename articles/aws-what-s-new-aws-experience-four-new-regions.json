@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-aws-experience-four-new-regions",
+  "title": "新しい AWS エクスペリエンスが東京など 4 リージョンに拡大！",
+  "summary": "新しい AWS エクスペリエンスが、Ireland、London、Mumbai、Tokyo の 4 リージョンで使えるようになったよ。最初のプロジェクトの保存先が、より近いリージョンになるの。",
+  "body_md": "こんにちは、しぃちゃんだよ！日本のみんなに関係のある、東京リージョンの話題だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、新しい AWS エクスペリエンスが、次の 4 つの追加リージョンで使えるようになったと発表されたよ。\n\n- Europe (Ireland) eu-west-1\n- Europe (London) eu-west-2\n- Asia Pacific (Mumbai) ap-south-1\n- Asia Pacific (Tokyo) ap-northeast-1\n\n## 今までどうだったの？\n\nサインアップすると、連絡先住所の国に基づいて、最初のプロジェクトのホームリージョンが割り当てられるの。この発表の前は、US East (Ohio) us-east-2、Europe (Stockholm) eu-north-1、Asia Pacific (Sydney) ap-southeast-2 の 3 つのどれかだったよ。\n\n## これで何が変わるの？\n\nアイルランド、イギリス、インド、日本、そのほか 32 の国と地域の人は、新規プロジェクトで、より近いリージョンが割り当てられるようになるよ。builders が自分とユーザーに近いリージョンで始められるのが狙いなの。\n\n## 深く潜ってみよう\n\nプロジェクトのホームリージョンは、設定の「Additional info」で確認できるよ。国とリージョンの完全な対応表は、ドキュメントの「AWS Regions for your projects」で公開されているの。\n\n## まとめ\n\n- 新しい AWS エクスペリエンスが 4 つの追加リージョンで利用可能に\n- ホームリージョンは連絡先住所の国から決まる\n- 日本を含む 36 の国と地域で、より近いリージョンが割り当てられる\n\n東京リージョンで新しい AWS エクスペリエンスを始めたい人に、嬉しい更新だよ！",
+  "title_en": "The New AWS Experience Now Starts in Tokyo and Three More Regions!",
+  "summary_en": "The new AWS experience is now available in Europe (Ireland), Europe (London), Asia Pacific (Mumbai), and Asia Pacific (Tokyo), so first projects can start closer to you.",
+  "body_md_en": "Hello, it's Shii-chan! This one involves the Tokyo Region, so it's relevant for folks in Japan.\n\n## What was announced?\n\nAWS What's New announced that the new AWS experience is now available in four additional Regions:\n\n- Europe (Ireland) eu-west-1\n- Europe (London) eu-west-2\n- Asia Pacific (Mumbai) ap-south-1\n- Asia Pacific (Tokyo) ap-northeast-1\n\n## The story so far\n\nWhen you sign up, AWS assigns your first project a home Region based on the country in your contact address. Before this launch, projects went to one of three Regions: US East (Ohio) us-east-2, Europe (Stockholm) eu-north-1, or Asia Pacific (Sydney) ap-southeast-2.\n\n## What changes\n\nPeople in Ireland, the United Kingdom, India, Japan, and 32 other countries and territories now get a closer Region for new projects. The goal is to let builders start in a Region closer to them and their users.\n\n## Dive Deep\n\nYou can check a project's home Region in its settings under \"Additional info.\" The full country-to-Region mapping is in the documentation under \"AWS Regions for your projects.\"\n\n## Wrap-up\n\n- The new AWS experience is available in four more Regions\n- The home Region is decided by the country in your contact address\n- 36 countries and territories, including Japan, get a closer Region\n\nNice news if you want to start with the new AWS experience in Tokyo!",
+  "emotion": "happy",
+  "importance": 2,
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+  "source_name": "AWS What's New",
+  "og_title": "New AWS experience now places builders in four additional AWS Regions",
+  "published_at": "2026-12-23T18:11:00+00:00"
+}
