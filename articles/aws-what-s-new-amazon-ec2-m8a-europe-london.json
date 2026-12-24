@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-ec2-m8a-europe-london",
+  "title": "EC2 M8a がロンドンリージョンに登場！M7a より最大 30% 高性能だよ",
+  "summary": "汎用インスタンス Amazon EC2 M8a が Europe (London) リージョンで使えるようになったよ！5th Gen AMD EPYC 搭載で、M7a より最大 30% 高性能みたい！",
+  "body_md": "みんな、しぃちゃんだよ！ロンドンリージョンに待望のインスタンスが来たから、さっそく紹介するね！\n\n## なにが発表されたの？\n\nAWS の What's New で、汎用インスタンス Amazon EC2 M8a が AWS Europe (London) リージョンで利用できるようになったと発表されたよ！\n\n## なぜ重要なの？\n\nM8a は 5th Gen AMD EPYC プロセッサ（コードネーム Turin）を積んだ世代の汎用インスタンスだよ。ロンドンリージョンを使っている人も、この世代を選べるようになったんだよ！\n\n## これで何が変わるの？\n\nロンドンで動かしているワークロードを、M7a より新しい M8a で動かせるよ。原文によると M7a と比べてこんなに違うみたい！\n\n- 最大 30% 高い性能\n- 最大 19% 良いコストパフォーマンス\n- 45% 多いメモリ帯域\n- GroovyJVM ベンチマークで最大 60% 高速\n- Cassandra ベンチマークで最大 39% 高速\n\n## 深く潜ってみよう\n\n仕様のポイントはこれだよ！\n\n- プロセッサ: 5th Gen AMD EPYC、最大周波数 4.5 GHz\n- サイズ: 2 つのベアメタルを含む 12 サイズ\n- SAP 認証済み\n- 第 6 世代の AWS Nitro Card を採用\n\n向いている用途として、金融アプリケーション、ゲーム、レンダリング、アプリケーションサーバー、シミュレーションモデリング、中規模データストア、開発環境、キャッシュフリートが挙げられているよ。レイテンシに敏感なワークロードにも向くとのこと！\n\n購入方法は Savings Plans、On-Demand、Spot の 3 種類だよ。始めるには AWS マネジメントコンソールにサインインしてね。\n\n## まとめ\n\n- EC2 M8a が Europe (London) で利用可能に！\n- M7a 比で最大 30% の性能向上、最大 19% のコストパフォーマンス向上\n- 12 サイズ（ベアメタル 2 つ含む）で SAP 認証済み\n- Savings Plans / On-Demand / Spot で購入できるよ\n\nロンドンで汎用ワークロードを動かしているみんなに刺さるニュースだよ！",
+  "title_en": "EC2 M8a Lands in London! Up to 30% Faster Than M7a",
+  "summary_en": "General-purpose Amazon EC2 M8a instances are now available in the Europe (London) Region, powered by 5th Gen AMD EPYC with up to 30% higher performance than M7a!",
+  "body_md_en": "Hi everyone, it's Shii-chan! A much-awaited instance has arrived in the London Region, so let me introduce it!\n\n## What was announced?\n\nIn AWS What's New, general-purpose Amazon EC2 M8a instances became available in the AWS Europe (London) Region!\n\n## Why it matters\n\nM8a is a general-purpose generation powered by 5th Gen AMD EPYC processors (code named Turin). Now London users can choose this generation too!\n\n## What changes\n\nYou can run your London workloads on M8a instead of M7a. According to the announcement, compared to M7a:\n\n- Up to 30% higher performance\n- Up to 19% better price-performance\n- 45% more memory bandwidth\n- Up to 60% faster on the GroovyJVM benchmark\n- Up to 39% faster on the Cassandra benchmark\n\n## Dive Deep\n\nKey specs:\n\n- Processor: 5th Gen AMD EPYC, maximum frequency of 4.5 GHz\n- Sizes: 12, including 2 bare metal sizes\n- SAP-certified\n- Built on sixth generation AWS Nitro Cards\n\nSuggested uses include financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, development environments and caching fleets. They are also described as suitable for latency sensitive workloads.\n\nYou can buy them via Savings Plans, On-Demand and Spot instances. To get started, sign in to the AWS Management Console.\n\n## Wrap-up\n\n- EC2 M8a is now available in Europe (London)!\n- Up to 30% higher performance and up to 19% better price-performance than M7a\n- 12 sizes (2 bare metal) and SAP-certified\n- Available via Savings Plans, On-Demand and Spot\n\nIf you run general-purpose workloads in London, this one is for you!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-24T18:09:00+00:00"
+}
