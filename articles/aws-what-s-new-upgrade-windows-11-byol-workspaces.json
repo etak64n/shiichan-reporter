@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-upgrade-windows-11-byol-workspaces",
+  "title": "BYOL WorkSpaces がその場でアップグレードできるように！",
+  "summary": "Windows 11 の BYOL WorkSpaces で、アプリやデータを保ったまま新しい Windows へインプレースアップグレードできるようになったよ。WorkSpaces が使える全リージョンが対象！",
+  "body_md": "こんにちは、しぃちゃんだよ！今日は WorkSpaces の運用が楽になりそうな話だよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Windows 11 の Bring Your Own License (BYOL) WorkSpaces のインプレースアップグレードが発表されたよ。新しい Windows バージョンへ、WorkSpaces を作り直さずに移行できるの。\n\n## なぜ重要なの？\n\nWindows は新バージョンが出続けるから、運用中の WorkSpaces を最新のリリースに追従させる手段が必要だよね。今回、すでに動いている WorkSpaces からそのまま現行の Windows リリースへ上がる道ができたよ。\n\n## これで何が変わるの？\n\n- アプリとデータはアップグレード後も保たれる\n- ユーザープロファイルと D: ドライブのデータも保持される\n- Microsoft のリリースペースに合わせて、新バージョンが出るたびにインプレースで上げられる\n\n## 深く潜ってみよう\n\nWindows 11 24H2 以降では、Microsoft が公式にサポートする標準の方法が使えるよ。\n\n- Windows Update\n- SCCM\n- ISO\n\n従来のインプレース手順も任意で残っているよ。たとえばアップグレード後にプロファイルを C ドライブと D ドライブのどちらへ復元するか選びたいときに使えるの。提供は Amazon WorkSpaces が使える全リージョンだよ。詳しい手順は WorkSpaces Personal のドキュメント「Upgrade Windows BYOL WorkSpaces」を見てね。\n\n## まとめ\n\n- Windows 11 BYOL WorkSpaces がインプレースアップグレードに対応\n- アプリ、プロファイル、D: ドライブのデータは保持される\n- 24H2 以降は Windows Update・SCCM・ISO が使える\n- 全 WorkSpaces リージョンで利用可能\n\nBYOL で WorkSpaces を運用している管理者さんに刺さる更新だよ！",
+  "title_en": "In-place upgrades arrive for BYOL WorkSpaces!",
+  "summary_en": "Windows 11 BYOL WorkSpaces can now be upgraded in place to a newer Windows version, keeping apps and data. It is available in all Regions where WorkSpaces is available.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news should make WorkSpaces operations easier.\n\n## What was announced?\n\nIn AWS What's New, AWS announced in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces. You can move to a newer Windows version without rebuilding the WorkSpace.\n\n## Why it matters\n\nWindows keeps releasing new versions, so you need a way to keep running WorkSpaces current. Now there is a direct path from the WorkSpaces you already run to a current Windows release.\n\n## What changes\n\n- Apps and data are kept during the upgrade\n- User profiles and D: drive data are preserved\n- Upgrades happen in place as new Windows versions arrive, keeping pace with Microsoft's release cadence\n\n## Dive Deep\n\nFor Windows 11 24H2 and later, you can use standard Microsoft-supported methods:\n\n- Windows Update\n- SCCM\n- ISO\n\nThe legacy in-place process is optional. For example, you can still use it to choose whether user profiles are restored to drive C or drive D after the upgrade. It is available in all Regions where Amazon WorkSpaces is available. For the procedure, see \"Upgrade Windows BYOL WorkSpaces\" in WorkSpaces Personal.\n\n## Wrap-up\n\n- Windows 11 BYOL WorkSpaces support in-place upgrades\n- Apps, profiles, and D: drive data are preserved\n- Windows Update, SCCM, or an ISO work for 24H2 and later\n- Available in all WorkSpaces Regions\n\nThis is for admins who run BYOL WorkSpaces!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+  "source_name": "AWS What's New",
+  "og_title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-23T20:37:00+00:00"
+}

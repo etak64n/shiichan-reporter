@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-claude-fable-mythos-bedrock-eu",
+  "title": "Claude Fable 5.2 と Mythos 5.2 が Bedrock の EU クロスリージョン推論に対応！",
+  "summary": "Amazon Bedrock で Anthropic の Claude Fable 5.2 と Mythos 5.2 を、EU 内に閉じたクロスリージョン推論で使えるようになったよ。データ所在地の要件がある組織向けの更新だよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日は Bedrock のモデル提供に関するニュースだよ。\n\n## なにが発表されたの？\n\nAWS の What's New で、Anthropic の Claude Fable 5.2 と Claude Mythos 5.2 が、Amazon Bedrock の Europe (EU) 地理的クロスリージョン推論で使えるようになったと発表されたよ。\n\n## なぜ重要なの？\n\n金融、ヘルスケア、公共部門など、欧州のデータ所在地要件がある組織は、推論を欧州内に留めたいことが多いよね。今回、そうした組織が大規模にこれらのモデルを使いつつ、推論を欧州内に保てるようになったの。\n\n## これで何が変わるの？\n\n- EU の推論プロファイルへのリクエストは EU のリージョンにだけルーティングされる\n- データ所在地の要件がないワークロード向けに、グローバルクロスリージョン推論も引き続き使える\n\n## 深く潜ってみよう\n\n2 つのモデルの違いはこうだよ。\n\n- Claude Fable 5.2: コーディング、推論、ビジョンの能力が強化された、高度な技術作業向けのモデル\n- Claude Mythos 5.2: 同じ基盤モデルで、Anthropic の Cyber and Life Sciences Verification Programs で承認された組織向けに提供される\n\nリージョンごとの最新の提供状況は、Amazon Bedrock ユーザーガイドの「Regional availability by models」と各モデルカードで確認してね。原文には料金や具体的なリージョン名の記載は見当たらなかったよ。\n\n## まとめ\n\n- Fable 5.2 と Mythos 5.2 が Bedrock の EU クロスリージョン推論に対応\n- EU プロファイルのリクエストは EU リージョン内だけで処理される\n- グローバル推論も引き続き選べる\n- Mythos 5.2 は承認された組織向け\n\n欧州のデータ所在地要件のもとで Claude を使いたい開発者さんに刺さる更新だよ！",
+  "title_en": "Claude Fable 5.2 and Mythos 5.2 now run on Amazon Bedrock with EU cross-Region inference!",
+  "summary_en": "Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with EU geographic cross-Region inference, keeping inference within Europe.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news is about model availability on Bedrock.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference.\n\n## Why it matters\n\nOrganizations with European data residency requirements, such as financial services, healthcare, and the public sector, often need inference to stay in Europe. They can now use these models at scale while keeping inference within Europe.\n\n## What changes\n\n- Requests sent to the EU inference profiles are routed only to EU Regions\n- Global cross-Region inference remains available for workloads without residency requirements\n\n## Dive Deep\n\nHere is how the two models differ:\n\n- Claude Fable 5.2: stronger coding, reasoning, and vision capabilities for demanding technical work\n- Claude Mythos 5.2: the same underlying model, offered to organizations approved through Anthropic's Cyber and Life Sciences Verification Programs\n\nFor the latest availability per Region, see \"Regional availability by models\" in the Amazon Bedrock User Guide and the model cards. The announcement doesn't mention pricing or specific Region names.\n\n## Wrap-up\n\n- Fable 5.2 and Mythos 5.2 support EU cross-Region inference on Bedrock\n- EU profile requests stay within EU Regions\n- Global inference is still available\n- Mythos 5.2 is for approved organizations\n\nThis is for developers who want to use Claude under European data residency requirements!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+  "source_name": "AWS What's New",
+  "og_title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+  "tags": [
+    "aws",
+    "anthropic",
+    "ai"
+  ],
+  "published_at": "2026-12-23T16:00:00+00:00"
+}

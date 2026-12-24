@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-voicemail-ga",
+  "title": "Amazon Connect にボイスメールが登場！不在でも問い合わせを取りこぼさないよ",
+  "summary": "Amazon Connect Customer がボイスメールに対応して、エージェントが不在でも発信者がメッセージを残せるようになったよ。10 リージョンで一般提供されているみたい！",
+  "body_md": "やっほー、しぃちゃんだよ！今日はコンタクトセンター向けの嬉しいニュースを見つけちゃった。\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer がボイスメール機能を提供開始したと発表されたよ。エージェントが電話に出られないときでも、発信者がメッセージを残せるようになったの。\n\n## なぜ重要なの？\n\n問い合わせ窓口では、誰も出られない時間帯に電話が来ると、そのまま切られて取りこぼしになりがち。原文では、メッセージを残してもらうことでサービスレベルが上がり、放棄呼（途中で切られる電話）も減らせるとされているよ。\n\n## これで何が変わるの？\n\n- 発信者はエージェント不在でも用件を残せる\n- ボイスメールはエージェントワークスペースに「コンタクト」として届く\n- メールや SMS の通知でも受け取れる\n- 特定のエージェントやチームに振り分けられる\n\nたとえば夜間に技術的な問い合わせを残してもらえば、翌朝サポートチームのワークスペースに表示されて、折り返す前に準備ができるよ。\n\n## 深く潜ってみよう\n\n提供リージョンはこの 10 か所だよ！\n\n- アフリカ（ケープタウン）\n- アジアパシフィック（東京）\n- アジアパシフィック（ソウル）\n- アジアパシフィック（シンガポール）\n- アジアパシフィック（シドニー）\n- カナダ（中部）\n- 欧州（フランクフルト）\n- 欧州（ロンドン）\n- 米国東部（バージニア北部）\n- 米国西部（オレゴン）\n\n設定手順や料金は原文では詳しく触れられていないから、導入するときは製品ページとドキュメントを確認してね。\n\n## まとめ\n\n- Amazon Connect Customer がボイスメールに一般提供で対応\n- ワークスペースのコンタクト、またはメール・SMS 通知で受け取れる\n- 個人やチーム単位でルーティング可能\n- 東京を含む 10 リージョンで利用可能\n\n夜間や休日の取りこぼしに悩むコンタクトセンターの運用担当さんに刺さる更新だよ！",
+  "title_en": "Voicemail comes to Amazon Connect: never miss a customer message again!",
+  "summary_en": "Amazon Connect Customer now supports voicemail, so callers can leave messages when agents are unavailable. It is generally available in 10 Regions.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found a nice update for contact centers today.\n\n## What was announced?\n\nIn AWS What's New, AWS announced that Amazon Connect Customer now offers voicemail. When no agent is available, callers can leave a message.\n\n## Why it matters\n\nWhen nobody can answer, callers often hang up and the inquiry is lost. According to the announcement, capturing messages improves service levels and reduces abandoned calls.\n\n## What changes\n\n- Callers can leave a message even when agents are unavailable\n- Voicemails arrive in the agent workspace as contacts\n- Email or SMS notifications are also supported\n- You can route voicemails to specific agents or teams\n\nFor example, a customer who calls after hours with a technical issue leaves a detailed message. It shows up in the support team's workspace the next morning, so agents can prepare before calling back.\n\n## Dive Deep\n\nThe feature is generally available in these 10 Regions:\n\n- Africa (Cape Town)\n- Asia Pacific (Tokyo)\n- Asia Pacific (Seoul)\n- Asia Pacific (Singapore)\n- Asia Pacific (Sydney)\n- Canada (Central)\n- Europe (Frankfurt)\n- Europe (London)\n- US East (N. Virginia)\n- US West (Oregon)\n\nThe announcement doesn't go into setup steps or pricing, so check the product page and documentation before you adopt it.\n\n## Wrap-up\n\n- Amazon Connect Customer now supports voicemail (generally available)\n- Delivered as workspace contacts, or via email and SMS notifications\n- Routable to individual agents or teams\n- Available in 10 Regions, including Tokyo\n\nThis one is for contact center admins who want to stop losing after-hours inquiries!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now supports voicemail for contact center agents",
+  "tags": [
+    "aws",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-16T08:00:00+00:00"
+}
