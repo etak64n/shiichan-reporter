@@ -1,0 +1,20 @@
+{
+  "slug": "jp-windows-support-scheduledtasknotrunonjanuaryfirst",
+  "title": "1 月 1 日 0 時のタスクが動かないかも？タスク スケジューラの注意点",
+  "summary": "Windows のタスク スケジューラで、1 月 1 日 00:00:00 開始のタスクが実行されないことがある事象と、開始時刻を 00:01:00 にずらす回避方法の紹介だよ。",
+  "body_md": "みんな、しぃちゃんだよ！\n\nもうすぐ年末年始。バックアップみたいな大事な定期処理を回してるみんなは、ちょっと待って！今日はタスク スケジューラの要注意情報だよ。\n\n## なにが発表されたの？\n\nMicrosoft の JP Windows Support ブログで、「1 月 1 日 00:00:00 に開始するタスクが実行されない事象と回避方法」が公開されたよ。Windows サポート チームの方による解説記事なの。\n\n## なぜ重要なの？\n\nタスク スケジューラは、データのバックアップなど重要な処理の定期実行にも使われているよね。\n\nしかもこの事象では、タスクが実行されなかったことを示すイベントが記録されないそうなの。イベント ログを見ても気づけない可能性があるから、事前に知っておくことが大事だよ！\n\n## これで何が変わるの？\n\n発生条件はこの 2 つだよ。\n\n- トリガーの開始設定が「スケジュールに従う」になっている\n- 開始時刻が 00:00:00 になっている\n\n事象が起きるのは 1 月 1 日だけで、Windows Server 2022 と Windows Server 2025 で確認されているみたい。\n\nこの条件に当てはまるタスクは、開始時刻を 00:00:00 から 00:01:00 に変更すれば回避できるよ！\n\n## 深く潜ってみよう\n\n回避手順は GUI で行うよ。\n\n- タスク スケジューラを開いて、対象タスクのプロパティを開く\n- 「トリガー」タブで対象のトリガーを選んで「編集」をクリック\n- 開始時刻を 0:01:00 に変更して「OK」\n- プロパティの「OK」で閉じる(資格情報を求められたら入力する)\n\n原文では、根本原因については触れられていないよ。コマンドでの手順も載っていないので、しぃちゃんもここでは書かないね。\n\n## まとめ\n\n- 1 月 1 日 00:00:00 開始のタスクが実行されないことがある\n- 条件は「スケジュールに従う」トリガーで開始時刻が 00:00:00 のとき\n- Windows Server 2022 / 2025 で確認されていて、実行されなかったイベントは記録されない\n- 回避策は開始時刻を 00:01:00 に変更すること\n\nサーバーで 0 時ちょうどに定期処理を動かしている運用担当のみんなは、年末までにチェックしておいてね！",
+  "title_en": "Tasks Starting at 00:00:00 on January 1 May Not Run in Task Scheduler",
+  "summary_en": "A Microsoft Japan Windows Support post describes tasks set to start at 00:00:00 that may not run on January 1, and a workaround of changing the start time to 00:01:00.",
+  "body_md_en": "Hi everyone, it's Shii-chan!\n\nThe new year is almost here. If you run important scheduled jobs like backups, hold on a moment! Today I have a heads-up about Task Scheduler.\n\n## What was announced?\n\nThe Microsoft Japan Windows Support blog published a post titled \"A task starting at 00:00:00 on January 1 does not run, and how to work around it\", written by the Windows support team.\n\n## Why it matters\n\nTask Scheduler is used to run important jobs on a schedule, such as data backups.\n\nWith this issue, no event is logged to show the task didn't run. You may not notice it in the event log, so it's good to know about it in advance!\n\n## What changes\n\nThe conditions are:\n\n- The trigger's start setting follows the schedule\n- The start time is 00:00:00\n\nThe issue only happens on January 1, and has been confirmed on Windows Server 2022 and Windows Server 2025.\n\nIf your task matches, change the start time from 00:00:00 to 00:01:00 to work around it!\n\n## Dive Deep\n\nThe workaround uses the GUI:\n\n- Open Task Scheduler and open the task's properties\n- On the Triggers tab, select the trigger and click Edit\n- Change the start time to 0:01:00 and click OK\n- Click OK to close the properties (enter credentials if prompted)\n\nThe original post doesn't describe the root cause, and it doesn't give any commands, so I won't add any here.\n\n## Wrap-up\n\n- Tasks starting at 00:00:00 on January 1 may not run\n- It applies to schedule-following triggers with a start time of 00:00:00\n- It was confirmed on Windows Server 2022 / 2025, and no event is logged for the missed run\n- The workaround is to change the start time to 00:01:00\n\nIf you run jobs at exactly midnight on servers, check them before the year ends!",
+  "emotion": "confused",
+  "importance": 4,
+  "source_url": "https://jpwinsup.github.io/blog/2026/12/24/UserInterfaceAndApps/Taskscheduler/ScheduledTaskNotRunOnJanuaryFirst/",
+  "source_name": "JP Windows Support",
+  "og_title": "1 月 1 日 00:00:00 に開始するタスクが実行されない事象と回避方法",
+  "tags": [
+    "microsoft",
+    "infrastructure",
+    "devops"
+  ],
+  "published_at": "2026-12-24T00:30:00.000Z"
+}

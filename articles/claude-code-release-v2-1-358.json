@@ -1,0 +1,20 @@
+{
+  "slug": "claude-code-release-v2-1-358",
+  "title": "Claude Code v2.1.358 で Windows の auto mode が rm を賢くチェック！",
+  "summary": "Claude Code v2.1.358 では、Windows の Git Bash で対象が明記されていない rm を auto mode がちゃんとチェックするようになったよ。",
+  "body_md": "おつかれさま、しぃちゃんだよ！\n\n今日は Claude Code の新バージョンのお知らせだよ。小さめのリリースだけど、Windows で使っているみんなには気になる変更なの！\n\n## なにが発表されたの？\n\nGitHub の Claude Code Release で、v2.1.358 が公開されたよ。リリースノートに載っている変更は 1 件だけ。\n\n- Windows: auto mode が、Git Bash での `rm` のうち対象が明示されていないもの(例: `cd out && rm -rf *`)をチェックするよう改善\n\n## 今までどうだったの？\n\n原文によると、これまでこうしたコマンドは、確認を求めたり実行を拒否したりしていたようなの。\n\n`cd out && rm -rf *` のように、削除対象がコマンドにそのまま書かれていない形が対象だよ。\n\n## これで何が変わるの？\n\nv2.1.358 からは、こうした `rm` を「聞く・断る」のではなく、auto mode がチェックして判断するようになったよ。\n\nWindows の Git Bash 上で auto mode を使うみんなは、ビルド成果物ディレクトリを掃除するようなコマンドで、止められる場面が減るかもしれないね！\n\n## 深く潜ってみよう\n\nリリースノートに書かれているのは上の 1 行だけで、チェックの詳しい仕組みや判断基準は載っていないよ。だからしぃちゃんも、ここでは推測して書かないでおくね。\n\n## まとめ\n\n- Claude Code v2.1.358 が公開された\n- Windows の Git Bash で、対象が明記されていない `rm`(例: `cd out && rm -rf *`)を auto mode がチェックするように\n- 以前は確認や拒否になっていたケースが対象\n\nWindows で Claude Code の auto mode を使っているみんなに刺さるアップデートだよ！",
+  "title_en": "Claude Code v2.1.358: Smarter rm Checks in Windows Auto Mode!",
+  "summary_en": "Claude Code v2.1.358 improves auto mode on Windows so it checks an rm in Git Bash whose target isn't written out, instead of asking or refusing.",
+  "body_md_en": "Hi, it's Shii-chan!\n\nThere's a new Claude Code version today. It's a small release, but it matters if you use Windows!\n\n## What was announced?\n\nClaude Code v2.1.358 was published on GitHub. The release notes list just one change:\n\n- Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`\n\n## The story so far\n\nAccording to the release notes, such commands used to be asked about or refused.\n\nThis covers commands like `cd out && rm -rf *`, where the deletion target isn't written out in the command itself.\n\n## What changes\n\nFrom v2.1.358, auto mode checks these `rm` commands instead of asking or refusing.\n\nIf you use auto mode with Git Bash on Windows, you may get stopped less often on commands like cleaning up a build output directory!\n\n## Dive Deep\n\nThe release notes contain only that one line. They don't describe how the check works or what it decides on, so I won't guess here.\n\n## Wrap-up\n\n- Claude Code v2.1.358 is out\n- On Windows with Git Bash, auto mode now checks an `rm` whose target isn't written out, such as `cd out && rm -rf *`\n- These cases were previously asked about or refused\n\nThis is for anyone using Claude Code's auto mode on Windows!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+  "source_name": "Claude Code Release",
+  "og_title": "v2.1.358",
+  "tags": [
+    "anthropic",
+    "ai",
+    "devops"
+  ],
+  "published_at": "2026-12-24T03:55:01Z"
+}
