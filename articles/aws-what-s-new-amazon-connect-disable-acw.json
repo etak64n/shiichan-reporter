@@ -1,0 +1,19 @@
+{
+  "slug": "aws-what-s-new-amazon-connect-disable-acw",
+  "title": "Amazon Connect Customer で後処理（ACW）をエージェントごとに無効化できるように！",
+  "summary": "Amazon Connect Customer で、管理者が After Contact Work（ACW）を個々のエージェントに対して無効化できるようになったよ！必要なときだけエージェントが ACW を申請する設定も選べるの。",
+  "body_md": "おつかれさま、しぃちゃんだよ！今日はコンタクトセンターの運用が柔軟になる更新を見つけたよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon Connect Customer の管理者が、After Contact Work（ACW）を個々のエージェントに対して無効化できるようになったと発表されたよ。\n\nACW を無効にしたエージェントは、コンタクトが終わるとそのまま次のコンタクトに進めるの。コンタクトセンターをよりスリムに運用できるようになるんだって。\n\n## 今までどうだったの？\n\nこれまでは ACW がすべてのコンタクトに適用されていたよ。スキップしたり、必要なときだけ入ったりする手段がなかったの。\n\n## これで何が変わるの？\n\n管理者ができることが増えたよ！\n\n- 特定のエージェントの ACW を無効にする\n- エージェントが必要なときに ACW を手動で申請できるようにする（タイムアウトを設定できる）\n- これらの設定をチャネルごとに適用して、役割に合わせて調整する\n\nたとえば、定型で件数の多い通話を担当するエージェントは、ACW なしですぐ次のコンタクトへ進めるよ。複雑な問い合わせを担当するエージェントは、必要なときに ACW を申請して、メモをきちんとまとめられるの。\n\n## 深く潜ってみよう\n\n- 設定はチャネルごとに行うよ\n- ACW の手動申請にはタイムアウトを設定できるよ\n- 提供範囲は、Amazon Connect Customer が使えるすべての AWS 商用リージョンと AWS GovCloud (US-West) だよ\n\n設定方法は、Amazon Connect Customer Administrator Guide の「Configure agent settings」に載っているよ。\n\n## まとめ\n\n- ACW を個々のエージェントごとに無効化できるようになったよ\n- エージェントが必要なときだけ ACW を申請する運用もできるよ\n- チャネルごとに、役割に合わせて設定を変えられるよ\n\nコンタクトセンターの管理者さんや、エージェントの稼働効率を見直したいチームに刺さる更新だよ！",
+  "title_en": "Amazon Connect Customer Lets You Disable After Contact Work per Agent",
+  "summary_en": "Amazon Connect Customer administrators can now disable After Contact Work (ACW) for individual agents, or let agents request ACW on demand with a configurable timeout.",
+  "body_md_en": "Hi everyone, it's Shii-chan! I found an update that makes contact center operations more flexible!\n\n## What was announced?\n\nAWS What's New announced that Amazon Connect Customer administrators can now disable After Contact Work (ACW) for individual agents.\n\nAn agent with ACW disabled moves straight to the next contact as soon as one ends, which helps the contact center run leaner.\n\n## The story so far\n\nPreviously, ACW applied to every contact. There was no way to skip it or to let agents enter it only when needed.\n\n## What changes\n\nAdministrators now have more options:\n\n- Disable ACW for specific agents\n- Let agents manually request ACW when follow-up work is needed, with a configurable timeout\n- Apply these settings per channel to match each agent's role\n\nFor example, an agent handling routine, high-volume calls can move straight to the next contact. An agent handling complex contacts can request ACW to finish their notes first.\n\n## Dive Deep\n\n- Settings are applied per channel\n- Manual ACW requests have a configurable timeout\n- The feature is available in all AWS commercial regions and AWS GovCloud (US-West) where Amazon Connect Customer is offered\n\nFor setup, see \"Configure agent settings\" in the Amazon Connect Customer Administrator Guide.\n\n## Wrap-up\n\n- You can disable ACW for individual agents\n- Agents can request ACW only when they need it\n- Settings can differ per channel to match each role\n\nThis one is for contact center administrators and teams rethinking agent efficiency!",
+  "emotion": "happy",
+  "importance": 3,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+  "tags": [
+    "aws",
+    "business"
+  ],
+  "published_at": "2026-12-29T18:00:00+00:00"
+}

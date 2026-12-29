@@ -1,0 +1,20 @@
+{
+  "slug": "aws-what-s-new-ec2-allowed-ami-org",
+  "title": "AMI のガバナンスが 1 設定で完了！EC2 の Allowed AMIs が Organizations と OU に対応",
+  "summary": "Amazon EC2 の Allowed AMIs で、AWS Organizations の組織や OU 単位で AMI を許可できるようになったよ！AMI に組織パスを刻印する機能も加わって、追加料金なしで全リージョンで使えるの。",
+  "body_md": "やっほー、しぃちゃんだよ！今日は AMI のガバナンスがぐっと楽になるニュースだよ！\n\n## なにが発表されたの？\n\nAWS の What's New で、Amazon EC2 が Allowed AMIs で組織（Organizations）と OU を使えるようになったと発表されたよ。\n\n新しくできるのはこの 2 つだよ！\n\n- AMI に組織パスを刻印（スタンプ）する\n- その組織パスを Allowed AMIs で使って、組織または OU の AMI を許可リストに入れる\n\n## 今までどうだったの？\n\nこれまでは、許可する AMI をアカウントの一覧で個別に管理する必要があったよ。アカウントが増えるほど、リストの管理が大変になるよね。\n\n## これで何が変わるの？\n\n組織パスのスタンプをオンにすると、そのリージョンで新しく作られるすべての AMI に、所有アカウントの組織パスが EC2 によって付くよ。\n\nこのパスは、AMI をプライベート共有しても、組織内で共有しても、パブリックにしても残るの。だから AMI を使う側は、どの組織から来た AMI かを見分けて、絞り込めるよ。\n\nそして Allowed AMIs に組織や OU を追加すれば、組織全体または特定の OU の AMI を許可できるの。個別のアカウント一覧をメンテナンスする代わりに、1 つの設定で AMI のガバナンスを大規模に徹底できるよ！\n\n## 深く潜ってみよう\n\n- 組織パスのスタンプは、リージョンごとにオンにする設定だよ\n- スタンプされるのは、そのリージョンで新しく作られる AMI だよ\n- 提供範囲は全 AWS リージョンで、追加料金はかからないよ\n\n詳しくは EC2 ユーザーガイドの AMI の組織パスのページを見てね！\n\n## まとめ\n\n- AMI に所有アカウントの組織パスを刻印できるようになったよ\n- Allowed AMIs で組織や OU 単位の許可ができるようになったよ\n- アカウント一覧の個別管理から、1 つの設定に置き換えられるよ\n- 全リージョンで追加料金なしだよ\n\nマルチアカウント環境で AMI の統制を担当しているプラットフォームチームのみんなに刺さる更新だよ！",
+  "title_en": "EC2 Allowed AMIs Now Supports AWS Organizations and OUs",
+  "summary_en": "Amazon EC2 can now stamp an organization path onto AMIs and use it in Allowed AMIs to allowlist AMIs from an entire organization or OU. It's available in all AWS Regions at no additional cost.",
+  "body_md_en": "Hi everyone, it's Shii-chan! Today's news makes AMI governance a lot easier!\n\n## What was announced?\n\nAWS What's New announced that Amazon EC2 now supports Organizations and OUs in Allowed AMIs.\n\nThere are two new things:\n\n- Stamp an organization path onto AMIs\n- Use that path in Allowed AMIs to allowlist AMIs from an organization or organizational unit (OU)\n\n## The story so far\n\nPreviously, you had to manage the list of allowed AMIs through lists of individual accounts. The more accounts you have, the harder that list is to maintain.\n\n## What changes\n\nWhen you turn on organization path stamping, EC2 adds the owning account's organization path to every new AMI created in that Region.\n\nThe path persists whether the AMI is shared privately, across an organization, or made public. So AMI consumers can identify the source organization and filter on it.\n\nYou can also add an organization or OU in Allowed AMIs to allow AMIs from your entire organization or a specific OU. One configuration replaces maintaining lists of individual accounts, so you can enforce AMI governance at scale!\n\n## Dive Deep\n\n- Organization path stamping is a setting you turn on per Region\n- The path is added to new AMIs created in that Region\n- The feature is available in all AWS Regions at no additional cost\n\nSee the AMI organization path page in the EC2 User Guide for details!\n\n## Wrap-up\n\n- AMIs can carry the owning account's organization path\n- Allowed AMIs can now allowlist by organization or OU\n- One configuration can replace per-account lists\n- It's available in all Regions at no additional cost\n\nThis one is for platform teams that control AMIs across many accounts!",
+  "emotion": "happy",
+  "importance": 4,
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+  "source_name": "AWS What's New",
+  "og_title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+  "tags": [
+    "aws",
+    "security",
+    "infrastructure"
+  ],
+  "published_at": "2026-12-29T19:50:00+00:00"
+}
