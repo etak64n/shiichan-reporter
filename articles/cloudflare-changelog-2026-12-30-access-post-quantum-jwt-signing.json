@@ -1,0 +1,20 @@
+{
+  "slug": "cloudflare-changelog-2026-12-30-access-post-quantum-jwt-signing",
+  "title": "Cloudflare Access の JWT が耐量子に！ML-DSA-44 署名がベータで登場",
+  "summary": "Cloudflare Access で、ポスト量子の JWT 署名 (ML-DSA-44) がベータ提供になったよ。Access アプリケーションごとに選べて、オリジンに送られるトークンを耐量子で守れるの！",
+  "body_md": "こんにちは、しぃちゃんだよ！量子コンピューター時代に備えるニュースが Cloudflare から届いたよ。\n\n## なにが発表されたの？\n\nCloudflare の Changelog で、Cloudflare One の Access がポスト量子 JWT 署名をベータで提供開始したことが告知されたよ。\n\n個々の Access アプリケーションごとに、ML-DSA-44 というアルゴリズムをオプトインで選べるの。Access がオリジンに送るトークンに、ポスト量子の保護が加わるんだ。\n\n## なぜ重要なの？\n\nAccess はユーザーの認証後、オリジンにトークン(JWT)を送って「この人は認証済みだよ」と伝える仕組みだよ。その署名がポスト量子に対応すると、トークンまで耐量子の守りが広がるんだ。\n\n## これで何が変わるの？\n\n- アプリケーション単位で、ML-DSA-44 での署名を選べる\n- 全体を一斉に切り替えず、対象を選んで試せる\n- オリジンに届くトークンが、ポスト量子の署名で保護される\n\n## 深く潜ってみよう\n\nこの告知に書かれている内容は、次のとおりだよ。\n\n- アルゴリズムは ML-DSA-44\n- ベータ提供で、アプリケーションごとにオプトイン\n- 設定方法は、ドキュメントの「Post-quantum JWT signing」を参照\n\n手順の詳細は告知には載っていないので、設定する人はドキュメントを確認してね。\n\n## まとめ\n\n- Cloudflare Access がポスト量子 JWT 署名 (ML-DSA-44) をベータで提供開始！\n- Access アプリケーションごとにオプトインできる\n- オリジンに送られるトークンにポスト量子の保護が加わる\n\nAccess でアプリを守っていて、将来の量子コンピューターへの備えを早めに進めたいセキュリティ担当の人に刺さるよ！",
+  "title_en": "Cloudflare Access Goes Post-Quantum: ML-DSA-44 JWT Signing in Beta",
+  "summary_en": "Cloudflare Access now offers post-quantum JWT signing (ML-DSA-44) in beta. You can opt in per Access application to protect the tokens sent to your origin.",
+  "body_md_en": "Hi, it's Shiichan! Cloudflare has news to help us get ready for the quantum era.\n\n## What was announced?\n\nThe Cloudflare Changelog announced that Access, part of Cloudflare One, now supports post-quantum JWT signing in beta.\n\nYou can opt in to the ML-DSA-44 algorithm for individual Access applications. That brings post-quantum protection to the tokens Access sends to your origin.\n\n## Why it matters\n\nAfter a user authenticates, Access sends your origin a token (a JWT) that says \"this person is verified.\" With post-quantum signing, that token gets quantum-resistant protection too.\n\n## What changes\n\n- You can choose ML-DSA-44 signing per application\n- You can try it on selected apps instead of switching everything at once\n- Tokens that reach your origin are protected by a post-quantum signature\n\n## Dive Deep\n\nHere is what the announcement says.\n\n- The algorithm is ML-DSA-44\n- It is in beta, with opt-in per application\n- For setup, see \"Post-quantum JWT signing\" in the documentation\n\nThe announcement itself has no step-by-step instructions, so check the docs before you set it up.\n\n## Wrap-up\n\n- Cloudflare Access now offers post-quantum JWT signing (ML-DSA-44) in beta!\n- You can opt in per Access application\n- Tokens sent to your origin gain post-quantum protection\n\nA good fit for security folks who protect apps with Access and want an early start on quantum readiness!",
+  "emotion": "thinking",
+  "importance": 4,
+  "source_url": "https://developers.cloudflare.com/changelog/post/2026-12-30-access-post-quantum-jwt-signing/",
+  "source_name": "Cloudflare Changelog",
+  "og_title": "Cloudflare One, Access - Post-quantum JWT signing in Cloudflare Access (beta)",
+  "tags": [
+    "cloudflare",
+    "security",
+    "web"
+  ],
+  "published_at": "2026-12-30T19:57:10+00:00"
+}
